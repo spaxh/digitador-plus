@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Página protegida (teste)</title>
+<style>
+  body { font-family: sans-serif; -webkit-user-select: none; user-select: none; padding: 20px; }
+  .box { border: 1px solid #ccc; padding: 8px; margin: 8px 0; min-height: 30px; }
+</style>
+</head>
+<body oncontextmenu="window.__inlineCtx = (window.__inlineCtx||0)+1; return false;">
+  <h1>Prova online</h1>
+  <p id="protected">Texto protegido contra cópia: a resposta é 42.</p>
+  <textarea id="ta" rows="4" cols="50"></textarea>
+  <input id="inp" type="text">
+  <input id="nopaste" type="text" onpaste="window.__pasteBlocked=(window.__pasteBlocked||0)+1; return false;">
+  <div id="ce" class="box" contenteditable="true"></div>
+  <img id="img" width="40" height="40" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40'><rect width='40' height='40' fill='red'/></svg>">
+  <script>
+    window.__copyBlocked = 0;
+    window.__ctxBlocked = 0;
+    window.__selBlocked = 0;
+    document.addEventListener("copy", (e) => { window.__copyBlocked++; e.preventDefault(); });
+    document.addEventListener("contextmenu", (e) => { window.__ctxBlocked++; e.preventDefault(); });
+    document.addEventListener("selectstart", (e) => { window.__selBlocked++; e.preventDefault(); });
+    // simula um campo "controlado" (React-like): espelha o valor via evento input
+    window.__mirror = "";
+    document.getElementById("inp").addEventListener("input", (e) => (window.__mirror = e.target.value));
+  </script>
+</body>
+</html>

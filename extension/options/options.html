@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Digitador+</title>
+  <link rel="icon" href="../icons/icon32.png">
+  <link rel="stylesheet" href="../lib/ui.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <aside class="side">
+    <div class="brand"><img src="../icons/icon48.png" alt=""><span>Digitador<b>+</b></span></div>
+    <nav>
+      <a href="#general" data-i18n="optGeneral"></a>
+      <a href="#typing" data-i18n="optTyping"></a>
+      <a href="#menu" data-i18n="optMenu"></a>
+      <a href="#shortcuts" data-i18n="optShortcuts"></a>
+      <a href="#ai" data-i18n="optAi"></a>
+      <a href="#prompts" data-i18n="optPrompts"></a>
+      <a href="#sites" data-i18n="optSites"></a>
+      <a href="#backup" data-i18n="optBackup"></a>
+    </nav>
+    <div class="stats card small" id="stats"></div>
+  </aside>
+
+  <main>
+    <div id="saved" class="saved" data-i18n="optSaved"></div>
+
+    <!-- GERAL -->
+    <section id="general" class="card sec">
+      <h2 data-i18n="optGeneral"></h2>
+      <label class="switch-row">
+        <span><b data-i18n="optMaster"></b><br><span class="muted small" data-i18n="optMasterHint"></span></span>
+        <input type="checkbox" class="switch" data-setting="unlockMaster">
+      </label>
+      <div class="switch-row block">
+        <span><b data-i18n="optMode"></b><br><span class="muted small" data-i18n="optModeHint"></span></span>
+        <div class="seg" data-radio="unlockMode">
+          <button data-value="sites" data-i18n="optModeSites"></button>
+          <button data-value="global" data-i18n="optModeGlobal"></button>
+        </div>
+      </div>
+      <label class="switch-row">
+        <span><b data-i18n="optUnlockPaste"></b><br><span class="muted small" data-i18n="optUnlockPasteHint"></span></span>
+        <input type="checkbox" class="switch" data-setting="unlockPaste">
+      </label>
+      <label class="switch-row">
+        <span><b data-i18n="optUnlockCss"></b><br><span class="muted small" data-i18n="optUnlockCssHint"></span></span>
+        <input type="checkbox" class="switch" data-setting="unlockCss">
+      </label>
+      <label class="switch-row">
+        <span><b data-i18n="optIndicator"></b><br><span class="muted small" data-i18n="optIndicatorHint"></span></span>
+        <input type="checkbox" class="switch" data-setting="showIndicator">
+      </label>
+    </section>
+
+    <!-- DIGITAÇÃO -->
+    <section id="typing" class="card sec">
+      <h2 data-i18n="optTyping"></h2>
+      <div class="switch-row block">
+        <span><b data-i18n="optEngine"></b><br><span class="muted small" data-i18n-html="optEngineHint"></span></span>
+        <div class="seg" data-radio="engine">
+          <button data-value="dom" data-i18n="optEngineDom"></button>
+          <button data-value="native" data-i18n="optEngineNative"></button>
+        </div>
+      </div>
+      <div class="switch-row">
+        <span><b data-i18n="popupInterval"></b><br><span class="muted small" data-i18n="optIntervalHint"></span></span>
+        <span class="row"><input type="number" min="0" max="5000" data-setting="minDelay" class="num"> – <input type="number" min="0" max="5000" data-setting="maxDelay" class="num"> ms</span>
+      </div>
+      <label class="switch-row">
+        <span><b data-i18n="popupHumanize"></b><br><span class="muted small" data-i18n="optHumanizeHint"></span></span>
+        <input type="checkbox" class="switch" data-setting="humanize">
+      </label>
+      <div class="switch-row">
+        <span><b data-i18n="popupTypos"></b><br><span class="muted small" data-i18n="optTyposHint"></span></span>
+        <span class="row"><input type="number" min="0" max="20" data-setting="typoRate" class="num"> %</span>
+      </div>
+      <div class="switch-row">
+        <span><b data-i18n="popupCountdown"></b><br><span class="muted small" data-i18n="optCountdownHint"></span></span>
+        <span class="row"><input type="number" min="0" max="60" data-setting="countdown" class="num"> s</span>
+      </div>
+      <div class="switch-row">
+        <span><b data-i18n="popupNewline"></b><br><span class="muted small" data-i18n="optNewlineHint"></span></span>
+        <select data-setting="newline">
+          <option value="enter">Enter</option>
+          <option value="shift-enter">Shift+Enter</option>
+          <option value="skip" data-i18n="newlineSkip"></option>
+        </select>
+      </div>
+      <label class="switch-row">
+        <span><b data-i18n="optStripIndent"></b><br><span class="muted small" data-i18n="optStripIndentHint"></span></span>
+        <input type="checkbox" class="switch" data-setting="stripIndent">
+      </label>
+      <label class="switch-row">
+        <span><b data-i18n="optOverlay"></b><br><span class="muted small" data-i18n="optOverlayHint"></span></span>
+        <input type="checkbox" class="switch" data-setting="showOverlay">
+      </label>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="card sec">
+      <h2 data-i18n="optMenu"></h2>
+      <label class="switch-row">
+        <span><b data-i18n="optMenuWhenOff"></b><br><span class="muted small" data-i18n="optMenuWhenOffHint"></span></span>
+        <input type="checkbox" class="switch" data-setting="menuWhenOff">
+      </label>
+      <label class="switch-row"><span><b data-i18n="menuCopyText"></b><br><span class="muted small" data-i18n="optMenuCopyTextHint"></span></span><input type="checkbox" class="switch" data-setting="menuCopyText"></label>
+      <label class="switch-row"><span><b data-i18n="menuCopyImage"></b><br><span class="muted small" data-i18n="optMenuCopyImageHint"></span></span><input type="checkbox" class="switch" data-setting="menuCopyImage"></label>
+      <label class="switch-row"><span><b data-i18n="menuForcePaste"></b><br><span class="muted small" data-i18n="optMenuForcePasteHint"></span></span><input type="checkbox" class="switch" data-setting="menuForcePaste"></label>
+      <label class="switch-row"><span><b data-i18n="menuType"></b><br><span class="muted small" data-i18n="optMenuTypeHint"></span></span><input type="checkbox" class="switch" data-setting="menuType"></label>
+      <label class="switch-row"><span><b data-i18n="menuAskAi"></b><br><span class="muted small" data-i18n="optMenuAskAiHint"></span></span><input type="checkbox" class="switch" data-setting="menuAskAi"></label>
+      <label class="switch-row"><span><b data-i18n="menuCapture"></b><br><span class="muted small" data-i18n="optMenuCaptureHint"></span></span><input type="checkbox" class="switch" data-setting="menuCapture"></label>
+      <label class="switch-row"><span><b data-i18n="menuRepeat"></b><br><span class="muted small" data-i18n="optMenuRepeatHint"></span></span><input type="checkbox" class="switch" data-setting="menuRepeat"></label>
+      <label class="switch-row"><span><b data-i18n="menuSettings"></b><br><span class="muted small" data-i18n="optMenuSettingsHint"></span></span><input type="checkbox" class="switch" data-setting="menuSettings"></label>
+    </section>
+
+    <!-- ATALHOS -->
+    <section id="shortcuts" class="card sec">
+      <h2 data-i18n="optShortcuts"></h2>
+      <table class="tbl" id="cmds"></table>
+      <button class="btn" id="editShortcuts" data-i18n="optEditShortcuts"></button>
+      <p class="muted small" data-i18n="optShortcutsHint"></p>
+    </section>
+
+    <!-- IA -->
+    <section id="ai" class="card sec">
+      <h2 data-i18n="optAi"></h2>
+      <p class="muted small" data-i18n="optAiHint"></p>
+      <ul class="sortable" id="aiList"></ul>
+      <label class="switch-row"><span><b data-i18n="optAiAutoSend"></b><br><span class="muted small" data-i18n="optAiAutoSendHint"></span></span><input type="checkbox" class="switch" data-setting="aiAutoSend"></label>
+      <label class="switch-row"><span><b data-i18n="optAiReuse"></b><br><span class="muted small" data-i18n="optAiReuseHint"></span></span><input type="checkbox" class="switch" data-setting="aiReuseTab"></label>
+    </section>
+
+    <!-- PROMPTS -->
+    <section id="prompts" class="card sec">
+      <h2 data-i18n="optPrompts"></h2>
+      <p class="muted small" data-i18n-html="optPromptsHint"></p>
+      <ul class="sortable" id="promptList"></ul>
+      <div class="row">
+        <button class="btn primary" id="addPrompt">＋ <span data-i18n="optAddPrompt"></span></button>
+        <button class="btn" id="resetPrompts" data-i18n="optResetPrompts"></button>
+      </div>
+    </section>
+
+    <!-- SITES -->
+    <section id="sites" class="card sec">
+      <h2 data-i18n="optSites"></h2>
+      <p class="muted small" data-i18n="optSitesHint"></p>
+      <form class="row" id="addSite">
+        <input id="newHost" placeholder="exemplo.com.br" required>
+        <button class="btn primary" data-i18n="optAddSite"></button>
+      </form>
+      <table class="tbl" id="siteTable"></table>
+      <div id="noSites" class="muted small" data-i18n="optNoSites"></div>
+    </section>
+
+    <!-- BACKUP -->
+    <section id="backup" class="card sec">
+      <h2 data-i18n="optBackup"></h2>
+      <p class="muted small" data-i18n="optBackupHint"></p>
+      <div class="row wrap">
+        <button class="btn" id="export">⬇️ <span data-i18n="optExport"></span></button>
+        <label class="btn">⬆️ <span data-i18n="optImport"></span><input type="file" id="import" accept="application/json" hidden></label>
+        <button class="btn danger" id="reset" data-i18n="optReset"></button>
+      </div>
+    </section>
+
+    <footer class="muted small center">
+      Digitador+ · <a href="https://github.com/spaxh/digitador-plus" target="_blank" rel="noopener">GitHub</a>
+    </footer>
+  </main>
+
+  <script src="../lib/shared.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

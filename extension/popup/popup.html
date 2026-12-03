@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="../lib/ui.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="head">
+    <div class="brand"><img src="../icons/icon32.png" alt=""><span>Digitador<b>+</b></span></div>
+    <button id="openOptions" class="icon-btn" data-i18n-title="popupSettings">⚙️</button>
+  </header>
+
+  <!-- Site atual -->
+  <section class="card site">
+    <div class="site-top">
+      <div>
+        <div class="muted small" data-i18n="popupCurrentSite"></div>
+        <div id="host" class="host">—</div>
+      </div>
+      <span id="badge" class="pill"></span>
+    </div>
+    <label class="switch-row">
+      <span><b data-i18n="popupUnlock"></b><br><span class="muted small" data-i18n="popupUnlockHint"></span></span>
+      <input type="checkbox" id="unlock" class="switch">
+    </label>
+    <label class="switch-row">
+      <span><b data-i18n="popupAggressive"></b><br><span class="muted small" data-i18n="popupAggressiveHint"></span></span>
+      <input type="checkbox" id="aggressive" class="switch">
+    </label>
+    <div id="reload" class="note" hidden>
+      <span data-i18n="popupReloadNeeded"></span>
+      <button id="reloadBtn" class="link" data-i18n="popupReload"></button>
+    </div>
+    <div id="masterOff" class="note warn" hidden data-i18n="popupMasterOff"></div>
+  </section>
+
+  <div class="quick">
+    <button id="forcePaste" class="btn"><span>📋</span> <span data-i18n="popupForcePaste"></span></button>
+    <button id="capture" class="btn"><span>📸</span> <span data-i18n="popupCapture"></span></button>
+  </div>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="type" data-i18n="popupTabType"></button>
+    <button class="tab" data-tab="snippets" data-i18n="popupTabSnippets"></button>
+  </nav>
+
+  <!-- Digitar -->
+  <section id="tab-type" class="panel">
+    <textarea id="draft" data-i18n-placeholder="popupDraftPlaceholder"></textarea>
+    <div class="meta muted small"><span id="count">0</span> <span data-i18n="popupChars"></span> · <span id="eta"></span></div>
+
+    <div class="field">
+      <span class="label" data-i18n="popupSpeed"></span>
+      <div class="seg" id="speed">
+        <button data-speed="slow" data-i18n="speedSlow"></button>
+        <button data-speed="normal" data-i18n="speedNormal"></button>
+        <button data-speed="fast" data-i18n="speedFast"></button>
+        <button data-speed="instant" data-i18n="speedInstant"></button>
+        <button data-speed="custom" data-i18n="speedCustom"></button>
+      </div>
+      <div id="custom" class="row small" hidden>
+        <span data-i18n="popupInterval"></span>
+        <input id="min" type="number" min="0" max="5000"> – <input id="max" type="number" min="0" max="5000"> ms
+      </div>
+    </div>
+
+    <div class="grid2">
+      <label class="check"><input type="checkbox" id="humanize"> <span data-i18n="popupHumanize"></span></label>
+      <label class="sel">
+        <span data-i18n="popupTypos"></span>
+        <select id="typoRate"><option value="0">0%</option><option value="1">1%</option><option value="3">3%</option><option value="6">6%</option></select>
+      </label>
+      <label class="sel">
+        <span data-i18n="popupCountdown"></span>
+        <select id="countdown"><option value="0">0s</option><option value="3">3s</option><option value="5">5s</option><option value="10">10s</option></select>
+      </label>
+      <label class="sel">
+        <span data-i18n="popupNewline"></span>
+        <select id="newline">
+          <option value="enter">Enter</option>
+          <option value="shift-enter">Shift+Enter</option>
+          <option value="skip" data-i18n="newlineSkip"></option>
+        </select>
+      </label>
+    </div>
+
+    <div class="actions">
+      <button id="type" class="btn primary">▶ <span data-i18n="popupType"></span></button>
+      <button id="typeClip" class="btn" data-i18n-title="popupTypeClipboardHint">📋 <span data-i18n="popupTypeClipboard"></span></button>
+      <button id="stop" class="btn danger" data-i18n-title="popupStop">⏹</button>
+    </div>
+    <div id="status" class="status"></div>
+    <p class="tip muted small" data-i18n-html="popupTip"></p>
+  </section>
+
+  <!-- Snippets -->
+  <section id="tab-snippets" class="panel" hidden>
+    <div class="row">
+      <input id="search" type="search" data-i18n-placeholder="popupSearch">
+      <button id="newSnippet" class="btn small-btn">＋</button>
+    </div>
+    <form id="editor" class="editor" hidden>
+      <input id="snipName" data-i18n-placeholder="popupSnippetName" required>
+      <textarea id="snipText" data-i18n-placeholder="popupSnippetText" required></textarea>
+      <div class="muted small" data-i18n="popupVarsHint"></div>
+      <div class="row">
+        <button type="submit" class="btn primary" data-i18n="save"></button>
+        <button type="button" id="cancelEdit" class="btn" data-i18n="cancel"></button>
+      </div>
+    </form>
+    <ul id="snippets" class="list"></ul>
+    <div id="emptySnippets" class="muted small center" data-i18n="popupNoSnippets" hidden></div>
+  </section>
+
+  <script src="../lib/shared.js"></script>
+  <script src="../lib/plan.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

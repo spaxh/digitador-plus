@@ -1,0 +1,16 @@
+{
+  "name": "digitador-plus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Extensão para Chrome/Edge: libera cópia em sites protegidos, cola à força, digita textos letra a letra e envia para chats de IA.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/e2e.mjs",
+    "build": "bash scripts/build.sh",
+    "locales": "python3 scripts/locales.py",
+    "icons": "python3 scripts/icons.py"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}
