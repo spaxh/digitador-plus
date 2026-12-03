@@ -1,0 +1,187 @@
+Digitador+ — Kopioinnin avaus, pakotettu liittäminen ja automaattikirjoitus
+Digitador+
+Avaa kopioinnin, liittämisen ja oikean klikkauksen suojatuilla sivuilla. Kirjoittaa tekstiä kirjain kerrallaan, lähettää tekoälylle.
+Kirjoita nykyinen teksti aktiiviseen kenttään
+Kirjoita leikepöytä (kirjain kerrallaan)
+📋 Pakota liittäminen
+Kopioinnin avaus päälle/pois nykyisellä sivustolla
+📸 Kaappaa alue tekoälylle
+🎯 Lähetä valinta viimeisimpään tekoälyvälilehteen
+⚡ Toista viimeisin toiminto
+⏹ Lopeta kirjoitus
+Peruuta
+Tallenna
+Muokkaa
+Poista
+Poistetaanko tämä kohde?
+Palautetaanko oletukset? Tätä ei voi kumota.
+Valitse alue vetämällä · Esc peruuttaa
+Vain kopioi
+Chat-kenttää ei löytynyt. Teksti kopioitiin — liitä se näppäimillä Ctrl+V.
+Kirjoitus on jo käynnissä.
+Leikepöytä on tyhjä.
+Kuvaa ei voitu kopioida.
+Natiivitilaa ei voitu käynnistää (sulje tämän välilehden DevTools).
+Kirjoita tai liitä ensin teksti.
+Napsauta ensin tekstikenttää.
+Täältä ei löytynyt kuvaa.
+Valitse ensin teksti.
+Tämä sivu ei salli laajennuksia.
+Täällä ei ole mitään kopioitavaa.
+🤖 Kysy tekoälyltä
+📸 Kaappaa alue tekoälylle
+🖼️ Kopioi kuva
+📄 Kopioi teksti
+📋 Pakota liittäminen
+Vain teksti
+Viimeisin tekoälyvälilehti
+Toista
+💾 Tallenna valinta snippetiksi
+⚙️ Asetukset
+⌨️ Kirjoita
+Leikepöytä
+Nykyinen teksti
+Avaa kopiointi tällä sivustolla
+Ohita
+Toiminto
+Pikanäppäin
+Uusi kehote
+Lisää
+Tekoälychatit
+Valitse, mitkä chatit näkyvät kohdassa "Kysy tekoälyltä" ja kaappausvalikossa. Järjestä vetämällä.
+Lähetä automaattisesti
+Painaa lähetä, kun viesti on täytetty.
+Käytä avointa välilehteä uudelleen
+Käyttää jo avointa chat-välilehteä uuden avaamisen sijaan.
+Varmuuskopio
+Vie tai tuo asetukset, sivustot, snippetit ja kehotteet.
+Aika napsauttaa kenttää ennen kirjoituksen alkua.
+Muokkaa pikanäppäimiä
+Kirjoitusmoottori
+Vakio
+Natiivi
+<b>Vakio</b>: simuloidut tapahtumat, toimii useimmilla sivustoilla. <b>Natiivi</b>: lähettää aitoja näppäinpainalluksia (isTrusted) Chromen virheenkorjausprotokollan kautta — ohittaa bottitarkistukset, mutta näyttää palkin "selainta korjataan virheiden varalta".
+Vie
+Yleiset
+Luonnollisia taukoja välimerkkien ja välilyöntien jälkeen sekä silloin tällöin.
+Tuo
+Virheellinen tiedosto.
+Varmuuskopio tuotu!
+Näytä tilan ilmaisin
+Vihreä piste vasemmassa alakulmassa, kun kopiointi on avattu sivustolla.
+Satunnainen viive näppäinpainallusten välillä.
+Salli suojatun tekstin kopiointi
+Päätoiminto: palauttaa valinnan, kopioinnin, liittämisen ja oikean napsautuksen suojatuille sivuille. Voi muuttaa joidenkin sivujen toimintaa — poista käytöstä, jos et tarvitse.
+Pikavalikko
+Lähettää valitun tekstin tekoälychattiin pikakehotteiden kanssa.
+Valitse näytön alue, kopioi kuva ja lähetä se tekoälylle.
+Kopioi suojatut kuvat (myös kerrosten ja CSS-taustojen takaa).
+Kopioi napsautetun elementin tekstin lisäämättä sivua rikkovia skriptejä.
+Liittää kenttiin, jotka estävät liittämisen (syöttökentät, tekstieditorit, Monaco/CodeMirror/Ace, Google Docs, iframet). Ei päivärajaa.
+Kohde, joka toistaa viimeisimmän toimintosi (tekoäly + kehote tai pakotettu liittäminen).
+Pikakuvake tälle sivulle oikean napsautuksen valikossa.
+Kirjoittaa nykyisen tekstin, leikepöydän tai snippetin kenttään.
+Näytä valikko myös pois päältä ollessa
+Pitää valikon käytettävissä, vaikka päätoiminto olisi pois päältä.
+Missä avataan
+Vain merkitsemilläsi sivustoilla tai kaikkialla (paitsi merkitsemättömillä).
+Valitut sivustot
+Kaikki sivustot
+Uusi kehote
+Miten rivinvaihdot kirjoitetaan. Käytä Vaihto+Enter chateissa, jotka lähettävät Enterillä.
+Ei vielä sääntöjä. Avaa sivusto ponnahdusikkunasta millä tahansa sivustolla.
+Ei asetettu
+Avaa ponnahdusikkuna
+Edistymispaneeli
+Näyttää edistymisen, jäljellä olevan ajan, tauon ja pysäytyksen kirjoituksen aikana.
+Pikakehotteet
+Ympäröivät valitun tekstin. Käytä <code>{text}</code> tekstin kohdalla. Järjestä vetämällä.
+Palauta oletukset
+Palauta oletuskehotteet
+Tallennettu ✓
+Pikanäppäimet
+Chrome sallii enintään 4 ehdotettua pikanäppäintä; aseta loput pikanäppäinsivulla.
+Sivusto
+Sivustot
+Sivustokohtaiset säännöt (koskevat myös aliverkkotunnuksia).
+Tilastot
+Ohita sisennys
+Poistaa välilyönnit rivien alusta — koodieditoreille, jotka sisentävät itse.
+Kirjoitus
+Todennäköisyys painaa viereistä näppäintä ja korjata Askelpalautin-näppäimellä, kuin ihminen.
+Pakota tekstin valinta
+Ohittaa CSS-säännön user-select: none.
+Avaa liittäminen
+Estää sivua estämästä Ctrl+V:tä avatuilla sivustoilla.
+aloitetaan…
+Tauko
+Jatka
+Pysäytä (Esc)
+Aggressiivinen tila
+Itsepäisille sivuille. Vaatii uudelleenlatauksen.
+Kaappaus tekoälylle
+merkkiä
+Lähtölaskenta
+Nykyinen sivusto
+Liitä kirjoitettava teksti tähän… (Ctrl+Enter kirjoittaa)
+Pakota liittäminen
+Inhimillinen
+Väli
+Avaus on poistettu käytöstä asetuksissa.
+Rivinvaihto
+Sivua ei tueta
+Ei vielä snippetejä. Luo uusi napsauttamalla ＋.
+Lataa uudelleen
+Lataa sivu uudelleen, jotta muutos tulee täysin voimaan.
+Hae snippetejä…
+Asetukset
+Nimi
+Teksti
+Nopeus
+Pysäytä
+Snippetit
+Kirjoita
+Napsauta sivun kenttää ja sitten <b>Kirjoita</b>. Pikanäppäimet: <kbd>Ctrl+Shift+Y</kbd> kirjoittaa · <kbd>Alt+Shift+V</kbd> pakottaa liittämisen · <kbd>Esc</kbd> pysäyttää.
+Kirjoita
+Leikepöytä
+Kirjoittaa leikepöydän sisällön
+Kirjoitusvirheet
+Avaa kopiointi
+Valitse, kopioi, liitä ja napsauta oikealla.
+Nimetön
+Käytä nykyisenä tekstinä
+Muuttujat: {{date}} {{time}} {{datetime}} {{clipboard}}
+Oma
+Nopea
+Heti
+Normaali
+Hidas
+tekoälykysymystä
+kirjoitettua merkkiä
+kopiointia
+pakotettua liittämistä
+kirjoituskertaa
+MAKS
+POIS
+PÄÄLLÄ
+Kirjoitus pysäytetty.
+Kopioitu! ($1 merkkiä)
+Kuva kopioitu!
+Kopiointi estetty taas sivustolla $1
+Snippet tallennettu!
+Kopiointi avattu sivustolla $1
+Kieli
+Seuraa oletuksena selaimen kieltä. Kaikki kielet sisältyvät laajennukseen (vaihto heti, toimii ilman verkkoa).
+Automaattinen (selaimen kieli)
+Nopea vastaus (koe/visa)
+Toimi asiantuntijana. Anna minulle VAIN oikea ja suora vastaus. Ei turhia sanoja eikä pitkiä selityksiä, vain ratkaisu.\n\n{text}
+Korjaa ja ammattimaista
+Korjaa alla olevan tekstin kielioppi- ja kirjoitusvirheet. Kirjoita se sitten uudelleen ammattimaiseksi, luontevaksi ja kohteliaaksi alkuperäisen merkityksen säilyttäen:\n\n"{text}"
+Käännä ja selitä vivahteet
+Käännä seuraava teksti. Selitä käännöksen jälkeen lyhyesti alkuperäisen slangi, sanonnat tai kulttuuriset vivahteet:\n\n{text}
+Selitä kuin olisin 5-vuotias
+Selitä tämä käsite hyvin yksinkertaisesti, kuin aloittelijalle. Käytä arkista vertausta, jos mahdollista:\n\n{text}
+Tiivistä ranskalaisin viivoin
+Tiivistä alla oleva teksti lyhyiksi kohdiksi ja nosta esiin pääajatukset:\n\n{text}
+🎉 Tervetuloa Digitador+:aan!
+Valmis käyttöön, jo omalla kielelläsi. <b>1.</b> Avaa ponnahdusikkuna millä tahansa sivustolla ja ota käyttöön <b>Avaa kopiointi</b>. <b>2.</b> Napsauta kenttää, liitä teksti ponnahdusikkunaan ja paina <b>Kirjoita</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> pakottaa liittämisen, ja oikealla napsautuksella voit kopioida, kirjoittaa ja kysyä tekoälyltä.

@@ -9,7 +9,7 @@
 </head>
 <body>
   <aside class="side">
-    <div class="brand"><img src="../icons/icon48.png" alt=""><span>Digitador<b>+</b></span></div>
+    <div class="brand"><img src="../icons/icon48.png" alt=""><span dir="ltr">Digitador<b>+</b></span></div>
     <nav>
       <a href="#general" data-i18n="optGeneral"></a>
       <a href="#typing" data-i18n="optTyping"></a>
@@ -26,9 +26,18 @@
   <main>
     <div id="saved" class="saved" data-i18n="optSaved"></div>
 
+    <section id="welcome" class="card sec welcome" hidden>
+      <h2 data-i18n="welcomeTitle"></h2>
+      <p data-i18n-html="welcomeText"></p>
+    </section>
+
     <!-- GERAL -->
     <section id="general" class="card sec">
       <h2 data-i18n="optGeneral"></h2>
+      <div class="switch-row block">
+        <span><b>🌐 <span data-i18n="optLanguage"></span></b><br><span class="muted small" data-i18n="optLanguageHint"></span></span>
+        <select id="uiLanguage"></select>
+      </div>
       <label class="switch-row">
         <span><b data-i18n="optMaster"></b><br><span class="muted small" data-i18n="optMasterHint"></span></span>
         <input type="checkbox" class="switch" data-setting="unlockMaster">
@@ -172,6 +181,7 @@
   </main>
 
   <script src="../lib/shared.js"></script>
+  <script src="../lib/languages.js"></script>
   <script src="options.js"></script>
 </body>
 </html>

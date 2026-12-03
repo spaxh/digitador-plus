@@ -5,7 +5,9 @@
 
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const TEXT_INPUT = /^(text|search|email|url|tel|password|number)$/i;
+  let labels = {};
   const t = (k, s) => {
+    if (labels[k]) return labels[k];
     try { return chrome.i18n.getMessage(k, s) || k; } catch (_) { return k; }
   };
 
@@ -255,6 +257,7 @@
 
   /** Espera a contagem e verifica se ESTE frame tem um campo editável focado. */
   async function probe(opts) {
+    if (opts.labels) labels = opts.labels;
     await sleep(opts.initialDelay ?? 350);
     await countdown(opts.countdown || 0);
     if (opts.countdown && window !== window.top) await sleep(opts.countdown * 1000);
@@ -265,6 +268,7 @@
   }
 
   async function start(text, opts) {
+    if (opts.labels) labels = opts.labels;
     if (state.running || state.native) return { ok: false, reason: "busy" };
     const p = await probe(opts);
     if (!p.ok) return p;
@@ -309,7 +313,7 @@
     switch (msg.dp) {
       case "stop": stop(); break;
       case "pause": togglePause(); break;
-      case "native-begin": state.native = true; break;
+      case "native-begin": state.native = true; if (msg.labels) labels = msg.labels; break;
       case "native-progress":
         state.paused = !!msg.paused;
         if (msg.showOverlay !== false) updateOverlay(msg.done, msg.total, msg.eta);

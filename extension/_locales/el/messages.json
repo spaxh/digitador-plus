@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Ξεκλείδωμα αντιγραφής, επικόλληση και αυτόματη πληκτρολόγηση"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Ξεκλειδώνει αντιγραφή, επικόλληση και δεξί κλικ σε προστατευμένους ιστότοπους. Πληκτρολογεί κείμενο γράμμα-γράμμα και στέλνει σε AI."
+ },
+ "cmdTypeDraft": {
+  "message": "Πληκτρολόγηση του τρέχοντος κειμένου στο ενεργό πεδίο"
+ },
+ "cmdTypeClipboard": {
+  "message": "Πληκτρολόγηση του προχείρου (γράμμα-γράμμα)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Αναγκαστική επικόλληση"
+ },
+ "cmdToggleUnlock": {
+  "message": "Ενεργοποίηση/απενεργοποίηση ξεκλειδώματος αντιγραφής στον τρέχοντα ιστότοπο"
+ },
+ "cmdCapture": {
+  "message": "📸 Λήψη περιοχής για AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Αποστολή επιλογής στην τελευταία καρτέλα AI"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Επανάληψη τελευταίας ενέργειας"
+ },
+ "cmdStop": {
+  "message": "⏹ Διακοπή πληκτρολόγησης"
+ },
+ "cancel": {
+  "message": "Ακύρωση"
+ },
+ "save": {
+  "message": "Αποθήκευση"
+ },
+ "edit": {
+  "message": "Επεξεργασία"
+ },
+ "delete": {
+  "message": "Διαγραφή"
+ },
+ "confirmDelete": {
+  "message": "Διαγραφή αυτού του στοιχείου;"
+ },
+ "confirmReset": {
+  "message": "Επαναφορά προεπιλεγμένων ρυθμίσεων; Δεν αναιρείται."
+ },
+ "captureHint": {
+  "message": "Σύρετε για επιλογή περιοχής · Esc για ακύρωση"
+ },
+ "captureCopyOnly": {
+  "message": "Μόνο αντιγραφή"
+ },
+ "errAiBox": {
+  "message": "Δεν βρέθηκε το πλαίσιο συνομιλίας. Το κείμενο αντιγράφηκε — επικολλήστε με Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Η πληκτρολόγηση είναι ήδη σε εξέλιξη."
+ },
+ "errClipboardEmpty": {
+  "message": "Το πρόχειρο είναι κενό."
+ },
+ "errCopyImage": {
+  "message": "Δεν ήταν δυνατή η αντιγραφή της εικόνας."
+ },
+ "errDebugger": {
+  "message": "Η εγγενής λειτουργία δεν ξεκίνησε (κλείστε τα DevTools σε αυτή την καρτέλα)."
+ },
+ "errEmpty": {
+  "message": "Πρώτα γράψτε ή επικολλήστε κείμενο."
+ },
+ "errNoField": {
+  "message": "Πρώτα κάντε κλικ σε ένα πεδίο κειμένου."
+ },
+ "errNoImage": {
+  "message": "Δεν υπάρχει εικόνα εδώ."
+ },
+ "errNoSelection": {
+  "message": "Πρώτα επιλέξτε κείμενο."
+ },
+ "errNotSupported": {
+  "message": "Αυτή η σελίδα δεν επιτρέπει επεκτάσεις."
+ },
+ "errNothingToCopy": {
+  "message": "Δεν υπάρχει τίποτα για αντιγραφή εδώ."
+ },
+ "menuAskAi": {
+  "message": "🤖 Ρώτα το AI"
+ },
+ "menuCapture": {
+  "message": "📸 Λήψη περιοχής για AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Αντιγραφή εικόνας"
+ },
+ "menuCopyText": {
+  "message": "📄 Αντιγραφή κειμένου"
+ },
+ "menuForcePaste": {
+  "message": "📋 Αναγκαστική επικόλληση"
+ },
+ "menuJustText": {
+  "message": "Μόνο το κείμενο"
+ },
+ "menuLastAi": {
+  "message": "Τελευταία καρτέλα AI"
+ },
+ "menuRepeat": {
+  "message": "Επανάληψη"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Αποθήκευση επιλογής ως απόσπασμα"
+ },
+ "menuSettings": {
+  "message": "⚙️ Ρυθμίσεις"
+ },
+ "menuType": {
+  "message": "⌨️ Πληκτρολόγηση"
+ },
+ "menuTypeClipboard": {
+  "message": "Πρόχειρο"
+ },
+ "menuTypeDraft": {
+  "message": "Τρέχον κείμενο"
+ },
+ "menuUnlockSite": {
+  "message": "Ξεκλείδωμα αντιγραφής σε αυτόν τον ιστότοπο"
+ },
+ "newlineSkip": {
+  "message": "Παράλειψη"
+ },
+ "optAction": {
+  "message": "Ενέργεια"
+ },
+ "optShortcut": {
+  "message": "Συντόμευση"
+ },
+ "optAddPrompt": {
+  "message": "Νέα εντολή"
+ },
+ "optAddSite": {
+  "message": "Προσθήκη"
+ },
+ "optAi": {
+  "message": "Συνομιλίες AI"
+ },
+ "optAiHint": {
+  "message": "Επιλέξτε ποιες συνομιλίες εμφανίζονται στο «Ρώτα το AI» και στο μενού λήψης. Σύρετε για αναδιάταξη."
+ },
+ "optAiAutoSend": {
+  "message": "Αυτόματη αποστολή"
+ },
+ "optAiAutoSendHint": {
+  "message": "Πατά αποστολή μετά τη συμπλήρωση του μηνύματος."
+ },
+ "optAiReuse": {
+  "message": "Επαναχρησιμοποίηση ανοιχτής καρτέλας"
+ },
+ "optAiReuseHint": {
+  "message": "Χρησιμοποιεί ήδη ανοιχτή καρτέλα της συνομιλίας αντί για νέα."
+ },
+ "optBackup": {
+  "message": "Αντίγραφο ασφαλείας"
+ },
+ "optBackupHint": {
+  "message": "Εξαγωγή ή εισαγωγή ρυθμίσεων, ιστοτόπων, αποσπασμάτων και εντολών."
+ },
+ "optCountdownHint": {
+  "message": "Χρόνος για κλικ στο πεδίο πριν ξεκινήσει η πληκτρολόγηση."
+ },
+ "optEditShortcuts": {
+  "message": "Επεξεργασία συντομεύσεων"
+ },
+ "optEngine": {
+  "message": "Μηχανή πληκτρολόγησης"
+ },
+ "optEngineDom": {
+  "message": "Τυπική"
+ },
+ "optEngineNative": {
+  "message": "Εγγενής"
+ },
+ "optEngineHint": {
+  "message": "<b>Τυπική</b>: προσομοιωμένα συμβάντα, λειτουργεί στους περισσότερους ιστοτόπους. <b>Εγγενής</b>: χρησιμοποιεί το πρωτόκολλο εντοπισμού σφαλμάτων του Chrome για πραγματικά πατήματα (isTrusted) — περνά ελέγχους anti-bot, αλλά εμφανίζει τη γραμμή «κάνει εντοπισμό σφαλμάτων σε αυτό το πρόγραμμα»."
+ },
+ "optExport": {
+  "message": "Εξαγωγή"
+ },
+ "optGeneral": {
+  "message": "Γενικά"
+ },
+ "optHumanizeHint": {
+  "message": "Φυσικές παύσεις μετά από σημεία στίξης, κενά και περιστασιακά."
+ },
+ "optImport": {
+  "message": "Εισαγωγή"
+ },
+ "optImportFail": {
+  "message": "Μη έγκυρο αρχείο."
+ },
+ "optImportOk": {
+  "message": "Το αντίγραφο ασφαλείας εισήχθη!"
+ },
+ "optIndicator": {
+  "message": "Εμφάνιση ένδειξης κατάστασης"
+ },
+ "optIndicatorHint": {
+  "message": "Πράσινη κουκκίδα κάτω αριστερά όταν η αντιγραφή είναι ξεκλείδωτη στον ιστότοπο."
+ },
+ "optIntervalHint": {
+  "message": "Τυχαία καθυστέρηση μεταξύ πατημάτων."
+ },
+ "optMaster": {
+  "message": "Να επιτρέπεται η αντιγραφή προστατευμένου κειμένου"
+ },
+ "optMasterHint": {
+  "message": "Κύρια λειτουργία: επαναφέρει επιλογή, αντιγραφή, επικόλληση και δεξί κλικ σε προστατευμένους ιστοτόπους. Μπορεί να αλλάξει τη συμπεριφορά κάποιων ιστοτόπων — απενεργοποιήστε αν δεν τη χρειάζεστε."
+ },
+ "optMenu": {
+  "message": "Μενού περιβάλλοντος"
+ },
+ "optMenuAskAiHint": {
+  "message": "Στέλνει το επιλεγμένο κείμενο σε συνομιλία AI με γρήγορες εντολές."
+ },
+ "optMenuCaptureHint": {
+  "message": "Επιλέξτε μια περιοχή της οθόνης, αντιγράψτε την εικόνα και στείλτε τη στο AI."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Αντιγράφει προστατευμένες εικόνες (ακόμα και κάτω από επικαλύψεις και φόντα CSS)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Αντιγράφει το κείμενο του στοιχείου που πατήθηκε χωρίς να εισάγει σενάρια που χαλάνε τον ιστότοπο."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Επικολλά σε πεδία που μπλοκάρουν την επικόλληση (πεδία εισαγωγής, επεξεργαστές κειμένου, Monaco/CodeMirror/Ace, Έγγραφα Google, iframe). Χωρίς ημερήσιο όριο."
+ },
+ "optMenuRepeatHint": {
+  "message": "Στοιχείο που επαναλαμβάνει την τελευταία σας ενέργεια (AI + εντολή ή αναγκαστική επικόλληση)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Συντόμευση προς αυτή τη σελίδα στο μενού δεξιού κλικ."
+ },
+ "optMenuTypeHint": {
+  "message": "Πληκτρολογεί το τρέχον κείμενο, το πρόχειρο ή ένα απόσπασμα στο πεδίο."
+ },
+ "optMenuWhenOff": {
+  "message": "Εμφάνιση μενού ακόμα και όταν είναι απενεργοποιημένο"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Το μενού παραμένει διαθέσιμο ακόμα και με την κύρια λειτουργία ανενεργή."
+ },
+ "optMode": {
+  "message": "Πού γίνεται το ξεκλείδωμα"
+ },
+ "optModeHint": {
+  "message": "Μόνο στους επιλεγμένους ιστοτόπους ή παντού (εκτός των αποεπιλεγμένων)."
+ },
+ "optModeSites": {
+  "message": "Επιλεγμένοι ιστότοποι"
+ },
+ "optModeGlobal": {
+  "message": "Όλοι οι ιστότοποι"
+ },
+ "optNewPrompt": {
+  "message": "Νέα εντολή"
+ },
+ "optNewlineHint": {
+  "message": "Πώς πληκτρολογούνται οι νέες γραμμές. Σε συνομιλίες που στέλνουν με Enter, χρησιμοποιήστε Shift+Enter."
+ },
+ "optNoSites": {
+  "message": "Δεν υπάρχουν κανόνες ακόμα. Χρησιμοποιήστε το αναδυόμενο σε οποιονδήποτε ιστότοπο για να τον ξεκλειδώσετε."
+ },
+ "optNotSet": {
+  "message": "Δεν έχει οριστεί"
+ },
+ "optOpenPopup": {
+  "message": "Άνοιγμα αναδυόμενου"
+ },
+ "optOverlay": {
+  "message": "Πίνακας προόδου"
+ },
+ "optOverlayHint": {
+  "message": "Εμφανίζει πρόοδο, υπόλοιπο χρόνο, παύση και διακοπή κατά την πληκτρολόγηση."
+ },
+ "optPrompts": {
+  "message": "Γρήγορες εντολές"
+ },
+ "optPromptsHint": {
+  "message": "Περικλείουν το επιλεγμένο κείμενο. Χρησιμοποιήστε <code>{text}</code> στη θέση του κειμένου. Σύρετε για αναδιάταξη."
+ },
+ "optReset": {
+  "message": "Επαναφορά προεπιλογών"
+ },
+ "optResetPrompts": {
+  "message": "Επαναφορά προεπιλεγμένων εντολών"
+ },
+ "optSaved": {
+  "message": "Αποθηκεύτηκε ✓"
+ },
+ "optShortcuts": {
+  "message": "Συντομεύσεις"
+ },
+ "optShortcutsHint": {
+  "message": "Το Chrome επιτρέπει έως 4 προτεινόμενες συντομεύσεις· ορίστε τις υπόλοιπες στη σελίδα συντομεύσεων."
+ },
+ "optSite": {
+  "message": "Ιστότοπος"
+ },
+ "optSites": {
+  "message": "Ιστότοποι"
+ },
+ "optSitesHint": {
+  "message": "Κανόνες ανά ιστότοπο (ισχύουν και για υποτομείς)."
+ },
+ "optStats": {
+  "message": "Στατιστικά"
+ },
+ "optStripIndent": {
+  "message": "Παράβλεψη εσοχών"
+ },
+ "optStripIndentHint": {
+  "message": "Αφαιρεί τα κενά στην αρχή των γραμμών — για επεξεργαστές κώδικα με αυτόματη εσοχή."
+ },
+ "optTyping": {
+  "message": "Πληκτρολόγηση"
+ },
+ "optTyposHint": {
+  "message": "Πιθανότητα να πατηθεί γειτονικό πλήκτρο και να διορθωθεί με Backspace, σαν άνθρωπος."
+ },
+ "optUnlockCss": {
+  "message": "Αναγκαστική επιλογή κειμένου"
+ },
+ "optUnlockCssHint": {
+  "message": "Παρακάμπτει το CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Ξεκλείδωμα επικόλλησης"
+ },
+ "optUnlockPasteHint": {
+  "message": "Εμποδίζει τον ιστότοπο να μπλοκάρει το Ctrl+V στους ξεκλείδωτους ιστοτόπους."
+ },
+ "overlayCountdown": {
+  "message": "έναρξη…"
+ },
+ "overlayPause": {
+  "message": "Παύση"
+ },
+ "overlayResume": {
+  "message": "Συνέχεια"
+ },
+ "overlayStop": {
+  "message": "Διακοπή (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Επιθετική λειτουργία"
+ },
+ "popupAggressiveHint": {
+  "message": "Για επίμονους ιστοτόπους. Απαιτεί επαναφόρτωση."
+ },
+ "popupCapture": {
+  "message": "Λήψη για AI"
+ },
+ "popupChars": {
+  "message": "χαρακτήρες"
+ },
+ "popupCountdown": {
+  "message": "Αντίστροφη μέτρηση"
+ },
+ "popupCurrentSite": {
+  "message": "Τρέχων ιστότοπος"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Επικολλήστε εδώ το κείμενο για πληκτρολόγηση… (Ctrl+Enter για πληκτρολόγηση)"
+ },
+ "popupForcePaste": {
+  "message": "Αναγκαστική επικόλληση"
+ },
+ "popupHumanize": {
+  "message": "Ανθρώπινη"
+ },
+ "popupInterval": {
+  "message": "Διάστημα"
+ },
+ "popupMasterOff": {
+  "message": "Το ξεκλείδωμα είναι απενεργοποιημένο στις ρυθμίσεις."
+ },
+ "popupNewline": {
+  "message": "Νέα γραμμή"
+ },
+ "popupNoSite": {
+  "message": "Μη υποστηριζόμενη σελίδα"
+ },
+ "popupNoSnippets": {
+  "message": "Δεν υπάρχουν αποσπάσματα ακόμα. Πατήστε ＋ για δημιουργία."
+ },
+ "popupReload": {
+  "message": "Επαναφόρτωση"
+ },
+ "popupReloadNeeded": {
+  "message": "Επαναφορτώστε τη σελίδα για πλήρη εφαρμογή."
+ },
+ "popupSearch": {
+  "message": "Αναζήτηση αποσπασμάτων…"
+ },
+ "popupSettings": {
+  "message": "Ρυθμίσεις"
+ },
+ "popupSnippetName": {
+  "message": "Όνομα"
+ },
+ "popupSnippetText": {
+  "message": "Κείμενο"
+ },
+ "popupSpeed": {
+  "message": "Ταχύτητα"
+ },
+ "popupStop": {
+  "message": "Διακοπή"
+ },
+ "popupTabSnippets": {
+  "message": "Αποσπάσματα"
+ },
+ "popupTabType": {
+  "message": "Πληκτρολόγηση"
+ },
+ "popupTip": {
+  "message": "Κάντε κλικ στο πεδίο του ιστότοπου και μετά <b>Πληκτρολόγηση</b>. Συντομεύσεις: <kbd>Ctrl+Shift+Y</kbd> πληκτρολογεί · <kbd>Alt+Shift+V</kbd> αναγκαστική επικόλληση · <kbd>Esc</kbd> διακοπή."
+ },
+ "popupType": {
+  "message": "Πληκτρολόγηση"
+ },
+ "popupTypeClipboard": {
+  "message": "Πρόχειρο"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Πληκτρολογεί το περιεχόμενο του προχείρου"
+ },
+ "popupTypos": {
+  "message": "Λάθη"
+ },
+ "popupUnlock": {
+  "message": "Ξεκλείδωμα αντιγραφής"
+ },
+ "popupUnlockHint": {
+  "message": "Επιλογή, αντιγραφή, επικόλληση και δεξί κλικ."
+ },
+ "popupUntitled": {
+  "message": "Χωρίς όνομα"
+ },
+ "popupUseAsDraft": {
+  "message": "Χρήση ως τρέχον κείμενο"
+ },
+ "popupVarsHint": {
+  "message": "Μεταβλητές: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Προσαρμ."
+ },
+ "speedFast": {
+  "message": "Γρήγορη"
+ },
+ "speedInstant": {
+  "message": "Άμεση"
+ },
+ "speedNormal": {
+  "message": "Κανονική"
+ },
+ "speedSlow": {
+  "message": "Αργή"
+ },
+ "statAsks": {
+  "message": "ερωτήσεις AI"
+ },
+ "statChars": {
+  "message": "χαρακτήρες πληκτρολογήθηκαν"
+ },
+ "statCopies": {
+  "message": "αντιγραφές"
+ },
+ "statPastes": {
+  "message": "αναγκαστικές επικολλήσεις"
+ },
+ "statRuns": {
+  "message": "πληκτρολογήσεις"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "ΟΧΙ"
+ },
+ "statusOn": {
+  "message": "ΝΑΙ"
+ },
+ "statusStopped": {
+  "message": "Η πληκτρολόγηση διακόπηκε."
+ },
+ "toastCopied": {
+  "message": "Αντιγράφηκε! ($1 χαρακτήρες)"
+ },
+ "toastImageCopied": {
+  "message": "Η εικόνα αντιγράφηκε!"
+ },
+ "toastLocked": {
+  "message": "Η αντιγραφή μπλοκαρίστηκε ξανά στο $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Το απόσπασμα αποθηκεύτηκε!"
+ },
+ "toastUnlocked": {
+  "message": "Η αντιγραφή ξεκλειδώθηκε στο $1"
+ },
+ "optLanguage": {
+  "message": "Γλώσσα"
+ },
+ "optLanguageHint": {
+  "message": "Από προεπιλογή ακολουθεί τη γλώσσα του προγράμματος περιήγησης. Όλες οι γλώσσες περιλαμβάνονται στην επέκταση (άμεση αλλαγή, λειτουργεί εκτός σύνδεσης)."
+ },
+ "optLanguageAuto": {
+  "message": "Αυτόματα (γλώσσα προγράμματος περιήγησης)"
+ },
+ "promptQuizName": {
+  "message": "Γρήγορη απάντηση (τεστ/κουίζ)"
+ },
+ "promptQuizText": {
+  "message": "Ενέργησε ως ειδικός. Δώσε μου ΜΟΝΟ τη σωστή και άμεση απάντηση. Χωρίς περιστροφές και μακριές εξηγήσεις, μόνο τη λύση.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Διόρθωσε και κάν' το επαγγελματικό"
+ },
+ "promptFixText": {
+  "message": "Διόρθωσε τα γραμματικά και ορθογραφικά λάθη του παρακάτω κειμένου. Έπειτα ξαναγράψ' το ώστε να ακούγεται επαγγελματικό, φυσικό και ευγενικό, διατηρώντας το νόημα:\n\n«{text}»"
+ },
+ "promptTranslateName": {
+  "message": "Μετάφρασε και εξήγησε τις αποχρώσεις"
+ },
+ "promptTranslateText": {
+  "message": "Μετάφρασε το παρακάτω κείμενο. Μετά τη μετάφραση, εξήγησε σύντομα την αργκό, τις ιδιωματικές εκφράσεις ή τις πολιτισμικές αποχρώσεις του πρωτοτύπου:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Εξήγησέ το μου σαν να είμαι 5 χρονών"
+ },
+ "promptEli5Text": {
+  "message": "Εξήγησε αυτή την έννοια πολύ απλά, σαν σε αρχάριο. Χρησιμοποίησε μια αναλογία από την καθημερινότητα αν γίνεται:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Σύνοψη σε κουκκίδες"
+ },
+ "promptSummaryText": {
+  "message": "Σύνοψε το παρακάτω κείμενο σε σύντομες κουκκίδες, τονίζοντας τις κύριες ιδέες:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Καλώς ήρθατε στο Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Έτοιμο για χρήση, ήδη στη γλώσσα σας. <b>1.</b> Ανοίξτε το αναδυόμενο σε οποιονδήποτε ιστότοπο και ενεργοποιήστε το <b>Ξεκλείδωμα αντιγραφής</b>. <b>2.</b> Κάντε κλικ σε ένα πεδίο, επικολλήστε το κείμενο στο παράθυρο και πατήστε <b>Πληκτρολόγηση</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> για αναγκαστική επικόλληση, δεξί κλικ για αντιγραφή, πληκτρολόγηση και ερωτήσεις στο AI."
+ }
+}

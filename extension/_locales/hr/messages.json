@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Otključavanje kopiranja, prisilno lijepljenje i autotipkanje"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Otključava kopiranje, lijepljenje i desni klik na zaštićenim stranicama. Tipka tekst slovo po slovo i šalje ga AI chatovima."
+ },
+ "cmdTypeDraft": {
+  "message": "Utipkaj trenutačni tekst u aktivno polje"
+ },
+ "cmdTypeClipboard": {
+  "message": "Utipkaj međuspremnik (slovo po slovo)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Prisilno zalijepi"
+ },
+ "cmdToggleUnlock": {
+  "message": "Uključi/isključi otključavanje kopiranja na trenutačnoj stranici"
+ },
+ "cmdCapture": {
+  "message": "📸 Snimi područje za AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Pošalji odabir u zadnju AI karticu"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Ponovi zadnju radnju"
+ },
+ "cmdStop": {
+  "message": "⏹ Zaustavi tipkanje"
+ },
+ "cancel": {
+  "message": "Odustani"
+ },
+ "save": {
+  "message": "Spremi"
+ },
+ "edit": {
+  "message": "Uredi"
+ },
+ "delete": {
+  "message": "Izbriši"
+ },
+ "confirmDelete": {
+  "message": "Izbrisati ovu stavku?"
+ },
+ "confirmReset": {
+  "message": "Vratiti zadane postavke? To se ne može poništiti."
+ },
+ "captureHint": {
+  "message": "Povucite za odabir područja · Esc odustaje"
+ },
+ "captureCopyOnly": {
+  "message": "Samo kopiraj"
+ },
+ "errAiBox": {
+  "message": "Okvir chata nije pronađen. Tekst je kopiran — zalijepite ga s Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Tipkanje je već u tijeku."
+ },
+ "errClipboardEmpty": {
+  "message": "Međuspremnik je prazan."
+ },
+ "errCopyImage": {
+  "message": "Slika se ne može kopirati."
+ },
+ "errDebugger": {
+  "message": "Izvorni način nije pokrenut (zatvorite DevTools na ovoj kartici)."
+ },
+ "errEmpty": {
+  "message": "Najprije napišite ili zalijepite tekst."
+ },
+ "errNoField": {
+  "message": "Najprije kliknite u tekstno polje."
+ },
+ "errNoImage": {
+  "message": "Ovdje nema slike."
+ },
+ "errNoSelection": {
+  "message": "Najprije odaberite tekst."
+ },
+ "errNotSupported": {
+  "message": "Ova stranica ne dopušta proširenja."
+ },
+ "errNothingToCopy": {
+  "message": "Ovdje nema ničega za kopiranje."
+ },
+ "menuAskAi": {
+  "message": "🤖 Pitaj AI"
+ },
+ "menuCapture": {
+  "message": "📸 Snimi područje za AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Kopiraj sliku"
+ },
+ "menuCopyText": {
+  "message": "📄 Kopiraj tekst"
+ },
+ "menuForcePaste": {
+  "message": "📋 Prisilno zalijepi"
+ },
+ "menuJustText": {
+  "message": "Samo tekst"
+ },
+ "menuLastAi": {
+  "message": "Zadnja AI kartica"
+ },
+ "menuRepeat": {
+  "message": "Ponovi"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Spremi odabir kao isječak"
+ },
+ "menuSettings": {
+  "message": "⚙️ Postavke"
+ },
+ "menuType": {
+  "message": "⌨️ Utipkaj"
+ },
+ "menuTypeClipboard": {
+  "message": "Međuspremnik"
+ },
+ "menuTypeDraft": {
+  "message": "Trenutačni tekst"
+ },
+ "menuUnlockSite": {
+  "message": "Otključaj kopiranje na ovoj stranici"
+ },
+ "newlineSkip": {
+  "message": "Zanemari"
+ },
+ "optAction": {
+  "message": "Radnja"
+ },
+ "optShortcut": {
+  "message": "Prečac"
+ },
+ "optAddPrompt": {
+  "message": "Novi prompt"
+ },
+ "optAddSite": {
+  "message": "Dodaj"
+ },
+ "optAi": {
+  "message": "AI chatovi"
+ },
+ "optAiHint": {
+  "message": "Odaberite koji se chatovi prikazuju u „Pitaj AI” i izborniku snimanja. Povucite za promjenu redoslijeda."
+ },
+ "optAiAutoSend": {
+  "message": "Šalji automatski"
+ },
+ "optAiAutoSendHint": {
+  "message": "Pritisne pošalji nakon popunjavanja poruke."
+ },
+ "optAiReuse": {
+  "message": "Ponovno koristi otvorenu karticu"
+ },
+ "optAiReuseHint": {
+  "message": "Koristi već otvorenu karticu chata umjesto otvaranja nove."
+ },
+ "optBackup": {
+  "message": "Sigurnosna kopija"
+ },
+ "optBackupHint": {
+  "message": "Izvezite ili uvezite postavke, stranice, isječke i promptove."
+ },
+ "optCountdownHint": {
+  "message": "Vrijeme za klik u polje prije početka tipkanja."
+ },
+ "optEditShortcuts": {
+  "message": "Uredi prečace"
+ },
+ "optEngine": {
+  "message": "Pogon tipkanja"
+ },
+ "optEngineDom": {
+  "message": "Standardni"
+ },
+ "optEngineNative": {
+  "message": "Izvorni"
+ },
+ "optEngineHint": {
+  "message": "<b>Standardni</b>: simulirani događaji, radi na većini stranica. <b>Izvorni</b>: koristi Chromeov protokol za otklanjanje pogrešaka za stvarne pritiske tipki (isTrusted) — prolazi anti-bot provjere, ali prikazuje traku „otklanja pogreške u ovom pregledniku”."
+ },
+ "optExport": {
+  "message": "Izvezi"
+ },
+ "optGeneral": {
+  "message": "Općenito"
+ },
+ "optHumanizeHint": {
+  "message": "Prirodne stanke nakon interpunkcije, razmaka i povremeno."
+ },
+ "optImport": {
+  "message": "Uvezi"
+ },
+ "optImportFail": {
+  "message": "Nevažeća datoteka."
+ },
+ "optImportOk": {
+  "message": "Sigurnosna kopija uvezena!"
+ },
+ "optIndicator": {
+  "message": "Prikaži pokazatelj stanja"
+ },
+ "optIndicatorHint": {
+  "message": "Zelena točka dolje lijevo kad je kopiranje na stranici otključano."
+ },
+ "optIntervalHint": {
+  "message": "Nasumična odgoda između pritisaka tipki."
+ },
+ "optMaster": {
+  "message": "Dopusti kopiranje zaštićenog teksta"
+ },
+ "optMasterHint": {
+  "message": "Glavna značajka: vraća odabir, kopiranje, lijepljenje i desni klik na zaštićenim stranicama. Može promijeniti ponašanje nekih stranica — isključite ako vam ne treba."
+ },
+ "optMenu": {
+  "message": "Kontekstni izbornik"
+ },
+ "optMenuAskAiHint": {
+  "message": "Šalje odabrani tekst u AI chat s brzim promptovima."
+ },
+ "optMenuCaptureHint": {
+  "message": "Odaberite područje zaslona, kopirajte sliku i pošaljite je AI-ju."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Kopira zaštićene slike (čak i iza slojeva i CSS pozadina)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Kopira tekst kliknutog elementa bez umetanja skripti koje kvare stranicu."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Lijepi u polja koja blokiraju lijepljenje (polja za unos, uređivači teksta, Monaco/CodeMirror/Ace, Google dokumenti, iframe). Bez dnevnog ograničenja."
+ },
+ "optMenuRepeatHint": {
+  "message": "Stavka koja ponavlja vašu zadnju radnju (AI + prompt ili prisilno lijepljenje)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Prečac do ove stranice u izborniku desnog klika."
+ },
+ "optMenuTypeHint": {
+  "message": "Utipkava trenutačni tekst, međuspremnik ili isječak u polje."
+ },
+ "optMenuWhenOff": {
+  "message": "Prikaži izbornik i kad je isključeno"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Izbornik ostaje dostupan i kad je glavna značajka isključena."
+ },
+ "optMode": {
+  "message": "Gdje otključati"
+ },
+ "optModeHint": {
+  "message": "Samo na označenim stranicama ili posvuda (osim neoznačenih)."
+ },
+ "optModeSites": {
+  "message": "Odabrane stranice"
+ },
+ "optModeGlobal": {
+  "message": "Sve stranice"
+ },
+ "optNewPrompt": {
+  "message": "Novi prompt"
+ },
+ "optNewlineHint": {
+  "message": "Kako tipkati nove retke. U chatovima koji šalju s Enter upotrijebite Shift+Enter."
+ },
+ "optNoSites": {
+  "message": "Još nema pravila. Upotrijebite skočni prozor na bilo kojoj stranici da je otključate."
+ },
+ "optNotSet": {
+  "message": "Nije postavljeno"
+ },
+ "optOpenPopup": {
+  "message": "Otvori skočni prozor"
+ },
+ "optOverlay": {
+  "message": "Ploča napretka"
+ },
+ "optOverlayHint": {
+  "message": "Tijekom tipkanja prikazuje napredak, preostalo vrijeme, pauzu i zaustavljanje."
+ },
+ "optPrompts": {
+  "message": "Brzi promptovi"
+ },
+ "optPromptsHint": {
+  "message": "Okružuju odabrani tekst. Upotrijebite <code>{text}</code> na mjestu teksta. Povucite za promjenu redoslijeda."
+ },
+ "optReset": {
+  "message": "Vrati zadano"
+ },
+ "optResetPrompts": {
+  "message": "Vrati zadane promptove"
+ },
+ "optSaved": {
+  "message": "Spremljeno ✓"
+ },
+ "optShortcuts": {
+  "message": "Prečaci"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome dopušta najviše 4 predložena prečaca; ostale postavite na stranici prečaca."
+ },
+ "optSite": {
+  "message": "Stranica"
+ },
+ "optSites": {
+  "message": "Stranice"
+ },
+ "optSitesHint": {
+  "message": "Pravila po stranici (vrijede i za poddomene)."
+ },
+ "optStats": {
+  "message": "Statistika"
+ },
+ "optStripIndent": {
+  "message": "Zanemari uvlake"
+ },
+ "optStripIndentHint": {
+  "message": "Uklanja razmake na početku redaka — za uređivače koda koji sami uvlače."
+ },
+ "optTyping": {
+  "message": "Tipkanje"
+ },
+ "optTyposHint": {
+  "message": "Vjerojatnost pritiska susjedne tipke i ispravka tipkom Backspace, poput čovjeka."
+ },
+ "optUnlockCss": {
+  "message": "Prisili odabir teksta"
+ },
+ "optUnlockCssHint": {
+  "message": "Nadjačava CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Otključaj lijepljenje"
+ },
+ "optUnlockPasteHint": {
+  "message": "Sprječava stranicu da blokira Ctrl+V na otključanim stranicama."
+ },
+ "overlayCountdown": {
+  "message": "pokretanje…"
+ },
+ "overlayPause": {
+  "message": "Pauza"
+ },
+ "overlayResume": {
+  "message": "Nastavi"
+ },
+ "overlayStop": {
+  "message": "Zaustavi (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Agresivni način"
+ },
+ "popupAggressiveHint": {
+  "message": "Za tvrdoglave stranice. Potrebno ponovno učitavanje."
+ },
+ "popupCapture": {
+  "message": "Snimka za AI"
+ },
+ "popupChars": {
+  "message": "znakova"
+ },
+ "popupCountdown": {
+  "message": "Odbrojavanje"
+ },
+ "popupCurrentSite": {
+  "message": "Trenutačna stranica"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Ovdje zalijepite tekst za tipkanje… (Ctrl+Enter za tipkanje)"
+ },
+ "popupForcePaste": {
+  "message": "Prisilno zalijepi"
+ },
+ "popupHumanize": {
+  "message": "Ljudski"
+ },
+ "popupInterval": {
+  "message": "Razmak"
+ },
+ "popupMasterOff": {
+  "message": "Otključavanje je isključeno u postavkama."
+ },
+ "popupNewline": {
+  "message": "Novi redak"
+ },
+ "popupNoSite": {
+  "message": "Nepodržana stranica"
+ },
+ "popupNoSnippets": {
+  "message": "Još nema isječaka. Kliknite ＋ za izradu."
+ },
+ "popupReload": {
+  "message": "Ponovno učitaj"
+ },
+ "popupReloadNeeded": {
+  "message": "Ponovno učitajte stranicu za potpunu primjenu."
+ },
+ "popupSearch": {
+  "message": "Pretraži isječke…"
+ },
+ "popupSettings": {
+  "message": "Postavke"
+ },
+ "popupSnippetName": {
+  "message": "Naziv"
+ },
+ "popupSnippetText": {
+  "message": "Tekst"
+ },
+ "popupSpeed": {
+  "message": "Brzina"
+ },
+ "popupStop": {
+  "message": "Zaustavi"
+ },
+ "popupTabSnippets": {
+  "message": "Isječci"
+ },
+ "popupTabType": {
+  "message": "Utipkaj"
+ },
+ "popupTip": {
+  "message": "Kliknite u polje na stranici, zatim <b>Utipkaj</b>. Prečaci: <kbd>Ctrl+Shift+Y</kbd> tipka · <kbd>Alt+Shift+V</kbd> prisilno lijepi · <kbd>Esc</kbd> zaustavlja."
+ },
+ "popupType": {
+  "message": "Utipkaj"
+ },
+ "popupTypeClipboard": {
+  "message": "Međuspremnik"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Utipkava sadržaj međuspremnika"
+ },
+ "popupTypos": {
+  "message": "Pogreške"
+ },
+ "popupUnlock": {
+  "message": "Otključaj kopiranje"
+ },
+ "popupUnlockHint": {
+  "message": "Odabir, kopiranje, lijepljenje i desni klik."
+ },
+ "popupUntitled": {
+  "message": "Bez naziva"
+ },
+ "popupUseAsDraft": {
+  "message": "Koristi kao trenutačni tekst"
+ },
+ "popupVarsHint": {
+  "message": "Varijable: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Prilag."
+ },
+ "speedFast": {
+  "message": "Brzo"
+ },
+ "speedInstant": {
+  "message": "Odmah"
+ },
+ "speedNormal": {
+  "message": "Normalno"
+ },
+ "speedSlow": {
+  "message": "Sporo"
+ },
+ "statAsks": {
+  "message": "AI pitanja"
+ },
+ "statChars": {
+  "message": "utipkanih znakova"
+ },
+ "statCopies": {
+  "message": "kopiranja"
+ },
+ "statPastes": {
+  "message": "prisilnih lijepljenja"
+ },
+ "statRuns": {
+  "message": "tipkanja"
+ },
+ "statusMax": {
+  "message": "MAKS"
+ },
+ "statusOff": {
+  "message": "ISKLJ"
+ },
+ "statusOn": {
+  "message": "UKLJ"
+ },
+ "statusStopped": {
+  "message": "Tipkanje zaustavljeno."
+ },
+ "toastCopied": {
+  "message": "Kopirano! ($1 znakova)"
+ },
+ "toastImageCopied": {
+  "message": "Slika kopirana!"
+ },
+ "toastLocked": {
+  "message": "Kopiranje ponovno blokirano na $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Isječak spremljen!"
+ },
+ "toastUnlocked": {
+  "message": "Kopiranje otključano na $1"
+ },
+ "optLanguage": {
+  "message": "Jezik"
+ },
+ "optLanguageHint": {
+  "message": "Prema zadanim postavkama prati jezik preglednika. Svi su jezici uključeni u proširenje (trenutačna promjena, radi izvanmrežno)."
+ },
+ "optLanguageAuto": {
+  "message": "Automatski (jezik preglednika)"
+ },
+ "promptQuizName": {
+  "message": "Brzi odgovor (test/kviz)"
+ },
+ "promptQuizText": {
+  "message": "Ponašaj se kao stručnjak. Daj mi SAMO točan i izravan odgovor. Bez okolišanja i dugih objašnjenja, samo rješenje.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Ispravi i učini profesionalnim"
+ },
+ "promptFixText": {
+  "message": "Ispravi gramatičke i pravopisne pogreške u sljedećem tekstu. Zatim ga prepiši tako da zvuči profesionalno, prirodno i pristojno, zadržavajući izvorno značenje:\n\n„{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Prevedi i objasni nijanse"
+ },
+ "promptTranslateText": {
+  "message": "Prevedi sljedeći tekst. Nakon prijevoda ukratko objasni sleng, idiome ili kulturne nijanse izvornika:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Objasni mi kao petogodišnjaku"
+ },
+ "promptEli5Text": {
+  "message": "Objasni ovaj pojam vrlo jednostavno, kao početniku. Ako možeš, upotrijebi usporedbu iz svakodnevice:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Sažmi u točkama"
+ },
+ "promptSummaryText": {
+  "message": "Sažmi tekst u nastavku u kratke točke, ističući glavne ideje:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Dobro došli u Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Spremno za upotrebu, već na vašem jeziku. <b>1.</b> Otvorite skočni prozor na bilo kojoj stranici i uključite <b>Otključaj kopiranje</b>. <b>2.</b> Kliknite u polje, zalijepite tekst u prozor i pritisnite <b>Utipkaj</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> za prisilno lijepljenje, desni klik za kopiranje, tipkanje i pitanja AI-ju."
+ }
+}

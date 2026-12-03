@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Разблокировка копирования, вставка и автонабор текста"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Разблокирует копирование, вставку и правый клик на защищённых сайтах. Набирает текст по буквам и отправляет в ИИ-чаты."
+ },
+ "cmdTypeDraft": {
+  "message": "Набрать текущий текст в активное поле"
+ },
+ "cmdTypeClipboard": {
+  "message": "Набрать содержимое буфера обмена (по буквам)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Принудительная вставка"
+ },
+ "cmdToggleUnlock": {
+  "message": "Вкл/выкл разблокировку копирования на текущем сайте"
+ },
+ "cmdCapture": {
+  "message": "📸 Снимок области для ИИ"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Отправить выделение в последнюю вкладку ИИ"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Повторить последнее действие"
+ },
+ "cmdStop": {
+  "message": "⏹ Остановить набор"
+ },
+ "cancel": {
+  "message": "Отмена"
+ },
+ "save": {
+  "message": "Сохранить"
+ },
+ "edit": {
+  "message": "Изменить"
+ },
+ "delete": {
+  "message": "Удалить"
+ },
+ "confirmDelete": {
+  "message": "Удалить этот элемент?"
+ },
+ "confirmReset": {
+  "message": "Восстановить настройки по умолчанию? Это действие нельзя отменить."
+ },
+ "captureHint": {
+  "message": "Выделите область мышью · Esc — отмена"
+ },
+ "captureCopyOnly": {
+  "message": "Только копировать"
+ },
+ "errAiBox": {
+  "message": "Поле чата не найдено. Текст скопирован — вставьте его через Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Набор уже выполняется."
+ },
+ "errClipboardEmpty": {
+  "message": "Буфер обмена пуст."
+ },
+ "errCopyImage": {
+  "message": "Не удалось скопировать изображение."
+ },
+ "errDebugger": {
+  "message": "Не удалось запустить нативный режим (закройте DevTools на этой вкладке)."
+ },
+ "errEmpty": {
+  "message": "Сначала напишите или вставьте текст."
+ },
+ "errNoField": {
+  "message": "Сначала щёлкните по текстовому полю."
+ },
+ "errNoImage": {
+  "message": "Здесь нет изображения."
+ },
+ "errNoSelection": {
+  "message": "Сначала выделите текст."
+ },
+ "errNotSupported": {
+  "message": "Эта страница не разрешает расширения."
+ },
+ "errNothingToCopy": {
+  "message": "Здесь нечего копировать."
+ },
+ "menuAskAi": {
+  "message": "🤖 Спросить ИИ"
+ },
+ "menuCapture": {
+  "message": "📸 Снимок области для ИИ"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Копировать изображение"
+ },
+ "menuCopyText": {
+  "message": "📄 Копировать текст"
+ },
+ "menuForcePaste": {
+  "message": "📋 Принудительная вставка"
+ },
+ "menuJustText": {
+  "message": "Только текст"
+ },
+ "menuLastAi": {
+  "message": "Последняя вкладка ИИ"
+ },
+ "menuRepeat": {
+  "message": "Повторить"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Сохранить выделение как сниппет"
+ },
+ "menuSettings": {
+  "message": "⚙️ Настройки"
+ },
+ "menuType": {
+  "message": "⌨️ Набрать"
+ },
+ "menuTypeClipboard": {
+  "message": "Буфер обмена"
+ },
+ "menuTypeDraft": {
+  "message": "Текущий текст"
+ },
+ "menuUnlockSite": {
+  "message": "Разблокировать копирование на этом сайте"
+ },
+ "newlineSkip": {
+  "message": "Пропускать"
+ },
+ "optAction": {
+  "message": "Действие"
+ },
+ "optShortcut": {
+  "message": "Сочетание клавиш"
+ },
+ "optAddPrompt": {
+  "message": "Новый промпт"
+ },
+ "optAddSite": {
+  "message": "Добавить"
+ },
+ "optAi": {
+  "message": "ИИ-чаты"
+ },
+ "optAiHint": {
+  "message": "Выберите, какие чаты показывать в «Спросить ИИ» и в меню снимка. Перетаскивайте для сортировки."
+ },
+ "optAiAutoSend": {
+  "message": "Отправлять автоматически"
+ },
+ "optAiAutoSendHint": {
+  "message": "Нажимает «Отправить» после заполнения сообщения."
+ },
+ "optAiReuse": {
+  "message": "Использовать открытую вкладку"
+ },
+ "optAiReuseHint": {
+  "message": "Использует уже открытую вкладку чата вместо новой."
+ },
+ "optBackup": {
+  "message": "Резервная копия"
+ },
+ "optBackupHint": {
+  "message": "Экспорт и импорт настроек, сайтов, сниппетов и промптов."
+ },
+ "optCountdownHint": {
+  "message": "Время, чтобы щёлкнуть по полю перед началом набора."
+ },
+ "optEditShortcuts": {
+  "message": "Изменить сочетания клавиш"
+ },
+ "optEngine": {
+  "message": "Движок набора"
+ },
+ "optEngineDom": {
+  "message": "Стандартный"
+ },
+ "optEngineNative": {
+  "message": "Нативный"
+ },
+ "optEngineHint": {
+  "message": "<b>Стандартный</b>: имитация событий, работает на большинстве сайтов. <b>Нативный</b>: использует протокол отладки Chrome для настоящих нажатий (isTrusted) — обходит антибот-проверки, но показывает панель «отлаживает этот браузер»."
+ },
+ "optExport": {
+  "message": "Экспорт"
+ },
+ "optGeneral": {
+  "message": "Общие"
+ },
+ "optHumanizeHint": {
+  "message": "Естественные паузы после знаков препинания, пробелов и время от времени."
+ },
+ "optImport": {
+  "message": "Импорт"
+ },
+ "optImportFail": {
+  "message": "Неверный файл."
+ },
+ "optImportOk": {
+  "message": "Резервная копия импортирована!"
+ },
+ "optIndicator": {
+  "message": "Показывать индикатор состояния"
+ },
+ "optIndicatorHint": {
+  "message": "Зелёная точка внизу слева, когда копирование на сайте разблокировано."
+ },
+ "optIntervalHint": {
+  "message": "Случайная задержка между нажатиями."
+ },
+ "optMaster": {
+  "message": "Разрешить копирование защищённого текста"
+ },
+ "optMasterHint": {
+  "message": "Основная функция: возвращает выделение, копирование, вставку и правый клик на защищённых сайтах. Может влиять на работу некоторых сайтов — отключите, если не нужна."
+ },
+ "optMenu": {
+  "message": "Контекстное меню"
+ },
+ "optMenuAskAiHint": {
+  "message": "Отправляет выделенный текст в ИИ-чат с быстрыми промптами."
+ },
+ "optMenuCaptureHint": {
+  "message": "Выделите область экрана, скопируйте изображение и отправьте его ИИ."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Копирует защищённые изображения (даже под слоями и CSS-фонами)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Копирует текст элемента под курсором, не внедряя скрипты, ломающие сайт."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Вставляет в поля, где вставка запрещена (inputs, визуальные редакторы, Monaco/CodeMirror/Ace, Google Docs, iframe). Без дневного лимита."
+ },
+ "optMenuRepeatHint": {
+  "message": "Пункт, повторяющий последнее действие (ИИ + промпт или принудительная вставка)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Ссылка на эту страницу в меню правого клика."
+ },
+ "optMenuTypeHint": {
+  "message": "Набирает текущий текст, буфер обмена или сниппет в поле."
+ },
+ "optMenuWhenOff": {
+  "message": "Показывать меню, даже когда выключено"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Оставляет меню доступным при выключенной основной функции."
+ },
+ "optMode": {
+  "message": "Где разблокировать"
+ },
+ "optModeHint": {
+  "message": "Только на отмеченных сайтах или везде (кроме снятых)."
+ },
+ "optModeSites": {
+  "message": "Выбранные сайты"
+ },
+ "optModeGlobal": {
+  "message": "Все сайты"
+ },
+ "optNewPrompt": {
+  "message": "Новый промпт"
+ },
+ "optNewlineHint": {
+  "message": "Как набирать переносы строк. В чатах, отправляющих по Enter, используйте Shift+Enter."
+ },
+ "optNoSites": {
+  "message": "Правил пока нет. Откройте всплывающее окно на любом сайте, чтобы разблокировать его."
+ },
+ "optNotSet": {
+  "message": "Не задано"
+ },
+ "optOpenPopup": {
+  "message": "Открыть всплывающее окно"
+ },
+ "optOverlay": {
+  "message": "Панель прогресса"
+ },
+ "optOverlayHint": {
+  "message": "Показывает прогресс, оставшееся время, паузу и остановку во время набора."
+ },
+ "optPrompts": {
+  "message": "Быстрые промпты"
+ },
+ "optPromptsHint": {
+  "message": "Оборачивают выделенный текст. Используйте <code>{text}</code> там, где должен быть текст. Перетаскивайте для сортировки."
+ },
+ "optReset": {
+  "message": "Восстановить по умолчанию"
+ },
+ "optResetPrompts": {
+  "message": "Восстановить стандартные промпты"
+ },
+ "optSaved": {
+  "message": "Сохранено ✓"
+ },
+ "optShortcuts": {
+  "message": "Сочетания клавиш"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome позволяет задать до 4 предложенных сочетаний; остальные назначьте на странице сочетаний."
+ },
+ "optSite": {
+  "message": "Сайт"
+ },
+ "optSites": {
+  "message": "Сайты"
+ },
+ "optSitesHint": {
+  "message": "Правила для сайтов (действуют и на поддомены)."
+ },
+ "optStats": {
+  "message": "Статистика"
+ },
+ "optStripIndent": {
+  "message": "Игнорировать отступы"
+ },
+ "optStripIndentHint": {
+  "message": "Удаляет пробелы в начале строк — для редакторов кода с автоотступом."
+ },
+ "optTyping": {
+  "message": "Набор"
+ },
+ "optTyposHint": {
+  "message": "Вероятность нажать соседнюю клавишу и исправить её Backspace, как человек."
+ },
+ "optUnlockCss": {
+  "message": "Принудительное выделение текста"
+ },
+ "optUnlockCssHint": {
+  "message": "Переопределяет CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Разблокировать вставку"
+ },
+ "optUnlockPasteHint": {
+  "message": "Не даёт сайту блокировать Ctrl+V на разблокированных сайтах."
+ },
+ "overlayCountdown": {
+  "message": "начинаем…"
+ },
+ "overlayPause": {
+  "message": "Пауза"
+ },
+ "overlayResume": {
+  "message": "Продолжить"
+ },
+ "overlayStop": {
+  "message": "Стоп (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Агрессивный режим"
+ },
+ "popupAggressiveHint": {
+  "message": "Для упрямых сайтов. Нужна перезагрузка."
+ },
+ "popupCapture": {
+  "message": "Снимок для ИИ"
+ },
+ "popupChars": {
+  "message": "символов"
+ },
+ "popupCountdown": {
+  "message": "Отсчёт"
+ },
+ "popupCurrentSite": {
+  "message": "Текущий сайт"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Вставьте сюда текст для набора… (Ctrl+Enter — набрать)"
+ },
+ "popupForcePaste": {
+  "message": "Принудительная вставка"
+ },
+ "popupHumanize": {
+  "message": "Как человек"
+ },
+ "popupInterval": {
+  "message": "Интервал"
+ },
+ "popupMasterOff": {
+  "message": "Разблокировка отключена в настройках."
+ },
+ "popupNewline": {
+  "message": "Перенос строки"
+ },
+ "popupNoSite": {
+  "message": "Страница не поддерживается"
+ },
+ "popupNoSnippets": {
+  "message": "Сниппетов пока нет. Нажмите ＋, чтобы создать."
+ },
+ "popupReload": {
+  "message": "Перезагрузить"
+ },
+ "popupReloadNeeded": {
+  "message": "Перезагрузите страницу, чтобы применить полностью."
+ },
+ "popupSearch": {
+  "message": "Поиск сниппетов…"
+ },
+ "popupSettings": {
+  "message": "Настройки"
+ },
+ "popupSnippetName": {
+  "message": "Название"
+ },
+ "popupSnippetText": {
+  "message": "Текст"
+ },
+ "popupSpeed": {
+  "message": "Скорость"
+ },
+ "popupStop": {
+  "message": "Стоп"
+ },
+ "popupTabSnippets": {
+  "message": "Сниппеты"
+ },
+ "popupTabType": {
+  "message": "Набор"
+ },
+ "popupTip": {
+  "message": "Щёлкните по полю на сайте, затем нажмите <b>Набрать</b>. Сочетания: <kbd>Ctrl+Shift+Y</kbd> набор · <kbd>Alt+Shift+V</kbd> принудительная вставка · <kbd>Esc</kbd> стоп."
+ },
+ "popupType": {
+  "message": "Набрать"
+ },
+ "popupTypeClipboard": {
+  "message": "Буфер"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Набирает содержимое буфера обмена"
+ },
+ "popupTypos": {
+  "message": "Опечатки"
+ },
+ "popupUnlock": {
+  "message": "Разблокировать копирование"
+ },
+ "popupUnlockHint": {
+  "message": "Выделение, копирование, вставка и правый клик."
+ },
+ "popupUntitled": {
+  "message": "Без названия"
+ },
+ "popupUseAsDraft": {
+  "message": "Сделать текущим текстом"
+ },
+ "popupVarsHint": {
+  "message": "Переменные: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Свой"
+ },
+ "speedFast": {
+  "message": "Быстро"
+ },
+ "speedInstant": {
+  "message": "Мгновенно"
+ },
+ "speedNormal": {
+  "message": "Обычно"
+ },
+ "speedSlow": {
+  "message": "Медленно"
+ },
+ "statAsks": {
+  "message": "вопросов ИИ"
+ },
+ "statChars": {
+  "message": "набрано символов"
+ },
+ "statCopies": {
+  "message": "копирований"
+ },
+ "statPastes": {
+  "message": "принудительных вставок"
+ },
+ "statRuns": {
+  "message": "сеансов набора"
+ },
+ "statusMax": {
+  "message": "МАКС"
+ },
+ "statusOff": {
+  "message": "ВЫКЛ"
+ },
+ "statusOn": {
+  "message": "ВКЛ"
+ },
+ "statusStopped": {
+  "message": "Набор остановлен."
+ },
+ "toastCopied": {
+  "message": "Скопировано! ($1 симв.)"
+ },
+ "toastImageCopied": {
+  "message": "Изображение скопировано!"
+ },
+ "toastLocked": {
+  "message": "Копирование снова заблокировано на $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Сниппет сохранён!"
+ },
+ "toastUnlocked": {
+  "message": "Копирование разблокировано на $1"
+ },
+ "optLanguage": {
+  "message": "Язык"
+ },
+ "optLanguageHint": {
+  "message": "По умолчанию используется язык браузера. Все языки встроены в расширение (мгновенное переключение, работает офлайн)."
+ },
+ "optLanguageAuto": {
+  "message": "Автоматически (язык браузера)"
+ },
+ "promptQuizName": {
+  "message": "Быстрый ответ (тест/викторина)"
+ },
+ "promptQuizText": {
+  "message": "Действуй как эксперт. Дай мне ТОЛЬКО правильный и прямой ответ. Без воды и длинных объяснений, только решение.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Исправить и сделать профессиональным"
+ },
+ "promptFixText": {
+  "message": "Исправь грамматические и орфографические ошибки в тексте ниже. Затем перепиши его профессионально, естественно и вежливо, сохранив исходный смысл:\n\n«{text}»"
+ },
+ "promptTranslateName": {
+  "message": "Перевести и объяснить нюансы"
+ },
+ "promptTranslateText": {
+  "message": "Переведи следующий текст. После перевода кратко объясни сленг, идиомы или культурные нюансы оригинала:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Объясни, как пятилетнему"
+ },
+ "promptEli5Text": {
+  "message": "Объясни это понятие очень простыми словами, как новичку. По возможности используй аналогию из жизни:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Кратко по пунктам"
+ },
+ "promptSummaryText": {
+  "message": "Кратко изложи текст ниже в виде пунктов, выделив главные идеи:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Добро пожаловать в Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Всё готово и уже на вашем языке. <b>1.</b> Откройте всплывающее окно на любом сайте и включите <b>Разблокировать копирование</b>. <b>2.</b> Щёлкните по полю, вставьте текст во всплывающее окно и нажмите <b>Набрать</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> — принудительная вставка, правый клик — копирование, набор и вопросы ИИ."
+ }
+}

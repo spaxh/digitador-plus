@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Fungua kunakili, bandika kwa nguvu na uandishi otomatiki"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Hufungua kunakili, kubandika na kubofya kulia kwenye tovuti zilizolindwa. Huandika maandishi herufi kwa herufi na kutuma kwa AI."
+ },
+ "cmdTypeDraft": {
+  "message": "Andika maandishi ya sasa kwenye sehemu amilifu"
+ },
+ "cmdTypeClipboard": {
+  "message": "Andika ubao klipu (herufi kwa herufi)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Bandika kwa nguvu"
+ },
+ "cmdToggleUnlock": {
+  "message": "Washa/zima kufungua kunakili kwenye tovuti ya sasa"
+ },
+ "cmdCapture": {
+  "message": "📸 Piga picha ya eneo kwa AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Tuma uteuzi kwenye kichupo cha mwisho cha AI"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Rudia kitendo cha mwisho"
+ },
+ "cmdStop": {
+  "message": "⏹ Simamisha uandishi"
+ },
+ "cancel": {
+  "message": "Ghairi"
+ },
+ "save": {
+  "message": "Hifadhi"
+ },
+ "edit": {
+  "message": "Hariri"
+ },
+ "delete": {
+  "message": "Futa"
+ },
+ "confirmDelete": {
+  "message": "Futa kipengee hiki?"
+ },
+ "confirmReset": {
+  "message": "Rejesha mipangilio chaguomsingi? Haiwezi kutenduliwa."
+ },
+ "captureHint": {
+  "message": "Buruta ili kuchagua eneo · Esc kughairi"
+ },
+ "captureCopyOnly": {
+  "message": "Nakili tu"
+ },
+ "errAiBox": {
+  "message": "Kisanduku cha gumzo hakikupatikana. Maandishi yamenakiliwa — yabandike kwa Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Uandishi tayari unaendelea."
+ },
+ "errClipboardEmpty": {
+  "message": "Ubao klipu ni tupu."
+ },
+ "errCopyImage": {
+  "message": "Imeshindwa kunakili picha."
+ },
+ "errDebugger": {
+  "message": "Imeshindwa kuanzisha hali asili (funga DevTools kwenye kichupo hiki)."
+ },
+ "errEmpty": {
+  "message": "Kwanza andika au bandika maandishi."
+ },
+ "errNoField": {
+  "message": "Kwanza bofya kwenye sehemu ya maandishi."
+ },
+ "errNoImage": {
+  "message": "Hakuna picha hapa."
+ },
+ "errNoSelection": {
+  "message": "Kwanza chagua maandishi."
+ },
+ "errNotSupported": {
+  "message": "Ukurasa huu hauruhusu viendelezi."
+ },
+ "errNothingToCopy": {
+  "message": "Hakuna cha kunakili hapa."
+ },
+ "menuAskAi": {
+  "message": "🤖 Uliza AI"
+ },
+ "menuCapture": {
+  "message": "📸 Piga picha ya eneo kwa AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Nakili picha"
+ },
+ "menuCopyText": {
+  "message": "📄 Nakili maandishi"
+ },
+ "menuForcePaste": {
+  "message": "📋 Bandika kwa nguvu"
+ },
+ "menuJustText": {
+  "message": "Maandishi tu"
+ },
+ "menuLastAi": {
+  "message": "Kichupo cha mwisho cha AI"
+ },
+ "menuRepeat": {
+  "message": "Rudia"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Hifadhi uteuzi kama kijisehemu"
+ },
+ "menuSettings": {
+  "message": "⚙️ Mipangilio"
+ },
+ "menuType": {
+  "message": "⌨️ Andika"
+ },
+ "menuTypeClipboard": {
+  "message": "Ubao klipu"
+ },
+ "menuTypeDraft": {
+  "message": "Maandishi ya sasa"
+ },
+ "menuUnlockSite": {
+  "message": "Fungua kunakili kwenye tovuti hii"
+ },
+ "newlineSkip": {
+  "message": "Ruka"
+ },
+ "optAction": {
+  "message": "Kitendo"
+ },
+ "optShortcut": {
+  "message": "Njia ya mkato"
+ },
+ "optAddPrompt": {
+  "message": "Kidokezo kipya"
+ },
+ "optAddSite": {
+  "message": "Ongeza"
+ },
+ "optAi": {
+  "message": "Gumzo za AI"
+ },
+ "optAiHint": {
+  "message": "Chagua gumzo zipi zionekane kwenye \"Uliza AI\" na menyu ya picha. Buruta kupanga upya."
+ },
+ "optAiAutoSend": {
+  "message": "Tuma kiotomatiki"
+ },
+ "optAiAutoSendHint": {
+  "message": "Hubonyeza tuma baada ya kujaza ujumbe."
+ },
+ "optAiReuse": {
+  "message": "Tumia tena kichupo kilicho wazi"
+ },
+ "optAiReuseHint": {
+  "message": "Hutumia kichupo cha gumzo kilicho wazi badala ya kufungua kipya."
+ },
+ "optBackup": {
+  "message": "Nakala rudufu"
+ },
+ "optBackupHint": {
+  "message": "Hamisha au leta mipangilio, tovuti, vijisehemu na vidokezo."
+ },
+ "optCountdownHint": {
+  "message": "Muda wa kubofya sehemu kabla uandishi haujaanza."
+ },
+ "optEditShortcuts": {
+  "message": "Hariri njia za mkato"
+ },
+ "optEngine": {
+  "message": "Injini ya uandishi"
+ },
+ "optEngineDom": {
+  "message": "Kawaida"
+ },
+ "optEngineNative": {
+  "message": "Asili"
+ },
+ "optEngineHint": {
+  "message": "<b>Kawaida</b>: matukio yaliyoigwa, hufanya kazi kwenye tovuti nyingi. <b>Asili</b>: hutumia itifaki ya utatuzi ya Chrome kwa mibonyezo halisi (isTrusted) — hupita ukaguzi wa kuzuia roboti, lakini huonyesha upau wa \"inatatua kivinjari hiki\"."
+ },
+ "optExport": {
+  "message": "Hamisha"
+ },
+ "optGeneral": {
+  "message": "Jumla"
+ },
+ "optHumanizeHint": {
+  "message": "Vituo vya kawaida baada ya alama za uakifishaji, nafasi na mara kwa mara."
+ },
+ "optImport": {
+  "message": "Leta"
+ },
+ "optImportFail": {
+  "message": "Faili si sahihi."
+ },
+ "optImportOk": {
+  "message": "Nakala rudufu imeletwa!"
+ },
+ "optIndicator": {
+  "message": "Onyesha kiashiria cha hali"
+ },
+ "optIndicatorHint": {
+  "message": "Nukta ya kijani chini kushoto wakati kunakili kumefunguliwa kwenye tovuti."
+ },
+ "optIntervalHint": {
+  "message": "Ucheleweshaji wa nasibu kati ya mibonyezo."
+ },
+ "optMaster": {
+  "message": "Ruhusu kunakili maandishi yaliyolindwa"
+ },
+ "optMasterHint": {
+  "message": "Kipengele kikuu: hurudisha kuchagua, kunakili, kubandika na kubofya kulia kwenye tovuti zilizolindwa. Kinaweza kubadilisha tabia ya baadhi ya tovuti — zima ikiwa hukihitaji."
+ },
+ "optMenu": {
+  "message": "Menyu ya muktadha"
+ },
+ "optMenuAskAiHint": {
+  "message": "Hutuma maandishi yaliyochaguliwa kwa gumzo la AI kwa vidokezo vya haraka."
+ },
+ "optMenuCaptureHint": {
+  "message": "Chagua eneo la skrini, nakili picha na uitume kwa AI."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Hunakili picha zilizolindwa (hata chini ya tabaka na mandharinyuma ya CSS)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Hunakili maandishi ya kipengele kilichobofywa bila kuingiza hati zinazoharibu tovuti."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Hubandika kwenye sehemu zinazozuia kubandika (sehemu za kuingiza, vihariri, Monaco/CodeMirror/Ace, Google Docs, iframe). Bila kikomo cha kila siku."
+ },
+ "optMenuRepeatHint": {
+  "message": "Kipengee kinachorudia kitendo chako cha mwisho (AI + kidokezo au kubandika kwa nguvu)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Njia ya mkato ya ukurasa huu kwenye menyu ya kubofya kulia."
+ },
+ "optMenuTypeHint": {
+  "message": "Huandika maandishi ya sasa, ubao klipu au kijisehemu kwenye sehemu."
+ },
+ "optMenuWhenOff": {
+  "message": "Onyesha menyu hata ikiwa imezimwa"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Menyu inabaki kupatikana hata kipengele kikuu kikiwa kimezimwa."
+ },
+ "optMode": {
+  "message": "Mahali pa kufungua"
+ },
+ "optModeHint": {
+  "message": "Kwenye tovuti zilizowekwa alama pekee au kila mahali (isipokuwa zilizoondolewa alama)."
+ },
+ "optModeSites": {
+  "message": "Tovuti zilizochaguliwa"
+ },
+ "optModeGlobal": {
+  "message": "Tovuti zote"
+ },
+ "optNewPrompt": {
+  "message": "Kidokezo kipya"
+ },
+ "optNewlineHint": {
+  "message": "Jinsi ya kuandika mistari mipya. Kwenye gumzo zinazotuma kwa Enter, tumia Shift+Enter."
+ },
+ "optNoSites": {
+  "message": "Bado hakuna sheria. Tumia dirisha ibukizi kwenye tovuti yoyote kuifungua."
+ },
+ "optNotSet": {
+  "message": "Haijawekwa"
+ },
+ "optOpenPopup": {
+  "message": "Fungua dirisha ibukizi"
+ },
+ "optOverlay": {
+  "message": "Paneli ya maendeleo"
+ },
+ "optOverlayHint": {
+  "message": "Huonyesha maendeleo, muda uliobaki, kusitisha na kusimamisha wakati wa kuandika."
+ },
+ "optPrompts": {
+  "message": "Vidokezo vya haraka"
+ },
+ "optPromptsHint": {
+  "message": "Huzunguka maandishi yaliyochaguliwa. Tumia <code>{text}</code> mahali pa maandishi. Buruta kupanga upya."
+ },
+ "optReset": {
+  "message": "Rejesha chaguomsingi"
+ },
+ "optResetPrompts": {
+  "message": "Rejesha vidokezo chaguomsingi"
+ },
+ "optSaved": {
+  "message": "Imehifadhiwa ✓"
+ },
+ "optShortcuts": {
+  "message": "Njia za mkato"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome huruhusu hadi njia 4 za mkato zilizopendekezwa; weka zilizobaki kwenye ukurasa wa njia za mkato."
+ },
+ "optSite": {
+  "message": "Tovuti"
+ },
+ "optSites": {
+  "message": "Tovuti"
+ },
+ "optSitesHint": {
+  "message": "Sheria kwa kila tovuti (zinahusu pia vikoa vidogo)."
+ },
+ "optStats": {
+  "message": "Takwimu"
+ },
+ "optStripIndent": {
+  "message": "Puuza ujongezaji"
+ },
+ "optStripIndentHint": {
+  "message": "Huondoa nafasi mwanzoni mwa mistari — kwa vihariri vya msimbo vinavyojongeza vyenyewe."
+ },
+ "optTyping": {
+  "message": "Uandishi"
+ },
+ "optTyposHint": {
+  "message": "Uwezekano wa kubonyeza kitufe jirani na kurekebisha kwa Backspace, kama binadamu."
+ },
+ "optUnlockCss": {
+  "message": "Lazimisha kuchagua maandishi"
+ },
+ "optUnlockCssHint": {
+  "message": "Hupuuza CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Fungua kubandika"
+ },
+ "optUnlockPasteHint": {
+  "message": "Huzuia tovuti kuzuia Ctrl+V kwenye tovuti zilizofunguliwa."
+ },
+ "overlayCountdown": {
+  "message": "inaanza…"
+ },
+ "overlayPause": {
+  "message": "Sitisha"
+ },
+ "overlayResume": {
+  "message": "Endelea"
+ },
+ "overlayStop": {
+  "message": "Simamisha (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Hali kali"
+ },
+ "popupAggressiveHint": {
+  "message": "Kwa tovuti sugu. Inahitaji kupakia upya."
+ },
+ "popupCapture": {
+  "message": "Picha kwa AI"
+ },
+ "popupChars": {
+  "message": "herufi"
+ },
+ "popupCountdown": {
+  "message": "Kuhesabu kurudi nyuma"
+ },
+ "popupCurrentSite": {
+  "message": "Tovuti ya sasa"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Bandika hapa maandishi ya kuandika… (Ctrl+Enter kuandika)"
+ },
+ "popupForcePaste": {
+  "message": "Bandika kwa nguvu"
+ },
+ "popupHumanize": {
+  "message": "Kibinadamu"
+ },
+ "popupInterval": {
+  "message": "Muda"
+ },
+ "popupMasterOff": {
+  "message": "Kufungua kumezimwa kwenye mipangilio."
+ },
+ "popupNewline": {
+  "message": "Mstari mpya"
+ },
+ "popupNoSite": {
+  "message": "Ukurasa usiotumika"
+ },
+ "popupNoSnippets": {
+  "message": "Bado hakuna vijisehemu. Bofya ＋ kuunda."
+ },
+ "popupReload": {
+  "message": "Pakia upya"
+ },
+ "popupReloadNeeded": {
+  "message": "Pakia upya ukurasa ili kutumika kikamilifu."
+ },
+ "popupSearch": {
+  "message": "Tafuta vijisehemu…"
+ },
+ "popupSettings": {
+  "message": "Mipangilio"
+ },
+ "popupSnippetName": {
+  "message": "Jina"
+ },
+ "popupSnippetText": {
+  "message": "Maandishi"
+ },
+ "popupSpeed": {
+  "message": "Kasi"
+ },
+ "popupStop": {
+  "message": "Simamisha"
+ },
+ "popupTabSnippets": {
+  "message": "Vijisehemu"
+ },
+ "popupTabType": {
+  "message": "Andika"
+ },
+ "popupTip": {
+  "message": "Bofya kwenye sehemu ya tovuti, kisha <b>Andika</b>. Njia za mkato: <kbd>Ctrl+Shift+Y</kbd> huandika · <kbd>Alt+Shift+V</kbd> hubandika kwa nguvu · <kbd>Esc</kbd> husimamisha."
+ },
+ "popupType": {
+  "message": "Andika"
+ },
+ "popupTypeClipboard": {
+  "message": "Ubao klipu"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Huandika maudhui ya ubao klipu"
+ },
+ "popupTypos": {
+  "message": "Makosa"
+ },
+ "popupUnlock": {
+  "message": "Fungua kunakili"
+ },
+ "popupUnlockHint": {
+  "message": "Kuchagua, kunakili, kubandika na kubofya kulia."
+ },
+ "popupUntitled": {
+  "message": "Bila jina"
+ },
+ "popupUseAsDraft": {
+  "message": "Tumia kama maandishi ya sasa"
+ },
+ "popupVarsHint": {
+  "message": "Vigezo: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Maalum"
+ },
+ "speedFast": {
+  "message": "Haraka"
+ },
+ "speedInstant": {
+  "message": "Papo hapo"
+ },
+ "speedNormal": {
+  "message": "Kawaida"
+ },
+ "speedSlow": {
+  "message": "Polepole"
+ },
+ "statAsks": {
+  "message": "maswali kwa AI"
+ },
+ "statChars": {
+  "message": "herufi zilizoandikwa"
+ },
+ "statCopies": {
+  "message": "unakili"
+ },
+ "statPastes": {
+  "message": "ubandikaji wa nguvu"
+ },
+ "statRuns": {
+  "message": "uandishi"
+ },
+ "statusMax": {
+  "message": "JUU"
+ },
+ "statusOff": {
+  "message": "ZIMA"
+ },
+ "statusOn": {
+  "message": "WASHA"
+ },
+ "statusStopped": {
+  "message": "Uandishi umesimamishwa."
+ },
+ "toastCopied": {
+  "message": "Imenakiliwa! (herufi $1)"
+ },
+ "toastImageCopied": {
+  "message": "Picha imenakiliwa!"
+ },
+ "toastLocked": {
+  "message": "Kunakili kumezuiwa tena kwenye $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Kijisehemu kimehifadhiwa!"
+ },
+ "toastUnlocked": {
+  "message": "Kunakili kumefunguliwa kwenye $1"
+ },
+ "optLanguage": {
+  "message": "Lugha"
+ },
+ "optLanguageHint": {
+  "message": "Kwa chaguomsingi hufuata lugha ya kivinjari. Lugha zote zimejumuishwa kwenye kiendelezi (kubadilisha papo hapo, hufanya kazi nje ya mtandao)."
+ },
+ "optLanguageAuto": {
+  "message": "Otomatiki (lugha ya kivinjari)"
+ },
+ "promptQuizName": {
+  "message": "Jibu la haraka (jaribio/chemsha bongo)"
+ },
+ "promptQuizText": {
+  "message": "Fanya kama mtaalamu. Nipe jibu sahihi na la moja kwa moja PEKEE. Bila maelezo marefu, suluhisho tu.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Rekebisha na ufanye kitaalamu"
+ },
+ "promptFixText": {
+  "message": "Rekebisha makosa ya sarufi na tahajia katika maandishi yafuatayo. Kisha yaandike upya yasikike ya kitaalamu, ya asili na ya adabu, ukidumisha maana asili:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Tafsiri na ueleze maana fiche"
+ },
+ "promptTranslateText": {
+  "message": "Tafsiri maandishi yafuatayo. Baada ya kutafsiri, eleza kwa ufupi misimu, nahau au maana fiche za kitamaduni za asili:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Nieleze kama mtoto wa miaka 5"
+ },
+ "promptEli5Text": {
+  "message": "Eleza dhana hii kwa urahisi sana, kama kwa mwanzilishi. Tumia mfano wa maisha ya kila siku ikiwezekana:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Fupisha kwa vitone"
+ },
+ "promptSummaryText": {
+  "message": "Fupisha maandishi yafuatayo kwa vitone vifupi, ukiangazia mawazo makuu:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Karibu Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Tayari kutumika, tayari kwa lugha yako. <b>1.</b> Fungua dirisha ibukizi kwenye tovuti yoyote na uwashe <b>Fungua kunakili</b>. <b>2.</b> Bofya sehemu, bandika maandishi kwenye dirisha na ubonyeze <b>Andika</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> kubandika kwa nguvu, kubofya kulia kunakili, kuandika na kuuliza AI."
+ }
+}

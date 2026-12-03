@@ -1,0 +1,187 @@
+Digitador+ — Kopijavimo atrakinimas, priverstinis įklijavimas, autorinkimas
+Digitador+
+Atrakina kopijavimą, įklijavimą ir dešinį spustelėjimą apsaugotose svetainėse. Renka tekstą raidė po raidės ir siunčia DI.
+Įvesti dabartinį tekstą į aktyvų lauką
+Įvesti iškarpinę (raidė po raidės)
+📋 Priverstinai įklijuoti
+Įjungti/išjungti kopijavimo atrakinimą dabartinėje svetainėje
+📸 Užfiksuoti sritį DI
+🎯 Siųsti pasirinkimą į paskutinį DI skirtuką
+⚡ Pakartoti paskutinį veiksmą
+⏹ Sustabdyti rinkimą
+Atšaukti
+Išsaugoti
+Redaguoti
+Ištrinti
+Ištrinti šį elementą?
+Atkurti numatytuosius nustatymus? To negalima atšaukti.
+Vilkite, kad pasirinktumėte sritį · Esc atšaukia
+Tik kopijuoti
+Pokalbio laukas nerastas. Tekstas nukopijuotas — įklijuokite su Ctrl+V.
+Rinkimas jau vyksta.
+Iškarpinė tuščia.
+Nepavyko nukopijuoti paveikslėlio.
+Nepavyko paleisti savojo režimo (uždarykite DevTools šiame skirtuke).
+Pirmiausia parašykite arba įklijuokite tekstą.
+Pirmiausia spustelėkite teksto lauką.
+Čia nėra paveikslėlio.
+Pirmiausia pažymėkite tekstą.
+Šis puslapis neleidžia plėtinių.
+Čia nėra ko kopijuoti.
+🤖 Klausti DI
+📸 Užfiksuoti sritį DI
+🖼️ Kopijuoti paveikslėlį
+📄 Kopijuoti tekstą
+📋 Priverstinai įklijuoti
+Tik tekstą
+Paskutinis DI skirtukas
+Pakartoti
+💾 Išsaugoti pasirinkimą kaip ištrauką
+⚙️ Nustatymai
+⌨️ Įvesti
+Iškarpinė
+Dabartinis tekstas
+Atrakinti kopijavimą šioje svetainėje
+Praleisti
+Veiksmas
+Spartusis klavišas
+Nauja užklausa
+Pridėti
+DI pokalbiai
+Pasirinkite, kurie pokalbiai rodomi „Klausti DI“ ir fiksavimo meniu. Vilkite, kad pakeistumėte tvarką.
+Siųsti automatiškai
+Užpildžius žinutę paspaudžia „siųsti“.
+Naudoti atidarytą skirtuką
+Naudoja jau atidarytą pokalbio skirtuką, užuot atidaręs naują.
+Atsarginė kopija
+Eksportuokite arba importuokite nustatymus, svetaines, ištraukas ir užklausas.
+Laikas spustelėti lauką prieš prasidedant rinkimui.
+Redaguoti sparčiuosius klavišus
+Rinkimo variklis
+Standartinis
+Savasis
+<b>Standartinis</b>: imituojami įvykiai, veikia daugumoje svetainių. <b>Savasis</b>: naudoja „Chrome“ derinimo protokolą tikriems klavišų paspaudimams (isTrusted) — apeina apsaugas nuo botų, bet rodo juostą „derina šią naršyklę“.
+Eksportuoti
+Bendra
+Natūralios pauzės po skyrybos ženklų, tarpų ir kartais.
+Importuoti
+Netinkamas failas.
+Atsarginė kopija importuota!
+Rodyti būsenos indikatorių
+Žalias taškas apačioje kairėje, kai kopijavimas svetainėje atrakintas.
+Atsitiktinė delsa tarp klavišų paspaudimų.
+Leisti kopijuoti apsaugotą tekstą
+Pagrindinė funkcija: grąžina žymėjimą, kopijavimą, įklijavimą ir dešinį spustelėjimą apsaugotose svetainėse. Gali pakeisti kai kurių svetainių elgseną — išjunkite, jei nereikia.
+Kontekstinis meniu
+Siunčia pažymėtą tekstą į DI pokalbį su greitomis užklausomis.
+Pasirinkite ekrano sritį, nukopijuokite vaizdą ir nusiųskite jį DI.
+Kopijuoja apsaugotus paveikslėlius (net po sluoksniais ir CSS fonais).
+Kopijuoja spustelėto elemento tekstą neįterpdamas scenarijų, kurie gadina svetainę.
+Įklijuoja į laukus, kurie blokuoja įklijavimą (įvesties laukai, teksto redaktoriai, Monaco/CodeMirror/Ace, „Google“ dokumentai, iframe). Be dienos limito.
+Elementas, kartojantis paskutinį jūsų veiksmą (DI + užklausa arba priverstinis įklijavimas).
+Nuoroda į šį puslapį dešiniojo spustelėjimo meniu.
+Įveda dabartinį tekstą, iškarpinę arba ištrauką į lauką.
+Rodyti meniu net kai išjungta
+Meniu lieka pasiekiamas net išjungus pagrindinę funkciją.
+Kur atrakinti
+Tik pažymėtose svetainėse arba visur (išskyrus atžymėtas).
+Pasirinktos svetainės
+Visos svetainės
+Nauja užklausa
+Kaip įvesti naujas eilutes. Pokalbiuose, kurie siunčia su Enter, naudokite Shift+Enter.
+Taisyklių dar nėra. Naudokite iššokantįjį langą bet kurioje svetainėje, kad ją atrakintumėte.
+Nenustatyta
+Atidaryti iššokantįjį langą
+Eigos skydelis
+Rinkimo metu rodo eigą, likusį laiką, pauzę ir sustabdymą.
+Greitos užklausos
+Apgaubia pažymėtą tekstą. Naudokite <code>{text}</code> ten, kur turi būti tekstas. Vilkite, kad pakeistumėte tvarką.
+Atkurti numatytąsias
+Atkurti numatytąsias užklausas
+Išsaugota ✓
+Spartieji klavišai
+„Chrome“ leidžia iki 4 siūlomų sparčiųjų klavišų; kitus nustatykite sparčiųjų klavišų puslapyje.
+Svetainė
+Svetainės
+Taisyklės pagal svetainę (galioja ir subdomenams).
+Statistika
+Ignoruoti įtraukas
+Pašalina tarpus eilučių pradžioje — kodo redaktoriams, kurie patys įtraukia.
+Rinkimas
+Tikimybė paspausti gretimą klavišą ir pataisyti jį Backspace, kaip žmogus.
+Priverstinis teksto žymėjimas
+Nepaiso CSS user-select: none.
+Atrakinti įklijavimą
+Neleidžia svetainei blokuoti Ctrl+V atrakintose svetainėse.
+paleidžiama…
+Pauzė
+Tęsti
+Sustabdyti (Esc)
+Agresyvus režimas
+Užsispyrusioms svetainėms. Reikia perkrauti.
+Momentinė nuotrauka DI
+simbolių
+Atgalinis skaičiavimas
+Dabartinė svetainė
+Įklijuokite čia tekstą rinkimui… (Ctrl+Enter įvesti)
+Priverstinai įklijuoti
+Žmogiškas
+Intervalas
+Atrakinimas išjungtas nustatymuose.
+Nauja eilutė
+Nepalaikomas puslapis
+Ištraukų dar nėra. Spustelėkite ＋, kad sukurtumėte.
+Perkrauti
+Perkraukite puslapį, kad visiškai pritaikytumėte.
+Ieškoti ištraukų…
+Nustatymai
+Pavadinimas
+Tekstas
+Greitis
+Sustabdyti
+Ištraukos
+Įvesti
+Spustelėkite svetainės lauką, tada <b>Įvesti</b>. Spartieji klavišai: <kbd>Ctrl+Shift+Y</kbd> įveda · <kbd>Alt+Shift+V</kbd> priverstinai įklijuoja · <kbd>Esc</kbd> sustabdo.
+Įvesti
+Iškarpinė
+Įveda iškarpinės turinį
+Klaidos
+Atrakinti kopijavimą
+Žymėjimas, kopijavimas, įklijavimas ir dešinysis spustelėjimas.
+Be pavadinimo
+Naudoti kaip dabartinį tekstą
+Kintamieji: {{date}} {{time}} {{datetime}} {{clipboard}}
+Pasirinkt.
+Greitai
+Akimirksniu
+Įprastai
+Lėtai
+DI klausimai
+įvesti simboliai
+kopijavimai
+priverstiniai įklijavimai
+rinkimai
+MAKS
+IŠJ
+ĮJ
+Rinkimas sustabdytas.
+Nukopijuota! ($1 simb.)
+Paveikslėlis nukopijuotas!
+Kopijavimas vėl užblokuotas: $1
+Ištrauka išsaugota!
+Kopijavimas atrakintas: $1
+Kalba
+Pagal numatytuosius nustatymus atitinka naršyklės kalbą. Visos kalbos įtrauktos į plėtinį (akimirksniu keičiama, veikia neprisijungus).
+Automatiškai (naršyklės kalba)
+Greitas atsakymas (testas/viktorina)
+Elkis kaip ekspertas. Pateik man TIK teisingą ir tiesioginį atsakymą. Be ilgų paaiškinimų, tik sprendimą.\n\n{text}
+Pataisyk ir padaryk profesionalų
+Pataisyk toliau pateikto teksto gramatikos ir rašybos klaidas. Tada perrašyk jį, kad skambėtų profesionaliai, natūraliai ir mandagiai, išlaikant prasmę:\n\n„{text}“
+Išversk ir paaiškink niuansus
+Išversk šį tekstą. Po vertimo trumpai paaiškink originalo žargoną, idiomas ar kultūrinius niuansus:\n\n{text}
+Paaiškink kaip penkiamečiui
+Paaiškink šią sąvoką labai paprastai, kaip pradedančiajam. Jei įmanoma, panaudok kasdienę analogiją:\n\n{text}
+Santrauka punktais
+Apibendrink toliau pateiktą tekstą trumpais punktais, išryškindamas pagrindines mintis:\n\n{text}
+🎉 Sveiki atvykę į Digitador+!
+Paruošta naudoti, jau jūsų kalba. <b>1.</b> Atidarykite iššokantįjį langą bet kurioje svetainėje ir įjunkite <b>Atrakinti kopijavimą</b>. <b>2.</b> Spustelėkite lauką, įklijuokite tekstą į langą ir paspauskite <b>Įvesti</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> priverstiniam įklijavimui, dešinysis spustelėjimas kopijuoti, įvesti ir klausti DI.

@@ -1,0 +1,26 @@
+name: 🌍 Tradução / Translation
+description: Corrigir ou adicionar uma tradução / Fix or add a translation
+labels: ["translation", "good first issue"]
+body:
+  - type: input
+    id: lang
+    attributes:
+      label: Idioma / Language
+      placeholder: "de, ja, pt_PT…"
+    validations:
+      required: true
+  - type: textarea
+    id: fixes
+    attributes:
+      label: Correções / Fixes
+      description: Texto atual → texto sugerido. Ou diga que prefere abrir um PR editando scripts/i18n/<idioma>.txt.
+      placeholder: |
+        "Texto atual" → "Texto corrigido"
+    validations:
+      required: true
+  - type: checkboxes
+    id: native
+    attributes:
+      label: Falante nativo? / Native speaker?
+      options:
+        - label: Sim / Yes

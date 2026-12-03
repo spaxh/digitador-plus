@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Kopeerimise avamine, sundkleepimine ja automaatne tippimine"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Avab kopeerimise, kleepimise ja paremkliki kaitstud saitidel. Tipib teksti täht-tähelt ja saadab selle tehisaru vestlustesse."
+ },
+ "cmdTypeDraft": {
+  "message": "Tipi praegune tekst aktiivsele väljale"
+ },
+ "cmdTypeClipboard": {
+  "message": "Tipi lõikelaud (täht-tähelt)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Sundkleebi"
+ },
+ "cmdToggleUnlock": {
+  "message": "Lülita kopeerimise avamine praegusel saidil sisse/välja"
+ },
+ "cmdCapture": {
+  "message": "📸 Jäädvusta ala tehisarule"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Saada valik viimasele tehisaru vahekaardile"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Korda viimast toimingut"
+ },
+ "cmdStop": {
+  "message": "⏹ Peata tippimine"
+ },
+ "cancel": {
+  "message": "Tühista"
+ },
+ "save": {
+  "message": "Salvesta"
+ },
+ "edit": {
+  "message": "Muuda"
+ },
+ "delete": {
+  "message": "Kustuta"
+ },
+ "confirmDelete": {
+  "message": "Kas kustutada see üksus?"
+ },
+ "confirmReset": {
+  "message": "Kas taastada vaikeseaded? Seda ei saa tagasi võtta."
+ },
+ "captureHint": {
+  "message": "Lohista ala valimiseks · Esc tühistab"
+ },
+ "captureCopyOnly": {
+  "message": "Ainult kopeeri"
+ },
+ "errAiBox": {
+  "message": "Vestluse välja ei leitud. Tekst kopeeriti — kleebi see klahvidega Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Tippimine juba käib."
+ },
+ "errClipboardEmpty": {
+  "message": "Lõikelaud on tühi."
+ },
+ "errCopyImage": {
+  "message": "Pilti ei õnnestunud kopeerida."
+ },
+ "errDebugger": {
+  "message": "Natiivrežiimi ei õnnestunud käivitada (sulge selle vahekaardi DevTools)."
+ },
+ "errEmpty": {
+  "message": "Kirjuta või kleebi kõigepealt tekst."
+ },
+ "errNoField": {
+  "message": "Klõpsa kõigepealt tekstiväljal."
+ },
+ "errNoImage": {
+  "message": "Siin pole pilti."
+ },
+ "errNoSelection": {
+  "message": "Vali kõigepealt tekst."
+ },
+ "errNotSupported": {
+  "message": "See leht ei luba laiendusi."
+ },
+ "errNothingToCopy": {
+  "message": "Siin pole midagi kopeerida."
+ },
+ "menuAskAi": {
+  "message": "🤖 Küsi tehisarult"
+ },
+ "menuCapture": {
+  "message": "📸 Jäädvusta ala tehisarule"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Kopeeri pilt"
+ },
+ "menuCopyText": {
+  "message": "📄 Kopeeri tekst"
+ },
+ "menuForcePaste": {
+  "message": "📋 Sundkleebi"
+ },
+ "menuJustText": {
+  "message": "Ainult tekst"
+ },
+ "menuLastAi": {
+  "message": "Viimane tehisaru vahekaart"
+ },
+ "menuRepeat": {
+  "message": "Korda"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Salvesta valik katkendina"
+ },
+ "menuSettings": {
+  "message": "⚙️ Seaded"
+ },
+ "menuType": {
+  "message": "⌨️ Tipi"
+ },
+ "menuTypeClipboard": {
+  "message": "Lõikelaud"
+ },
+ "menuTypeDraft": {
+  "message": "Praegune tekst"
+ },
+ "menuUnlockSite": {
+  "message": "Ava kopeerimine sellel saidil"
+ },
+ "newlineSkip": {
+  "message": "Jäta vahele"
+ },
+ "optAction": {
+  "message": "Toiming"
+ },
+ "optShortcut": {
+  "message": "Otsetee"
+ },
+ "optAddPrompt": {
+  "message": "Uus viip"
+ },
+ "optAddSite": {
+  "message": "Lisa"
+ },
+ "optAi": {
+  "message": "Tehisaru vestlused"
+ },
+ "optAiHint": {
+  "message": "Vali, millised vestlused kuvatakse menüüs „Küsi tehisarult” ja jäädvustamisel. Lohista järjestuse muutmiseks."
+ },
+ "optAiAutoSend": {
+  "message": "Saada automaatselt"
+ },
+ "optAiAutoSendHint": {
+  "message": "Vajutab pärast sõnumi täitmist „saada”."
+ },
+ "optAiReuse": {
+  "message": "Kasuta avatud vahekaarti"
+ },
+ "optAiReuseHint": {
+  "message": "Kasutab juba avatud vestluse vahekaarti uue avamise asemel."
+ },
+ "optBackup": {
+  "message": "Varukoopia"
+ },
+ "optBackupHint": {
+  "message": "Ekspordi või impordi seaded, saidid, katkendid ja viibad."
+ },
+ "optCountdownHint": {
+  "message": "Aeg väljale klõpsamiseks enne tippimise algust."
+ },
+ "optEditShortcuts": {
+  "message": "Muuda otseteid"
+ },
+ "optEngine": {
+  "message": "Tippimismootor"
+ },
+ "optEngineDom": {
+  "message": "Tavaline"
+ },
+ "optEngineNative": {
+  "message": "Natiivne"
+ },
+ "optEngineHint": {
+  "message": "<b>Tavaline</b>: simuleeritud sündmused, töötab enamikul saitidel. <b>Natiivne</b>: kasutab päris klahvivajutuste jaoks Chrome'i silumisprotokolli (isTrusted) — läbib robotikontrollid, kuid kuvab riba „silub seda brauserit”."
+ },
+ "optExport": {
+  "message": "Ekspordi"
+ },
+ "optGeneral": {
+  "message": "Üldine"
+ },
+ "optHumanizeHint": {
+  "message": "Loomulikud pausid kirjavahemärkide, tühikute järel ja aeg-ajalt."
+ },
+ "optImport": {
+  "message": "Impordi"
+ },
+ "optImportFail": {
+  "message": "Vigane fail."
+ },
+ "optImportOk": {
+  "message": "Varukoopia imporditud!"
+ },
+ "optIndicator": {
+  "message": "Kuva olekuindikaator"
+ },
+ "optIndicatorHint": {
+  "message": "Roheline täpp all vasakul, kui kopeerimine saidil on avatud."
+ },
+ "optIntervalHint": {
+  "message": "Juhuslik viivitus klahvivajutuste vahel."
+ },
+ "optMaster": {
+  "message": "Luba kaitstud teksti kopeerimine"
+ },
+ "optMasterHint": {
+  "message": "Põhifunktsioon: taastab valimise, kopeerimise, kleepimise ja paremkliki kaitstud saitidel. Võib muuta mõne saidi käitumist — lülita välja, kui seda pole vaja."
+ },
+ "optMenu": {
+  "message": "Kontekstimenüü"
+ },
+ "optMenuAskAiHint": {
+  "message": "Saadab valitud teksti kiirviipadega tehisaru vestlusesse."
+ },
+ "optMenuCaptureHint": {
+  "message": "Vali ekraani ala, kopeeri pilt ja saada see tehisarule."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Kopeerib kaitstud pilte (isegi kihtide ja CSS-taustade all)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Kopeerib klõpsatud elemendi teksti ilma saiti rikkuvaid skripte lisamata."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Kleebib väljadele, mis blokeerivad kleepimise (sisestusväljad, tekstiredaktorid, Monaco/CodeMirror/Ace, Google'i dokumendid, iframe'id). Ilma päevalimiidita."
+ },
+ "optMenuRepeatHint": {
+  "message": "Üksus, mis kordab sinu viimast toimingut (tehisaru + viip või sundkleepimine)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Otsetee sellele lehele paremkliki menüüs."
+ },
+ "optMenuTypeHint": {
+  "message": "Tipib väljale praeguse teksti, lõikelaua või katkendi."
+ },
+ "optMenuWhenOff": {
+  "message": "Näita menüüd ka siis, kui väljas"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Menüü jääb kättesaadavaks ka siis, kui põhifunktsioon on välja lülitatud."
+ },
+ "optMode": {
+  "message": "Kus avada"
+ },
+ "optModeHint": {
+  "message": "Ainult märgitud saitidel või kõikjal (v.a märkimata)."
+ },
+ "optModeSites": {
+  "message": "Valitud saidid"
+ },
+ "optModeGlobal": {
+  "message": "Kõik saidid"
+ },
+ "optNewPrompt": {
+  "message": "Uus viip"
+ },
+ "optNewlineHint": {
+  "message": "Kuidas tippida reavahetusi. Vestlustes, mis saadavad Enteriga, kasuta Shift+Enter."
+ },
+ "optNoSites": {
+  "message": "Reegleid veel pole. Kasuta saidi avamiseks hüpikakent mis tahes saidil."
+ },
+ "optNotSet": {
+  "message": "Määramata"
+ },
+ "optOpenPopup": {
+  "message": "Ava hüpikaken"
+ },
+ "optOverlay": {
+  "message": "Edenemispaneel"
+ },
+ "optOverlayHint": {
+  "message": "Kuvab tippimise ajal edenemist, järelejäänud aega, pausi ja peatamist."
+ },
+ "optPrompts": {
+  "message": "Kiirviibad"
+ },
+ "optPromptsHint": {
+  "message": "Ümbritsevad valitud teksti. Kasuta <code>{text}</code> teksti asemel. Lohista järjestuse muutmiseks."
+ },
+ "optReset": {
+  "message": "Taasta vaikimisi"
+ },
+ "optResetPrompts": {
+  "message": "Taasta vaikeviibad"
+ },
+ "optSaved": {
+  "message": "Salvestatud ✓"
+ },
+ "optShortcuts": {
+  "message": "Otseteed"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome lubab kuni 4 soovitatud otseteed; ülejäänud määra otseteede lehel."
+ },
+ "optSite": {
+  "message": "Sait"
+ },
+ "optSites": {
+  "message": "Saidid"
+ },
+ "optSitesHint": {
+  "message": "Saidipõhised reeglid (kehtivad ka alamdomeenidele)."
+ },
+ "optStats": {
+  "message": "Statistika"
+ },
+ "optStripIndent": {
+  "message": "Eira taandeid"
+ },
+ "optStripIndentHint": {
+  "message": "Eemaldab ridade alguses olevad tühikud — koodiredaktoritele, mis ise taandavad."
+ },
+ "optTyping": {
+  "message": "Tippimine"
+ },
+ "optTyposHint": {
+  "message": "Tõenäosus vajutada naaberklahvi ja parandada see tagasilükkeklahviga, nagu inimene."
+ },
+ "optUnlockCss": {
+  "message": "Sunni teksti valimine"
+ },
+ "optUnlockCssHint": {
+  "message": "Alistab CSS-i user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Ava kleepimine"
+ },
+ "optUnlockPasteHint": {
+  "message": "Takistab saidil blokeerimast Ctrl+V avatud saitidel."
+ },
+ "overlayCountdown": {
+  "message": "käivitub…"
+ },
+ "overlayPause": {
+  "message": "Paus"
+ },
+ "overlayResume": {
+  "message": "Jätka"
+ },
+ "overlayStop": {
+  "message": "Peata (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Agressiivne režiim"
+ },
+ "popupAggressiveHint": {
+  "message": "Kangekaelsetele saitidele. Vajab uuesti laadimist."
+ },
+ "popupCapture": {
+  "message": "Kuvatõmmis tehisarule"
+ },
+ "popupChars": {
+  "message": "märki"
+ },
+ "popupCountdown": {
+  "message": "Loendus"
+ },
+ "popupCurrentSite": {
+  "message": "Praegune sait"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Kleebi siia tipitav tekst… (Ctrl+Enter tippimiseks)"
+ },
+ "popupForcePaste": {
+  "message": "Sundkleebi"
+ },
+ "popupHumanize": {
+  "message": "Inimlik"
+ },
+ "popupInterval": {
+  "message": "Intervall"
+ },
+ "popupMasterOff": {
+  "message": "Avamine on seadetes välja lülitatud."
+ },
+ "popupNewline": {
+  "message": "Reavahetus"
+ },
+ "popupNoSite": {
+  "message": "Toetamata leht"
+ },
+ "popupNoSnippets": {
+  "message": "Katkendeid veel pole. Klõpsa ＋ loomiseks."
+ },
+ "popupReload": {
+  "message": "Laadi uuesti"
+ },
+ "popupReloadNeeded": {
+  "message": "Laadi leht täielikuks rakendamiseks uuesti."
+ },
+ "popupSearch": {
+  "message": "Otsi katkendeid…"
+ },
+ "popupSettings": {
+  "message": "Seaded"
+ },
+ "popupSnippetName": {
+  "message": "Nimi"
+ },
+ "popupSnippetText": {
+  "message": "Tekst"
+ },
+ "popupSpeed": {
+  "message": "Kiirus"
+ },
+ "popupStop": {
+  "message": "Peata"
+ },
+ "popupTabSnippets": {
+  "message": "Katkendid"
+ },
+ "popupTabType": {
+  "message": "Tipi"
+ },
+ "popupTip": {
+  "message": "Klõpsa saidi väljal ja seejärel <b>Tipi</b>. Otseteed: <kbd>Ctrl+Shift+Y</kbd> tipib · <kbd>Alt+Shift+V</kbd> sundkleebib · <kbd>Esc</kbd> peatab."
+ },
+ "popupType": {
+  "message": "Tipi"
+ },
+ "popupTypeClipboard": {
+  "message": "Lõikelaud"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Tipib lõikelaua sisu"
+ },
+ "popupTypos": {
+  "message": "Vead"
+ },
+ "popupUnlock": {
+  "message": "Ava kopeerimine"
+ },
+ "popupUnlockHint": {
+  "message": "Valimine, kopeerimine, kleepimine ja paremklikk."
+ },
+ "popupUntitled": {
+  "message": "Nimetu"
+ },
+ "popupUseAsDraft": {
+  "message": "Kasuta praeguse tekstina"
+ },
+ "popupVarsHint": {
+  "message": "Muutujad: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Kohandatud"
+ },
+ "speedFast": {
+  "message": "Kiire"
+ },
+ "speedInstant": {
+  "message": "Kohene"
+ },
+ "speedNormal": {
+  "message": "Tavaline"
+ },
+ "speedSlow": {
+  "message": "Aeglane"
+ },
+ "statAsks": {
+  "message": "küsimust tehisarule"
+ },
+ "statChars": {
+  "message": "tipitud märki"
+ },
+ "statCopies": {
+  "message": "kopeerimist"
+ },
+ "statPastes": {
+  "message": "sundkleepimist"
+ },
+ "statRuns": {
+  "message": "tippimist"
+ },
+ "statusMax": {
+  "message": "MAKS"
+ },
+ "statusOff": {
+  "message": "VÄLJAS"
+ },
+ "statusOn": {
+  "message": "SEES"
+ },
+ "statusStopped": {
+  "message": "Tippimine peatati."
+ },
+ "toastCopied": {
+  "message": "Kopeeritud! ($1 märki)"
+ },
+ "toastImageCopied": {
+  "message": "Pilt kopeeritud!"
+ },
+ "toastLocked": {
+  "message": "Kopeerimine taas blokeeritud: $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Katkend salvestatud!"
+ },
+ "toastUnlocked": {
+  "message": "Kopeerimine avatud: $1"
+ },
+ "optLanguage": {
+  "message": "Keel"
+ },
+ "optLanguageHint": {
+  "message": "Vaikimisi järgib brauseri keelt. Kõik keeled on laienduses kaasas (kohene vahetus, töötab võrguühenduseta)."
+ },
+ "optLanguageAuto": {
+  "message": "Automaatne (brauseri keel)"
+ },
+ "promptQuizName": {
+  "message": "Kiirvastus (test/viktoriin)"
+ },
+ "promptQuizText": {
+  "message": "Käitu eksperdina. Anna mulle AINULT õige ja otsene vastus. Ilma keerutamise ja pikkade selgitusteta, ainult lahendus.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Paranda ja muuda professionaalseks"
+ },
+ "promptFixText": {
+  "message": "Paranda allpool oleva teksti grammatika- ja õigekirjavead. Seejärel kirjuta see ümber nii, et see kõlaks professionaalselt, loomulikult ja viisakalt, säilitades tähenduse:\n\n„{text}”"
+ },
+ "promptTranslateName": {
+  "message": "Tõlgi ja selgita nüansse"
+ },
+ "promptTranslateText": {
+  "message": "Tõlgi järgmine tekst. Pärast tõlget selgita lühidalt originaali släng, idioomid või kultuurilised nüansid:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Selgita nagu viieaastasele"
+ },
+ "promptEli5Text": {
+  "message": "Selgita seda mõistet väga lihtsalt, nagu algajale. Kasuta võimalusel igapäevast analoogiat:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Kokkuvõte punktidena"
+ },
+ "promptSummaryText": {
+  "message": "Võta allolev tekst kokku lühikeste punktidena, tuues esile peamised mõtted:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Tere tulemast Digitador+ kasutama!"
+ },
+ "welcomeText": {
+  "message": "Kasutamiseks valmis, juba sinu keeles. <b>1.</b> Ava hüpikaken mis tahes saidil ja lülita sisse <b>Ava kopeerimine</b>. <b>2.</b> Klõpsa väljal, kleebi tekst aknasse ja vajuta <b>Tipi</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> sundkleepimiseks, paremklikk kopeerimiseks, tippimiseks ja tehisarult küsimiseks."
+ }
+}

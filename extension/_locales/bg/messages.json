@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Отключване на копиране, принудително поставяне и автописане"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Отключва копиране, поставяне и десен клик в защитени сайтове. Пише текст буква по буква и изпраща към чатове с ИИ."
+ },
+ "cmdTypeDraft": {
+  "message": "Въвеждане на текущия текст в активното поле"
+ },
+ "cmdTypeClipboard": {
+  "message": "Въвеждане на клипборда (буква по буква)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Принудително поставяне"
+ },
+ "cmdToggleUnlock": {
+  "message": "Вкл./изкл. отключването на копиране в текущия сайт"
+ },
+ "cmdCapture": {
+  "message": "📸 Заснемане на област за ИИ"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Изпращане на избраното към последния раздел с ИИ"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Повтаряне на последното действие"
+ },
+ "cmdStop": {
+  "message": "⏹ Спиране на писането"
+ },
+ "cancel": {
+  "message": "Отказ"
+ },
+ "save": {
+  "message": "Запазване"
+ },
+ "edit": {
+  "message": "Редактиране"
+ },
+ "delete": {
+  "message": "Изтриване"
+ },
+ "confirmDelete": {
+  "message": "Да се изтрие ли този елемент?"
+ },
+ "confirmReset": {
+  "message": "Възстановяване на настройките по подразбиране? Действието е необратимо."
+ },
+ "captureHint": {
+  "message": "Плъзнете, за да изберете област · Esc отменя"
+ },
+ "captureCopyOnly": {
+  "message": "Само копиране"
+ },
+ "errAiBox": {
+  "message": "Полето на чата не е намерено. Текстът е копиран — поставете го с Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Вече се пише."
+ },
+ "errClipboardEmpty": {
+  "message": "Клипбордът е празен."
+ },
+ "errCopyImage": {
+  "message": "Изображението не можа да се копира."
+ },
+ "errDebugger": {
+  "message": "Естественият режим не можа да стартира (затворете DevTools в този раздел)."
+ },
+ "errEmpty": {
+  "message": "Първо напишете или поставете текст."
+ },
+ "errNoField": {
+  "message": "Първо щракнете в текстово поле."
+ },
+ "errNoImage": {
+  "message": "Тук няма изображение."
+ },
+ "errNoSelection": {
+  "message": "Първо изберете текст."
+ },
+ "errNotSupported": {
+  "message": "Тази страница не позволява разширения."
+ },
+ "errNothingToCopy": {
+  "message": "Няма какво да се копира."
+ },
+ "menuAskAi": {
+  "message": "🤖 Питай ИИ"
+ },
+ "menuCapture": {
+  "message": "📸 Заснемане на област за ИИ"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Копиране на изображение"
+ },
+ "menuCopyText": {
+  "message": "📄 Копиране на текст"
+ },
+ "menuForcePaste": {
+  "message": "📋 Принудително поставяне"
+ },
+ "menuJustText": {
+  "message": "Само текста"
+ },
+ "menuLastAi": {
+  "message": "Последен раздел с ИИ"
+ },
+ "menuRepeat": {
+  "message": "Повтори"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Запазване на избраното като фрагмент"
+ },
+ "menuSettings": {
+  "message": "⚙️ Настройки"
+ },
+ "menuType": {
+  "message": "⌨️ Въвеждане"
+ },
+ "menuTypeClipboard": {
+  "message": "Клипборд"
+ },
+ "menuTypeDraft": {
+  "message": "Текущ текст"
+ },
+ "menuUnlockSite": {
+  "message": "Отключване на копирането в този сайт"
+ },
+ "newlineSkip": {
+  "message": "Пропускане"
+ },
+ "optAction": {
+  "message": "Действие"
+ },
+ "optShortcut": {
+  "message": "Клавишна комбинация"
+ },
+ "optAddPrompt": {
+  "message": "Нов промпт"
+ },
+ "optAddSite": {
+  "message": "Добавяне"
+ },
+ "optAi": {
+  "message": "Чатове с ИИ"
+ },
+ "optAiHint": {
+  "message": "Изберете кои чатове да се показват в „Питай ИИ“ и в менюто за заснемане. Плъзнете за подреждане."
+ },
+ "optAiAutoSend": {
+  "message": "Автоматично изпращане"
+ },
+ "optAiAutoSendHint": {
+  "message": "Натиска „Изпрати“ след попълване на съобщението."
+ },
+ "optAiReuse": {
+  "message": "Повторно използване на отворен раздел"
+ },
+ "optAiReuseHint": {
+  "message": "Използва вече отворен раздел с чата вместо нов."
+ },
+ "optBackup": {
+  "message": "Резервно копие"
+ },
+ "optBackupHint": {
+  "message": "Експорт или импорт на настройки, сайтове, фрагменти и промптове."
+ },
+ "optCountdownHint": {
+  "message": "Време да щракнете в полето преди началото на писането."
+ },
+ "optEditShortcuts": {
+  "message": "Редактиране на комбинациите"
+ },
+ "optEngine": {
+  "message": "Механизъм за писане"
+ },
+ "optEngineDom": {
+  "message": "Стандартен"
+ },
+ "optEngineNative": {
+  "message": "Естествен"
+ },
+ "optEngineHint": {
+  "message": "<b>Стандартен</b>: симулирани събития, работи в повечето сайтове. <b>Естествен</b>: използва протокола за отстраняване на грешки на Chrome за истински натискания (isTrusted) — минава анти-бот проверки, но показва лентата „отстранява грешки в този браузър“."
+ },
+ "optExport": {
+  "message": "Експорт"
+ },
+ "optGeneral": {
+  "message": "Общи"
+ },
+ "optHumanizeHint": {
+  "message": "Естествени паузи след препинателни знаци, интервали и от време на време."
+ },
+ "optImport": {
+  "message": "Импорт"
+ },
+ "optImportFail": {
+  "message": "Невалиден файл."
+ },
+ "optImportOk": {
+  "message": "Резервното копие е импортирано!"
+ },
+ "optIndicator": {
+  "message": "Показване на индикатор за състояние"
+ },
+ "optIndicatorHint": {
+  "message": "Зелена точка долу вляво, когато копирането в сайта е отключено."
+ },
+ "optIntervalHint": {
+  "message": "Случайно забавяне между натисканията."
+ },
+ "optMaster": {
+  "message": "Разрешаване на копиране на защитен текст"
+ },
+ "optMasterHint": {
+  "message": "Основна функция: връща избирането, копирането, поставянето и десния клик в защитени сайтове. Може да промени поведението на някои сайтове — изключете, ако не ви трябва."
+ },
+ "optMenu": {
+  "message": "Контекстно меню"
+ },
+ "optMenuAskAiHint": {
+  "message": "Изпраща избрания текст към чат с ИИ с бързи промптове."
+ },
+ "optMenuCaptureHint": {
+  "message": "Изберете област от екрана, копирайте изображението и го изпратете на ИИ."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Копира защитени изображения (дори под слоеве и CSS фонове)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Копира текста на щракнатия елемент, без да вмъква скриптове, които чупят сайта."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Поставя в полета, които блокират поставяне (полета за въвеждане, редактори, Monaco/CodeMirror/Ace, Google Документи, iframe). Без дневен лимит."
+ },
+ "optMenuRepeatHint": {
+  "message": "Елемент, който повтаря последното ви действие (ИИ + промпт или принудително поставяне)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Пряк път към тази страница в менюто на десния клик."
+ },
+ "optMenuTypeHint": {
+  "message": "Въвежда текущия текст, клипборда или фрагмент в полето."
+ },
+ "optMenuWhenOff": {
+  "message": "Показване на менюто дори когато е изключено"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Оставя менюто достъпно дори при изключена основна функция."
+ },
+ "optMode": {
+  "message": "Къде да се отключва"
+ },
+ "optModeHint": {
+  "message": "Само в отбелязаните сайтове или навсякъде (без неотбелязаните)."
+ },
+ "optModeSites": {
+  "message": "Избрани сайтове"
+ },
+ "optModeGlobal": {
+  "message": "Всички сайтове"
+ },
+ "optNewPrompt": {
+  "message": "Нов промпт"
+ },
+ "optNewlineHint": {
+  "message": "Как да се въвеждат нови редове. В чатове, които изпращат с Enter, използвайте Shift+Enter."
+ },
+ "optNoSites": {
+  "message": "Още няма правила. Използвайте изскачащия прозорец в произволен сайт, за да го отключите."
+ },
+ "optNotSet": {
+  "message": "Не е зададено"
+ },
+ "optOpenPopup": {
+  "message": "Отваряне на изскачащия прозорец"
+ },
+ "optOverlay": {
+  "message": "Панел за напредък"
+ },
+ "optOverlayHint": {
+  "message": "Показва напредъка, оставащото време, пауза и спиране по време на писане."
+ },
+ "optPrompts": {
+  "message": "Бързи промптове"
+ },
+ "optPromptsHint": {
+  "message": "Обграждат избрания текст. Използвайте <code>{text}</code> на мястото на текста. Плъзнете за подреждане."
+ },
+ "optReset": {
+  "message": "Възстановяване по подразбиране"
+ },
+ "optResetPrompts": {
+  "message": "Възстановяване на промптовете по подразбиране"
+ },
+ "optSaved": {
+  "message": "Запазено ✓"
+ },
+ "optShortcuts": {
+  "message": "Клавишни комбинации"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome позволява до 4 предложени комбинации; задайте останалите в страницата за комбинации."
+ },
+ "optSite": {
+  "message": "Сайт"
+ },
+ "optSites": {
+  "message": "Сайтове"
+ },
+ "optSitesHint": {
+  "message": "Правила по сайт (важат и за поддомейните)."
+ },
+ "optStats": {
+  "message": "Статистика"
+ },
+ "optStripIndent": {
+  "message": "Игнориране на отстъпа"
+ },
+ "optStripIndentHint": {
+  "message": "Премахва интервалите в началото на редовете — за редактори на код с автоматичен отстъп."
+ },
+ "optTyping": {
+  "message": "Писане"
+ },
+ "optTyposHint": {
+  "message": "Шанс да се натисне съседен клавиш и да се поправи с Backspace, като човек."
+ },
+ "optUnlockCss": {
+  "message": "Принудително избиране на текст"
+ },
+ "optUnlockCssHint": {
+  "message": "Заменя CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Отключване на поставянето"
+ },
+ "optUnlockPasteHint": {
+  "message": "Не позволява на сайта да блокира Ctrl+V в отключените сайтове."
+ },
+ "overlayCountdown": {
+  "message": "стартиране…"
+ },
+ "overlayPause": {
+  "message": "Пауза"
+ },
+ "overlayResume": {
+  "message": "Продължаване"
+ },
+ "overlayStop": {
+  "message": "Спиране (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Агресивен режим"
+ },
+ "popupAggressiveHint": {
+  "message": "За упорити сайтове. Изисква презареждане."
+ },
+ "popupCapture": {
+  "message": "Снимка за ИИ"
+ },
+ "popupChars": {
+  "message": "знака"
+ },
+ "popupCountdown": {
+  "message": "Обратно броене"
+ },
+ "popupCurrentSite": {
+  "message": "Текущ сайт"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Поставете тук текста за въвеждане… (Ctrl+Enter за въвеждане)"
+ },
+ "popupForcePaste": {
+  "message": "Принудително поставяне"
+ },
+ "popupHumanize": {
+  "message": "Като човек"
+ },
+ "popupInterval": {
+  "message": "Интервал"
+ },
+ "popupMasterOff": {
+  "message": "Отключването е изключено в настройките."
+ },
+ "popupNewline": {
+  "message": "Нов ред"
+ },
+ "popupNoSite": {
+  "message": "Неподдържана страница"
+ },
+ "popupNoSnippets": {
+  "message": "Още няма фрагменти. Щракнете ＋, за да създадете."
+ },
+ "popupReload": {
+  "message": "Презареждане"
+ },
+ "popupReloadNeeded": {
+  "message": "Презаредете страницата, за да се приложи изцяло."
+ },
+ "popupSearch": {
+  "message": "Търсене на фрагменти…"
+ },
+ "popupSettings": {
+  "message": "Настройки"
+ },
+ "popupSnippetName": {
+  "message": "Име"
+ },
+ "popupSnippetText": {
+  "message": "Текст"
+ },
+ "popupSpeed": {
+  "message": "Скорост"
+ },
+ "popupStop": {
+  "message": "Спиране"
+ },
+ "popupTabSnippets": {
+  "message": "Фрагменти"
+ },
+ "popupTabType": {
+  "message": "Въвеждане"
+ },
+ "popupTip": {
+  "message": "Щракнете в полето на сайта, после <b>Въвеждане</b>. Комбинации: <kbd>Ctrl+Shift+Y</kbd> въвежда · <kbd>Alt+Shift+V</kbd> принудително поставяне · <kbd>Esc</kbd> спира."
+ },
+ "popupType": {
+  "message": "Въвеждане"
+ },
+ "popupTypeClipboard": {
+  "message": "Клипборд"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Въвежда съдържанието на клипборда"
+ },
+ "popupTypos": {
+  "message": "Грешки"
+ },
+ "popupUnlock": {
+  "message": "Отключване на копирането"
+ },
+ "popupUnlockHint": {
+  "message": "Избиране, копиране, поставяне и десен клик."
+ },
+ "popupUntitled": {
+  "message": "Без име"
+ },
+ "popupUseAsDraft": {
+  "message": "Използване като текущ текст"
+ },
+ "popupVarsHint": {
+  "message": "Променливи: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Друга"
+ },
+ "speedFast": {
+  "message": "Бързо"
+ },
+ "speedInstant": {
+  "message": "Мигновено"
+ },
+ "speedNormal": {
+  "message": "Нормално"
+ },
+ "speedSlow": {
+  "message": "Бавно"
+ },
+ "statAsks": {
+  "message": "въпроса към ИИ"
+ },
+ "statChars": {
+  "message": "въведени знака"
+ },
+ "statCopies": {
+  "message": "копирания"
+ },
+ "statPastes": {
+  "message": "принудителни поставяния"
+ },
+ "statRuns": {
+  "message": "въвеждания"
+ },
+ "statusMax": {
+  "message": "МАКС"
+ },
+ "statusOff": {
+  "message": "ИЗКЛ"
+ },
+ "statusOn": {
+  "message": "ВКЛ"
+ },
+ "statusStopped": {
+  "message": "Писането е спряно."
+ },
+ "toastCopied": {
+  "message": "Копирано! ($1 знака)"
+ },
+ "toastImageCopied": {
+  "message": "Изображението е копирано!"
+ },
+ "toastLocked": {
+  "message": "Копирането отново е блокирано в $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Фрагментът е запазен!"
+ },
+ "toastUnlocked": {
+  "message": "Копирането е отключено в $1"
+ },
+ "optLanguage": {
+  "message": "Език"
+ },
+ "optLanguageHint": {
+  "message": "По подразбиране следва езика на браузъра. Всички езици са включени в разширението (мигновена смяна, работи офлайн)."
+ },
+ "optLanguageAuto": {
+  "message": "Автоматично (езика на браузъра)"
+ },
+ "promptQuizName": {
+  "message": "Бърз отговор (тест/викторина)"
+ },
+ "promptQuizText": {
+  "message": "Действай като експерт. Дай ми САМО верния и директен отговор. Без излишни думи и дълги обяснения, само решението.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Поправи и направи професионален"
+ },
+ "promptFixText": {
+  "message": "Поправи граматическите и правописните грешки в текста по-долу. След това го пренапиши професионално, естествено и учтиво, като запазиш смисъла:\n\n„{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Преведи и обясни нюансите"
+ },
+ "promptTranslateText": {
+  "message": "Преведи следния текст. След превода обясни накратко жаргона, идиомите или културните нюанси в оригинала:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Обясни ми като на 5-годишен"
+ },
+ "promptEli5Text": {
+  "message": "Обясни това понятие много просто, като на начинаещ. Използвай аналогия от живота, ако е възможно:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Резюмирай в точки"
+ },
+ "promptSummaryText": {
+  "message": "Резюмирай текста по-долу в кратки точки, като откроиш основните идеи:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Добре дошли в Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Готово за употреба, вече на вашия език. <b>1.</b> Отворете изскачащия прозорец в произволен сайт и включете <b>Отключване на копирането</b>. <b>2.</b> Щракнете в поле, поставете текста в прозореца и натиснете <b>Въвеждане</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> за принудително поставяне, десен клик за копиране, въвеждане и въпроси към ИИ."
+ }
+}

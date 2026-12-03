@@ -2,9 +2,11 @@
 // window.__dpCapture.select(ais) -> Promise<{rect, dpr, target} | null>
 (function () {
   if (window.__dpCapture) return;
-  const t = (k) => { try { return chrome.i18n.getMessage(k) || k; } catch (_) { return k; } };
+  let labels = {};
+  const t = (k) => labels[k] || (() => { try { return chrome.i18n.getMessage(k) || k; } catch (_) { return k; } })();
 
   function select(ais) {
+    if (ais.labels) labels = ais.labels;
     return new Promise((resolve) => {
       const host = document.createElement("dp-capture");
       host.style.cssText = "all:initial;position:fixed;inset:0;z-index:2147483647;";

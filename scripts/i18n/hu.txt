@@ -1,0 +1,187 @@
+Digitador+ — Másolás feloldása, kényszerített beillesztés és autogépelés
+Digitador+
+Feloldja a másolást, beillesztést és jobb kattintást védett oldalakon. Betűről betűre gépel, és MI-csevegőkbe küld.
+Az aktuális szöveg begépelése az aktív mezőbe
+A vágólap begépelése (betűről betűre)
+📋 Kényszerített beillesztés
+Másolásfeloldás be/ki az aktuális oldalon
+📸 Terület rögzítése MI-nek
+🎯 Kijelölés küldése az utolsó MI-lapra
+⚡ Utolsó művelet ismétlése
+⏹ Gépelés leállítása
+Mégse
+Mentés
+Szerkesztés
+Törlés
+Törli ezt az elemet?
+Visszaállítja az alapértelmezéseket? Ez nem vonható vissza.
+Húzással jelöljön ki egy területet · Esc: mégse
+Csak másolás
+Nem található a csevegőmező. A szöveget kimásoltuk — illessze be Ctrl+V-vel.
+Már folyamatban van egy gépelés.
+A vágólap üres.
+Nem sikerült a képet másolni.
+Nem sikerült elindítani a natív módot (zárja be a DevTools-t ezen a lapon).
+Előbb írjon vagy illesszen be szöveget.
+Előbb kattintson egy szövegmezőbe.
+Itt nem található kép.
+Előbb jelöljön ki szöveget.
+Ez az oldal nem engedélyezi a bővítményeket.
+Itt nincs mit másolni.
+🤖 Kérdezd az MI-t
+📸 Terület rögzítése MI-nek
+🖼️ Kép másolása
+📄 Szöveg másolása
+📋 Kényszerített beillesztés
+Csak a szöveg
+Utolsó MI-lap
+Ismétlés
+💾 Kijelölés mentése snippetként
+⚙️ Beállítások
+⌨️ Gépelés
+Vágólap
+Aktuális szöveg
+Másolás feloldása ezen az oldalon
+Kihagyás
+Művelet
+Billentyűparancs
+Új prompt
+Hozzáadás
+MI-csevegők
+Válassza ki, mely csevegők jelenjenek meg a „Kérdezd az MI-t” és a rögzítési menüben. Húzással rendezhet.
+Automatikus küldés
+Az üzenet kitöltése után megnyomja a küldést.
+Nyitott lap újrahasználata
+Új lap helyett egy már megnyitott csevegőlapot használ.
+Biztonsági mentés
+Beállítások, oldalak, snippetek és promptok exportálása vagy importálása.
+Idő a mezőbe kattintásra a gépelés előtt.
+Billentyűparancsok szerkesztése
+Gépelőmotor
+Normál
+Natív
+<b>Normál</b>: szimulált események, a legtöbb oldalon működik. <b>Natív</b>: a Chrome hibakereső protokolljával valódi billentyűleütéseket küld (isTrusted) — átjut a botellenőrzéseken, de megjelenik a „hibakeresés folyik ebben a böngészőben” sáv.
+Exportálás
+Általános
+Természetes szünetek írásjelek, szóközök után és időnként.
+Importálás
+Érvénytelen fájl.
+Biztonsági mentés importálva!
+Állapotjelző megjelenítése
+Zöld pont bal lent, ha az oldalon fel van oldva a másolás.
+Véletlenszerű késleltetés a leütések között.
+Védett szöveg másolásának engedélyezése
+Fő funkció: visszaállítja a kijelölést, másolást, beillesztést és jobb kattintást védett oldalakon. Egyes oldalak működését módosíthatja — kapcsolja ki, ha nincs rá szüksége.
+Helyi menü
+A kijelölt szöveget gyors promptokkal MI-csevegőbe küldi.
+Jelöljön ki egy képernyőterületet, másolja a képet, és küldje az MI-nek.
+Védett képeket másol (rétegek és CSS-hátterek mögül is).
+A kattintott elem szövegét másolja, az oldalt elrontó szkriptek beszúrása nélkül.
+Beilleszt a beillesztést tiltó mezőkbe is (beviteli mezők, formázott szerkesztők, Monaco/CodeMirror/Ace, Google Dokumentumok, iframe). Napi korlát nélkül.
+Elem, amely megismétli az utolsó műveletet (MI + prompt vagy kényszerített beillesztés).
+Parancsikon erre az oldalra a jobb kattintásos menüben.
+Begépeli az aktuális szöveget, a vágólapot vagy egy snippetet a mezőbe.
+Menü megjelenítése kikapcsolt állapotban is
+A fő funkció kikapcsolásakor is elérhető marad a menü.
+Hol legyen feloldva
+Csak a megjelölt oldalakon, vagy mindenhol (a kijelölés nélküliek kivételével).
+Kiválasztott oldalak
+Minden oldal
+Új prompt
+Hogyan gépelje a sortöréseket. Enterrel küldő csevegőkben használja a Shift+Entert.
+Még nincsenek szabályok. Bármely oldalon a felugró ablakkal oldhatja fel.
+Nincs beállítva
+Felugró ablak megnyitása
+Folyamatpanel
+Gépelés közben mutatja a haladást, a hátralévő időt, a szünetet és a leállítást.
+Gyors promptok
+Körülveszik a kijelölt szöveget. A szöveg helyére írja: <code>{text}</code>. Húzással rendezhet.
+Alapértelmezések visszaállítása
+Alapértelmezett promptok visszaállítása
+Mentve ✓
+Billentyűparancsok
+A Chrome legfeljebb 4 javasolt billentyűparancsot enged; a többit a billentyűparancsok oldalán állítsa be.
+Oldal
+Oldalak
+Oldalankénti szabályok (az aldomainekre is vonatkoznak).
+Statisztika
+Behúzás figyelmen kívül hagyása
+Eltávolítja a sor eleji szóközöket — maguktól behúzó kódszerkesztőkhöz.
+Gépelés
+Esély arra, hogy egy szomszédos billentyűt üt le, majd Backspace-szel javít, mint egy ember.
+Szövegkijelölés kényszerítése
+Felülírja a CSS user-select: none szabályt.
+Beillesztés feloldása
+Megakadályozza, hogy a feloldott oldalak tiltsák a Ctrl+V-t.
+indulás…
+Szünet
+Folytatás
+Leállítás (Esc)
+Agresszív mód
+Makacs oldalakhoz. Újratöltés szükséges.
+MI-képernyőkép
+karakter
+Visszaszámlálás
+Aktuális oldal
+Illessze be ide a begépelendő szöveget… (Ctrl+Enter: gépelés)
+Kényszerített beillesztés
+Emberi
+Időköz
+A feloldás ki van kapcsolva a beállításokban.
+Sortörés
+Nem támogatott oldal
+Még nincs snippet. Kattintson a ＋ gombra a létrehozáshoz.
+Újratöltés
+Töltse újra az oldalt a teljes alkalmazáshoz.
+Snippetek keresése…
+Beállítások
+Név
+Szöveg
+Sebesség
+Leállítás
+Snippetek
+Gépelés
+Kattintson az oldal mezőjébe, majd a <b>Gépelés</b> gombra. Billentyűk: <kbd>Ctrl+Shift+Y</kbd> gépel · <kbd>Alt+Shift+V</kbd> kényszerített beillesztés · <kbd>Esc</kbd> leállít.
+Gépelés
+Vágólap
+Begépeli a vágólap tartalmát
+Elütések
+Másolás feloldása
+Kijelölés, másolás, beillesztés és jobb kattintás.
+Névtelen
+Használat aktuális szövegként
+Változók: {{date}} {{time}} {{datetime}} {{clipboard}}
+Egyéni
+Gyors
+Azonnali
+Normál
+Lassú
+MI-kérdés
+begépelt karakter
+másolás
+kényszerített beillesztés
+gépelés
+MAX
+KI
+BE
+Gépelés leállítva.
+Másolva! ($1 karakter)
+Kép másolva!
+A másolás újra tiltva itt: $1
+Snippet mentve!
+A másolás feloldva itt: $1
+Nyelv
+Alapértelmezés szerint a böngésző nyelvét követi. Minden nyelv benne van a bővítményben (azonnali váltás, offline is működik).
+Automatikus (böngésző nyelve)
+Gyors válasz (teszt/kvíz)
+Viselkedj szakértőként. CSAK a helyes, közvetlen választ add meg. Semmi köntörfalazás, semmi hosszú magyarázat, csak a megoldás.\n\n{text}
+Javítás és profi stílus
+Javítsd ki a következő szöveg nyelvtani és helyesírási hibáit. Ezután írd át úgy, hogy profi, természetes és udvarias legyen, az eredeti jelentés megtartásával:\n\n„{text}"
+Fordítás és árnyalatok magyarázata
+Fordítsd le a következő szöveget. A fordítás után röviden magyarázd el az eredeti szleng, szólás vagy kulturális árnyalatait:\n\n{text}
+Magyarázd el, mintha 5 éves lennék
+Magyarázd el ezt a fogalmat nagyon egyszerűen, mintha kezdő lennék. Ha lehet, használj hétköznapi hasonlatot:\n\n{text}
+Összefoglalás pontokban
+Foglald össze az alábbi szöveget rövid pontokban, kiemelve a fő gondolatokat:\n\n{text}
+🎉 Üdvözli a Digitador+!
+Használatra kész, már az Ön nyelvén. <b>1.</b> Nyissa meg a felugró ablakot bármely oldalon, és kapcsolja be a <b>Másolás feloldása</b> opciót. <b>2.</b> Kattintson egy mezőbe, illessze be a szöveget az ablakba, és nyomja meg a <b>Gépelés</b> gombot. <b>3.</b> <kbd>Alt+Shift+V</kbd>: kényszerített beillesztés; jobb kattintás: másolás, gépelés és kérdés az MI-nek.

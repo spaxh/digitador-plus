@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Kopēšanas atbloķēšana, piespiedu ielīme, autorakstīšana"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Atbloķē kopēšanu, ielīmēšanu un labo klikšķi aizsargātās vietnēs. Raksta tekstu pa burtam un sūta to MI tērzētājiem."
+ },
+ "cmdTypeDraft": {
+  "message": "Ierakstīt pašreizējo tekstu aktīvajā laukā"
+ },
+ "cmdTypeClipboard": {
+  "message": "Ierakstīt starpliktuvi (pa burtam)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Piespiedu ielīmēšana"
+ },
+ "cmdToggleUnlock": {
+  "message": "Ieslēgt/izslēgt kopēšanas atbloķēšanu pašreizējā vietnē"
+ },
+ "cmdCapture": {
+  "message": "📸 Uzņemt apgabalu MI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Sūtīt atlasi uz pēdējo MI cilni"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Atkārtot pēdējo darbību"
+ },
+ "cmdStop": {
+  "message": "⏹ Apturēt rakstīšanu"
+ },
+ "cancel": {
+  "message": "Atcelt"
+ },
+ "save": {
+  "message": "Saglabāt"
+ },
+ "edit": {
+  "message": "Rediģēt"
+ },
+ "delete": {
+  "message": "Dzēst"
+ },
+ "confirmDelete": {
+  "message": "Dzēst šo vienumu?"
+ },
+ "confirmReset": {
+  "message": "Atjaunot noklusējuma iestatījumus? To nevar atsaukt."
+ },
+ "captureHint": {
+  "message": "Velciet, lai atlasītu apgabalu · Esc atceļ"
+ },
+ "captureCopyOnly": {
+  "message": "Tikai kopēt"
+ },
+ "errAiBox": {
+  "message": "Tērzēšanas lauks netika atrasts. Teksts nokopēts — ielīmējiet ar Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Rakstīšana jau notiek."
+ },
+ "errClipboardEmpty": {
+  "message": "Starpliktuve ir tukša."
+ },
+ "errCopyImage": {
+  "message": "Neizdevās nokopēt attēlu."
+ },
+ "errDebugger": {
+  "message": "Neizdevās palaist vietējo režīmu (aizveriet DevTools šajā cilnē)."
+ },
+ "errEmpty": {
+  "message": "Vispirms uzrakstiet vai ielīmējiet tekstu."
+ },
+ "errNoField": {
+  "message": "Vispirms noklikšķiniet teksta laukā."
+ },
+ "errNoImage": {
+  "message": "Šeit nav attēla."
+ },
+ "errNoSelection": {
+  "message": "Vispirms atlasiet tekstu."
+ },
+ "errNotSupported": {
+  "message": "Šī lapa neatļauj paplašinājumus."
+ },
+ "errNothingToCopy": {
+  "message": "Šeit nav ko kopēt."
+ },
+ "menuAskAi": {
+  "message": "🤖 Jautāt MI"
+ },
+ "menuCapture": {
+  "message": "📸 Uzņemt apgabalu MI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Kopēt attēlu"
+ },
+ "menuCopyText": {
+  "message": "📄 Kopēt tekstu"
+ },
+ "menuForcePaste": {
+  "message": "📋 Piespiedu ielīmēšana"
+ },
+ "menuJustText": {
+  "message": "Tikai tekstu"
+ },
+ "menuLastAi": {
+  "message": "Pēdējā MI cilne"
+ },
+ "menuRepeat": {
+  "message": "Atkārtot"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Saglabāt atlasi kā fragmentu"
+ },
+ "menuSettings": {
+  "message": "⚙️ Iestatījumi"
+ },
+ "menuType": {
+  "message": "⌨️ Rakstīt"
+ },
+ "menuTypeClipboard": {
+  "message": "Starpliktuve"
+ },
+ "menuTypeDraft": {
+  "message": "Pašreizējais teksts"
+ },
+ "menuUnlockSite": {
+  "message": "Atbloķēt kopēšanu šajā vietnē"
+ },
+ "newlineSkip": {
+  "message": "Izlaist"
+ },
+ "optAction": {
+  "message": "Darbība"
+ },
+ "optShortcut": {
+  "message": "Īsinājumtaustiņš"
+ },
+ "optAddPrompt": {
+  "message": "Jauna uzvedne"
+ },
+ "optAddSite": {
+  "message": "Pievienot"
+ },
+ "optAi": {
+  "message": "MI tērzētāji"
+ },
+ "optAiHint": {
+  "message": "Izvēlieties, kuri tērzētāji redzami sadaļā “Jautāt MI” un uzņemšanas izvēlnē. Velciet, lai mainītu secību."
+ },
+ "optAiAutoSend": {
+  "message": "Sūtīt automātiski"
+ },
+ "optAiAutoSendHint": {
+  "message": "Pēc ziņas aizpildīšanas nospiež “sūtīt”."
+ },
+ "optAiReuse": {
+  "message": "Izmantot atvērtu cilni"
+ },
+ "optAiReuseHint": {
+  "message": "Izmanto jau atvērtu tērzētāja cilni, nevis atver jaunu."
+ },
+ "optBackup": {
+  "message": "Rezerves kopija"
+ },
+ "optBackupHint": {
+  "message": "Eksportējiet vai importējiet iestatījumus, vietnes, fragmentus un uzvednes."
+ },
+ "optCountdownHint": {
+  "message": "Laiks noklikšķināt laukā, pirms sākas rakstīšana."
+ },
+ "optEditShortcuts": {
+  "message": "Rediģēt īsinājumtaustiņus"
+ },
+ "optEngine": {
+  "message": "Rakstīšanas dzinējs"
+ },
+ "optEngineDom": {
+  "message": "Standarta"
+ },
+ "optEngineNative": {
+  "message": "Vietējais"
+ },
+ "optEngineHint": {
+  "message": "<b>Standarta</b>: simulēti notikumi, darbojas lielākajā daļā vietņu. <b>Vietējais</b>: izmanto Chrome atkļūdošanas protokolu īstiem taustiņu nospiedieniem (isTrusted) — apiet pretbotu pārbaudes, bet rāda joslu “atkļūdo šo pārlūku”."
+ },
+ "optExport": {
+  "message": "Eksportēt"
+ },
+ "optGeneral": {
+  "message": "Vispārīgi"
+ },
+ "optHumanizeHint": {
+  "message": "Dabiskas pauzes pēc pieturzīmēm, atstarpēm un reizēm."
+ },
+ "optImport": {
+  "message": "Importēt"
+ },
+ "optImportFail": {
+  "message": "Nederīgs fails."
+ },
+ "optImportOk": {
+  "message": "Rezerves kopija importēta!"
+ },
+ "optIndicator": {
+  "message": "Rādīt statusa indikatoru"
+ },
+ "optIndicatorHint": {
+  "message": "Zaļš punkts apakšā pa kreisi, kad kopēšana vietnē ir atbloķēta."
+ },
+ "optIntervalHint": {
+  "message": "Nejauša aizture starp taustiņu nospiedieniem."
+ },
+ "optMaster": {
+  "message": "Atļaut kopēt aizsargātu tekstu"
+ },
+ "optMasterHint": {
+  "message": "Galvenā funkcija: atjauno atlasi, kopēšanu, ielīmēšanu un labo klikšķi aizsargātās vietnēs. Var mainīt dažu vietņu darbību — izslēdziet, ja nav vajadzīga."
+ },
+ "optMenu": {
+  "message": "Konteksta izvēlne"
+ },
+ "optMenuAskAiHint": {
+  "message": "Sūta atlasīto tekstu uz MI tērzētāju ar ātrajām uzvednēm."
+ },
+ "optMenuCaptureHint": {
+  "message": "Atlasiet ekrāna apgabalu, nokopējiet attēlu un nosūtiet to MI."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Kopē aizsargātus attēlus (pat zem slāņiem un CSS fona)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Kopē noklikšķinātā elementa tekstu, neievietojot skriptus, kas sabojā vietni."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Ielīmē laukos, kas bloķē ielīmēšanu (ievades lauki, teksta redaktori, Monaco/CodeMirror/Ace, Google dokumenti, iframe). Bez dienas limita."
+ },
+ "optMenuRepeatHint": {
+  "message": "Vienums, kas atkārto jūsu pēdējo darbību (MI + uzvedne vai piespiedu ielīmēšana)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Saīsne uz šo lapu labā klikšķa izvēlnē."
+ },
+ "optMenuTypeHint": {
+  "message": "Ieraksta pašreizējo tekstu, starpliktuvi vai fragmentu laukā."
+ },
+ "optMenuWhenOff": {
+  "message": "Rādīt izvēlni pat tad, kad izslēgts"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Izvēlne paliek pieejama pat tad, kad galvenā funkcija ir izslēgta."
+ },
+ "optMode": {
+  "message": "Kur atbloķēt"
+ },
+ "optModeHint": {
+  "message": "Tikai atzīmētajās vietnēs vai visur (izņemot neatzīmētās)."
+ },
+ "optModeSites": {
+  "message": "Atlasītās vietnes"
+ },
+ "optModeGlobal": {
+  "message": "Visas vietnes"
+ },
+ "optNewPrompt": {
+  "message": "Jauna uzvedne"
+ },
+ "optNewlineHint": {
+  "message": "Kā ierakstīt jaunas rindas. Tērzētājos, kas sūta ar Enter, izmantojiet Shift+Enter."
+ },
+ "optNoSites": {
+  "message": "Noteikumu vēl nav. Izmantojiet uznirstošo logu jebkurā vietnē, lai to atbloķētu."
+ },
+ "optNotSet": {
+  "message": "Nav iestatīts"
+ },
+ "optOpenPopup": {
+  "message": "Atvērt uznirstošo logu"
+ },
+ "optOverlay": {
+  "message": "Progresa panelis"
+ },
+ "optOverlayHint": {
+  "message": "Rakstīšanas laikā rāda progresu, atlikušo laiku, pauzi un apturēšanu."
+ },
+ "optPrompts": {
+  "message": "Ātrās uzvednes"
+ },
+ "optPromptsHint": {
+  "message": "Ietver atlasīto tekstu. Izmantojiet <code>{text}</code> teksta vietā. Velciet, lai mainītu secību."
+ },
+ "optReset": {
+  "message": "Atjaunot noklusējumu"
+ },
+ "optResetPrompts": {
+  "message": "Atjaunot noklusējuma uzvednes"
+ },
+ "optSaved": {
+  "message": "Saglabāts ✓"
+ },
+ "optShortcuts": {
+  "message": "Īsinājumtaustiņi"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome atļauj līdz 4 ieteiktiem īsinājumtaustiņiem; pārējos iestatiet īsinājumtaustiņu lapā."
+ },
+ "optSite": {
+  "message": "Vietne"
+ },
+ "optSites": {
+  "message": "Vietnes"
+ },
+ "optSitesHint": {
+  "message": "Noteikumi katrai vietnei (attiecas arī uz apakšdomēniem)."
+ },
+ "optStats": {
+  "message": "Statistika"
+ },
+ "optStripIndent": {
+  "message": "Ignorēt atkāpes"
+ },
+ "optStripIndentHint": {
+  "message": "Noņem atstarpes rindu sākumā — koda redaktoriem, kas paši veido atkāpes."
+ },
+ "optTyping": {
+  "message": "Rakstīšana"
+ },
+ "optTyposHint": {
+  "message": "Varbūtība nospiest blakus taustiņu un izlabot ar Backspace, kā cilvēks."
+ },
+ "optUnlockCss": {
+  "message": "Piespiedu teksta atlase"
+ },
+ "optUnlockCssHint": {
+  "message": "Ignorē CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Atbloķēt ielīmēšanu"
+ },
+ "optUnlockPasteHint": {
+  "message": "Neļauj vietnei bloķēt Ctrl+V atbloķētajās vietnēs."
+ },
+ "overlayCountdown": {
+  "message": "sāk…"
+ },
+ "overlayPause": {
+  "message": "Pauze"
+ },
+ "overlayResume": {
+  "message": "Turpināt"
+ },
+ "overlayStop": {
+  "message": "Apturēt (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Agresīvais režīms"
+ },
+ "popupAggressiveHint": {
+  "message": "Spītīgām vietnēm. Nepieciešama pārlāde."
+ },
+ "popupCapture": {
+  "message": "Momentuzņēmums MI"
+ },
+ "popupChars": {
+  "message": "rakstzīmes"
+ },
+ "popupCountdown": {
+  "message": "Atpakaļskaitīšana"
+ },
+ "popupCurrentSite": {
+  "message": "Pašreizējā vietne"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Ielīmējiet šeit rakstāmo tekstu… (Ctrl+Enter, lai rakstītu)"
+ },
+ "popupForcePaste": {
+  "message": "Piespiedu ielīmēšana"
+ },
+ "popupHumanize": {
+  "message": "Cilvēcīgi"
+ },
+ "popupInterval": {
+  "message": "Intervāls"
+ },
+ "popupMasterOff": {
+  "message": "Atbloķēšana iestatījumos ir izslēgta."
+ },
+ "popupNewline": {
+  "message": "Jauna rinda"
+ },
+ "popupNoSite": {
+  "message": "Neatbalstīta lapa"
+ },
+ "popupNoSnippets": {
+  "message": "Fragmentu vēl nav. Noklikšķiniet ＋, lai izveidotu."
+ },
+ "popupReload": {
+  "message": "Pārlādēt"
+ },
+ "popupReloadNeeded": {
+  "message": "Pārlādējiet lapu, lai pilnībā piemērotu."
+ },
+ "popupSearch": {
+  "message": "Meklēt fragmentus…"
+ },
+ "popupSettings": {
+  "message": "Iestatījumi"
+ },
+ "popupSnippetName": {
+  "message": "Nosaukums"
+ },
+ "popupSnippetText": {
+  "message": "Teksts"
+ },
+ "popupSpeed": {
+  "message": "Ātrums"
+ },
+ "popupStop": {
+  "message": "Apturēt"
+ },
+ "popupTabSnippets": {
+  "message": "Fragmenti"
+ },
+ "popupTabType": {
+  "message": "Rakstīt"
+ },
+ "popupTip": {
+  "message": "Noklikšķiniet vietnes laukā, tad <b>Rakstīt</b>. Īsinājumtaustiņi: <kbd>Ctrl+Shift+Y</kbd> raksta · <kbd>Alt+Shift+V</kbd> piespiedu ielīmēšana · <kbd>Esc</kbd> aptur."
+ },
+ "popupType": {
+  "message": "Rakstīt"
+ },
+ "popupTypeClipboard": {
+  "message": "Starpliktuve"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Ieraksta starpliktuves saturu"
+ },
+ "popupTypos": {
+  "message": "Kļūdas"
+ },
+ "popupUnlock": {
+  "message": "Atbloķēt kopēšanu"
+ },
+ "popupUnlockHint": {
+  "message": "Atlase, kopēšana, ielīmēšana un labais klikšķis."
+ },
+ "popupUntitled": {
+  "message": "Bez nosaukuma"
+ },
+ "popupUseAsDraft": {
+  "message": "Izmantot kā pašreizējo tekstu"
+ },
+ "popupVarsHint": {
+  "message": "Mainīgie: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Pielāgots"
+ },
+ "speedFast": {
+  "message": "Ātri"
+ },
+ "speedInstant": {
+  "message": "Uzreiz"
+ },
+ "speedNormal": {
+  "message": "Parasti"
+ },
+ "speedSlow": {
+  "message": "Lēni"
+ },
+ "statAsks": {
+  "message": "MI jautājumi"
+ },
+ "statChars": {
+  "message": "ierakstītas rakstzīmes"
+ },
+ "statCopies": {
+  "message": "kopēšanas"
+ },
+ "statPastes": {
+  "message": "piespiedu ielīmēšanas"
+ },
+ "statRuns": {
+  "message": "rakstīšanas"
+ },
+ "statusMax": {
+  "message": "MAKS"
+ },
+ "statusOff": {
+  "message": "IZSL"
+ },
+ "statusOn": {
+  "message": "IESL"
+ },
+ "statusStopped": {
+  "message": "Rakstīšana apturēta."
+ },
+ "toastCopied": {
+  "message": "Nokopēts! ($1 rakstz.)"
+ },
+ "toastImageCopied": {
+  "message": "Attēls nokopēts!"
+ },
+ "toastLocked": {
+  "message": "Kopēšana atkal bloķēta: $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Fragments saglabāts!"
+ },
+ "toastUnlocked": {
+  "message": "Kopēšana atbloķēta: $1"
+ },
+ "optLanguage": {
+  "message": "Valoda"
+ },
+ "optLanguageHint": {
+  "message": "Pēc noklusējuma atbilst pārlūka valodai. Visas valodas ir iekļautas paplašinājumā (tūlītēja maiņa, darbojas bezsaistē)."
+ },
+ "optLanguageAuto": {
+  "message": "Automātiski (pārlūka valoda)"
+ },
+ "promptQuizName": {
+  "message": "Ātra atbilde (tests/viktorīna)"
+ },
+ "promptQuizText": {
+  "message": "Rīkojies kā eksperts. Dod man TIKAI pareizo un tiešo atbildi. Bez liekiem vārdiem un garām skaidrošanām, tikai risinājumu.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Izlabo un padari profesionālu"
+ },
+ "promptFixText": {
+  "message": "Izlabo gramatikas un pareizrakstības kļūdas tālāk esošajā tekstā. Tad pārraksti to, lai tas skanētu profesionāli, dabiski un pieklājīgi, saglabājot nozīmi:\n\n“{text}”"
+ },
+ "promptTranslateName": {
+  "message": "Iztulko un izskaidro nianses"
+ },
+ "promptTranslateText": {
+  "message": "Iztulko šo tekstu. Pēc tulkojuma īsi izskaidro oriģināla slengu, idiomas vai kultūras nianses:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Izskaidro kā piecgadniekam"
+ },
+ "promptEli5Text": {
+  "message": "Izskaidro šo jēdzienu ļoti vienkārši, kā iesācējam. Ja iespējams, izmanto ikdienas analoģiju:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Kopsavilkums punktos"
+ },
+ "promptSummaryText": {
+  "message": "Apkopo tālāk esošo tekstu īsos punktos, izceļot galvenās idejas:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Laipni lūdzam Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Gatavs lietošanai, jau jūsu valodā. <b>1.</b> Atveriet uznirstošo logu jebkurā vietnē un ieslēdziet <b>Atbloķēt kopēšanu</b>. <b>2.</b> Noklikšķiniet laukā, ielīmējiet tekstu logā un nospiediet <b>Rakstīt</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> piespiedu ielīmēšanai, labais klikšķis kopēšanai, rakstīšanai un jautājumiem MI."
+ }
+}

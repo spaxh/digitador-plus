@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Kopyalama kilidini aç, zorla yapıştır ve otomatik yaz"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Korumalı sitelerde kopyalama, yapıştırma ve sağ tık kilidini açar. Metni harf harf yazar, zorla yapıştırır, YZ sohbetlerine yollar."
+ },
+ "cmdTypeDraft": {
+  "message": "Geçerli metni odaktaki alana yaz"
+ },
+ "cmdTypeClipboard": {
+  "message": "Panoyu yaz (harf harf)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Zorla yapıştır"
+ },
+ "cmdToggleUnlock": {
+  "message": "Geçerli sitede kopyalama kilidini aç/kapat"
+ },
+ "cmdCapture": {
+  "message": "📸 YZ için alan yakala"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Seçimi son YZ sekmesine gönder"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Son işlemi tekrarla"
+ },
+ "cmdStop": {
+  "message": "⏹ Yazmayı durdur"
+ },
+ "cancel": {
+  "message": "İptal"
+ },
+ "save": {
+  "message": "Kaydet"
+ },
+ "edit": {
+  "message": "Düzenle"
+ },
+ "delete": {
+  "message": "Sil"
+ },
+ "confirmDelete": {
+  "message": "Bu öğe silinsin mi?"
+ },
+ "confirmReset": {
+  "message": "Varsayılanlar geri yüklensin mi? Bu işlem geri alınamaz."
+ },
+ "captureHint": {
+  "message": "Alan seçmek için sürükleyin · Esc iptal eder"
+ },
+ "captureCopyOnly": {
+  "message": "Yalnızca kopyala"
+ },
+ "errAiBox": {
+  "message": "Sohbet kutusu bulunamadı. Metin kopyalandı — Ctrl+V ile yapıştırın."
+ },
+ "errBusy": {
+  "message": "Zaten bir yazma işlemi sürüyor."
+ },
+ "errClipboardEmpty": {
+  "message": "Pano boş."
+ },
+ "errCopyImage": {
+  "message": "Görsel kopyalanamadı."
+ },
+ "errDebugger": {
+  "message": "Yerel mod başlatılamadı (bu sekmedeki DevTools'u kapatın)."
+ },
+ "errEmpty": {
+  "message": "Önce bir metin yazın veya yapıştırın."
+ },
+ "errNoField": {
+  "message": "Önce bir metin alanına tıklayın."
+ },
+ "errNoImage": {
+  "message": "Burada görsel bulunamadı."
+ },
+ "errNoSelection": {
+  "message": "Önce bir metin seçin."
+ },
+ "errNotSupported": {
+  "message": "Bu sayfa uzantılara izin vermiyor."
+ },
+ "errNothingToCopy": {
+  "message": "Burada kopyalanacak bir şey yok."
+ },
+ "menuAskAi": {
+  "message": "🤖 YZ'ye sor"
+ },
+ "menuCapture": {
+  "message": "📸 YZ için alan yakala"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Görseli kopyala"
+ },
+ "menuCopyText": {
+  "message": "📄 Metni kopyala"
+ },
+ "menuForcePaste": {
+  "message": "📋 Zorla yapıştır"
+ },
+ "menuJustText": {
+  "message": "Yalnızca metin"
+ },
+ "menuLastAi": {
+  "message": "Son YZ sekmesi"
+ },
+ "menuRepeat": {
+  "message": "Tekrarla"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Seçimi snippet olarak kaydet"
+ },
+ "menuSettings": {
+  "message": "⚙️ Ayarlar"
+ },
+ "menuType": {
+  "message": "⌨️ Yaz"
+ },
+ "menuTypeClipboard": {
+  "message": "Pano"
+ },
+ "menuTypeDraft": {
+  "message": "Geçerli metin"
+ },
+ "menuUnlockSite": {
+  "message": "Bu sitede kopyalama kilidini aç"
+ },
+ "newlineSkip": {
+  "message": "Yok say"
+ },
+ "optAction": {
+  "message": "İşlem"
+ },
+ "optShortcut": {
+  "message": "Kısayol"
+ },
+ "optAddPrompt": {
+  "message": "Yeni istem"
+ },
+ "optAddSite": {
+  "message": "Ekle"
+ },
+ "optAi": {
+  "message": "YZ sohbetleri"
+ },
+ "optAiHint": {
+  "message": "\"YZ'ye sor\" ve yakalama menüsünde hangi sohbetlerin görüneceğini seçin. Sıralamak için sürükleyin."
+ },
+ "optAiAutoSend": {
+  "message": "Otomatik gönder"
+ },
+ "optAiAutoSendHint": {
+  "message": "Mesajı doldurduktan sonra gönder'e basar."
+ },
+ "optAiReuse": {
+  "message": "Açık sekmeyi yeniden kullan"
+ },
+ "optAiReuseHint": {
+  "message": "Yeni sekme açmak yerine zaten açık olan sohbet sekmesini kullanır."
+ },
+ "optBackup": {
+  "message": "Yedekleme"
+ },
+ "optBackupHint": {
+  "message": "Ayarları, siteleri, snippet'leri ve istemleri dışa veya içe aktarın."
+ },
+ "optCountdownHint": {
+  "message": "Yazma başlamadan önce alana tıklama süresi."
+ },
+ "optEditShortcuts": {
+  "message": "Kısayolları düzenle"
+ },
+ "optEngine": {
+  "message": "Yazma motoru"
+ },
+ "optEngineDom": {
+  "message": "Standart"
+ },
+ "optEngineNative": {
+  "message": "Yerel"
+ },
+ "optEngineHint": {
+  "message": "<b>Standart</b>: benzetilmiş olaylar, çoğu sitede çalışır. <b>Yerel</b>: gerçek tuş vuruşları (isTrusted) göndermek için Chrome'un hata ayıklama protokolünü kullanır — bot korumalarını aşar ama \"bu tarayıcıda hata ayıklıyor\" çubuğunu gösterir."
+ },
+ "optExport": {
+  "message": "Dışa aktar"
+ },
+ "optGeneral": {
+  "message": "Genel"
+ },
+ "optHumanizeHint": {
+  "message": "Noktalama işaretlerinden, boşluklardan sonra ve ara sıra doğal duraklamalar."
+ },
+ "optImport": {
+  "message": "İçe aktar"
+ },
+ "optImportFail": {
+  "message": "Geçersiz dosya."
+ },
+ "optImportOk": {
+  "message": "Yedek içe aktarıldı!"
+ },
+ "optIndicator": {
+  "message": "Durum göstergesini göster"
+ },
+ "optIndicatorHint": {
+  "message": "Sitede kopyalama açıkken sol altta yeşil nokta."
+ },
+ "optIntervalHint": {
+  "message": "Tuş vuruşları arasında rastgele gecikme."
+ },
+ "optMaster": {
+  "message": "Korumalı metni kopyalamaya izin ver"
+ },
+ "optMasterHint": {
+  "message": "Ana özellik: korumalı sitelerde seçme, kopyalama, yapıştırma ve sağ tıkı yeniden etkinleştirir. Bazı sitelerin davranışını değiştirebilir — gerekmiyorsa kapatın."
+ },
+ "optMenu": {
+  "message": "Bağlam menüsü"
+ },
+ "optMenuAskAiHint": {
+  "message": "Seçili metni hızlı istemlerle bir YZ sohbetine gönderir."
+ },
+ "optMenuCaptureHint": {
+  "message": "Ekrandan bir alan seçin, görseli kopyalayın ve YZ'ye gönderin."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Korumalı görselleri kopyalar (katmanların ve CSS arka planlarının arkasındakiler dahil)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Tıklanan öğenin metnini, siteyi bozan betikler eklemeden kopyalar."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Yapıştırmayı engelleyen alanlara yapıştırır (inputlar, zengin editörler, Monaco/CodeMirror/Ace, Google Dokümanlar, iframe). Günlük sınır yok."
+ },
+ "optMenuRepeatHint": {
+  "message": "Son işleminizi (YZ + istem veya zorla yapıştırma) tekrarlayan öğe."
+ },
+ "optMenuSettingsHint": {
+  "message": "Sağ tık menüsünde bu sayfaya kısayol."
+ },
+ "optMenuTypeHint": {
+  "message": "Geçerli metni, panoyu veya bir snippet'i alana yazar."
+ },
+ "optMenuWhenOff": {
+  "message": "Kapalıyken de menüyü göster"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Ana özellik kapalıyken de menüyü kullanılabilir tutar."
+ },
+ "optMode": {
+  "message": "Nerede açılsın"
+ },
+ "optModeHint": {
+  "message": "Yalnızca işaretlediğiniz sitelerde veya her yerde (işareti kaldırılanlar hariç)."
+ },
+ "optModeSites": {
+  "message": "Seçili siteler"
+ },
+ "optModeGlobal": {
+  "message": "Tüm siteler"
+ },
+ "optNewPrompt": {
+  "message": "Yeni istem"
+ },
+ "optNewlineHint": {
+  "message": "Satır sonlarının nasıl yazılacağı. Enter ile gönderen sohbetlerde Shift+Enter kullanın."
+ },
+ "optNoSites": {
+  "message": "Henüz kural yok. Kilidini açmak için herhangi bir sitede açılır pencereyi kullanın."
+ },
+ "optNotSet": {
+  "message": "Ayarlanmadı"
+ },
+ "optOpenPopup": {
+  "message": "Açılır pencereyi aç"
+ },
+ "optOverlay": {
+  "message": "İlerleme paneli"
+ },
+ "optOverlayHint": {
+  "message": "Yazarken ilerlemeyi, kalan süreyi, duraklat ve durdur düğmelerini gösterir."
+ },
+ "optPrompts": {
+  "message": "Hızlı istemler"
+ },
+ "optPromptsHint": {
+  "message": "Seçili metni sarar. Metnin geleceği yere <code>{text}</code> yazın. Sıralamak için sürükleyin."
+ },
+ "optReset": {
+  "message": "Varsayılanları geri yükle"
+ },
+ "optResetPrompts": {
+  "message": "Varsayılan istemleri geri yükle"
+ },
+ "optSaved": {
+  "message": "Kaydedildi ✓"
+ },
+ "optShortcuts": {
+  "message": "Kısayollar"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome en fazla 4 önerilen kısayola izin verir; diğerlerini kısayollar sayfasından ayarlayın."
+ },
+ "optSite": {
+  "message": "Site"
+ },
+ "optSites": {
+  "message": "Siteler"
+ },
+ "optSitesHint": {
+  "message": "Site bazlı kurallar (alt alan adlarına da uygulanır)."
+ },
+ "optStats": {
+  "message": "İstatistikler"
+ },
+ "optStripIndent": {
+  "message": "Girintiyi yok say"
+ },
+ "optStripIndentHint": {
+  "message": "Satır başındaki boşlukları kaldırır — kendiliğinden girinti yapan kod editörleri için."
+ },
+ "optTyping": {
+  "message": "Yazma"
+ },
+ "optTyposHint": {
+  "message": "Bir insan gibi komşu tuşa basıp Backspace ile düzeltme olasılığı."
+ },
+ "optUnlockCss": {
+  "message": "Metin seçimini zorla"
+ },
+ "optUnlockCssHint": {
+  "message": "CSS user-select: none kuralını geçersiz kılar."
+ },
+ "optUnlockPaste": {
+  "message": "Yapıştırma kilidini aç"
+ },
+ "optUnlockPasteHint": {
+  "message": "Kilidi açılmış sitelerde Ctrl+V'nin engellenmesini önler."
+ },
+ "overlayCountdown": {
+  "message": "başlıyor…"
+ },
+ "overlayPause": {
+  "message": "Duraklat"
+ },
+ "overlayResume": {
+  "message": "Devam"
+ },
+ "overlayStop": {
+  "message": "Durdur (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Agresif mod"
+ },
+ "popupAggressiveHint": {
+  "message": "İnatçı siteler için. Yeniden yükleme gerekir."
+ },
+ "popupCapture": {
+  "message": "YZ için yakala"
+ },
+ "popupChars": {
+  "message": "karakter"
+ },
+ "popupCountdown": {
+  "message": "Geri sayım"
+ },
+ "popupCurrentSite": {
+  "message": "Geçerli site"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Yazılacak metni buraya yapıştırın… (yazmak için Ctrl+Enter)"
+ },
+ "popupForcePaste": {
+  "message": "Zorla yapıştır"
+ },
+ "popupHumanize": {
+  "message": "İnsansı"
+ },
+ "popupInterval": {
+  "message": "Aralık"
+ },
+ "popupMasterOff": {
+  "message": "Kilit açma ayarlarda kapalı."
+ },
+ "popupNewline": {
+  "message": "Satır sonu"
+ },
+ "popupNoSite": {
+  "message": "Desteklenmeyen sayfa"
+ },
+ "popupNoSnippets": {
+  "message": "Henüz snippet yok. Oluşturmak için ＋'ya tıklayın."
+ },
+ "popupReload": {
+  "message": "Yeniden yükle"
+ },
+ "popupReloadNeeded": {
+  "message": "Tamamen uygulamak için sayfayı yeniden yükleyin."
+ },
+ "popupSearch": {
+  "message": "Snippet ara…"
+ },
+ "popupSettings": {
+  "message": "Ayarlar"
+ },
+ "popupSnippetName": {
+  "message": "Ad"
+ },
+ "popupSnippetText": {
+  "message": "Metin"
+ },
+ "popupSpeed": {
+  "message": "Hız"
+ },
+ "popupStop": {
+  "message": "Durdur"
+ },
+ "popupTabSnippets": {
+  "message": "Snippet'ler"
+ },
+ "popupTabType": {
+  "message": "Yaz"
+ },
+ "popupTip": {
+  "message": "Sitedeki alana tıklayın, sonra <b>Yaz</b>'a basın. Kısayollar: <kbd>Ctrl+Shift+Y</kbd> yazar · <kbd>Alt+Shift+V</kbd> zorla yapıştırır · <kbd>Esc</kbd> durdurur."
+ },
+ "popupType": {
+  "message": "Yaz"
+ },
+ "popupTypeClipboard": {
+  "message": "Pano"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Panonun içeriğini yazar"
+ },
+ "popupTypos": {
+  "message": "Yazım hatası"
+ },
+ "popupUnlock": {
+  "message": "Kopyalama kilidini aç"
+ },
+ "popupUnlockHint": {
+  "message": "Seçme, kopyalama, yapıştırma ve sağ tık."
+ },
+ "popupUntitled": {
+  "message": "Adsız"
+ },
+ "popupUseAsDraft": {
+  "message": "Geçerli metin olarak kullan"
+ },
+ "popupVarsHint": {
+  "message": "Değişkenler: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Özel"
+ },
+ "speedFast": {
+  "message": "Hızlı"
+ },
+ "speedInstant": {
+  "message": "Anında"
+ },
+ "speedNormal": {
+  "message": "Normal"
+ },
+ "speedSlow": {
+  "message": "Yavaş"
+ },
+ "statAsks": {
+  "message": "YZ sorusu"
+ },
+ "statChars": {
+  "message": "yazılan karakter"
+ },
+ "statCopies": {
+  "message": "kopyalama"
+ },
+ "statPastes": {
+  "message": "zorla yapıştırma"
+ },
+ "statRuns": {
+  "message": "yazma"
+ },
+ "statusMax": {
+  "message": "MAKS"
+ },
+ "statusOff": {
+  "message": "KAPALI"
+ },
+ "statusOn": {
+  "message": "AÇIK"
+ },
+ "statusStopped": {
+  "message": "Yazma durduruldu."
+ },
+ "toastCopied": {
+  "message": "Kopyalandı! ($1 karakter)"
+ },
+ "toastImageCopied": {
+  "message": "Görsel kopyalandı!"
+ },
+ "toastLocked": {
+  "message": "$1 sitesinde kopyalama yeniden kilitlendi"
+ },
+ "toastSnippetSaved": {
+  "message": "Snippet kaydedildi!"
+ },
+ "toastUnlocked": {
+  "message": "$1 sitesinde kopyalama kilidi açıldı"
+ },
+ "optLanguage": {
+  "message": "Dil"
+ },
+ "optLanguageHint": {
+  "message": "Varsayılan olarak tarayıcı dilini izler. Tüm diller uzantının içinde gelir (anında geçiş, çevrimdışı çalışır)."
+ },
+ "optLanguageAuto": {
+  "message": "Otomatik (tarayıcı dili)"
+ },
+ "promptQuizName": {
+  "message": "Hızlı cevap (sınav/test)"
+ },
+ "promptQuizText": {
+  "message": "Bir uzman gibi davran. Bana YALNIZCA doğru ve doğrudan cevabı ver. Laf kalabalığı ve uzun açıklama yok, sadece çözüm.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Düzelt ve profesyonelleştir"
+ },
+ "promptFixText": {
+  "message": "Aşağıdaki metindeki dil bilgisi ve yazım hatalarını düzelt. Ardından anlamını koruyarak profesyonel, doğal ve kibar görünecek şekilde yeniden yaz:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Çevir ve nüansları açıkla"
+ },
+ "promptTranslateText": {
+  "message": "Aşağıdaki metni çevir. Çeviriden sonra orijinaldeki argoyu, deyimleri veya kültürel nüansları kısaca açıkla:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "5 yaşındaymışım gibi açıkla"
+ },
+ "promptEli5Text": {
+  "message": "Bu kavramı yeni başlayan biriymişim gibi çok basit bir dille açıkla. Mümkünse günlük hayattan bir benzetme kullan:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Maddeler halinde özetle"
+ },
+ "promptSummaryText": {
+  "message": "Aşağıdaki metni ana fikirleri vurgulayarak kısa maddeler halinde özetle:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Digitador+'ya hoş geldiniz!"
+ },
+ "welcomeText": {
+  "message": "Kullanıma hazır, hem de kendi dilinizde. <b>1.</b> Herhangi bir sitede açılır pencereyi açın ve <b>Kopyalama kilidini aç</b>'ı etkinleştirin. <b>2.</b> Bir alana tıklayın, metninizi pencereye yapıştırın ve <b>Yaz</b>'a basın. <b>3.</b> Zorla yapıştırmak için <kbd>Alt+Shift+V</kbd>, kopyalamak, yazmak ve YZ'ye sormak için sağ tık."
+ }
+}

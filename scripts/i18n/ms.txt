@@ -1,0 +1,187 @@
+Digitador+ — Buka kunci salin, tampal paksa & taip automatik
+Digitador+
+Membuka kunci salin, tampal dan klik kanan di laman yang dilindungi. Menaip teks huruf demi huruf dan menghantar ke sembang AI.
+Taip teks semasa ke dalam medan aktif
+Taip papan keratan (huruf demi huruf)
+📋 Tampal paksa
+Hidupkan/matikan buka kunci salin di laman semasa
+📸 Tangkap kawasan untuk AI
+🎯 Hantar pilihan ke tab AI terakhir
+⚡ Ulang tindakan terakhir
+⏹ Hentikan menaip
+Batal
+Simpan
+Edit
+Padam
+Padam item ini?
+Pulihkan tetapan lalai? Tindakan ini tidak boleh dibuat asal.
+Seret untuk memilih kawasan · Esc untuk batal
+Salin sahaja
+Kotak sembang tidak ditemui. Teks telah disalin — tampal dengan Ctrl+V.
+Menaip sedang berjalan.
+Papan keratan kosong.
+Gagal menyalin imej.
+Gagal memulakan mod asli (tutup DevTools di tab ini).
+Tulis atau tampal teks dahulu.
+Klik medan teks dahulu.
+Tiada imej di sini.
+Pilih teks dahulu.
+Halaman ini tidak membenarkan sambungan.
+Tiada apa untuk disalin.
+🤖 Tanya AI
+📸 Tangkap kawasan untuk AI
+🖼️ Salin imej
+📄 Salin teks
+📋 Tampal paksa
+Teks sahaja
+Tab AI terakhir
+Ulang
+💾 Simpan pilihan sebagai snippet
+⚙️ Tetapan
+⌨️ Taip
+Papan keratan
+Teks semasa
+Buka kunci salin di laman ini
+Abaikan
+Tindakan
+Pintasan
+Prompt baharu
+Tambah
+Sembang AI
+Pilih sembang yang muncul dalam "Tanya AI" dan menu tangkapan. Seret untuk menyusun.
+Hantar secara automatik
+Menekan hantar selepas mesej diisi.
+Guna semula tab yang terbuka
+Menggunakan tab sembang yang sudah terbuka dan bukannya membuka tab baharu.
+Sandaran
+Eksport atau import tetapan, laman, snippet dan prompt.
+Masa untuk klik medan sebelum menaip bermula.
+Edit pintasan
+Enjin menaip
+Standard
+Asli
+<b>Standard</b>: peristiwa simulasi, berfungsi di kebanyakan laman. <b>Asli</b>: menggunakan protokol nyahpepijat Chrome untuk menghantar ketukan kekunci sebenar (isTrusted) — melepasi semakan anti-bot tetapi memaparkan bar "sedang menyahpepijat penyemak imbas ini".
+Eksport
+Umum
+Jeda semula jadi selepas tanda baca, ruang dan sekali-sekala.
+Import
+Fail tidak sah.
+Sandaran diimport!
+Tunjukkan penunjuk status
+Titik hijau di kiri bawah apabila salin dibuka di laman.
+Lengah rawak antara ketukan kekunci.
+Benarkan menyalin teks yang dilindungi
+Ciri utama: mengaktifkan semula pilih, salin, tampal dan klik kanan di laman yang dilindungi. Boleh mengubah tingkah laku sesetengah laman — matikan jika tidak perlu.
+Menu konteks
+Menghantar teks terpilih ke sembang AI dengan prompt pantas.
+Pilih kawasan skrin, salin imej dan hantar kepada AI.
+Menyalin imej yang dilindungi (walaupun di sebalik lapisan dan latar belakang CSS).
+Menyalin teks elemen yang diklik tanpa menyuntik skrip yang merosakkan laman.
+Menampal dalam medan yang menyekat tampal (input, editor kaya, Monaco/CodeMirror/Ace, Google Docs, iframe). Tiada had harian.
+Item yang mengulang tindakan terakhir anda (AI + prompt, atau tampal paksa).
+Pintasan ke halaman ini dalam menu klik kanan.
+Menaip teks semasa, papan keratan atau snippet ke dalam medan.
+Tunjukkan menu walaupun dimatikan
+Mengekalkan menu walaupun ciri utama dimatikan.
+Di mana buka kunci
+Hanya di laman yang anda tandakan, atau di semua laman (kecuali yang dinyahtanda).
+Laman pilihan
+Semua laman
+Prompt baharu
+Cara menaip baris baharu. Gunakan Shift+Enter dalam sembang yang menghantar dengan Enter.
+Belum ada peraturan. Gunakan pop timbul di mana-mana laman untuk membukanya.
+Belum ditetapkan
+Buka pop timbul
+Panel kemajuan
+Memaparkan kemajuan, baki masa, jeda dan henti semasa menaip.
+Prompt pantas
+Membalut teks terpilih. Gunakan <code>{text}</code> di tempat teks. Seret untuk menyusun.
+Pulihkan lalai
+Pulihkan prompt lalai
+Disimpan ✓
+Pintasan
+Chrome membenarkan sehingga 4 pintasan dicadangkan; tetapkan selebihnya di halaman pintasan.
+Laman
+Laman
+Peraturan setiap laman (turut terpakai pada subdomain).
+Statistik
+Abaikan inden
+Membuang ruang di awal baris — untuk editor kod yang membuat inden sendiri.
+Menaip
+Peluang menekan kekunci jiran lalu membetulkannya dengan Backspace, seperti manusia.
+Paksa pemilihan teks
+Mengatasi CSS user-select: none.
+Buka kunci tampal
+Menghalang laman daripada menyekat Ctrl+V di laman yang dibuka kunci.
+bermula…
+Jeda
+Sambung
+Henti (Esc)
+Mod agresif
+Untuk laman yang degil. Perlu dimuat semula.
+Tangkapan untuk AI
+aksara
+Kira detik
+Laman semasa
+Tampal teks yang hendak ditaip di sini… (Ctrl+Enter untuk menaip)
+Tampal paksa
+Seperti manusia
+Selang
+Buka kunci dimatikan dalam tetapan.
+Baris baharu
+Halaman tidak disokong
+Belum ada snippet. Klik ＋ untuk mencipta.
+Muat semula
+Muat semula halaman untuk menggunakan sepenuhnya.
+Cari snippet…
+Tetapan
+Nama
+Teks
+Kelajuan
+Henti
+Snippet
+Taip
+Klik medan di laman, kemudian <b>Taip</b>. Pintasan: <kbd>Ctrl+Shift+Y</kbd> menaip · <kbd>Alt+Shift+V</kbd> tampal paksa · <kbd>Esc</kbd> henti.
+Taip
+Papan keratan
+Menaip kandungan papan keratan
+Salah taip
+Buka kunci salin
+Pilih, salin, tampal dan klik kanan.
+Tanpa nama
+Guna sebagai teks semasa
+Pemboleh ubah: {{date}} {{time}} {{datetime}} {{clipboard}}
+Tersuai
+Pantas
+Segera
+Biasa
+Perlahan
+soalan AI
+aksara ditaip
+salinan
+tampal paksa
+sesi menaip
+MAKS
+MATI
+HIDUP
+Menaip dihentikan.
+Disalin! ($1 aksara)
+Imej disalin!
+Salin dikunci semula di $1
+Snippet disimpan!
+Salin dibuka di $1
+Bahasa
+Secara lalai mengikut bahasa penyemak imbas. Semua bahasa sudah ada dalam sambungan (tukar serta-merta, berfungsi luar talian).
+Automatik (bahasa penyemak imbas)
+Jawapan pantas (ujian/kuiz)
+Bertindak sebagai pakar. Beri saya HANYA jawapan yang betul dan terus. Tanpa berbelit atau penerangan panjang, hanya penyelesaian.\n\n{text}
+Betulkan & jadikan profesional
+Betulkan kesilapan tatabahasa dan ejaan dalam teks berikut. Kemudian tulis semula supaya kedengaran profesional, semula jadi dan sopan, sambil mengekalkan maksud asal:\n\n"{text}"
+Terjemah & terangkan nuansa
+Terjemahkan teks berikut. Selepas terjemahan, terangkan secara ringkas slanga, simpulan bahasa atau nuansa budaya dalam teks asal:\n\n{text}
+Terangkan seperti saya berumur 5 tahun
+Terangkan konsep ini dengan bahasa yang sangat mudah, seolah-olah saya pemula. Gunakan analogi harian jika boleh:\n\n{text}
+Ringkaskan dalam poin
+Ringkaskan teks di bawah dalam poin-poin pendek dan serlahkan idea utama:\n\n{text}
+🎉 Selamat datang ke Digitador+!
+Sedia digunakan, sudah dalam bahasa anda. <b>1.</b> Buka pop timbul di mana-mana laman dan hidupkan <b>Buka kunci salin</b>. <b>2.</b> Klik medan, tampal teks dalam pop timbul dan tekan <b>Taip</b>. <b>3.</b> Gunakan <kbd>Alt+Shift+V</kbd> untuk tampal paksa dan klik kanan untuk menyalin, menaip dan bertanya kepada AI.

@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — 解除複製限制、強制貼上與自動打字"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "在受保護的網站上解除複製、貼上與右鍵限制。逐字輸入文字、強制貼上，並傳送到 AI 聊天。"
+ },
+ "cmdTypeDraft": {
+  "message": "將目前文字輸入到聚焦的輸入框"
+ },
+ "cmdTypeClipboard": {
+  "message": "輸入剪貼簿內容（逐字）"
+ },
+ "cmdForcePaste": {
+  "message": "📋 強制貼上"
+ },
+ "cmdToggleUnlock": {
+  "message": "在目前網站開啟/關閉複製解鎖"
+ },
+ "cmdCapture": {
+  "message": "📸 擷取區域傳給 AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 將所選內容傳送到最近的 AI 分頁"
+ },
+ "cmdRepeat": {
+  "message": "⚡ 重複上一個動作"
+ },
+ "cmdStop": {
+  "message": "⏹ 停止輸入"
+ },
+ "cancel": {
+  "message": "取消"
+ },
+ "save": {
+  "message": "儲存"
+ },
+ "edit": {
+  "message": "編輯"
+ },
+ "delete": {
+  "message": "刪除"
+ },
+ "confirmDelete": {
+  "message": "要刪除此項目嗎？"
+ },
+ "confirmReset": {
+  "message": "要還原預設值嗎？此動作無法復原。"
+ },
+ "captureHint": {
+  "message": "拖曳以選取區域 · 按 Esc 取消"
+ },
+ "captureCopyOnly": {
+  "message": "僅複製"
+ },
+ "errAiBox": {
+  "message": "找不到聊天輸入框。文字已複製——請按 Ctrl+V 貼上。"
+ },
+ "errBusy": {
+  "message": "已有輸入正在進行。"
+ },
+ "errClipboardEmpty": {
+  "message": "剪貼簿是空的。"
+ },
+ "errCopyImage": {
+  "message": "無法複製圖片。"
+ },
+ "errDebugger": {
+  "message": "無法啟動原生模式（請關閉此分頁的開發人員工具）。"
+ },
+ "errEmpty": {
+  "message": "請先輸入或貼上文字。"
+ },
+ "errNoField": {
+  "message": "請先點選一個文字欄位。"
+ },
+ "errNoImage": {
+  "message": "這裡沒有圖片。"
+ },
+ "errNoSelection": {
+  "message": "請先選取文字。"
+ },
+ "errNotSupported": {
+  "message": "此頁面不允許使用擴充功能。"
+ },
+ "errNothingToCopy": {
+  "message": "這裡沒有可複製的內容。"
+ },
+ "menuAskAi": {
+  "message": "🤖 詢問 AI"
+ },
+ "menuCapture": {
+  "message": "📸 擷取區域傳給 AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ 複製圖片"
+ },
+ "menuCopyText": {
+  "message": "📄 複製文字"
+ },
+ "menuForcePaste": {
+  "message": "📋 強制貼上"
+ },
+ "menuJustText": {
+  "message": "僅文字"
+ },
+ "menuLastAi": {
+  "message": "最近的 AI 分頁"
+ },
+ "menuRepeat": {
+  "message": "重複"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 將所選內容儲存為片段"
+ },
+ "menuSettings": {
+  "message": "⚙️ 設定"
+ },
+ "menuType": {
+  "message": "⌨️ 輸入"
+ },
+ "menuTypeClipboard": {
+  "message": "剪貼簿"
+ },
+ "menuTypeDraft": {
+  "message": "目前文字"
+ },
+ "menuUnlockSite": {
+  "message": "在此網站解除複製限制"
+ },
+ "newlineSkip": {
+  "message": "忽略"
+ },
+ "optAction": {
+  "message": "動作"
+ },
+ "optShortcut": {
+  "message": "快速鍵"
+ },
+ "optAddPrompt": {
+  "message": "新增提示詞"
+ },
+ "optAddSite": {
+  "message": "新增"
+ },
+ "optAi": {
+  "message": "AI 聊天"
+ },
+ "optAiHint": {
+  "message": "選擇在「詢問 AI」和擷取選單中顯示哪些聊天。拖曳可排序。"
+ },
+ "optAiAutoSend": {
+  "message": "自動傳送"
+ },
+ "optAiAutoSendHint": {
+  "message": "填好訊息後自動按下傳送。"
+ },
+ "optAiReuse": {
+  "message": "重複使用已開啟的分頁"
+ },
+ "optAiReuseHint": {
+  "message": "使用已開啟的聊天分頁，而不是另開新分頁。"
+ },
+ "optBackup": {
+  "message": "備份"
+ },
+ "optBackupHint": {
+  "message": "匯出或匯入設定、網站、片段和提示詞。"
+ },
+ "optCountdownHint": {
+  "message": "開始輸入前用來點選欄位的時間。"
+ },
+ "optEditShortcuts": {
+  "message": "編輯快速鍵"
+ },
+ "optEngine": {
+  "message": "輸入引擎"
+ },
+ "optEngineDom": {
+  "message": "標準"
+ },
+ "optEngineNative": {
+  "message": "原生"
+ },
+ "optEngineHint": {
+  "message": "<b>標準</b>：模擬事件，適用於大多數網站。<b>原生</b>：使用 Chrome 偵錯通訊協定傳送真實按鍵（isTrusted）——可通過反機器人檢查，但會顯示「正在對這個瀏覽器進行偵錯」提示列。"
+ },
+ "optExport": {
+  "message": "匯出"
+ },
+ "optGeneral": {
+  "message": "一般"
+ },
+ "optHumanizeHint": {
+  "message": "在標點、空格之後以及偶爾加入自然停頓。"
+ },
+ "optImport": {
+  "message": "匯入"
+ },
+ "optImportFail": {
+  "message": "檔案無效。"
+ },
+ "optImportOk": {
+  "message": "備份已匯入！"
+ },
+ "optIndicator": {
+  "message": "顯示狀態指示燈"
+ },
+ "optIndicatorHint": {
+  "message": "網站已解除複製限制時，在左下角顯示綠點。"
+ },
+ "optIntervalHint": {
+  "message": "按鍵之間的隨機延遲。"
+ },
+ "optMaster": {
+  "message": "允許複製受保護的文字"
+ },
+ "optMasterHint": {
+  "message": "核心功能：在受保護的網站上恢復選取、複製、貼上和右鍵。可能影響部分網站的運作——不需要時請關閉。"
+ },
+ "optMenu": {
+  "message": "右鍵選單"
+ },
+ "optMenuAskAiHint": {
+  "message": "將所選文字連同快速提示詞傳送到 AI 聊天。"
+ },
+ "optMenuCaptureHint": {
+  "message": "選取螢幕區域，複製圖片並傳給 AI。"
+ },
+ "optMenuCopyImageHint": {
+  "message": "複製受保護的圖片（包括被遮罩層或 CSS 背景擋住的）。"
+ },
+ "optMenuCopyTextHint": {
+  "message": "複製所點選元素的文字，不注入會破壞網站的指令碼。"
+ },
+ "optMenuForcePasteHint": {
+  "message": "在禁止貼上的欄位中貼上（輸入框、RTF 編輯器、Monaco/CodeMirror/Ace、Google 文件、iframe）。沒有每日次數限制。"
+ },
+ "optMenuRepeatHint": {
+  "message": "重複上一個動作的選單項目（AI + 提示詞，或強制貼上）。"
+ },
+ "optMenuSettingsHint": {
+  "message": "在右鍵選單中加入此頁面的捷徑。"
+ },
+ "optMenuTypeHint": {
+  "message": "將目前文字、剪貼簿或片段輸入到欄位。"
+ },
+ "optMenuWhenOff": {
+  "message": "關閉時仍顯示選單"
+ },
+ "optMenuWhenOffHint": {
+  "message": "即使核心功能關閉，也保留選單。"
+ },
+ "optMode": {
+  "message": "解鎖範圍"
+ },
+ "optModeHint": {
+  "message": "只在勾選的網站，或在所有網站（取消勾選者除外）。"
+ },
+ "optModeSites": {
+  "message": "指定網站"
+ },
+ "optModeGlobal": {
+  "message": "所有網站"
+ },
+ "optNewPrompt": {
+  "message": "新增提示詞"
+ },
+ "optNewlineHint": {
+  "message": "如何輸入換行。在按 Enter 傳送的聊天中請使用 Shift+Enter。"
+ },
+ "optNoSites": {
+  "message": "還沒有規則。在任何網站開啟彈出視窗即可解鎖。"
+ },
+ "optNotSet": {
+  "message": "未設定"
+ },
+ "optOpenPopup": {
+  "message": "開啟彈出視窗"
+ },
+ "optOverlay": {
+  "message": "進度面板"
+ },
+ "optOverlayHint": {
+  "message": "輸入時顯示進度、剩餘時間、暫停與停止。"
+ },
+ "optPrompts": {
+  "message": "快速提示詞"
+ },
+ "optPromptsHint": {
+  "message": "包住所選文字。在文字位置使用 <code>{text}</code>。拖曳可排序。"
+ },
+ "optReset": {
+  "message": "還原預設值"
+ },
+ "optResetPrompts": {
+  "message": "還原預設提示詞"
+ },
+ "optSaved": {
+  "message": "已儲存 ✓"
+ },
+ "optShortcuts": {
+  "message": "快速鍵"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome 最多允許 4 個建議快速鍵，其餘請在快速鍵頁面設定。"
+ },
+ "optSite": {
+  "message": "網站"
+ },
+ "optSites": {
+  "message": "網站"
+ },
+ "optSitesHint": {
+  "message": "依網站設定的規則（也適用於子網域）。"
+ },
+ "optStats": {
+  "message": "統計"
+ },
+ "optStripIndent": {
+  "message": "忽略縮排"
+ },
+ "optStripIndentHint": {
+  "message": "刪除行首空格——適用於會自動縮排的程式碼編輯器。"
+ },
+ "optTyping": {
+  "message": "輸入"
+ },
+ "optTyposHint": {
+  "message": "像真人一樣按錯相鄰按鍵並用退格鍵修正的機率。"
+ },
+ "optUnlockCss": {
+  "message": "強制允許選取文字"
+ },
+ "optUnlockCssHint": {
+  "message": "覆寫 CSS user-select: none。"
+ },
+ "optUnlockPaste": {
+  "message": "解除貼上限制"
+ },
+ "optUnlockPasteHint": {
+  "message": "避免網站在已解鎖的網站上封鎖 Ctrl+V。"
+ },
+ "overlayCountdown": {
+  "message": "即將開始…"
+ },
+ "overlayPause": {
+  "message": "暫停"
+ },
+ "overlayResume": {
+  "message": "繼續"
+ },
+ "overlayStop": {
+  "message": "停止 (Esc)"
+ },
+ "popupAggressive": {
+  "message": "強力模式"
+ },
+ "popupAggressiveHint": {
+  "message": "用於頑固的網站。需要重新載入。"
+ },
+ "popupCapture": {
+  "message": "擷圖給 AI"
+ },
+ "popupChars": {
+  "message": "個字元"
+ },
+ "popupCountdown": {
+  "message": "倒數"
+ },
+ "popupCurrentSite": {
+  "message": "目前網站"
+ },
+ "popupDraftPlaceholder": {
+  "message": "在此貼上要輸入的文字…（Ctrl+Enter 開始輸入）"
+ },
+ "popupForcePaste": {
+  "message": "強制貼上"
+ },
+ "popupHumanize": {
+  "message": "擬人化"
+ },
+ "popupInterval": {
+  "message": "間隔"
+ },
+ "popupMasterOff": {
+  "message": "已在設定中關閉解鎖。"
+ },
+ "popupNewline": {
+  "message": "換行"
+ },
+ "popupNoSite": {
+  "message": "不支援的頁面"
+ },
+ "popupNoSnippets": {
+  "message": "還沒有片段。點選 ＋ 新增。"
+ },
+ "popupReload": {
+  "message": "重新載入"
+ },
+ "popupReloadNeeded": {
+  "message": "重新載入頁面以完全套用。"
+ },
+ "popupSearch": {
+  "message": "搜尋片段…"
+ },
+ "popupSettings": {
+  "message": "設定"
+ },
+ "popupSnippetName": {
+  "message": "名稱"
+ },
+ "popupSnippetText": {
+  "message": "文字"
+ },
+ "popupSpeed": {
+  "message": "速度"
+ },
+ "popupStop": {
+  "message": "停止"
+ },
+ "popupTabSnippets": {
+  "message": "片段"
+ },
+ "popupTabType": {
+  "message": "輸入"
+ },
+ "popupTip": {
+  "message": "先點選網站上的欄位，再按 <b>輸入</b>。快速鍵：<kbd>Ctrl+Shift+Y</kbd> 輸入 · <kbd>Alt+Shift+V</kbd> 強制貼上 · <kbd>Esc</kbd> 停止。"
+ },
+ "popupType": {
+  "message": "輸入"
+ },
+ "popupTypeClipboard": {
+  "message": "剪貼簿"
+ },
+ "popupTypeClipboardHint": {
+  "message": "輸入剪貼簿內容"
+ },
+ "popupTypos": {
+  "message": "錯字"
+ },
+ "popupUnlock": {
+  "message": "解除複製限制"
+ },
+ "popupUnlockHint": {
+  "message": "選取、複製、貼上和右鍵。"
+ },
+ "popupUntitled": {
+  "message": "未命名"
+ },
+ "popupUseAsDraft": {
+  "message": "設為目前文字"
+ },
+ "popupVarsHint": {
+  "message": "變數：{{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "自訂"
+ },
+ "speedFast": {
+  "message": "快"
+ },
+ "speedInstant": {
+  "message": "即時"
+ },
+ "speedNormal": {
+  "message": "正常"
+ },
+ "speedSlow": {
+  "message": "慢"
+ },
+ "statAsks": {
+  "message": "次 AI 提問"
+ },
+ "statChars": {
+  "message": "個已輸入字元"
+ },
+ "statCopies": {
+  "message": "次複製"
+ },
+ "statPastes": {
+  "message": "次強制貼上"
+ },
+ "statRuns": {
+  "message": "次輸入"
+ },
+ "statusMax": {
+  "message": "最強"
+ },
+ "statusOff": {
+  "message": "關"
+ },
+ "statusOn": {
+  "message": "開"
+ },
+ "statusStopped": {
+  "message": "已停止輸入。"
+ },
+ "toastCopied": {
+  "message": "已複製！（$1 個字元）"
+ },
+ "toastImageCopied": {
+  "message": "圖片已複製！"
+ },
+ "toastLocked": {
+  "message": "已在 $1 重新鎖定複製"
+ },
+ "toastSnippetSaved": {
+  "message": "片段已儲存！"
+ },
+ "toastUnlocked": {
+  "message": "已在 $1 解除複製限制"
+ },
+ "optLanguage": {
+  "message": "語言"
+ },
+ "optLanguageHint": {
+  "message": "預設跟隨瀏覽器語言。所有語言都內建在擴充功能中（即時切換，可離線使用）。"
+ },
+ "optLanguageAuto": {
+  "message": "自動（瀏覽器語言）"
+ },
+ "promptQuizName": {
+  "message": "快速作答（考試/測驗）"
+ },
+ "promptQuizText": {
+  "message": "請以專家身分作答。只給我正確、直接的答案。不要廢話，不要長篇解釋，只要答案。\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "校正並專業化"
+ },
+ "promptFixText": {
+  "message": "請修正以下文字中的文法和拼字錯誤。然後在保留原意的前提下，改寫得專業、自然又有禮貌：\n\n「{text}」"
+ },
+ "promptTranslateName": {
+  "message": "翻譯並解釋細微差異"
+ },
+ "promptTranslateText": {
+  "message": "請翻譯以下文字。翻譯後，簡要說明原文中的俚語、慣用語或文化差異：\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "像對 5 歲小孩解釋一樣"
+ },
+ "promptEli5Text": {
+  "message": "請用非常簡單的話解釋這個概念，就像我是初學者。如果可以，請用生活中的比喻：\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "重點摘要"
+ },
+ "promptSummaryText": {
+  "message": "請用簡短的條列重點摘要以下文字，突顯主要觀點：\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 歡迎使用 Digitador+！"
+ },
+ "welcomeText": {
+  "message": "已可直接使用，並已切換為你的語言。<b>1.</b> 在任何網站開啟彈出視窗，開啟 <b>解除複製限制</b>。<b>2.</b> 點選欄位，在彈出視窗貼上文字，然後按 <b>輸入</b>。<b>3.</b> 用 <kbd>Alt+Shift+V</kbd> 強制貼上，右鍵可複製、輸入和詢問 AI。"
+ }
+}

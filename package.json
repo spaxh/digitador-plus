@@ -1,8 +1,31 @@
 {
   "name": "digitador-plus",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Extensão para Chrome/Edge: libera cópia em sites protegidos, cola à força, digita textos letra a letra e envia para chats de IA.",
+  "keywords": [
+    "chrome-extension",
+    "browser-extension",
+    "manifest-v3",
+    "allow-copy",
+    "enable-right-click",
+    "force-paste",
+    "auto-typer",
+    "autotyper",
+    "typing-simulator",
+    "clipboard",
+    "chatgpt",
+    "ai",
+    "i18n"
+  ],
+  "homepage": "https://github.com/spaxh/digitador-plus#readme",
+  "bugs": {
+    "url": "https://github.com/spaxh/digitador-plus/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/spaxh/digitador-plus.git"
+  },
   "license": "MIT",
   "scripts": {
     "test": "node tests/e2e.mjs",

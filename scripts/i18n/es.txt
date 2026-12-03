@@ -1,0 +1,187 @@
+Digitador+ — Desbloquear copia, pegado forzado y escritura automática
+Digitador+
+Desbloquea copiar, pegar y clic derecho en sitios protegidos. Escribe texto letra a letra, pega a la fuerza y envía a chats de IA.
+Escribir el texto actual en el campo enfocado
+Escribir el portapapeles (letra a letra)
+📋 Pegar a la fuerza
+Activar/desactivar el desbloqueo de copia en el sitio actual
+📸 Capturar área para la IA
+🎯 Enviar la selección a la última pestaña de IA
+⚡ Repetir la última acción
+⏹ Detener la escritura
+Cancelar
+Guardar
+Editar
+Eliminar
+¿Eliminar este elemento?
+¿Restaurar valores predeterminados? Esta acción no se puede deshacer.
+Arrastra para seleccionar un área · Esc cancela
+Solo copiar
+No se encontró el cuadro del chat. El texto se copió: pégalo con Ctrl+V.
+Ya hay una escritura en curso.
+El portapapeles está vacío.
+No se pudo copiar la imagen.
+No se pudo iniciar el modo nativo (cierra DevTools en esta pestaña).
+Escribe o pega un texto primero.
+Haz clic en un campo de texto primero.
+No hay ninguna imagen aquí.
+Selecciona un texto primero.
+Esta página no permite extensiones.
+No hay nada que copiar aquí.
+🤖 Preguntar a la IA
+📸 Capturar área para la IA
+🖼️ Copiar imagen
+📄 Copiar texto
+📋 Pegar a la fuerza
+Solo el texto
+Última pestaña de IA
+Repetir
+💾 Guardar selección como snippet
+⚙️ Configuración
+⌨️ Escribir
+Portapapeles
+Texto actual
+Desbloquear copia en este sitio
+Ignorar
+Acción
+Atajo
+Nuevo prompt
+Añadir
+Chats de IA
+Elige qué chats aparecen en "Preguntar a la IA" y en el menú de captura. Arrastra para reordenar.
+Enviar automáticamente
+Pulsa enviar después de rellenar el mensaje.
+Reutilizar pestaña abierta
+Usa una pestaña del chat ya abierta en lugar de abrir otra.
+Copia de seguridad
+Exporta o importa configuración, sitios, snippets y prompts.
+Tiempo para hacer clic en el campo antes de empezar.
+Editar atajos
+Motor de escritura
+Estándar
+Nativo
+<b>Estándar</b>: eventos simulados, funciona en la mayoría de los sitios. <b>Nativo</b>: usa el protocolo de depuración de Chrome para enviar pulsaciones reales (isTrusted) — supera comprobaciones anti-bot, pero muestra la barra "está depurando este navegador".
+Exportar
+General
+Pausas naturales tras la puntuación, los espacios y de vez en cuando.
+Importar
+Archivo no válido.
+¡Copia de seguridad importada!
+Mostrar indicador de estado
+Punto verde abajo a la izquierda cuando la copia está desbloqueada en el sitio.
+Retraso aleatorio entre pulsaciones.
+Permitir copiar texto protegido
+Función principal: vuelve a permitir seleccionar, copiar, pegar y clic derecho en sitios protegidos. Puede alterar algunos sitios — desactívala si no la necesitas.
+Menú contextual
+Envía el texto seleccionado a un chat de IA, con prompts rápidos.
+Selecciona un área de la pantalla, copia la imagen y envíala a la IA.
+Copia imágenes protegidas (incluso tras capas y fondos CSS).
+Copia el texto del elemento pulsado sin inyectar scripts que rompan el sitio.
+Pega en campos que bloquean el pegado (inputs, editores enriquecidos, Monaco/CodeMirror/Ace, Google Docs, iframes). Sin límite diario.
+Elemento que repite tu última acción (IA + prompt o pegar a la fuerza).
+Acceso a esta página desde el menú del clic derecho.
+Escribe el texto actual, el portapapeles o un snippet en el campo.
+Mostrar el menú aunque esté desactivado
+Mantiene el menú disponible aunque la función principal esté apagada.
+Dónde desbloquear
+Solo en los sitios que marques, o en todos (excepto los desmarcados).
+Sitios elegidos
+Todos los sitios
+Nuevo prompt
+Cómo escribir saltos de línea. Usa Shift+Enter en chats que envían con Enter.
+Aún no hay reglas. Usa el popup en cualquier sitio para desbloquearlo.
+Sin definir
+Abrir el popup
+Panel de progreso
+Muestra el progreso, el tiempo restante, pausar y detener durante la escritura.
+Prompts rápidos
+Envuelven el texto seleccionado. Usa <code>{text}</code> donde va el texto. Arrastra para reordenar.
+Restaurar valores predeterminados
+Restaurar prompts predeterminados
+Guardado ✓
+Atajos
+Chrome permite hasta 4 atajos sugeridos; define los demás en la página de atajos.
+Sitio
+Sitios
+Reglas por sitio (también se aplican a los subdominios).
+Estadísticas
+Ignorar sangría
+Quita los espacios al inicio de las líneas — para editores de código que sangran solos.
+Escritura
+Probabilidad de pulsar una tecla vecina y corregirla con Retroceso, como una persona.
+Forzar selección de texto
+Anula el CSS user-select: none.
+Desbloquear pegado
+Impide que el sitio bloquee Ctrl+V en los sitios desbloqueados.
+empezando…
+Pausar
+Continuar
+Detener (Esc)
+Modo agresivo
+Para sitios rebeldes. Requiere recargar.
+Captura para IA
+caracteres
+Cuenta atrás
+Sitio actual
+Pega aquí el texto que se escribirá… (Ctrl+Enter para escribir)
+Pegar a la fuerza
+Humanizar
+Intervalo
+El desbloqueo está desactivado en la configuración.
+Salto de línea
+Página no compatible
+Aún no hay snippets. Haz clic en ＋ para crear uno.
+Recargar
+Recarga la página para aplicarlo por completo.
+Buscar snippets…
+Configuración
+Nombre
+Texto
+Velocidad
+Detener
+Snippets
+Escribir
+Haz clic en el campo del sitio y luego en <b>Escribir</b>. Atajos: <kbd>Ctrl+Shift+Y</kbd> escribe · <kbd>Alt+Shift+V</kbd> pega a la fuerza · <kbd>Esc</kbd> detiene.
+Escribir
+Portapapeles
+Escribe el contenido del portapapeles
+Errores
+Desbloquear copia
+Seleccionar, copiar, pegar y clic derecho.
+Sin nombre
+Usar como texto actual
+Variables: {{date}} {{time}} {{datetime}} {{clipboard}}
+Pers.
+Rápida
+Instant.
+Normal
+Lenta
+preguntas a la IA
+caracteres escritos
+copias
+pegados forzados
+escrituras
+MÁX
+NO
+SÍ
+Escritura detenida.
+¡Copiado! ($1 caracteres)
+¡Imagen copiada!
+Copia bloqueada de nuevo en $1
+¡Snippet guardado!
+Copia desbloqueada en $1
+Idioma
+Por defecto sigue el idioma del navegador. Todos los idiomas vienen dentro de la extensión (cambio instantáneo, funciona sin conexión).
+Automático (idioma del navegador)
+Respuesta rápida (examen/quiz)
+Actúa como un experto. Dame SOLO la respuesta correcta y directa a esto. Sin rodeos ni explicaciones largas, solo la solución.\n\n{text}
+Corregir y profesionalizar
+Corrige los errores de gramática y ortografía del siguiente texto. Después, reescríbelo para que suene profesional, natural y educado, manteniendo el sentido original:\n\n"{text}"
+Traducir y explicar matices
+Traduce el siguiente texto. Después de la traducción, explica brevemente la jerga, las expresiones idiomáticas o los matices culturales del original:\n\n{text}
+Explícamelo como si tuviera 5 años
+Explica este concepto en términos muy sencillos, como si fuera principiante. Usa una analogía de la vida real si es posible:\n\n{text}
+Resumir en viñetas
+Resume el texto siguiente en viñetas cortas, destacando las ideas principales:\n\n{text}
+🎉 ¡Bienvenido a Digitador+!
+Listo para usar, ya en tu idioma. <b>1.</b> Abre el popup en cualquier sitio y activa <b>Desbloquear copia</b>. <b>2.</b> Haz clic en un campo, pega tu texto en el popup y pulsa <b>Escribir</b>. <b>3.</b> Usa <kbd>Alt+Shift+V</kbd> para pegar a la fuerza y el clic derecho para copiar, escribir y preguntar a la IA.

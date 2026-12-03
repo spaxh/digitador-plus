@@ -1,0 +1,187 @@
+Digitador+ — Otključavanje kopiranja, prisilno lijepljenje i autotipkanje
+Digitador+
+Otključava kopiranje, lijepljenje i desni klik na zaštićenim stranicama. Tipka tekst slovo po slovo i šalje ga AI chatovima.
+Utipkaj trenutačni tekst u aktivno polje
+Utipkaj međuspremnik (slovo po slovo)
+📋 Prisilno zalijepi
+Uključi/isključi otključavanje kopiranja na trenutačnoj stranici
+📸 Snimi područje za AI
+🎯 Pošalji odabir u zadnju AI karticu
+⚡ Ponovi zadnju radnju
+⏹ Zaustavi tipkanje
+Odustani
+Spremi
+Uredi
+Izbriši
+Izbrisati ovu stavku?
+Vratiti zadane postavke? To se ne može poništiti.
+Povucite za odabir područja · Esc odustaje
+Samo kopiraj
+Okvir chata nije pronađen. Tekst je kopiran — zalijepite ga s Ctrl+V.
+Tipkanje je već u tijeku.
+Međuspremnik je prazan.
+Slika se ne može kopirati.
+Izvorni način nije pokrenut (zatvorite DevTools na ovoj kartici).
+Najprije napišite ili zalijepite tekst.
+Najprije kliknite u tekstno polje.
+Ovdje nema slike.
+Najprije odaberite tekst.
+Ova stranica ne dopušta proširenja.
+Ovdje nema ničega za kopiranje.
+🤖 Pitaj AI
+📸 Snimi područje za AI
+🖼️ Kopiraj sliku
+📄 Kopiraj tekst
+📋 Prisilno zalijepi
+Samo tekst
+Zadnja AI kartica
+Ponovi
+💾 Spremi odabir kao isječak
+⚙️ Postavke
+⌨️ Utipkaj
+Međuspremnik
+Trenutačni tekst
+Otključaj kopiranje na ovoj stranici
+Zanemari
+Radnja
+Prečac
+Novi prompt
+Dodaj
+AI chatovi
+Odaberite koji se chatovi prikazuju u „Pitaj AI” i izborniku snimanja. Povucite za promjenu redoslijeda.
+Šalji automatski
+Pritisne pošalji nakon popunjavanja poruke.
+Ponovno koristi otvorenu karticu
+Koristi već otvorenu karticu chata umjesto otvaranja nove.
+Sigurnosna kopija
+Izvezite ili uvezite postavke, stranice, isječke i promptove.
+Vrijeme za klik u polje prije početka tipkanja.
+Uredi prečace
+Pogon tipkanja
+Standardni
+Izvorni
+<b>Standardni</b>: simulirani događaji, radi na većini stranica. <b>Izvorni</b>: koristi Chromeov protokol za otklanjanje pogrešaka za stvarne pritiske tipki (isTrusted) — prolazi anti-bot provjere, ali prikazuje traku „otklanja pogreške u ovom pregledniku”.
+Izvezi
+Općenito
+Prirodne stanke nakon interpunkcije, razmaka i povremeno.
+Uvezi
+Nevažeća datoteka.
+Sigurnosna kopija uvezena!
+Prikaži pokazatelj stanja
+Zelena točka dolje lijevo kad je kopiranje na stranici otključano.
+Nasumična odgoda između pritisaka tipki.
+Dopusti kopiranje zaštićenog teksta
+Glavna značajka: vraća odabir, kopiranje, lijepljenje i desni klik na zaštićenim stranicama. Može promijeniti ponašanje nekih stranica — isključite ako vam ne treba.
+Kontekstni izbornik
+Šalje odabrani tekst u AI chat s brzim promptovima.
+Odaberite područje zaslona, kopirajte sliku i pošaljite je AI-ju.
+Kopira zaštićene slike (čak i iza slojeva i CSS pozadina).
+Kopira tekst kliknutog elementa bez umetanja skripti koje kvare stranicu.
+Lijepi u polja koja blokiraju lijepljenje (polja za unos, uređivači teksta, Monaco/CodeMirror/Ace, Google dokumenti, iframe). Bez dnevnog ograničenja.
+Stavka koja ponavlja vašu zadnju radnju (AI + prompt ili prisilno lijepljenje).
+Prečac do ove stranice u izborniku desnog klika.
+Utipkava trenutačni tekst, međuspremnik ili isječak u polje.
+Prikaži izbornik i kad je isključeno
+Izbornik ostaje dostupan i kad je glavna značajka isključena.
+Gdje otključati
+Samo na označenim stranicama ili posvuda (osim neoznačenih).
+Odabrane stranice
+Sve stranice
+Novi prompt
+Kako tipkati nove retke. U chatovima koji šalju s Enter upotrijebite Shift+Enter.
+Još nema pravila. Upotrijebite skočni prozor na bilo kojoj stranici da je otključate.
+Nije postavljeno
+Otvori skočni prozor
+Ploča napretka
+Tijekom tipkanja prikazuje napredak, preostalo vrijeme, pauzu i zaustavljanje.
+Brzi promptovi
+Okružuju odabrani tekst. Upotrijebite <code>{text}</code> na mjestu teksta. Povucite za promjenu redoslijeda.
+Vrati zadano
+Vrati zadane promptove
+Spremljeno ✓
+Prečaci
+Chrome dopušta najviše 4 predložena prečaca; ostale postavite na stranici prečaca.
+Stranica
+Stranice
+Pravila po stranici (vrijede i za poddomene).
+Statistika
+Zanemari uvlake
+Uklanja razmake na početku redaka — za uređivače koda koji sami uvlače.
+Tipkanje
+Vjerojatnost pritiska susjedne tipke i ispravka tipkom Backspace, poput čovjeka.
+Prisili odabir teksta
+Nadjačava CSS user-select: none.
+Otključaj lijepljenje
+Sprječava stranicu da blokira Ctrl+V na otključanim stranicama.
+pokretanje…
+Pauza
+Nastavi
+Zaustavi (Esc)
+Agresivni način
+Za tvrdoglave stranice. Potrebno ponovno učitavanje.
+Snimka za AI
+znakova
+Odbrojavanje
+Trenutačna stranica
+Ovdje zalijepite tekst za tipkanje… (Ctrl+Enter za tipkanje)
+Prisilno zalijepi
+Ljudski
+Razmak
+Otključavanje je isključeno u postavkama.
+Novi redak
+Nepodržana stranica
+Još nema isječaka. Kliknite ＋ za izradu.
+Ponovno učitaj
+Ponovno učitajte stranicu za potpunu primjenu.
+Pretraži isječke…
+Postavke
+Naziv
+Tekst
+Brzina
+Zaustavi
+Isječci
+Utipkaj
+Kliknite u polje na stranici, zatim <b>Utipkaj</b>. Prečaci: <kbd>Ctrl+Shift+Y</kbd> tipka · <kbd>Alt+Shift+V</kbd> prisilno lijepi · <kbd>Esc</kbd> zaustavlja.
+Utipkaj
+Međuspremnik
+Utipkava sadržaj međuspremnika
+Pogreške
+Otključaj kopiranje
+Odabir, kopiranje, lijepljenje i desni klik.
+Bez naziva
+Koristi kao trenutačni tekst
+Varijable: {{date}} {{time}} {{datetime}} {{clipboard}}
+Prilag.
+Brzo
+Odmah
+Normalno
+Sporo
+AI pitanja
+utipkanih znakova
+kopiranja
+prisilnih lijepljenja
+tipkanja
+MAKS
+ISKLJ
+UKLJ
+Tipkanje zaustavljeno.
+Kopirano! ($1 znakova)
+Slika kopirana!
+Kopiranje ponovno blokirano na $1
+Isječak spremljen!
+Kopiranje otključano na $1
+Jezik
+Prema zadanim postavkama prati jezik preglednika. Svi su jezici uključeni u proširenje (trenutačna promjena, radi izvanmrežno).
+Automatski (jezik preglednika)
+Brzi odgovor (test/kviz)
+Ponašaj se kao stručnjak. Daj mi SAMO točan i izravan odgovor. Bez okolišanja i dugih objašnjenja, samo rješenje.\n\n{text}
+Ispravi i učini profesionalnim
+Ispravi gramatičke i pravopisne pogreške u sljedećem tekstu. Zatim ga prepiši tako da zvuči profesionalno, prirodno i pristojno, zadržavajući izvorno značenje:\n\n„{text}"
+Prevedi i objasni nijanse
+Prevedi sljedeći tekst. Nakon prijevoda ukratko objasni sleng, idiome ili kulturne nijanse izvornika:\n\n{text}
+Objasni mi kao petogodišnjaku
+Objasni ovaj pojam vrlo jednostavno, kao početniku. Ako možeš, upotrijebi usporedbu iz svakodnevice:\n\n{text}
+Sažmi u točkama
+Sažmi tekst u nastavku u kratke točke, ističući glavne ideje:\n\n{text}
+🎉 Dobro došli u Digitador+!
+Spremno za upotrebu, već na vašem jeziku. <b>1.</b> Otvorite skočni prozor na bilo kojoj stranici i uključite <b>Otključaj kopiranje</b>. <b>2.</b> Kliknite u polje, zalijepite tekst u prozor i pritisnite <b>Utipkaj</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> za prisilno lijepljenje, desni klik za kopiranje, tipkanje i pitanja AI-ju.

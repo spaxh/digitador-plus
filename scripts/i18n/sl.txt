@@ -1,0 +1,187 @@
+Digitador+ — Odklep kopiranja, prisilno lepljenje in samodejno tipkanje
+Digitador+
+Odklene kopiranje, lepljenje in desni klik na zaščitenih straneh. Tipka besedilo črko za črko in ga pošlje klepetom UI.
+Vtipkaj trenutno besedilo v aktivno polje
+Vtipkaj odložišče (črko za črko)
+📋 Prisilno prilepi
+Vklopi/izklopi odklep kopiranja na trenutni strani
+📸 Zajemi območje za UI
+🎯 Pošlji izbor v zadnji zavihek UI
+⚡ Ponovi zadnje dejanje
+⏹ Ustavi tipkanje
+Prekliči
+Shrani
+Uredi
+Izbriši
+Izbrišem ta element?
+Obnovim privzete nastavitve? Tega ni mogoče razveljaviti.
+Povlecite za izbor območja · Esc prekliče
+Samo kopiraj
+Polja klepeta ni bilo mogoče najti. Besedilo je kopirano — prilepite ga s Ctrl+V.
+Tipkanje že poteka.
+Odložišče je prazno.
+Slike ni bilo mogoče kopirati.
+Izvorni način se ni zagnal (zaprite DevTools na tem zavihku).
+Najprej napišite ali prilepite besedilo.
+Najprej kliknite v besedilno polje.
+Tukaj ni slike.
+Najprej izberite besedilo.
+Ta stran ne dovoli razširitev.
+Tukaj ni ničesar za kopiranje.
+🤖 Vprašaj UI
+📸 Zajemi območje za UI
+🖼️ Kopiraj sliko
+📄 Kopiraj besedilo
+📋 Prisilno prilepi
+Samo besedilo
+Zadnji zavihek UI
+Ponovi
+💾 Shrani izbor kot izrezek
+⚙️ Nastavitve
+⌨️ Vtipkaj
+Odložišče
+Trenutno besedilo
+Odkleni kopiranje na tej strani
+Preskoči
+Dejanje
+Bližnjica
+Nov poziv
+Dodaj
+Klepeti UI
+Izberite, kateri klepeti se prikažejo v »Vprašaj UI« in meniju zajema. Povlecite za razvrstitev.
+Samodejno pošlji
+Po izpolnitvi sporočila pritisne pošlji.
+Uporabi odprt zavihek
+Uporabi že odprt zavihek klepeta namesto novega.
+Varnostna kopija
+Izvozite ali uvozite nastavitve, strani, izrezke in pozive.
+Čas, da kliknete v polje, preden se tipkanje začne.
+Uredi bližnjice
+Pogon tipkanja
+Standardni
+Izvorni
+<b>Standardni</b>: simulirani dogodki, deluje na večini strani. <b>Izvorni</b>: uporablja Chromov protokol za razhroščevanje za prave pritiske tipk (isTrusted) — prestane preverjanja proti botom, a prikaže vrstico »razhroščuje ta brskalnik«.
+Izvozi
+Splošno
+Naravni premori po ločilih, presledkih in občasno.
+Uvozi
+Neveljavna datoteka.
+Varnostna kopija uvožena!
+Prikaži kazalnik stanja
+Zelena pika spodaj levo, ko je kopiranje na strani odklenjeno.
+Naključna zakasnitev med pritiski tipk.
+Dovoli kopiranje zaščitenega besedila
+Glavna funkcija: vrne izbiranje, kopiranje, lepljenje in desni klik na zaščitenih straneh. Lahko spremeni delovanje nekaterih strani — izklopite, če je ne potrebujete.
+Priročni meni
+Pošlje izbrano besedilo v klepet UI s hitrimi pozivi.
+Izberite območje zaslona, kopirajte sliko in jo pošljite UI.
+Kopira zaščitene slike (tudi za plastmi in ozadji CSS).
+Kopira besedilo kliknjenega elementa brez vrivanja skript, ki pokvarijo stran.
+Prilepi v polja, ki blokirajo lepljenje (vnosna polja, urejevalniki, Monaco/CodeMirror/Ace, Google Dokumenti, iframe). Brez dnevne omejitve.
+Element, ki ponovi vaše zadnje dejanje (UI + poziv ali prisilno lepljenje).
+Bližnjica do te strani v meniju desnega klika.
+Vtipka trenutno besedilo, odložišče ali izrezek v polje.
+Prikaži meni tudi, ko je izklopljeno
+Meni ostane na voljo tudi, ko je glavna funkcija izklopljena.
+Kje odkleniti
+Samo na označenih straneh ali povsod (razen neoznačenih).
+Izbrane strani
+Vse strani
+Nov poziv
+Kako vtipkati nove vrstice. V klepetih, ki pošiljajo z Enter, uporabite Shift+Enter.
+Pravil še ni. Uporabite pojavno okno na kateri koli strani, da jo odklenete.
+Ni nastavljeno
+Odpri pojavno okno
+Plošča napredka
+Med tipkanjem prikazuje napredek, preostali čas, premor in ustavitev.
+Hitri pozivi
+Obdajo izbrano besedilo. Uporabite <code>{text}</code> na mestu besedila. Povlecite za razvrstitev.
+Obnovi privzeto
+Obnovi privzete pozive
+Shranjeno ✓
+Bližnjice
+Chrome dovoli največ 4 predlagane bližnjice; ostale nastavite na strani bližnjic.
+Stran
+Strani
+Pravila po straneh (veljajo tudi za poddomene).
+Statistika
+Prezri zamike
+Odstrani presledke na začetku vrstic — za urejevalnike kode, ki sami zamikajo.
+Tipkanje
+Verjetnost pritiska sosednje tipke in popravka z vračalko, kot človek.
+Vsili izbiranje besedila
+Preglasi CSS user-select: none.
+Odkleni lepljenje
+Preprečuje strani, da blokira Ctrl+V na odklenjenih straneh.
+zagon…
+Premor
+Nadaljuj
+Ustavi (Esc)
+Agresivni način
+Za trdovratne strani. Zahteva ponovno nalaganje.
+Posnetek za UI
+znakov
+Odštevanje
+Trenutna stran
+Sem prilepite besedilo za tipkanje… (Ctrl+Enter za tipkanje)
+Prisilno prilepi
+Človeško
+Interval
+Odklep je izklopljen v nastavitvah.
+Nova vrstica
+Nepodprta stran
+Izrezkov še ni. Kliknite ＋ za ustvarjanje.
+Znova naloži
+Znova naložite stran za popolno uveljavitev.
+Išči izrezke…
+Nastavitve
+Ime
+Besedilo
+Hitrost
+Ustavi
+Izrezki
+Vtipkaj
+Kliknite v polje na strani, nato <b>Vtipkaj</b>. Bližnjice: <kbd>Ctrl+Shift+Y</kbd> tipka · <kbd>Alt+Shift+V</kbd> prisilno prilepi · <kbd>Esc</kbd> ustavi.
+Vtipkaj
+Odložišče
+Vtipka vsebino odložišča
+Napake
+Odkleni kopiranje
+Izbiranje, kopiranje, lepljenje in desni klik.
+Brez imena
+Uporabi kot trenutno besedilo
+Spremenljivke: {{date}} {{time}} {{datetime}} {{clipboard}}
+Po meri
+Hitro
+Takoj
+Običajno
+Počasi
+vprašanj UI
+vtipkanih znakov
+kopiranj
+prisilnih lepljenj
+tipkanj
+MAKS
+IZKL
+VKL
+Tipkanje ustavljeno.
+Kopirano! ($1 znakov)
+Slika kopirana!
+Kopiranje znova blokirano na $1
+Izrezek shranjen!
+Kopiranje odklenjeno na $1
+Jezik
+Privzeto sledi jeziku brskalnika. Vsi jeziki so vključeni v razširitev (takojšnja menjava, deluje brez povezave).
+Samodejno (jezik brskalnika)
+Hiter odgovor (test/kviz)
+Obnašaj se kot strokovnjak. Daj mi SAMO pravilen in neposreden odgovor. Brez ovinkarjenja in dolgih razlag, samo rešitev.\n\n{text}
+Popravi in naredi profesionalno
+Popravi slovnične in pravopisne napake v spodnjem besedilu. Nato ga prepiši, da bo zvenelo profesionalno, naravno in vljudno, ob ohranitvi pomena:\n\n»{text}«
+Prevedi in pojasni odtenke
+Prevedi naslednje besedilo. Po prevodu na kratko pojasni sleng, frazeme ali kulturne odtenke izvirnika:\n\n{text}
+Razloži mi kot petletniku
+Razloži ta pojem zelo preprosto, kot začetniku. Če je mogoče, uporabi primerjavo iz vsakdanjega življenja:\n\n{text}
+Povzemi v alinejah
+Povzemi spodnje besedilo v kratkih alinejah in izpostavi glavne ideje:\n\n{text}
+🎉 Dobrodošli v Digitador+!
+Pripravljeno za uporabo, že v vašem jeziku. <b>1.</b> Odprite pojavno okno na kateri koli strani in vklopite <b>Odkleni kopiranje</b>. <b>2.</b> Kliknite v polje, prilepite besedilo v okno in pritisnite <b>Vtipkaj</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> za prisilno lepljenje, desni klik za kopiranje, tipkanje in vprašanja UI.

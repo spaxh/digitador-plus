@@ -1,0 +1,187 @@
+Digitador+ — Unlock copy, force paste & auto typer
+Digitador+
+Unlocks copy, paste and right-click on protected sites. Types text letter by letter, force-pastes and sends to AI chats.
+Type the current text into the focused field
+Type the clipboard (letter by letter)
+📋 Force paste
+Toggle copy unlock on current site
+📸 Screenshot area for AI
+🎯 Send selection to last AI tab
+⚡ Repeat last action
+⏹ Stop typing
+Cancel
+Save
+Edit
+Delete
+Delete this item?
+Restore defaults? This cannot be undone.
+Drag to select an area · Esc cancels
+Copy only
+Couldn't find the chat box. Text was copied — paste with Ctrl+V.
+Typing is already in progress.
+The clipboard is empty.
+Couldn't copy the image.
+Couldn't start native mode (close DevTools on this tab).
+Write or paste some text first.
+Click on a text field first.
+No image found here.
+Select some text first.
+This page doesn't allow extensions.
+Nothing to copy here.
+🤖 Ask AI
+📸 Screenshot area for AI
+🖼️ Copy image
+📄 Copy text
+📋 Force paste
+Just the text
+Last AI tab
+Repeat
+💾 Save selection as snippet
+⚙️ Settings
+⌨️ Type
+Clipboard
+Current text
+Unlock copy on this site
+Ignore
+Action
+Shortcut
+New prompt
+Add
+AI chats
+Choose which chats appear in "Ask AI" and the screenshot menu. Drag to reorder.
+Send automatically
+Press send after filling the message.
+Reuse open tab
+Use an already open chat tab instead of opening a new one.
+Backup
+Export or import settings, sites, snippets and prompts.
+Time to click the field before typing starts.
+Edit shortcuts
+Typing engine
+Standard
+Native
+<b>Standard</b>: simulated events, works on most sites. <b>Native</b>: uses Chrome's debugging protocol to send real keystrokes (isTrusted) — bypasses anti-bot checks but shows the "is debugging this browser" bar.
+Export
+General
+Natural pauses after punctuation, spaces and now and then.
+Import
+Invalid file.
+Backup imported!
+Show status indicator
+Green dot at the bottom-left when copy is unlocked on the site.
+Random delay between keystrokes.
+Enable copying protected text
+Main feature: re-enables select, copy, paste and right-click on protected sites. May change some sites' behavior — turn off if you don't need it.
+Context menu
+Send selected text to an AI chat, with quick prompts.
+Select a screen area, copy the image and send it to the AI.
+Copy protected images (even behind overlays and CSS backgrounds).
+Copy the clicked element's text without injecting scripts that break the site.
+Paste into fields that block pasting (inputs, rich editors, Monaco/CodeMirror/Ace, Google Docs, iframes). No daily limit.
+Item that repeats your last action (AI + prompt, or force paste).
+Shortcut to this page in the right-click menu.
+Type the current text, clipboard or a snippet into the field.
+Show menu when deactivated
+Keep the menu available even with the main feature off.
+Where to unlock
+Only on sites you mark, or everywhere (except unmarked ones).
+Chosen sites
+All sites
+New prompt
+How to type line breaks. Use Shift+Enter in chats that send on Enter.
+No rules yet. Use the popup on any site to unlock it.
+Not set
+Open the popup
+Progress panel
+Shows progress, time left, pause and stop while typing.
+Quick prompts
+Wrap the selected text. Use <code>{text}</code> where the text goes. Drag to reorder.
+Restore defaults
+Restore default prompts
+Saved ✓
+Shortcuts
+Chrome allows up to 4 suggested shortcuts; set the others on the shortcuts page.
+Site
+Sites
+Per-site rules (also apply to subdomains).
+Statistics
+Ignore indentation
+Removes leading spaces — for code editors that auto-indent.
+Typing
+Chance to hit a neighbor key and fix it with Backspace, like a person.
+Force text selection
+Overrides CSS user-select: none.
+Unlock paste
+Stops the site from blocking Ctrl+V on unlocked sites.
+starting…
+Pause
+Resume
+Stop (Esc)
+Aggressive mode
+For stubborn sites. Requires reload.
+Screenshot for AI
+characters
+Countdown
+Current site
+Paste the text to be typed here… (Ctrl+Enter to type)
+Force paste
+Humanize
+Interval
+Unlocking is turned off in settings.
+Line break
+Unsupported page
+No snippets yet. Click ＋ to create one.
+Reload
+Reload the page to fully apply.
+Search snippets…
+Settings
+Name
+Text
+Speed
+Stop
+Snippets
+Type
+Click the site's field, then <b>Type</b>. Shortcuts: <kbd>Ctrl+Shift+Y</kbd> types · <kbd>Alt+Shift+V</kbd> force-pastes · <kbd>Esc</kbd> stops.
+Type
+Clipboard
+Types the clipboard content
+Typos
+Unlock copy
+Select, copy, paste and right-click.
+Untitled
+Use as current text
+Variables: {{date}} {{time}} {{datetime}} {{clipboard}}
+Custom
+Fast
+Instant
+Normal
+Slow
+AI questions
+characters typed
+copies
+force pastes
+typing runs
+MAX
+OFF
+ON
+Typing stopped.
+Copied! ($1 characters)
+Image copied!
+Copy locked again on $1
+Snippet saved!
+Copy unlocked on $1
+Language
+Follows the browser language by default. All languages ship inside the extension (instant switch, works offline).
+Automatic (browser language)
+Quick answer (test/quiz)
+Act as an expert solver. Give me ONLY the correct direct answer to this. No fluff, no long explanations, just the solution.\n\n{text}
+Fix & professionalize
+Fix any grammar or spelling mistakes in the following text. Then rewrite it to sound professional, native and polite, keeping the original meaning:\n\n"{text}"
+Translate & explain nuance
+Translate the following text. After the translation, briefly explain any slang, idioms or cultural nuances in the original:\n\n{text}
+Explain like I'm 5
+Explain this concept in very simple terms, as if I were a beginner. Use a real-world analogy if possible:\n\n{text}
+Summarize in bullet points
+Summarize the text below in short bullet points, highlighting the main ideas:\n\n{text}
+🎉 Welcome to Digitador+!
+Ready to use, already in your language. <b>1.</b> Open the popup on any site and turn on <b>Unlock copy</b>. <b>2.</b> Click a field, paste your text in the popup and press <b>Type</b>. <b>3.</b> Use <kbd>Alt+Shift+V</kbd> to force paste and right-click to copy, type and ask AI.

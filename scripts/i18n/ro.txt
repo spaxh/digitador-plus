@@ -1,0 +1,187 @@
+Digitador+ — Deblocare copiere, lipire forțată și tastare automată
+Digitador+
+Deblochează copierea, lipirea și clicul dreapta pe site-uri protejate. Tastează text literă cu literă și trimite la chat-uri AI.
+Tastează textul curent în câmpul activ
+Tastează clipboardul (literă cu literă)
+📋 Lipire forțată
+Activează/dezactivează deblocarea copierii pe site-ul curent
+📸 Capturează o zonă pentru AI
+🎯 Trimite selecția la ultima filă AI
+⚡ Repetă ultima acțiune
+⏹ Oprește tastarea
+Anulează
+Salvează
+Editează
+Șterge
+Ștergi acest element?
+Restabilești setările implicite? Acțiunea nu poate fi anulată.
+Trage pentru a selecta o zonă · Esc anulează
+Doar copiază
+Caseta de chat nu a fost găsită. Textul a fost copiat — lipește-l cu Ctrl+V.
+O tastare este deja în curs.
+Clipboardul este gol.
+Imaginea nu a putut fi copiată.
+Modul nativ nu a putut porni (închide DevTools în această filă).
+Scrie sau lipește mai întâi un text.
+Fă mai întâi clic într-un câmp de text.
+Nu există nicio imagine aici.
+Selectează mai întâi un text.
+Această pagină nu permite extensii.
+Nimic de copiat aici.
+🤖 Întreabă AI
+📸 Capturează o zonă pentru AI
+🖼️ Copiază imaginea
+📄 Copiază textul
+📋 Lipire forțată
+Doar textul
+Ultima filă AI
+Repetă
+💾 Salvează selecția ca snippet
+⚙️ Setări
+⌨️ Tastează
+Clipboard
+Textul curent
+Deblochează copierea pe acest site
+Ignoră
+Acțiune
+Comandă rapidă
+Prompt nou
+Adaugă
+Chat-uri AI
+Alege ce chat-uri apar în „Întreabă AI” și în meniul de captură. Trage pentru a reordona.
+Trimite automat
+Apasă trimite după completarea mesajului.
+Refolosește fila deschisă
+Folosește o filă de chat deja deschisă în loc să deschidă una nouă.
+Backup
+Exportă sau importă setări, site-uri, snippeturi și prompturi.
+Timp pentru a face clic în câmp înainte de a începe tastarea.
+Editează comenzile rapide
+Motor de tastare
+Standard
+Nativ
+<b>Standard</b>: evenimente simulate, funcționează pe majoritatea site-urilor. <b>Nativ</b>: folosește protocolul de depanare Chrome pentru apăsări reale (isTrusted) — trece de verificările anti-bot, dar afișează bara „depanează acest browser”.
+Exportă
+General
+Pauze naturale după punctuație, spații și din când în când.
+Importă
+Fișier nevalid.
+Backup importat!
+Afișează indicatorul de stare
+Punct verde în stânga jos când copierea este deblocată pe site.
+Întârziere aleatorie între apăsări.
+Permite copierea textului protejat
+Funcția principală: reactivează selectarea, copierea, lipirea și clicul dreapta pe site-uri protejate. Poate schimba comportamentul unor site-uri — dezactiveaz-o dacă nu ai nevoie.
+Meniu contextual
+Trimite textul selectat la un chat AI, cu prompturi rapide.
+Selectează o zonă a ecranului, copiază imaginea și trimite-o la AI.
+Copiază imagini protejate (chiar și sub straturi și fundaluri CSS).
+Copiază textul elementului pe care ai dat clic fără a injecta scripturi care strică site-ul.
+Lipește în câmpuri care blochează lipirea (inputuri, editoare de text, Monaco/CodeMirror/Ace, Google Docs, iframe). Fără limită zilnică.
+Element care repetă ultima ta acțiune (AI + prompt sau lipire forțată).
+Scurtătură către această pagină în meniul de clic dreapta.
+Tastează textul curent, clipboardul sau un snippet în câmp.
+Afișează meniul chiar dacă e dezactivat
+Păstrează meniul disponibil chiar și cu funcția principală oprită.
+Unde se deblochează
+Doar pe site-urile bifate sau peste tot (cu excepția celor debifate).
+Site-uri alese
+Toate site-urile
+Prompt nou
+Cum se tastează rândurile noi. Folosește Shift+Enter în chat-urile care trimit cu Enter.
+Încă nu există reguli. Folosește fereastra pop-up pe orice site pentru a-l debloca.
+Nesetat
+Deschide fereastra pop-up
+Panou de progres
+Afișează progresul, timpul rămas, pauză și oprire în timpul tastării.
+Prompturi rapide
+Încadrează textul selectat. Folosește <code>{text}</code> unde vine textul. Trage pentru a reordona.
+Restabilește implicitele
+Restabilește prompturile implicite
+Salvat ✓
+Comenzi rapide
+Chrome permite cel mult 4 comenzi rapide sugerate; setează-le pe celelalte în pagina de comenzi rapide.
+Site
+Site-uri
+Reguli pe site (se aplică și subdomeniilor).
+Statistici
+Ignoră indentarea
+Elimină spațiile de la începutul rândurilor — pentru editoarele de cod care indentează singure.
+Tastare
+Șansa de a apăsa o tastă vecină și a corecta cu Backspace, ca un om.
+Forțează selectarea textului
+Suprascrie CSS user-select: none.
+Deblochează lipirea
+Împiedică site-ul să blocheze Ctrl+V pe site-urile deblocate.
+pornire…
+Pauză
+Continuă
+Oprește (Esc)
+Mod agresiv
+Pentru site-uri încăpățânate. Necesită reîncărcare.
+Captură pentru AI
+caractere
+Numărătoare inversă
+Site-ul curent
+Lipește aici textul de tastat… (Ctrl+Enter pentru a tasta)
+Lipire forțată
+Uman
+Interval
+Deblocarea este dezactivată în setări.
+Rând nou
+Pagină neacceptată
+Încă nu ai snippeturi. Fă clic pe ＋ pentru a crea unul.
+Reîncarcă
+Reîncarcă pagina pentru a aplica complet.
+Caută snippeturi…
+Setări
+Nume
+Text
+Viteză
+Oprește
+Snippeturi
+Tastează
+Fă clic în câmpul site-ului, apoi pe <b>Tastează</b>. Comenzi: <kbd>Ctrl+Shift+Y</kbd> tastează · <kbd>Alt+Shift+V</kbd> lipire forțată · <kbd>Esc</kbd> oprește.
+Tastează
+Clipboard
+Tastează conținutul clipboardului
+Greșeli
+Deblochează copierea
+Selectare, copiere, lipire și clic dreapta.
+Fără nume
+Folosește ca text curent
+Variabile: {{date}} {{time}} {{datetime}} {{clipboard}}
+Pers.
+Rapidă
+Instant
+Normală
+Lentă
+întrebări AI
+caractere tastate
+copieri
+lipiri forțate
+tastări
+MAX
+OPRIT
+PORNIT
+Tastare oprită.
+Copiat! ($1 caractere)
+Imagine copiată!
+Copierea a fost blocată din nou pe $1
+Snippet salvat!
+Copierea a fost deblocată pe $1
+Limbă
+Implicit urmează limba browserului. Toate limbile sunt incluse în extensie (comutare instantanee, funcționează offline).
+Automat (limba browserului)
+Răspuns rapid (test/quiz)
+Comportă-te ca un expert. Dă-mi DOAR răspunsul corect și direct. Fără vorbe în plus sau explicații lungi, doar soluția.\n\n{text}
+Corectează și profesionalizează
+Corectează greșelile de gramatică și ortografie din textul următor. Apoi rescrie-l să sune profesionist, natural și politicos, păstrând sensul original:\n\n„{text}"
+Tradu și explică nuanțele
+Tradu textul următor. După traducere, explică pe scurt argoul, expresiile idiomatice sau nuanțele culturale din original:\n\n{text}
+Explică-mi ca unui copil de 5 ani
+Explică acest concept în termeni foarte simpli, ca pentru un începător. Folosește o analogie din viața reală dacă se poate:\n\n{text}
+Rezumă în puncte
+Rezumă textul de mai jos în puncte scurte, evidențiind ideile principale:\n\n{text}
+🎉 Bun venit în Digitador+!
+Gata de folosit, deja în limba ta. <b>1.</b> Deschide fereastra pop-up pe orice site și activează <b>Deblochează copierea</b>. <b>2.</b> Fă clic într-un câmp, lipește textul în fereastră și apasă <b>Tastează</b>. <b>3.</b> Folosește <kbd>Alt+Shift+V</kbd> pentru lipire forțată și clicul dreapta pentru a copia, tasta și întreba AI.

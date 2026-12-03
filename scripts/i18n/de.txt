@@ -1,0 +1,187 @@
+Digitador+ — Kopieren freischalten, Einfügen erzwingen, Auto-Tippen
+Digitador+
+Schaltet Kopieren, Einfügen und Rechtsklick auf geschützten Seiten frei. Tippt Text Zeichen für Zeichen und sendet an KI-Chats.
+Aktuellen Text in das fokussierte Feld tippen
+Zwischenablage tippen (Zeichen für Zeichen)
+📋 Einfügen erzwingen
+Kopierschutz auf der aktuellen Seite ein/aus
+📸 Bildschirmbereich für KI aufnehmen
+🎯 Auswahl an letzten KI-Tab senden
+⚡ Letzte Aktion wiederholen
+⏹ Tippen stoppen
+Abbrechen
+Speichern
+Bearbeiten
+Löschen
+Dieses Element löschen?
+Standardwerte wiederherstellen? Dies kann nicht rückgängig gemacht werden.
+Ziehen, um einen Bereich auszuwählen · Esc bricht ab
+Nur kopieren
+Chat-Eingabefeld nicht gefunden. Der Text wurde kopiert — mit Strg+V einfügen.
+Es wird bereits getippt.
+Die Zwischenablage ist leer.
+Bild konnte nicht kopiert werden.
+Nativer Modus konnte nicht starten (DevTools in diesem Tab schließen).
+Schreibe oder füge zuerst einen Text ein.
+Klicke zuerst in ein Textfeld.
+Hier wurde kein Bild gefunden.
+Wähle zuerst einen Text aus.
+Diese Seite erlaubt keine Erweiterungen.
+Hier gibt es nichts zu kopieren.
+🤖 KI fragen
+📸 Bildschirmbereich für KI aufnehmen
+🖼️ Bild kopieren
+📄 Text kopieren
+📋 Einfügen erzwingen
+Nur der Text
+Letzter KI-Tab
+Wiederholen
+💾 Auswahl als Snippet speichern
+⚙️ Einstellungen
+⌨️ Tippen
+Zwischenablage
+Aktueller Text
+Kopieren auf dieser Seite freischalten
+Ignorieren
+Aktion
+Tastenkürzel
+Neuer Prompt
+Hinzufügen
+KI-Chats
+Wähle, welche Chats in „KI fragen“ und im Aufnahme-Menü erscheinen. Ziehen zum Sortieren.
+Automatisch senden
+Drückt nach dem Ausfüllen der Nachricht auf Senden.
+Offenen Tab wiederverwenden
+Nutzt einen bereits geöffneten Chat-Tab, statt einen neuen zu öffnen.
+Sicherung
+Einstellungen, Seiten, Snippets und Prompts exportieren oder importieren.
+Zeit, um vor dem Start in das Feld zu klicken.
+Tastenkürzel bearbeiten
+Tipp-Engine
+Standard
+Nativ
+<b>Standard</b>: simulierte Ereignisse, funktioniert auf den meisten Seiten. <b>Nativ</b>: nutzt das Debugging-Protokoll von Chrome für echte Tastendrücke (isTrusted) — umgeht Anti-Bot-Prüfungen, zeigt aber die Leiste „debuggt diesen Browser“.
+Exportieren
+Allgemein
+Natürliche Pausen nach Satzzeichen, Leerzeichen und ab und zu.
+Importieren
+Ungültige Datei.
+Sicherung importiert!
+Statusanzeige einblenden
+Grüner Punkt unten links, wenn Kopieren auf der Seite freigeschaltet ist.
+Zufällige Verzögerung zwischen Tastendrücken.
+Kopieren von geschütztem Text erlauben
+Hauptfunktion: aktiviert Markieren, Kopieren, Einfügen und Rechtsklick auf geschützten Seiten wieder. Kann manche Seiten verändern — deaktivieren, wenn nicht benötigt.
+Kontextmenü
+Sendet markierten Text mit Schnell-Prompts an einen KI-Chat.
+Bildschirmbereich auswählen, Bild kopieren und an die KI senden.
+Kopiert geschützte Bilder (auch hinter Ebenen und CSS-Hintergründen).
+Kopiert den Text des angeklickten Elements, ohne Skripte einzuschleusen, die die Seite stören.
+Fügt in Felder ein, die Einfügen blockieren (Inputs, Rich-Editoren, Monaco/CodeMirror/Ace, Google Docs, iframes). Ohne Tageslimit.
+Eintrag, der deine letzte Aktion wiederholt (KI + Prompt oder Einfügen erzwingen).
+Verknüpfung zu dieser Seite im Rechtsklick-Menü.
+Tippt den aktuellen Text, die Zwischenablage oder ein Snippet in das Feld.
+Menü auch im deaktivierten Zustand zeigen
+Hält das Menü verfügbar, auch wenn die Hauptfunktion aus ist.
+Wo freischalten
+Nur auf markierten Seiten oder überall (außer den abgewählten).
+Ausgewählte Seiten
+Alle Seiten
+Neuer Prompt
+Wie Zeilenumbrüche getippt werden. Shift+Enter für Chats nutzen, die mit Enter senden.
+Noch keine Regeln. Nutze das Popup auf einer beliebigen Seite, um sie freizuschalten.
+Nicht festgelegt
+Popup öffnen
+Fortschrittsanzeige
+Zeigt Fortschritt, Restzeit, Pause und Stopp beim Tippen.
+Schnell-Prompts
+Umschließen den markierten Text. Nutze <code>{text}</code> dort, wo der Text hin soll. Ziehen zum Sortieren.
+Standardwerte wiederherstellen
+Standard-Prompts wiederherstellen
+Gespeichert ✓
+Tastenkürzel
+Chrome erlaubt bis zu 4 vorgeschlagene Kürzel; weitere legst du auf der Kürzel-Seite fest.
+Seite
+Seiten
+Regeln pro Seite (gelten auch für Subdomains).
+Statistik
+Einrückung ignorieren
+Entfernt Leerzeichen am Zeilenanfang — für Code-Editoren, die selbst einrücken.
+Tippen
+Wahrscheinlichkeit, eine Nachbartaste zu treffen und mit Rücktaste zu korrigieren, wie ein Mensch.
+Textauswahl erzwingen
+Überschreibt CSS user-select: none.
+Einfügen freischalten
+Verhindert, dass die Seite Strg+V auf freigeschalteten Seiten blockiert.
+startet…
+Pause
+Weiter
+Stopp (Esc)
+Aggressiver Modus
+Für hartnäckige Seiten. Neu laden nötig.
+KI-Aufnahme
+Zeichen
+Countdown
+Aktuelle Seite
+Füge hier den zu tippenden Text ein… (Strg+Enter zum Tippen)
+Einfügen erzwingen
+Menschlich
+Intervall
+Das Freischalten ist in den Einstellungen deaktiviert.
+Zeilenumbruch
+Seite nicht unterstützt
+Noch keine Snippets. Klicke auf ＋, um eines zu erstellen.
+Neu laden
+Lade die Seite neu, um alles anzuwenden.
+Snippets suchen…
+Einstellungen
+Name
+Text
+Tempo
+Stopp
+Snippets
+Tippen
+Klicke in das Feld der Seite, dann auf <b>Tippen</b>. Kürzel: <kbd>Strg+Shift+Y</kbd> tippt · <kbd>Alt+Shift+V</kbd> fügt erzwungen ein · <kbd>Esc</kbd> stoppt.
+Tippen
+Ablage
+Tippt den Inhalt der Zwischenablage
+Tippfehler
+Kopieren freischalten
+Markieren, Kopieren, Einfügen und Rechtsklick.
+Ohne Namen
+Als aktuellen Text verwenden
+Variablen: {{date}} {{time}} {{datetime}} {{clipboard}}
+Eigen
+Schnell
+Sofort
+Normal
+Langsam
+KI-Fragen
+getippte Zeichen
+Kopien
+erzwungene Einfügungen
+Tippvorgänge
+MAX
+AUS
+AN
+Tippen gestoppt.
+Kopiert! ($1 Zeichen)
+Bild kopiert!
+Kopieren auf $1 wieder gesperrt
+Snippet gespeichert!
+Kopieren auf $1 freigeschaltet
+Sprache
+Folgt standardmäßig der Browsersprache. Alle Sprachen sind in der Erweiterung enthalten (sofortiger Wechsel, funktioniert offline).
+Automatisch (Browsersprache)
+Schnelle Antwort (Test/Quiz)
+Handle als Experte. Gib mir NUR die richtige, direkte Antwort darauf. Kein Geschwafel, keine langen Erklärungen, nur die Lösung.\n\n{text}
+Korrigieren & professionalisieren
+Korrigiere Grammatik- und Rechtschreibfehler im folgenden Text. Formuliere ihn dann professionell, natürlich und höflich um, ohne den Sinn zu ändern:\n\n„{text}"
+Übersetzen & Nuancen erklären
+Übersetze den folgenden Text. Erkläre nach der Übersetzung kurz Slang, Redewendungen oder kulturelle Nuancen im Original:\n\n{text}
+Erklär es mir, als wäre ich 5
+Erkläre dieses Konzept ganz einfach, als wäre ich Anfänger. Nutze wenn möglich eine Analogie aus dem Alltag:\n\n{text}
+In Stichpunkten zusammenfassen
+Fasse den folgenden Text in kurzen Stichpunkten zusammen und hebe die Hauptideen hervor:\n\n{text}
+🎉 Willkommen bei Digitador+!
+Sofort einsatzbereit, schon in deiner Sprache. <b>1.</b> Öffne das Popup auf einer Seite und aktiviere <b>Kopieren freischalten</b>. <b>2.</b> Klicke in ein Feld, füge deinen Text im Popup ein und drücke <b>Tippen</b>. <b>3.</b> Mit <kbd>Alt+Shift+V</kbd> fügst du erzwungen ein, per Rechtsklick kopierst, tippst und fragst du die KI.

@@ -1,187 +1,56 @@
 #!/usr/bin/env python3
-"""Gera extension/_locales/*/messages.json a partir desta tabela única (pt_BR, en).
-Edite aqui e rode: python3 scripts/locales.py"""
-import json, os
+"""Gera extension/_locales/<idioma>/messages.json a partir de scripts/i18n/.
 
-M = {
- "extName": ("Digitador+ — Desbloqueio de cópia, colar à força e digitação automática", "Digitador+ — Unlock copy, force paste & auto typer"),
- "extShort": ("Digitador+", "Digitador+"),
- "extDesc": ("Libera copiar, colar e clique direito em sites protegidos. Digita texto letra a letra, cola à força e envia para chats de IA.",
-             "Unlocks copy, paste and right-click on protected sites. Types text letter by letter, force-pastes and sends to AI chats."),
- "cmdTypeDraft": ("Digitar o texto atual no campo selecionado", "Type the current text into the focused field"),
- "cmdTypeClipboard": ("Digitar a área de transferência (letra a letra)", "Type the clipboard (letter by letter)"),
- "cmdForcePaste": ("📋 Colar à força", "📋 Force paste"),
- "cmdToggleUnlock": ("Liberar/bloquear cópia no site atual", "Toggle copy unlock on current site"),
- "cmdCapture": ("📸 Capturar área para IA", "📸 Screenshot area for AI"),
- "cmdSendLastAi": ("🎯 Enviar seleção para a última aba de IA", "🎯 Send selection to last AI tab"),
- "cmdRepeat": ("⚡ Repetir última ação", "⚡ Repeat last action"),
- "cmdStop": ("⏹ Parar digitação", "⏹ Stop typing"),
+  keys.txt      -> uma chave por linha (ordem fixa)
+  <idioma>.txt  -> uma mensagem por linha, na mesma ordem ("\\n" = quebra de linha)
 
- "cancel": ("Cancelar", "Cancel"), "save": ("Salvar", "Save"), "edit": ("Editar", "Edit"), "delete": ("Excluir", "Delete"),
- "confirmDelete": ("Excluir este item?", "Delete this item?"),
- "confirmReset": ("Restaurar os padrões? Esta ação não pode ser desfeita.", "Restore defaults? This cannot be undone."),
+Valida: número de linhas, marcadores ($1, {text}, {{...}}, <b>, <kbd>, <code>)
+e limites da Chrome Web Store (nome <= 75, descrição <= 132 caracteres).
+Uso: python3 scripts/locales.py
+"""
+import json, os, re, sys
 
- "captureHint": ("Arraste para selecionar uma área · Esc cancela", "Drag to select an area · Esc cancels"),
- "captureCopyOnly": ("Só copiar", "Copy only"),
+HERE = os.path.dirname(os.path.abspath(__file__))
+I18N = os.path.join(HERE, "i18n")
+OUT = os.path.join(HERE, "..", "extension", "_locales")
+TOKENS = re.compile(r"\$\d|\{text\}|<\/?(?:b|kbd|code)>")
 
- "errAiBox": ("Não encontrei a caixa de mensagem do chat. O texto foi copiado — cole com Ctrl+V.", "Couldn't find the chat box. Text was copied — paste with Ctrl+V."),
- "errBusy": ("Já existe uma digitação em andamento.", "Typing is already in progress."),
- "errClipboardEmpty": ("A área de transferência está vazia.", "The clipboard is empty."),
- "errCopyImage": ("Não foi possível copiar a imagem.", "Couldn't copy the image."),
- "errDebugger": ("Não foi possível iniciar o modo nativo (feche o DevTools desta aba).", "Couldn't start native mode (close DevTools on this tab)."),
- "errEmpty": ("Escreva ou cole um texto primeiro.", "Write or paste some text first."),
- "errNoField": ("Clique em um campo de texto antes.", "Click on a text field first."),
- "errNoImage": ("Nenhuma imagem encontrada aqui.", "No image found here."),
- "errNoSelection": ("Selecione um texto primeiro.", "Select some text first."),
- "errNotSupported": ("Esta página não permite extensões.", "This page doesn't allow extensions."),
- "errNothingToCopy": ("Nada para copiar aqui.", "Nothing to copy here."),
+def unesc(s):
+    return re.sub(r"\\(.)", lambda m: "\n" if m.group(1) == "n" else m.group(1), s)
 
- "menuAskAi": ("🤖 Perguntar à IA", "🤖 Ask AI"),
- "menuCapture": ("📸 Capturar área para IA", "📸 Screenshot area for AI"),
- "menuCopyImage": ("🖼️ Copiar imagem", "🖼️ Copy image"),
- "menuCopyText": ("📄 Copiar texto", "📄 Copy text"),
- "menuForcePaste": ("📋 Colar à força", "📋 Force paste"),
- "menuJustText": ("Só o texto", "Just the text"),
- "menuLastAi": ("Última aba de IA", "Last AI tab"),
- "menuRepeat": ("Repetir", "Repeat"),
- "menuSaveSnippet": ("💾 Salvar seleção como snippet", "💾 Save selection as snippet"),
- "menuSettings": ("⚙️ Configurações", "⚙️ Settings"),
- "menuType": ("⌨️ Digitar", "⌨️ Type"),
- "menuTypeClipboard": ("Área de transferência", "Clipboard"),
- "menuTypeDraft": ("Texto atual", "Current text"),
- "menuUnlockSite": ("Liberar cópia neste site", "Unlock copy on this site"),
- "newlineSkip": ("Ignorar", "Ignore"),
-
- "optAction": ("Ação", "Action"), "optShortcut": ("Atalho", "Shortcut"),
- "optAddPrompt": ("Novo prompt", "New prompt"),
- "optAddSite": ("Adicionar", "Add"),
- "optAi": ("Chats de IA", "AI chats"),
- "optAiHint": ("Escolha quais chats aparecem no menu \"Perguntar à IA\" e na captura de tela. Arraste para reordenar.", "Choose which chats appear in \"Ask AI\" and the screenshot menu. Drag to reorder."),
- "optAiAutoSend": ("Enviar automaticamente", "Send automatically"),
- "optAiAutoSendHint": ("Depois de preencher a mensagem, aperta enviar sozinho.", "Press send after filling the message."),
- "optAiReuse": ("Reaproveitar aba aberta", "Reuse open tab"),
- "optAiReuseHint": ("Usa uma aba já aberta do chat em vez de abrir outra.", "Use an already open chat tab instead of opening a new one."),
- "optBackup": ("Backup", "Backup"),
- "optBackupHint": ("Exporte ou importe configurações, sites, snippets e prompts.", "Export or import settings, sites, snippets and prompts."),
- "optCountdownHint": ("Tempo para você clicar no campo antes de começar.", "Time to click the field before typing starts."),
- "optEditShortcuts": ("Editar atalhos", "Edit shortcuts"),
- "optEngine": ("Motor de digitação", "Typing engine"),
- "optEngineDom": ("Padrão", "Standard"),
- "optEngineNative": ("Nativo", "Native"),
- "optEngineHint": ("<b>Padrão</b>: eventos simulados, funciona na maioria dos sites. <b>Nativo</b>: usa o protocolo de depuração do Chrome para gerar teclas reais (isTrusted) — passa por verificações anti-bot, mas mostra o aviso \"está depurando este navegador\".",
-                   "<b>Standard</b>: simulated events, works on most sites. <b>Native</b>: uses Chrome's debugging protocol to send real keystrokes (isTrusted) — bypasses anti-bot checks but shows the \"is debugging this browser\" bar."),
- "optExport": ("Exportar", "Export"),
- "optGeneral": ("Geral", "General"),
- "optHumanizeHint": ("Pausas naturais após pontuação, espaços e de vez em quando.", "Natural pauses after punctuation, spaces and now and then."),
- "optImport": ("Importar", "Import"),
- "optImportFail": ("Arquivo inválido.", "Invalid file."),
- "optImportOk": ("Backup importado!", "Backup imported!"),
- "optIndicator": ("Mostrar indicador de status", "Show status indicator"),
- "optIndicatorHint": ("Bolinha verde no canto inferior esquerdo quando a cópia está liberada no site.", "Green dot at the bottom-left when copy is unlocked on the site."),
- "optIntervalHint": ("Atraso aleatório entre cada tecla.", "Random delay between keystrokes."),
- "optMaster": ("Habilitar cópia de texto protegido", "Enable copying protected text"),
- "optMasterHint": ("Função principal: libera selecionar, copiar, colar e clique direito em sites com proteção. Pode alterar o comportamento de alguns sites — desative se não precisar.",
-                   "Main feature: re-enables select, copy, paste and right-click on protected sites. May change some sites' behavior — turn off if you don't need it."),
- "optMenu": ("Menu de contexto", "Context menu"),
- "optMenuAskAiHint": ("Envia o texto selecionado para um chat de IA, com prompts rápidos.", "Send selected text to an AI chat, with quick prompts."),
- "optMenuCaptureHint": ("Seleciona uma área da tela, copia a imagem e envia para a IA.", "Select a screen area, copy the image and send it to the AI."),
- "optMenuCopyImageHint": ("Copia imagens protegidas (inclusive escondidas atrás de camadas e fundos CSS).", "Copy protected images (even behind overlays and CSS backgrounds)."),
- "optMenuCopyTextHint": ("Copia o texto do elemento clicado sem injetar scripts que quebram o site.", "Copy the clicked element's text without injecting scripts that break the site."),
- "optMenuForcePasteHint": ("Cola em campos que bloqueiam colar (inputs, editores ricos, Monaco/CodeMirror/Ace, Google Docs, iframes). Sem limite diário.",
-                           "Paste into fields that block pasting (inputs, rich editors, Monaco/CodeMirror/Ace, Google Docs, iframes). No daily limit."),
- "optMenuRepeatHint": ("Item que repete a última ação (IA + prompt, ou colar à força).", "Item that repeats your last action (AI + prompt, or force paste)."),
- "optMenuSettingsHint": ("Atalho para esta página no clique direito.", "Shortcut to this page in the right-click menu."),
- "optMenuTypeHint": ("Digita o texto atual, a área de transferência ou um snippet no campo.", "Type the current text, clipboard or a snippet into the field."),
- "optMenuWhenOff": ("Mostrar menu mesmo desativado", "Show menu when deactivated"),
- "optMenuWhenOffHint": ("Mantém o menu disponível mesmo com a função principal desligada.", "Keep the menu available even with the main feature off."),
- "optMode": ("Onde liberar", "Where to unlock"),
- "optModeHint": ("Só nos sites que você marcar, ou em todos (exceto os desmarcados).", "Only on sites you mark, or everywhere (except unmarked ones)."),
- "optModeSites": ("Sites escolhidos", "Chosen sites"),
- "optModeGlobal": ("Todos os sites", "All sites"),
- "optNewPrompt": ("Novo prompt", "New prompt"),
- "optNewlineHint": ("Como digitar quebras de linha. Use Shift+Enter em chats que enviam com Enter.", "How to type line breaks. Use Shift+Enter in chats that send on Enter."),
- "optNoSites": ("Nenhuma regra ainda. Use o popup em qualquer site para liberar.", "No rules yet. Use the popup on any site to unlock it."),
- "optNotSet": ("Não definido", "Not set"),
- "optOpenPopup": ("Abrir o popup", "Open the popup"),
- "optOverlay": ("Painel de progresso", "Progress panel"),
- "optOverlayHint": ("Mostra progresso, tempo restante, pausar e parar durante a digitação.", "Shows progress, time left, pause and stop while typing."),
- "optPrompts": ("Prompts rápidos", "Quick prompts"),
- "optPromptsHint": ("Envolvem o texto selecionado. Use <code>{text}</code> onde o texto deve entrar. Arraste para reordenar.", "Wrap the selected text. Use <code>{text}</code> where the text goes. Drag to reorder."),
- "optReset": ("Restaurar padrões", "Restore defaults"),
- "optResetPrompts": ("Restaurar prompts padrão", "Restore default prompts"),
- "optSaved": ("Salvo ✓", "Saved ✓"),
- "optShortcuts": ("Atalhos", "Shortcuts"),
- "optShortcutsHint": ("O Chrome permite definir até 4 atalhos sugeridos; os demais você define na página de atalhos.", "Chrome allows up to 4 suggested shortcuts; set the others on the shortcuts page."),
- "optSite": ("Site", "Site"),
- "optSites": ("Sites", "Sites"),
- "optSitesHint": ("Regras por site (valem também para subdomínios).", "Per-site rules (also apply to subdomains)."),
- "optStats": ("Estatísticas", "Statistics"),
- "optStripIndent": ("Ignorar indentação", "Ignore indentation"),
- "optStripIndentHint": ("Remove espaços no início das linhas — para editores de código que indentam sozinhos.", "Removes leading spaces — for code editors that auto-indent."),
- "optTyping": ("Digitação", "Typing"),
- "optTyposHint": ("Chance de errar uma tecla vizinha e corrigir com Backspace, como uma pessoa.", "Chance to hit a neighbor key and fix it with Backspace, like a person."),
- "optUnlockCss": ("Forçar seleção de texto", "Force text selection"),
- "optUnlockCssHint": ("Sobrescreve o CSS user-select: none.", "Overrides CSS user-select: none."),
- "optUnlockPaste": ("Liberar colar", "Unlock paste"),
- "optUnlockPasteHint": ("Impede que o site bloqueie Ctrl+V nos sites liberados.", "Stops the site from blocking Ctrl+V on unlocked sites."),
-
- "overlayCountdown": ("começando…", "starting…"),
- "overlayPause": ("Pausar", "Pause"), "overlayResume": ("Continuar", "Resume"), "overlayStop": ("Parar (Esc)", "Stop (Esc)"),
-
- "popupAggressive": ("Modo agressivo", "Aggressive mode"),
- "popupAggressiveHint": ("Para sites teimosos. Requer recarregar.", "For stubborn sites. Requires reload."),
- "popupCapture": ("Capturar p/ IA", "Screenshot for AI"),
- "popupChars": ("caracteres", "characters"),
- "popupCountdown": ("Contagem", "Countdown"),
- "popupCurrentSite": ("Site atual", "Current site"),
- "popupDraftPlaceholder": ("Cole aqui o texto que será digitado… (Ctrl+Enter para digitar)", "Paste the text to be typed here… (Ctrl+Enter to type)"),
- "popupForcePaste": ("Colar à força", "Force paste"),
- "popupHumanize": ("Humanizar", "Humanize"),
- "popupInterval": ("Intervalo", "Interval"),
- "popupMasterOff": ("O desbloqueio está desligado nas configurações.", "Unlocking is turned off in settings."),
- "popupNewline": ("Quebra de linha", "Line break"),
- "popupNoSite": ("Página não suportada", "Unsupported page"),
- "popupNoSnippets": ("Nenhum snippet ainda. Clique em ＋ para criar.", "No snippets yet. Click ＋ to create one."),
- "popupReload": ("Recarregar", "Reload"),
- "popupReloadNeeded": ("Recarregue a página para aplicar totalmente.", "Reload the page to fully apply."),
- "popupSearch": ("Buscar snippets…", "Search snippets…"),
- "popupSettings": ("Configurações", "Settings"),
- "popupSnippetName": ("Nome", "Name"),
- "popupSnippetText": ("Texto", "Text"),
- "popupSpeed": ("Velocidade", "Speed"),
- "popupStop": ("Parar", "Stop"),
- "popupTabSnippets": ("Snippets", "Snippets"),
- "popupTabType": ("Digitar", "Type"),
- "popupTip": ("Clique no campo do site, depois em <b>Digitar</b>. Atalhos: <kbd>Ctrl+Shift+Y</kbd> digita · <kbd>Alt+Shift+V</kbd> cola à força · <kbd>Esc</kbd> para.",
-              "Click the site's field, then <b>Type</b>. Shortcuts: <kbd>Ctrl+Shift+Y</kbd> types · <kbd>Alt+Shift+V</kbd> force-pastes · <kbd>Esc</kbd> stops."),
- "popupType": ("Digitar", "Type"),
- "popupTypeClipboard": ("Clipboard", "Clipboard"),
- "popupTypeClipboardHint": ("Digita o conteúdo da área de transferência", "Types the clipboard content"),
- "popupTypos": ("Erros", "Typos"),
- "popupUnlock": ("Liberar cópia", "Unlock copy"),
- "popupUnlockHint": ("Selecionar, copiar, colar e clique direito.", "Select, copy, paste and right-click."),
- "popupUntitled": ("Sem nome", "Untitled"),
- "popupUseAsDraft": ("Usar como texto atual", "Use as current text"),
- "popupVarsHint": ("Variáveis: {{data}} {{hora}} {{datahora}} {{clipboard}}", "Variables: {{date}} {{time}} {{datetime}} {{clipboard}}"),
-
- "speedCustom": ("Pers.", "Custom"), "speedFast": ("Rápido", "Fast"), "speedInstant": ("Instant.", "Instant"),
- "speedNormal": ("Normal", "Normal"), "speedSlow": ("Lento", "Slow"),
- "statAsks": ("perguntas à IA", "AI questions"), "statChars": ("caracteres digitados", "characters typed"),
- "statCopies": ("cópias", "copies"), "statPastes": ("colagens forçadas", "force pastes"), "statRuns": ("digitações", "typing runs"),
- "statusMax": ("MÁXIMO", "MAX"), "statusOff": ("DESLIGADO", "OFF"), "statusOn": ("LIBERADO", "ON"),
- "statusStopped": ("Digitação interrompida.", "Typing stopped."),
- "toastCopied": ("Copiado! ($1 caracteres)", "Copied! ($1 characters)"),
- "toastImageCopied": ("Imagem copiada!", "Image copied!"),
- "toastLocked": ("Cópia bloqueada de novo em $1", "Copy locked again on $1"),
- "toastSnippetSaved": ("Snippet salvo!", "Snippet saved!"),
- "toastUnlocked": ("Cópia liberada em $1", "Copy unlocked on $1"),
-}
-
-root = os.path.join(os.path.dirname(__file__), "..", "extension", "_locales")
-for idx, loc in enumerate(["pt_BR", "en"]):
-    os.makedirs(os.path.join(root, loc), exist_ok=True)
-    out = {k: {"message": v[idx]} for k, v in sorted(M.items())}
-    with open(os.path.join(root, loc, "messages.json"), "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=2)
+keys = open(os.path.join(I18N, "keys.txt"), encoding="utf-8").read().splitlines()
+en = None
+errors = []
+locales = sorted(f[:-4] for f in os.listdir(I18N) if f.endswith(".txt") and f != "keys.txt")
+for loc in ["en"] + [l for l in locales if l != "en"]:
+    lines = open(os.path.join(I18N, loc + ".txt"), encoding="utf-8").read().splitlines()
+    if len(lines) != len(keys):
+        errors.append(f"{loc}: {len(lines)} linhas, esperado {len(keys)}")
+        continue
+    msgs = dict(zip(keys, map(unesc, lines)))
+    if en is None:
+        en = msgs
+    for k in keys:
+        a, b = sorted(TOKENS.findall(en[k])), sorted(TOKENS.findall(msgs[k]))
+        if a != b:
+            errors.append(f"{loc}:{k}: marcadores {b} != {a}")
+        if not msgs[k].strip():
+            errors.append(f"{loc}:{k}: vazio")
+    if len(msgs["extName"]) > 75:
+        errors.append(f"{loc}: extName com {len(msgs['extName'])} > 75")
+    if len(msgs["extDesc"]) > 132:
+        errors.append(f"{loc}: extDesc com {len(msgs['extDesc'])} > 132")
+    os.makedirs(os.path.join(OUT, loc), exist_ok=True)
+    with open(os.path.join(OUT, loc, "messages.json"), "w", encoding="utf-8") as f:
+        json.dump({k: {"message": msgs[k]} for k in keys}, f, ensure_ascii=False, indent=1)
         f.write("\n")
-print(len(M), "mensagens")
+
+# lista de idiomas para o seletor nas opções
+with open(os.path.join(OUT, "..", "lib", "languages.js"), "w", encoding="utf-8") as f:
+    f.write("// Gerado por scripts/locales.py — não edite à mão.\n")
+    f.write("globalThis.DP_LOCALES = " + json.dumps(locales) + ";\n")
+
+if errors:
+    print("\n".join(errors))
+    sys.exit(1)
+print(f"{len(locales)} idiomas, {len(keys)} mensagens")

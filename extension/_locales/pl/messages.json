@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Odblokuj kopiowanie, wymuś wklejanie i autopisanie"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Odblokowuje kopiowanie, wklejanie i prawy klik na chronionych stronach. Pisze tekst litera po literze i wysyła do czatów AI."
+ },
+ "cmdTypeDraft": {
+  "message": "Wpisz bieżący tekst w aktywne pole"
+ },
+ "cmdTypeClipboard": {
+  "message": "Wpisz zawartość schowka (litera po literze)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Wymuś wklejenie"
+ },
+ "cmdToggleUnlock": {
+  "message": "Włącz/wyłącz odblokowanie kopiowania na bieżącej stronie"
+ },
+ "cmdCapture": {
+  "message": "📸 Zrzut obszaru dla AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Wyślij zaznaczenie do ostatniej karty AI"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Powtórz ostatnią akcję"
+ },
+ "cmdStop": {
+  "message": "⏹ Zatrzymaj pisanie"
+ },
+ "cancel": {
+  "message": "Anuluj"
+ },
+ "save": {
+  "message": "Zapisz"
+ },
+ "edit": {
+  "message": "Edytuj"
+ },
+ "delete": {
+  "message": "Usuń"
+ },
+ "confirmDelete": {
+  "message": "Usunąć ten element?"
+ },
+ "confirmReset": {
+  "message": "Przywrócić ustawienia domyślne? Tej operacji nie można cofnąć."
+ },
+ "captureHint": {
+  "message": "Przeciągnij, aby zaznaczyć obszar · Esc anuluje"
+ },
+ "captureCopyOnly": {
+  "message": "Tylko kopiuj"
+ },
+ "errAiBox": {
+  "message": "Nie znaleziono pola czatu. Tekst został skopiowany — wklej go Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Pisanie już trwa."
+ },
+ "errClipboardEmpty": {
+  "message": "Schowek jest pusty."
+ },
+ "errCopyImage": {
+  "message": "Nie udało się skopiować obrazu."
+ },
+ "errDebugger": {
+  "message": "Nie udało się uruchomić trybu natywnego (zamknij DevTools w tej karcie)."
+ },
+ "errEmpty": {
+  "message": "Najpierw napisz lub wklej tekst."
+ },
+ "errNoField": {
+  "message": "Najpierw kliknij pole tekstowe."
+ },
+ "errNoImage": {
+  "message": "Nie znaleziono tu obrazu."
+ },
+ "errNoSelection": {
+  "message": "Najpierw zaznacz tekst."
+ },
+ "errNotSupported": {
+  "message": "Ta strona nie pozwala na rozszerzenia."
+ },
+ "errNothingToCopy": {
+  "message": "Nie ma tu nic do skopiowania."
+ },
+ "menuAskAi": {
+  "message": "🤖 Zapytaj AI"
+ },
+ "menuCapture": {
+  "message": "📸 Zrzut obszaru dla AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Kopiuj obraz"
+ },
+ "menuCopyText": {
+  "message": "📄 Kopiuj tekst"
+ },
+ "menuForcePaste": {
+  "message": "📋 Wymuś wklejenie"
+ },
+ "menuJustText": {
+  "message": "Sam tekst"
+ },
+ "menuLastAi": {
+  "message": "Ostatnia karta AI"
+ },
+ "menuRepeat": {
+  "message": "Powtórz"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Zapisz zaznaczenie jako snippet"
+ },
+ "menuSettings": {
+  "message": "⚙️ Ustawienia"
+ },
+ "menuType": {
+  "message": "⌨️ Wpisz"
+ },
+ "menuTypeClipboard": {
+  "message": "Schowek"
+ },
+ "menuTypeDraft": {
+  "message": "Bieżący tekst"
+ },
+ "menuUnlockSite": {
+  "message": "Odblokuj kopiowanie na tej stronie"
+ },
+ "newlineSkip": {
+  "message": "Pomiń"
+ },
+ "optAction": {
+  "message": "Akcja"
+ },
+ "optShortcut": {
+  "message": "Skrót"
+ },
+ "optAddPrompt": {
+  "message": "Nowy prompt"
+ },
+ "optAddSite": {
+  "message": "Dodaj"
+ },
+ "optAi": {
+  "message": "Czaty AI"
+ },
+ "optAiHint": {
+  "message": "Wybierz czaty widoczne w „Zapytaj AI” i w menu zrzutu. Przeciągnij, aby zmienić kolejność."
+ },
+ "optAiAutoSend": {
+  "message": "Wysyłaj automatycznie"
+ },
+ "optAiAutoSendHint": {
+  "message": "Naciska „wyślij” po wypełnieniu wiadomości."
+ },
+ "optAiReuse": {
+  "message": "Używaj otwartej karty"
+ },
+ "optAiReuseHint": {
+  "message": "Korzysta z już otwartej karty czatu zamiast otwierać nową."
+ },
+ "optBackup": {
+  "message": "Kopia zapasowa"
+ },
+ "optBackupHint": {
+  "message": "Eksportuj lub importuj ustawienia, strony, snippety i prompty."
+ },
+ "optCountdownHint": {
+  "message": "Czas na kliknięcie pola przed rozpoczęciem pisania."
+ },
+ "optEditShortcuts": {
+  "message": "Edytuj skróty"
+ },
+ "optEngine": {
+  "message": "Silnik pisania"
+ },
+ "optEngineDom": {
+  "message": "Standardowy"
+ },
+ "optEngineNative": {
+  "message": "Natywny"
+ },
+ "optEngineHint": {
+  "message": "<b>Standardowy</b>: symulowane zdarzenia, działa na większości stron. <b>Natywny</b>: używa protokołu debugowania Chrome do prawdziwych naciśnięć (isTrusted) — omija zabezpieczenia antybotowe, ale pokazuje pasek „debuguje tę przeglądarkę”."
+ },
+ "optExport": {
+  "message": "Eksportuj"
+ },
+ "optGeneral": {
+  "message": "Ogólne"
+ },
+ "optHumanizeHint": {
+  "message": "Naturalne pauzy po interpunkcji, spacjach i od czasu do czasu."
+ },
+ "optImport": {
+  "message": "Importuj"
+ },
+ "optImportFail": {
+  "message": "Nieprawidłowy plik."
+ },
+ "optImportOk": {
+  "message": "Kopia zapasowa zaimportowana!"
+ },
+ "optIndicator": {
+  "message": "Pokaż wskaźnik stanu"
+ },
+ "optIndicatorHint": {
+  "message": "Zielona kropka w lewym dolnym rogu, gdy kopiowanie na stronie jest odblokowane."
+ },
+ "optIntervalHint": {
+  "message": "Losowe opóźnienie między naciśnięciami."
+ },
+ "optMaster": {
+  "message": "Zezwalaj na kopiowanie chronionego tekstu"
+ },
+ "optMasterHint": {
+  "message": "Główna funkcja: przywraca zaznaczanie, kopiowanie, wklejanie i prawy klik na chronionych stronach. Może zmienić działanie niektórych stron — wyłącz, jeśli niepotrzebna."
+ },
+ "optMenu": {
+  "message": "Menu kontekstowe"
+ },
+ "optMenuAskAiHint": {
+  "message": "Wysyła zaznaczony tekst do czatu AI z szybkimi promptami."
+ },
+ "optMenuCaptureHint": {
+  "message": "Zaznacz obszar ekranu, skopiuj obraz i wyślij go do AI."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Kopiuje chronione obrazy (także pod warstwami i tłami CSS)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Kopiuje tekst klikniętego elementu bez wstrzykiwania skryptów psujących stronę."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Wkleja w pola blokujące wklejanie (inputy, edytory tekstu sformatowanego, Monaco/CodeMirror/Ace, Google Docs, iframe). Bez dziennego limitu."
+ },
+ "optMenuRepeatHint": {
+  "message": "Pozycja powtarzająca ostatnią akcję (AI + prompt lub wymuszone wklejenie)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Skrót do tej strony w menu prawego kliknięcia."
+ },
+ "optMenuTypeHint": {
+  "message": "Wpisuje bieżący tekst, schowek lub snippet w pole."
+ },
+ "optMenuWhenOff": {
+  "message": "Pokazuj menu nawet po wyłączeniu"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Menu pozostaje dostępne, nawet gdy główna funkcja jest wyłączona."
+ },
+ "optMode": {
+  "message": "Gdzie odblokować"
+ },
+ "optModeHint": {
+  "message": "Tylko na zaznaczonych stronach lub wszędzie (oprócz odznaczonych)."
+ },
+ "optModeSites": {
+  "message": "Wybrane strony"
+ },
+ "optModeGlobal": {
+  "message": "Wszystkie strony"
+ },
+ "optNewPrompt": {
+  "message": "Nowy prompt"
+ },
+ "optNewlineHint": {
+  "message": "Jak wpisywać nowe linie. W czatach wysyłających Enterem użyj Shift+Enter."
+ },
+ "optNoSites": {
+  "message": "Brak reguł. Użyj okienka na dowolnej stronie, aby ją odblokować."
+ },
+ "optNotSet": {
+  "message": "Nie ustawiono"
+ },
+ "optOpenPopup": {
+  "message": "Otwórz okienko"
+ },
+ "optOverlay": {
+  "message": "Panel postępu"
+ },
+ "optOverlayHint": {
+  "message": "Pokazuje postęp, pozostały czas, pauzę i stop podczas pisania."
+ },
+ "optPrompts": {
+  "message": "Szybkie prompty"
+ },
+ "optPromptsHint": {
+  "message": "Otaczają zaznaczony tekst. Użyj <code>{text}</code> w miejscu tekstu. Przeciągnij, aby zmienić kolejność."
+ },
+ "optReset": {
+  "message": "Przywróć domyślne"
+ },
+ "optResetPrompts": {
+  "message": "Przywróć domyślne prompty"
+ },
+ "optSaved": {
+  "message": "Zapisano ✓"
+ },
+ "optShortcuts": {
+  "message": "Skróty"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome pozwala na maks. 4 sugerowane skróty; pozostałe ustaw na stronie skrótów."
+ },
+ "optSite": {
+  "message": "Strona"
+ },
+ "optSites": {
+  "message": "Strony"
+ },
+ "optSitesHint": {
+  "message": "Reguły dla stron (obejmują też subdomeny)."
+ },
+ "optStats": {
+  "message": "Statystyki"
+ },
+ "optStripIndent": {
+  "message": "Ignoruj wcięcia"
+ },
+ "optStripIndentHint": {
+  "message": "Usuwa spacje na początku linii — dla edytorów kodu, które same robią wcięcia."
+ },
+ "optTyping": {
+  "message": "Pisanie"
+ },
+ "optTyposHint": {
+  "message": "Szansa na trafienie sąsiedniego klawisza i poprawkę Backspace, jak człowiek."
+ },
+ "optUnlockCss": {
+  "message": "Wymuś zaznaczanie tekstu"
+ },
+ "optUnlockCssHint": {
+  "message": "Nadpisuje CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Odblokuj wklejanie"
+ },
+ "optUnlockPasteHint": {
+  "message": "Nie pozwala stronie blokować Ctrl+V na odblokowanych stronach."
+ },
+ "overlayCountdown": {
+  "message": "start…"
+ },
+ "overlayPause": {
+  "message": "Pauza"
+ },
+ "overlayResume": {
+  "message": "Wznów"
+ },
+ "overlayStop": {
+  "message": "Stop (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Tryb agresywny"
+ },
+ "popupAggressiveHint": {
+  "message": "Dla upartych stron. Wymaga odświeżenia."
+ },
+ "popupCapture": {
+  "message": "Zrzut dla AI"
+ },
+ "popupChars": {
+  "message": "znaków"
+ },
+ "popupCountdown": {
+  "message": "Odliczanie"
+ },
+ "popupCurrentSite": {
+  "message": "Bieżąca strona"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Wklej tu tekst do wpisania… (Ctrl+Enter, aby wpisać)"
+ },
+ "popupForcePaste": {
+  "message": "Wymuś wklejenie"
+ },
+ "popupHumanize": {
+  "message": "Jak człowiek"
+ },
+ "popupInterval": {
+  "message": "Odstęp"
+ },
+ "popupMasterOff": {
+  "message": "Odblokowanie jest wyłączone w ustawieniach."
+ },
+ "popupNewline": {
+  "message": "Nowa linia"
+ },
+ "popupNoSite": {
+  "message": "Strona nieobsługiwana"
+ },
+ "popupNoSnippets": {
+  "message": "Brak snippetów. Kliknij ＋, aby dodać."
+ },
+ "popupReload": {
+  "message": "Odśwież"
+ },
+ "popupReloadNeeded": {
+  "message": "Odśwież stronę, aby w pełni zastosować."
+ },
+ "popupSearch": {
+  "message": "Szukaj snippetów…"
+ },
+ "popupSettings": {
+  "message": "Ustawienia"
+ },
+ "popupSnippetName": {
+  "message": "Nazwa"
+ },
+ "popupSnippetText": {
+  "message": "Tekst"
+ },
+ "popupSpeed": {
+  "message": "Szybkość"
+ },
+ "popupStop": {
+  "message": "Stop"
+ },
+ "popupTabSnippets": {
+  "message": "Snippety"
+ },
+ "popupTabType": {
+  "message": "Pisanie"
+ },
+ "popupTip": {
+  "message": "Kliknij pole na stronie, a potem <b>Wpisz</b>. Skróty: <kbd>Ctrl+Shift+Y</kbd> wpisuje · <kbd>Alt+Shift+V</kbd> wymusza wklejenie · <kbd>Esc</kbd> zatrzymuje."
+ },
+ "popupType": {
+  "message": "Wpisz"
+ },
+ "popupTypeClipboard": {
+  "message": "Schowek"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Wpisuje zawartość schowka"
+ },
+ "popupTypos": {
+  "message": "Literówki"
+ },
+ "popupUnlock": {
+  "message": "Odblokuj kopiowanie"
+ },
+ "popupUnlockHint": {
+  "message": "Zaznaczanie, kopiowanie, wklejanie i prawy klik."
+ },
+ "popupUntitled": {
+  "message": "Bez nazwy"
+ },
+ "popupUseAsDraft": {
+  "message": "Użyj jako bieżący tekst"
+ },
+ "popupVarsHint": {
+  "message": "Zmienne: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Własna"
+ },
+ "speedFast": {
+  "message": "Szybko"
+ },
+ "speedInstant": {
+  "message": "Natychm."
+ },
+ "speedNormal": {
+  "message": "Normalnie"
+ },
+ "speedSlow": {
+  "message": "Wolno"
+ },
+ "statAsks": {
+  "message": "pytań do AI"
+ },
+ "statChars": {
+  "message": "wpisanych znaków"
+ },
+ "statCopies": {
+  "message": "kopii"
+ },
+ "statPastes": {
+  "message": "wymuszonych wklejeń"
+ },
+ "statRuns": {
+  "message": "sesji pisania"
+ },
+ "statusMax": {
+  "message": "MAKS"
+ },
+ "statusOff": {
+  "message": "WYŁ"
+ },
+ "statusOn": {
+  "message": "WŁ"
+ },
+ "statusStopped": {
+  "message": "Pisanie zatrzymane."
+ },
+ "toastCopied": {
+  "message": "Skopiowano! ($1 znaków)"
+ },
+ "toastImageCopied": {
+  "message": "Obraz skopiowany!"
+ },
+ "toastLocked": {
+  "message": "Kopiowanie ponownie zablokowane na $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Snippet zapisany!"
+ },
+ "toastUnlocked": {
+  "message": "Kopiowanie odblokowane na $1"
+ },
+ "optLanguage": {
+  "message": "Język"
+ },
+ "optLanguageHint": {
+  "message": "Domyślnie zgodny z językiem przeglądarki. Wszystkie języki są w rozszerzeniu (natychmiastowa zmiana, działa offline)."
+ },
+ "optLanguageAuto": {
+  "message": "Automatycznie (język przeglądarki)"
+ },
+ "promptQuizName": {
+  "message": "Szybka odpowiedź (test/quiz)"
+ },
+ "promptQuizText": {
+  "message": "Działaj jak ekspert. Podaj mi WYŁĄCZNIE poprawną, bezpośrednią odpowiedź. Bez lania wody i długich wyjaśnień, tylko rozwiązanie.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Popraw i uprofesjonalnij"
+ },
+ "promptFixText": {
+  "message": "Popraw błędy gramatyczne i ortograficzne w poniższym tekście. Następnie przepisz go tak, by brzmiał profesjonalnie, naturalnie i uprzejmie, zachowując sens:\n\n„{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Przetłumacz i wyjaśnij niuanse"
+ },
+ "promptTranslateText": {
+  "message": "Przetłumacz poniższy tekst. Po tłumaczeniu krótko wyjaśnij slang, idiomy lub niuanse kulturowe oryginału:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Wyjaśnij jak pięciolatkowi"
+ },
+ "promptEli5Text": {
+  "message": "Wyjaśnij to pojęcie bardzo prostymi słowami, jak początkującemu. Jeśli możesz, użyj analogii z życia:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Streść w punktach"
+ },
+ "promptSummaryText": {
+  "message": "Streść poniższy tekst w krótkich punktach, podkreślając główne myśli:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Witaj w Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Gotowe do użycia, od razu w Twoim języku. <b>1.</b> Otwórz okienko na dowolnej stronie i włącz <b>Odblokuj kopiowanie</b>. <b>2.</b> Kliknij pole, wklej tekst w okienku i naciśnij <b>Wpisz</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> wymusza wklejenie, a prawy klik pozwala kopiować, wpisywać i pytać AI."
+ }
+}

@@ -1,0 +1,187 @@
+Digitador+ — Sblocca copia, incolla forzato e digitazione automatica
+Digitador+
+Sblocca copia, incolla e clic destro sui siti protetti. Digita testo lettera per lettera, incolla a forza e invia alle chat IA.
+Digita il testo attuale nel campo attivo
+Digita gli appunti (lettera per lettera)
+📋 Incolla forzato
+Attiva/disattiva lo sblocco della copia sul sito attuale
+📸 Cattura area per l'IA
+🎯 Invia la selezione all'ultima scheda IA
+⚡ Ripeti l'ultima azione
+⏹ Interrompi la digitazione
+Annulla
+Salva
+Modifica
+Elimina
+Eliminare questo elemento?
+Ripristinare le impostazioni predefinite? L'operazione non è reversibile.
+Trascina per selezionare un'area · Esc annulla
+Solo copia
+Casella della chat non trovata. Il testo è stato copiato — incollalo con Ctrl+V.
+È già in corso una digitazione.
+Gli appunti sono vuoti.
+Impossibile copiare l'immagine.
+Impossibile avviare la modalità nativa (chiudi i DevTools in questa scheda).
+Scrivi o incolla prima un testo.
+Fai prima clic su un campo di testo.
+Nessuna immagine trovata qui.
+Seleziona prima un testo.
+Questa pagina non consente estensioni.
+Niente da copiare qui.
+🤖 Chiedi all'IA
+📸 Cattura area per l'IA
+🖼️ Copia immagine
+📄 Copia testo
+📋 Incolla forzato
+Solo il testo
+Ultima scheda IA
+Ripeti
+💾 Salva selezione come snippet
+⚙️ Impostazioni
+⌨️ Digita
+Appunti
+Testo attuale
+Sblocca la copia su questo sito
+Ignora
+Azione
+Scorciatoia
+Nuovo prompt
+Aggiungi
+Chat IA
+Scegli quali chat appaiono in "Chiedi all'IA" e nel menu di cattura. Trascina per riordinare.
+Invia automaticamente
+Preme invio dopo aver compilato il messaggio.
+Riusa la scheda aperta
+Usa una scheda della chat già aperta invece di aprirne una nuova.
+Backup
+Esporta o importa impostazioni, siti, snippet e prompt.
+Tempo per fare clic sul campo prima di iniziare.
+Modifica scorciatoie
+Motore di digitazione
+Standard
+Nativo
+<b>Standard</b>: eventi simulati, funziona sulla maggior parte dei siti. <b>Nativo</b>: usa il protocollo di debug di Chrome per inviare tasti reali (isTrusted) — supera i controlli anti-bot ma mostra la barra "sta eseguendo il debug del browser".
+Esporta
+Generale
+Pause naturali dopo punteggiatura, spazi e ogni tanto.
+Importa
+File non valido.
+Backup importato!
+Mostra indicatore di stato
+Pallino verde in basso a sinistra quando la copia è sbloccata sul sito.
+Ritardo casuale tra i tasti.
+Consenti la copia di testo protetto
+Funzione principale: riattiva selezione, copia, incolla e clic destro sui siti protetti. Può alterare alcuni siti — disattivala se non serve.
+Menu contestuale
+Invia il testo selezionato a una chat IA, con prompt rapidi.
+Seleziona un'area dello schermo, copia l'immagine e inviala all'IA.
+Copia immagini protette (anche dietro livelli e sfondi CSS).
+Copia il testo dell'elemento cliccato senza iniettare script che rompono il sito.
+Incolla nei campi che bloccano l'incolla (input, editor avanzati, Monaco/CodeMirror/Ace, Google Docs, iframe). Nessun limite giornaliero.
+Voce che ripete l'ultima azione (IA + prompt o incolla forzato).
+Collegamento a questa pagina nel menu del clic destro.
+Digita il testo attuale, gli appunti o uno snippet nel campo.
+Mostra il menu anche se disattivato
+Mantiene il menu disponibile anche con la funzione principale spenta.
+Dove sbloccare
+Solo sui siti che selezioni, oppure ovunque (tranne quelli deselezionati).
+Siti scelti
+Tutti i siti
+Nuovo prompt
+Come digitare gli a capo. Usa Shift+Invio nelle chat che inviano con Invio.
+Nessuna regola ancora. Usa il popup su qualsiasi sito per sbloccarlo.
+Non impostata
+Apri il popup
+Pannello di avanzamento
+Mostra avanzamento, tempo rimanente, pausa e stop durante la digitazione.
+Prompt rapidi
+Racchiudono il testo selezionato. Usa <code>{text}</code> dove va il testo. Trascina per riordinare.
+Ripristina predefiniti
+Ripristina prompt predefiniti
+Salvato ✓
+Scorciatoie
+Chrome consente fino a 4 scorciatoie suggerite; imposta le altre nella pagina delle scorciatoie.
+Sito
+Siti
+Regole per sito (valgono anche per i sottodomini).
+Statistiche
+Ignora rientro
+Rimuove gli spazi a inizio riga — per editor di codice che indentano da soli.
+Digitazione
+Probabilità di premere un tasto vicino e correggere con Backspace, come una persona.
+Forza la selezione del testo
+Sovrascrive il CSS user-select: none.
+Sblocca incolla
+Impedisce al sito di bloccare Ctrl+V sui siti sbloccati.
+avvio…
+Pausa
+Riprendi
+Stop (Esc)
+Modalità aggressiva
+Per siti ostinati. Richiede il ricaricamento.
+Cattura per IA
+caratteri
+Conto alla rovescia
+Sito attuale
+Incolla qui il testo da digitare… (Ctrl+Invio per digitare)
+Incolla forzato
+Umanizza
+Intervallo
+Lo sblocco è disattivato nelle impostazioni.
+A capo
+Pagina non supportata
+Ancora nessuno snippet. Fai clic su ＋ per crearne uno.
+Ricarica
+Ricarica la pagina per applicare completamente.
+Cerca snippet…
+Impostazioni
+Nome
+Testo
+Velocità
+Stop
+Snippet
+Digita
+Fai clic sul campo del sito, poi su <b>Digita</b>. Scorciatoie: <kbd>Ctrl+Shift+Y</kbd> digita · <kbd>Alt+Shift+V</kbd> incolla forzato · <kbd>Esc</kbd> ferma.
+Digita
+Appunti
+Digita il contenuto degli appunti
+Errori
+Sblocca copia
+Seleziona, copia, incolla e clic destro.
+Senza nome
+Usa come testo attuale
+Variabili: {{date}} {{time}} {{datetime}} {{clipboard}}
+Pers.
+Veloce
+Istant.
+Normale
+Lenta
+domande all'IA
+caratteri digitati
+copie
+incolla forzati
+digitazioni
+MAX
+OFF
+ON
+Digitazione interrotta.
+Copiato! ($1 caratteri)
+Immagine copiata!
+Copia di nuovo bloccata su $1
+Snippet salvato!
+Copia sbloccata su $1
+Lingua
+Segue la lingua del browser per impostazione predefinita. Tutte le lingue sono incluse nell'estensione (cambio istantaneo, funziona offline).
+Automatica (lingua del browser)
+Risposta rapida (test/quiz)
+Agisci da esperto. Dammi SOLO la risposta corretta e diretta. Niente giri di parole né lunghe spiegazioni, solo la soluzione.\n\n{text}
+Correggi e rendi professionale
+Correggi gli errori di grammatica e ortografia del testo seguente. Poi riscrivilo in modo professionale, naturale ed educato, mantenendo il significato originale:\n\n"{text}"
+Traduci e spiega le sfumature
+Traduci il testo seguente. Dopo la traduzione, spiega brevemente slang, modi di dire o sfumature culturali dell'originale:\n\n{text}
+Spiegamelo come se avessi 5 anni
+Spiega questo concetto in termini molto semplici, come se fossi un principiante. Usa un'analogia concreta se possibile:\n\n{text}
+Riassumi in punti
+Riassumi il testo seguente in brevi punti, evidenziando le idee principali:\n\n{text}
+🎉 Benvenuto in Digitador+!
+Pronto all'uso, già nella tua lingua. <b>1.</b> Apri il popup su qualsiasi sito e attiva <b>Sblocca copia</b>. <b>2.</b> Fai clic su un campo, incolla il testo nel popup e premi <b>Digita</b>. <b>3.</b> Usa <kbd>Alt+Shift+V</kbd> per incollare a forza e il clic destro per copiare, digitare e chiedere all'IA.

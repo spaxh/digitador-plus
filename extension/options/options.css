@@ -31,3 +31,7 @@ main { flex: 1; max-width: 820px; padding: 24px 28px 60px; display: flex; flex-d
 .saved.show { opacity: 1; }
 footer a { color: var(--accent2); }
 @media (max-width: 760px) { body { flex-direction: column; } .side { position: static; height: auto; width: auto; } }
+.welcome { border-color: var(--accent2); background: linear-gradient(135deg, #6366f11a, #22d3ee1a); }
+.welcome p { margin: 0; line-height: 1.7; }
+#uiLanguage { max-width: 260px; }
+[dir=rtl] .side { border-right: 0; border-left: 1px solid var(--line); }

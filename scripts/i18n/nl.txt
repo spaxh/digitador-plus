@@ -1,0 +1,187 @@
+Digitador+ — Kopiëren ontgrendelen, geforceerd plakken en auto-typen
+Digitador+
+Ontgrendelt kopiëren, plakken en rechtsklikken op beveiligde sites. Typt tekst letter voor letter en stuurt naar AI-chats.
+Huidige tekst in het actieve veld typen
+Klembord typen (letter voor letter)
+📋 Geforceerd plakken
+Kopieerontgrendeling op huidige site aan/uit
+📸 Schermgebied vastleggen voor AI
+🎯 Selectie naar laatste AI-tabblad sturen
+⚡ Laatste actie herhalen
+⏹ Typen stoppen
+Annuleren
+Opslaan
+Bewerken
+Verwijderen
+Dit item verwijderen?
+Standaardwaarden herstellen? Dit kan niet ongedaan worden gemaakt.
+Sleep om een gebied te selecteren · Esc annuleert
+Alleen kopiëren
+Chatvak niet gevonden. De tekst is gekopieerd — plak met Ctrl+V.
+Er wordt al getypt.
+Het klembord is leeg.
+Kan de afbeelding niet kopiëren.
+Kan de native modus niet starten (sluit DevTools op dit tabblad).
+Schrijf of plak eerst een tekst.
+Klik eerst in een tekstveld.
+Hier is geen afbeelding gevonden.
+Selecteer eerst een tekst.
+Deze pagina staat geen extensies toe.
+Hier valt niets te kopiëren.
+🤖 Vraag het AI
+📸 Schermgebied vastleggen voor AI
+🖼️ Afbeelding kopiëren
+📄 Tekst kopiëren
+📋 Geforceerd plakken
+Alleen de tekst
+Laatste AI-tabblad
+Herhalen
+💾 Selectie opslaan als snippet
+⚙️ Instellingen
+⌨️ Typen
+Klembord
+Huidige tekst
+Kopiëren op deze site ontgrendelen
+Negeren
+Actie
+Sneltoets
+Nieuwe prompt
+Toevoegen
+AI-chats
+Kies welke chats verschijnen in "Vraag het AI" en het vastlegmenu. Sleep om de volgorde te wijzigen.
+Automatisch verzenden
+Drukt op verzenden na het invullen van het bericht.
+Open tabblad hergebruiken
+Gebruikt een al geopend chattabblad in plaats van een nieuw te openen.
+Back-up
+Instellingen, sites, snippets en prompts exporteren of importeren.
+Tijd om in het veld te klikken voordat het typen begint.
+Sneltoetsen bewerken
+Typ-engine
+Standaard
+Native
+<b>Standaard</b>: gesimuleerde events, werkt op de meeste sites. <b>Native</b>: gebruikt het debugprotocol van Chrome voor echte toetsaanslagen (isTrusted) — omzeilt anti-botcontroles maar toont de balk "debugt deze browser".
+Exporteren
+Algemeen
+Natuurlijke pauzes na leestekens, spaties en af en toe.
+Importeren
+Ongeldig bestand.
+Back-up geïmporteerd!
+Statusindicator tonen
+Groene stip linksonder wanneer kopiëren op de site is ontgrendeld.
+Willekeurige vertraging tussen toetsaanslagen.
+Kopiëren van beveiligde tekst toestaan
+Hoofdfunctie: herstelt selecteren, kopiëren, plakken en rechtsklikken op beveiligde sites. Kan sommige sites beïnvloeden — zet uit als je het niet nodig hebt.
+Contextmenu
+Stuurt geselecteerde tekst naar een AI-chat, met snelle prompts.
+Selecteer een schermgebied, kopieer de afbeelding en stuur die naar de AI.
+Kopieert beveiligde afbeeldingen (ook achter lagen en CSS-achtergronden).
+Kopieert de tekst van het aangeklikte element zonder scripts te injecteren die de site breken.
+Plakt in velden die plakken blokkeren (inputs, rich editors, Monaco/CodeMirror/Ace, Google Docs, iframes). Geen daglimiet.
+Item dat je laatste actie herhaalt (AI + prompt, of geforceerd plakken).
+Snelkoppeling naar deze pagina in het rechtsklikmenu.
+Typt de huidige tekst, het klembord of een snippet in het veld.
+Menu tonen, ook wanneer uitgeschakeld
+Houdt het menu beschikbaar, ook als de hoofdfunctie uit staat.
+Waar ontgrendelen
+Alleen op sites die je aanvinkt, of overal (behalve uitgevinkte).
+Gekozen sites
+Alle sites
+Nieuwe prompt
+Hoe regeleinden getypt worden. Gebruik Shift+Enter in chats die met Enter verzenden.
+Nog geen regels. Gebruik de popup op een site om die te ontgrendelen.
+Niet ingesteld
+Popup openen
+Voortgangspaneel
+Toont voortgang, resterende tijd, pauze en stop tijdens het typen.
+Snelle prompts
+Omsluiten de geselecteerde tekst. Gebruik <code>{text}</code> waar de tekst komt. Sleep om de volgorde te wijzigen.
+Standaardwaarden herstellen
+Standaardprompts herstellen
+Opgeslagen ✓
+Sneltoetsen
+Chrome staat maximaal 4 voorgestelde sneltoetsen toe; stel de rest in op de sneltoetsenpagina.
+Site
+Sites
+Regels per site (gelden ook voor subdomeinen).
+Statistieken
+Inspringing negeren
+Verwijdert spaties aan het begin van regels — voor code-editors die zelf inspringen.
+Typen
+Kans om een naburige toets te raken en met Backspace te corrigeren, zoals een mens.
+Tekstselectie afdwingen
+Overschrijft CSS user-select: none.
+Plakken ontgrendelen
+Voorkomt dat de site Ctrl+V blokkeert op ontgrendelde sites.
+start…
+Pauze
+Hervatten
+Stop (Esc)
+Agressieve modus
+Voor hardnekkige sites. Herladen vereist.
+AI-schermafbeelding
+tekens
+Aftellen
+Huidige site
+Plak hier de te typen tekst… (Ctrl+Enter om te typen)
+Geforceerd plakken
+Menselijk
+Interval
+Ontgrendelen staat uit in de instellingen.
+Regeleinde
+Pagina niet ondersteund
+Nog geen snippets. Klik op ＋ om er een te maken.
+Herladen
+Herlaad de pagina om alles toe te passen.
+Snippets zoeken…
+Instellingen
+Naam
+Tekst
+Snelheid
+Stop
+Snippets
+Typen
+Klik in het veld van de site en daarna op <b>Typen</b>. Sneltoetsen: <kbd>Ctrl+Shift+Y</kbd> typt · <kbd>Alt+Shift+V</kbd> plakt geforceerd · <kbd>Esc</kbd> stopt.
+Typen
+Klembord
+Typt de inhoud van het klembord
+Typfouten
+Kopiëren ontgrendelen
+Selecteren, kopiëren, plakken en rechtsklikken.
+Naamloos
+Als huidige tekst gebruiken
+Variabelen: {{date}} {{time}} {{datetime}} {{clipboard}}
+Aangep.
+Snel
+Direct
+Normaal
+Langzaam
+AI-vragen
+getypte tekens
+kopieën
+geforceerde plakacties
+typsessies
+MAX
+UIT
+AAN
+Typen gestopt.
+Gekopieerd! ($1 tekens)
+Afbeelding gekopieerd!
+Kopiëren weer geblokkeerd op $1
+Snippet opgeslagen!
+Kopiëren ontgrendeld op $1
+Taal
+Volgt standaard de browsertaal. Alle talen zitten in de extensie (direct wisselen, werkt offline).
+Automatisch (browsertaal)
+Snel antwoord (toets/quiz)
+Gedraag je als expert. Geef me ALLEEN het juiste, directe antwoord hierop. Geen omhaal, geen lange uitleg, alleen de oplossing.\n\n{text}
+Corrigeren en professionaliseren
+Corrigeer grammatica- en spelfouten in de volgende tekst. Herschrijf hem daarna zodat hij professioneel, natuurlijk en beleefd klinkt, met behoud van de betekenis:\n\n"{text}"
+Vertalen en nuances uitleggen
+Vertaal de volgende tekst. Leg na de vertaling kort slang, uitdrukkingen of culturele nuances in het origineel uit:\n\n{text}
+Leg het uit alsof ik 5 ben
+Leg dit concept heel eenvoudig uit, alsof ik een beginner ben. Gebruik indien mogelijk een vergelijking uit het dagelijks leven:\n\n{text}
+Samenvatten in punten
+Vat de onderstaande tekst samen in korte punten en benadruk de hoofdgedachten:\n\n{text}
+🎉 Welkom bij Digitador+!
+Klaar voor gebruik, al in jouw taal. <b>1.</b> Open de popup op een site en zet <b>Kopiëren ontgrendelen</b> aan. <b>2.</b> Klik in een veld, plak je tekst in de popup en druk op <b>Typen</b>. <b>3.</b> Gebruik <kbd>Alt+Shift+V</kbd> om geforceerd te plakken en rechtsklik om te kopiëren, typen en het AI te vragen.

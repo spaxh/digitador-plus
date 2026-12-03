@@ -1,0 +1,187 @@
+Digitador+ — Kopēšanas atbloķēšana, piespiedu ielīme, autorakstīšana
+Digitador+
+Atbloķē kopēšanu, ielīmēšanu un labo klikšķi aizsargātās vietnēs. Raksta tekstu pa burtam un sūta to MI tērzētājiem.
+Ierakstīt pašreizējo tekstu aktīvajā laukā
+Ierakstīt starpliktuvi (pa burtam)
+📋 Piespiedu ielīmēšana
+Ieslēgt/izslēgt kopēšanas atbloķēšanu pašreizējā vietnē
+📸 Uzņemt apgabalu MI
+🎯 Sūtīt atlasi uz pēdējo MI cilni
+⚡ Atkārtot pēdējo darbību
+⏹ Apturēt rakstīšanu
+Atcelt
+Saglabāt
+Rediģēt
+Dzēst
+Dzēst šo vienumu?
+Atjaunot noklusējuma iestatījumus? To nevar atsaukt.
+Velciet, lai atlasītu apgabalu · Esc atceļ
+Tikai kopēt
+Tērzēšanas lauks netika atrasts. Teksts nokopēts — ielīmējiet ar Ctrl+V.
+Rakstīšana jau notiek.
+Starpliktuve ir tukša.
+Neizdevās nokopēt attēlu.
+Neizdevās palaist vietējo režīmu (aizveriet DevTools šajā cilnē).
+Vispirms uzrakstiet vai ielīmējiet tekstu.
+Vispirms noklikšķiniet teksta laukā.
+Šeit nav attēla.
+Vispirms atlasiet tekstu.
+Šī lapa neatļauj paplašinājumus.
+Šeit nav ko kopēt.
+🤖 Jautāt MI
+📸 Uzņemt apgabalu MI
+🖼️ Kopēt attēlu
+📄 Kopēt tekstu
+📋 Piespiedu ielīmēšana
+Tikai tekstu
+Pēdējā MI cilne
+Atkārtot
+💾 Saglabāt atlasi kā fragmentu
+⚙️ Iestatījumi
+⌨️ Rakstīt
+Starpliktuve
+Pašreizējais teksts
+Atbloķēt kopēšanu šajā vietnē
+Izlaist
+Darbība
+Īsinājumtaustiņš
+Jauna uzvedne
+Pievienot
+MI tērzētāji
+Izvēlieties, kuri tērzētāji redzami sadaļā “Jautāt MI” un uzņemšanas izvēlnē. Velciet, lai mainītu secību.
+Sūtīt automātiski
+Pēc ziņas aizpildīšanas nospiež “sūtīt”.
+Izmantot atvērtu cilni
+Izmanto jau atvērtu tērzētāja cilni, nevis atver jaunu.
+Rezerves kopija
+Eksportējiet vai importējiet iestatījumus, vietnes, fragmentus un uzvednes.
+Laiks noklikšķināt laukā, pirms sākas rakstīšana.
+Rediģēt īsinājumtaustiņus
+Rakstīšanas dzinējs
+Standarta
+Vietējais
+<b>Standarta</b>: simulēti notikumi, darbojas lielākajā daļā vietņu. <b>Vietējais</b>: izmanto Chrome atkļūdošanas protokolu īstiem taustiņu nospiedieniem (isTrusted) — apiet pretbotu pārbaudes, bet rāda joslu “atkļūdo šo pārlūku”.
+Eksportēt
+Vispārīgi
+Dabiskas pauzes pēc pieturzīmēm, atstarpēm un reizēm.
+Importēt
+Nederīgs fails.
+Rezerves kopija importēta!
+Rādīt statusa indikatoru
+Zaļš punkts apakšā pa kreisi, kad kopēšana vietnē ir atbloķēta.
+Nejauša aizture starp taustiņu nospiedieniem.
+Atļaut kopēt aizsargātu tekstu
+Galvenā funkcija: atjauno atlasi, kopēšanu, ielīmēšanu un labo klikšķi aizsargātās vietnēs. Var mainīt dažu vietņu darbību — izslēdziet, ja nav vajadzīga.
+Konteksta izvēlne
+Sūta atlasīto tekstu uz MI tērzētāju ar ātrajām uzvednēm.
+Atlasiet ekrāna apgabalu, nokopējiet attēlu un nosūtiet to MI.
+Kopē aizsargātus attēlus (pat zem slāņiem un CSS fona).
+Kopē noklikšķinātā elementa tekstu, neievietojot skriptus, kas sabojā vietni.
+Ielīmē laukos, kas bloķē ielīmēšanu (ievades lauki, teksta redaktori, Monaco/CodeMirror/Ace, Google dokumenti, iframe). Bez dienas limita.
+Vienums, kas atkārto jūsu pēdējo darbību (MI + uzvedne vai piespiedu ielīmēšana).
+Saīsne uz šo lapu labā klikšķa izvēlnē.
+Ieraksta pašreizējo tekstu, starpliktuvi vai fragmentu laukā.
+Rādīt izvēlni pat tad, kad izslēgts
+Izvēlne paliek pieejama pat tad, kad galvenā funkcija ir izslēgta.
+Kur atbloķēt
+Tikai atzīmētajās vietnēs vai visur (izņemot neatzīmētās).
+Atlasītās vietnes
+Visas vietnes
+Jauna uzvedne
+Kā ierakstīt jaunas rindas. Tērzētājos, kas sūta ar Enter, izmantojiet Shift+Enter.
+Noteikumu vēl nav. Izmantojiet uznirstošo logu jebkurā vietnē, lai to atbloķētu.
+Nav iestatīts
+Atvērt uznirstošo logu
+Progresa panelis
+Rakstīšanas laikā rāda progresu, atlikušo laiku, pauzi un apturēšanu.
+Ātrās uzvednes
+Ietver atlasīto tekstu. Izmantojiet <code>{text}</code> teksta vietā. Velciet, lai mainītu secību.
+Atjaunot noklusējumu
+Atjaunot noklusējuma uzvednes
+Saglabāts ✓
+Īsinājumtaustiņi
+Chrome atļauj līdz 4 ieteiktiem īsinājumtaustiņiem; pārējos iestatiet īsinājumtaustiņu lapā.
+Vietne
+Vietnes
+Noteikumi katrai vietnei (attiecas arī uz apakšdomēniem).
+Statistika
+Ignorēt atkāpes
+Noņem atstarpes rindu sākumā — koda redaktoriem, kas paši veido atkāpes.
+Rakstīšana
+Varbūtība nospiest blakus taustiņu un izlabot ar Backspace, kā cilvēks.
+Piespiedu teksta atlase
+Ignorē CSS user-select: none.
+Atbloķēt ielīmēšanu
+Neļauj vietnei bloķēt Ctrl+V atbloķētajās vietnēs.
+sāk…
+Pauze
+Turpināt
+Apturēt (Esc)
+Agresīvais režīms
+Spītīgām vietnēm. Nepieciešama pārlāde.
+Momentuzņēmums MI
+rakstzīmes
+Atpakaļskaitīšana
+Pašreizējā vietne
+Ielīmējiet šeit rakstāmo tekstu… (Ctrl+Enter, lai rakstītu)
+Piespiedu ielīmēšana
+Cilvēcīgi
+Intervāls
+Atbloķēšana iestatījumos ir izslēgta.
+Jauna rinda
+Neatbalstīta lapa
+Fragmentu vēl nav. Noklikšķiniet ＋, lai izveidotu.
+Pārlādēt
+Pārlādējiet lapu, lai pilnībā piemērotu.
+Meklēt fragmentus…
+Iestatījumi
+Nosaukums
+Teksts
+Ātrums
+Apturēt
+Fragmenti
+Rakstīt
+Noklikšķiniet vietnes laukā, tad <b>Rakstīt</b>. Īsinājumtaustiņi: <kbd>Ctrl+Shift+Y</kbd> raksta · <kbd>Alt+Shift+V</kbd> piespiedu ielīmēšana · <kbd>Esc</kbd> aptur.
+Rakstīt
+Starpliktuve
+Ieraksta starpliktuves saturu
+Kļūdas
+Atbloķēt kopēšanu
+Atlase, kopēšana, ielīmēšana un labais klikšķis.
+Bez nosaukuma
+Izmantot kā pašreizējo tekstu
+Mainīgie: {{date}} {{time}} {{datetime}} {{clipboard}}
+Pielāgots
+Ātri
+Uzreiz
+Parasti
+Lēni
+MI jautājumi
+ierakstītas rakstzīmes
+kopēšanas
+piespiedu ielīmēšanas
+rakstīšanas
+MAKS
+IZSL
+IESL
+Rakstīšana apturēta.
+Nokopēts! ($1 rakstz.)
+Attēls nokopēts!
+Kopēšana atkal bloķēta: $1
+Fragments saglabāts!
+Kopēšana atbloķēta: $1
+Valoda
+Pēc noklusējuma atbilst pārlūka valodai. Visas valodas ir iekļautas paplašinājumā (tūlītēja maiņa, darbojas bezsaistē).
+Automātiski (pārlūka valoda)
+Ātra atbilde (tests/viktorīna)
+Rīkojies kā eksperts. Dod man TIKAI pareizo un tiešo atbildi. Bez liekiem vārdiem un garām skaidrošanām, tikai risinājumu.\n\n{text}
+Izlabo un padari profesionālu
+Izlabo gramatikas un pareizrakstības kļūdas tālāk esošajā tekstā. Tad pārraksti to, lai tas skanētu profesionāli, dabiski un pieklājīgi, saglabājot nozīmi:\n\n“{text}”
+Iztulko un izskaidro nianses
+Iztulko šo tekstu. Pēc tulkojuma īsi izskaidro oriģināla slengu, idiomas vai kultūras nianses:\n\n{text}
+Izskaidro kā piecgadniekam
+Izskaidro šo jēdzienu ļoti vienkārši, kā iesācējam. Ja iespējams, izmanto ikdienas analoģiju:\n\n{text}
+Kopsavilkums punktos
+Apkopo tālāk esošo tekstu īsos punktos, izceļot galvenās idejas:\n\n{text}
+🎉 Laipni lūdzam Digitador+!
+Gatavs lietošanai, jau jūsu valodā. <b>1.</b> Atveriet uznirstošo logu jebkurā vietnē un ieslēdziet <b>Atbloķēt kopēšanu</b>. <b>2.</b> Noklikšķiniet laukā, ielīmējiet tekstu logā un nospiediet <b>Rakstīt</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> piespiedu ielīmēšanai, labais klikšķis kopēšanai, rakstīšanai un jautājumiem MI.

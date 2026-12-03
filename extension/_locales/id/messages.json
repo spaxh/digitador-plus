@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Buka kunci salin, tempel paksa & ketik otomatis"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Membuka kunci salin, tempel, dan klik kanan di situs yang dilindungi. Mengetik teks huruf demi huruf dan mengirim ke chat AI."
+ },
+ "cmdTypeDraft": {
+  "message": "Ketik teks saat ini ke kolom yang aktif"
+ },
+ "cmdTypeClipboard": {
+  "message": "Ketik isi papan klip (huruf demi huruf)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Tempel paksa"
+ },
+ "cmdToggleUnlock": {
+  "message": "Aktifkan/nonaktifkan buka kunci salin di situs ini"
+ },
+ "cmdCapture": {
+  "message": "📸 Tangkap area untuk AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Kirim pilihan ke tab AI terakhir"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Ulangi tindakan terakhir"
+ },
+ "cmdStop": {
+  "message": "⏹ Hentikan pengetikan"
+ },
+ "cancel": {
+  "message": "Batal"
+ },
+ "save": {
+  "message": "Simpan"
+ },
+ "edit": {
+  "message": "Edit"
+ },
+ "delete": {
+  "message": "Hapus"
+ },
+ "confirmDelete": {
+  "message": "Hapus item ini?"
+ },
+ "confirmReset": {
+  "message": "Pulihkan setelan default? Tindakan ini tidak dapat dibatalkan."
+ },
+ "captureHint": {
+  "message": "Seret untuk memilih area · Esc untuk batal"
+ },
+ "captureCopyOnly": {
+  "message": "Salin saja"
+ },
+ "errAiBox": {
+  "message": "Kotak chat tidak ditemukan. Teks sudah disalin — tempel dengan Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Pengetikan sedang berjalan."
+ },
+ "errClipboardEmpty": {
+  "message": "Papan klip kosong."
+ },
+ "errCopyImage": {
+  "message": "Gagal menyalin gambar."
+ },
+ "errDebugger": {
+  "message": "Gagal memulai mode native (tutup DevTools di tab ini)."
+ },
+ "errEmpty": {
+  "message": "Tulis atau tempel teks terlebih dahulu."
+ },
+ "errNoField": {
+  "message": "Klik kolom teks terlebih dahulu."
+ },
+ "errNoImage": {
+  "message": "Tidak ada gambar di sini."
+ },
+ "errNoSelection": {
+  "message": "Pilih teks terlebih dahulu."
+ },
+ "errNotSupported": {
+  "message": "Halaman ini tidak mengizinkan ekstensi."
+ },
+ "errNothingToCopy": {
+  "message": "Tidak ada yang bisa disalin di sini."
+ },
+ "menuAskAi": {
+  "message": "🤖 Tanya AI"
+ },
+ "menuCapture": {
+  "message": "📸 Tangkap area untuk AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Salin gambar"
+ },
+ "menuCopyText": {
+  "message": "📄 Salin teks"
+ },
+ "menuForcePaste": {
+  "message": "📋 Tempel paksa"
+ },
+ "menuJustText": {
+  "message": "Teks saja"
+ },
+ "menuLastAi": {
+  "message": "Tab AI terakhir"
+ },
+ "menuRepeat": {
+  "message": "Ulangi"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Simpan pilihan sebagai snippet"
+ },
+ "menuSettings": {
+  "message": "⚙️ Setelan"
+ },
+ "menuType": {
+  "message": "⌨️ Ketik"
+ },
+ "menuTypeClipboard": {
+  "message": "Papan klip"
+ },
+ "menuTypeDraft": {
+  "message": "Teks saat ini"
+ },
+ "menuUnlockSite": {
+  "message": "Buka kunci salin di situs ini"
+ },
+ "newlineSkip": {
+  "message": "Abaikan"
+ },
+ "optAction": {
+  "message": "Tindakan"
+ },
+ "optShortcut": {
+  "message": "Pintasan"
+ },
+ "optAddPrompt": {
+  "message": "Prompt baru"
+ },
+ "optAddSite": {
+  "message": "Tambah"
+ },
+ "optAi": {
+  "message": "Chat AI"
+ },
+ "optAiHint": {
+  "message": "Pilih chat yang muncul di \"Tanya AI\" dan menu tangkapan. Seret untuk mengurutkan."
+ },
+ "optAiAutoSend": {
+  "message": "Kirim otomatis"
+ },
+ "optAiAutoSendHint": {
+  "message": "Menekan kirim setelah pesan diisi."
+ },
+ "optAiReuse": {
+  "message": "Gunakan ulang tab yang terbuka"
+ },
+ "optAiReuseHint": {
+  "message": "Memakai tab chat yang sudah terbuka alih-alih membuka yang baru."
+ },
+ "optBackup": {
+  "message": "Cadangan"
+ },
+ "optBackupHint": {
+  "message": "Ekspor atau impor setelan, situs, snippet, dan prompt."
+ },
+ "optCountdownHint": {
+  "message": "Waktu untuk mengeklik kolom sebelum pengetikan dimulai."
+ },
+ "optEditShortcuts": {
+  "message": "Edit pintasan"
+ },
+ "optEngine": {
+  "message": "Mesin ketik"
+ },
+ "optEngineDom": {
+  "message": "Standar"
+ },
+ "optEngineNative": {
+  "message": "Native"
+ },
+ "optEngineHint": {
+  "message": "<b>Standar</b>: peristiwa simulasi, berfungsi di sebagian besar situs. <b>Native</b>: memakai protokol debugging Chrome untuk mengirim ketukan tombol asli (isTrusted) — lolos pemeriksaan anti-bot, tetapi menampilkan bilah \"sedang men-debug browser ini\"."
+ },
+ "optExport": {
+  "message": "Ekspor"
+ },
+ "optGeneral": {
+  "message": "Umum"
+ },
+ "optHumanizeHint": {
+  "message": "Jeda alami setelah tanda baca, spasi, dan sesekali."
+ },
+ "optImport": {
+  "message": "Impor"
+ },
+ "optImportFail": {
+  "message": "File tidak valid."
+ },
+ "optImportOk": {
+  "message": "Cadangan diimpor!"
+ },
+ "optIndicator": {
+  "message": "Tampilkan indikator status"
+ },
+ "optIndicatorHint": {
+  "message": "Titik hijau di kiri bawah saat salin terbuka di situs."
+ },
+ "optIntervalHint": {
+  "message": "Jeda acak antar ketukan tombol."
+ },
+ "optMaster": {
+  "message": "Izinkan menyalin teks yang dilindungi"
+ },
+ "optMasterHint": {
+  "message": "Fitur utama: mengaktifkan lagi pilih, salin, tempel, dan klik kanan di situs yang dilindungi. Dapat mengubah perilaku beberapa situs — matikan jika tidak perlu."
+ },
+ "optMenu": {
+  "message": "Menu konteks"
+ },
+ "optMenuAskAiHint": {
+  "message": "Mengirim teks terpilih ke chat AI dengan prompt cepat."
+ },
+ "optMenuCaptureHint": {
+  "message": "Pilih area layar, salin gambarnya, dan kirim ke AI."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Menyalin gambar yang dilindungi (bahkan di balik lapisan dan latar CSS)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Menyalin teks elemen yang diklik tanpa menyuntikkan skrip yang merusak situs."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Menempel di kolom yang memblokir tempel (input, editor kaya, Monaco/CodeMirror/Ace, Google Dokumen, iframe). Tanpa batas harian."
+ },
+ "optMenuRepeatHint": {
+  "message": "Item yang mengulangi tindakan terakhir Anda (AI + prompt, atau tempel paksa)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Pintasan ke halaman ini di menu klik kanan."
+ },
+ "optMenuTypeHint": {
+  "message": "Mengetik teks saat ini, papan klip, atau snippet ke kolom."
+ },
+ "optMenuWhenOff": {
+  "message": "Tampilkan menu meski dinonaktifkan"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Menu tetap tersedia meski fitur utama mati."
+ },
+ "optMode": {
+  "message": "Tempat membuka kunci"
+ },
+ "optModeHint": {
+  "message": "Hanya di situs yang Anda tandai, atau di semua situs (kecuali yang tidak dicentang)."
+ },
+ "optModeSites": {
+  "message": "Situs pilihan"
+ },
+ "optModeGlobal": {
+  "message": "Semua situs"
+ },
+ "optNewPrompt": {
+  "message": "Prompt baru"
+ },
+ "optNewlineHint": {
+  "message": "Cara mengetik baris baru. Gunakan Shift+Enter di chat yang mengirim dengan Enter."
+ },
+ "optNoSites": {
+  "message": "Belum ada aturan. Gunakan popup di situs mana pun untuk membukanya."
+ },
+ "optNotSet": {
+  "message": "Belum diatur"
+ },
+ "optOpenPopup": {
+  "message": "Buka popup"
+ },
+ "optOverlay": {
+  "message": "Panel progres"
+ },
+ "optOverlayHint": {
+  "message": "Menampilkan progres, sisa waktu, jeda, dan berhenti saat mengetik."
+ },
+ "optPrompts": {
+  "message": "Prompt cepat"
+ },
+ "optPromptsHint": {
+  "message": "Membungkus teks terpilih. Gunakan <code>{text}</code> di posisi teks. Seret untuk mengurutkan."
+ },
+ "optReset": {
+  "message": "Pulihkan default"
+ },
+ "optResetPrompts": {
+  "message": "Pulihkan prompt default"
+ },
+ "optSaved": {
+  "message": "Tersimpan ✓"
+ },
+ "optShortcuts": {
+  "message": "Pintasan"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome mengizinkan hingga 4 pintasan yang disarankan; atur sisanya di halaman pintasan."
+ },
+ "optSite": {
+  "message": "Situs"
+ },
+ "optSites": {
+  "message": "Situs"
+ },
+ "optSitesHint": {
+  "message": "Aturan per situs (berlaku juga untuk subdomain)."
+ },
+ "optStats": {
+  "message": "Statistik"
+ },
+ "optStripIndent": {
+  "message": "Abaikan indentasi"
+ },
+ "optStripIndentHint": {
+  "message": "Menghapus spasi di awal baris — untuk editor kode yang membuat indentasi sendiri."
+ },
+ "optTyping": {
+  "message": "Mengetik"
+ },
+ "optTyposHint": {
+  "message": "Peluang menekan tombol di sebelahnya lalu membetulkannya dengan Backspace, seperti manusia."
+ },
+ "optUnlockCss": {
+  "message": "Paksa pemilihan teks"
+ },
+ "optUnlockCssHint": {
+  "message": "Menimpa CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Buka kunci tempel"
+ },
+ "optUnlockPasteHint": {
+  "message": "Mencegah situs memblokir Ctrl+V di situs yang dibuka kuncinya."
+ },
+ "overlayCountdown": {
+  "message": "memulai…"
+ },
+ "overlayPause": {
+  "message": "Jeda"
+ },
+ "overlayResume": {
+  "message": "Lanjutkan"
+ },
+ "overlayStop": {
+  "message": "Berhenti (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Mode agresif"
+ },
+ "popupAggressiveHint": {
+  "message": "Untuk situs yang membandel. Perlu dimuat ulang."
+ },
+ "popupCapture": {
+  "message": "Tangkap untuk AI"
+ },
+ "popupChars": {
+  "message": "karakter"
+ },
+ "popupCountdown": {
+  "message": "Hitung mundur"
+ },
+ "popupCurrentSite": {
+  "message": "Situs saat ini"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Tempel teks yang akan diketik di sini… (Ctrl+Enter untuk mengetik)"
+ },
+ "popupForcePaste": {
+  "message": "Tempel paksa"
+ },
+ "popupHumanize": {
+  "message": "Seperti manusia"
+ },
+ "popupInterval": {
+  "message": "Interval"
+ },
+ "popupMasterOff": {
+  "message": "Buka kunci dinonaktifkan di setelan."
+ },
+ "popupNewline": {
+  "message": "Baris baru"
+ },
+ "popupNoSite": {
+  "message": "Halaman tidak didukung"
+ },
+ "popupNoSnippets": {
+  "message": "Belum ada snippet. Klik ＋ untuk membuat."
+ },
+ "popupReload": {
+  "message": "Muat ulang"
+ },
+ "popupReloadNeeded": {
+  "message": "Muat ulang halaman agar diterapkan sepenuhnya."
+ },
+ "popupSearch": {
+  "message": "Cari snippet…"
+ },
+ "popupSettings": {
+  "message": "Setelan"
+ },
+ "popupSnippetName": {
+  "message": "Nama"
+ },
+ "popupSnippetText": {
+  "message": "Teks"
+ },
+ "popupSpeed": {
+  "message": "Kecepatan"
+ },
+ "popupStop": {
+  "message": "Berhenti"
+ },
+ "popupTabSnippets": {
+  "message": "Snippet"
+ },
+ "popupTabType": {
+  "message": "Ketik"
+ },
+ "popupTip": {
+  "message": "Klik kolom di situs, lalu <b>Ketik</b>. Pintasan: <kbd>Ctrl+Shift+Y</kbd> mengetik · <kbd>Alt+Shift+V</kbd> tempel paksa · <kbd>Esc</kbd> berhenti."
+ },
+ "popupType": {
+  "message": "Ketik"
+ },
+ "popupTypeClipboard": {
+  "message": "Papan klip"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Mengetik isi papan klip"
+ },
+ "popupTypos": {
+  "message": "Salah ketik"
+ },
+ "popupUnlock": {
+  "message": "Buka kunci salin"
+ },
+ "popupUnlockHint": {
+  "message": "Pilih, salin, tempel, dan klik kanan."
+ },
+ "popupUntitled": {
+  "message": "Tanpa nama"
+ },
+ "popupUseAsDraft": {
+  "message": "Gunakan sebagai teks saat ini"
+ },
+ "popupVarsHint": {
+  "message": "Variabel: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Kustom"
+ },
+ "speedFast": {
+  "message": "Cepat"
+ },
+ "speedInstant": {
+  "message": "Instan"
+ },
+ "speedNormal": {
+  "message": "Normal"
+ },
+ "speedSlow": {
+  "message": "Lambat"
+ },
+ "statAsks": {
+  "message": "pertanyaan AI"
+ },
+ "statChars": {
+  "message": "karakter diketik"
+ },
+ "statCopies": {
+  "message": "salinan"
+ },
+ "statPastes": {
+  "message": "tempel paksa"
+ },
+ "statRuns": {
+  "message": "pengetikan"
+ },
+ "statusMax": {
+  "message": "MAKS"
+ },
+ "statusOff": {
+  "message": "MATI"
+ },
+ "statusOn": {
+  "message": "NYALA"
+ },
+ "statusStopped": {
+  "message": "Pengetikan dihentikan."
+ },
+ "toastCopied": {
+  "message": "Tersalin! ($1 karakter)"
+ },
+ "toastImageCopied": {
+  "message": "Gambar tersalin!"
+ },
+ "toastLocked": {
+  "message": "Salin dikunci lagi di $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Snippet tersimpan!"
+ },
+ "toastUnlocked": {
+  "message": "Salin dibuka di $1"
+ },
+ "optLanguage": {
+  "message": "Bahasa"
+ },
+ "optLanguageHint": {
+  "message": "Secara default mengikuti bahasa browser. Semua bahasa sudah ada di dalam ekstensi (ganti instan, berfungsi offline)."
+ },
+ "optLanguageAuto": {
+  "message": "Otomatis (bahasa browser)"
+ },
+ "promptQuizName": {
+  "message": "Jawaban cepat (ujian/kuis)"
+ },
+ "promptQuizText": {
+  "message": "Bertindaklah sebagai ahli. Berikan HANYA jawaban yang benar dan langsung. Tanpa basa-basi atau penjelasan panjang, cukup solusinya.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Perbaiki & buat profesional"
+ },
+ "promptFixText": {
+  "message": "Perbaiki kesalahan tata bahasa dan ejaan pada teks berikut. Lalu tulis ulang agar terdengar profesional, alami, dan sopan, dengan tetap mempertahankan makna aslinya:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Terjemahkan & jelaskan nuansa"
+ },
+ "promptTranslateText": {
+  "message": "Terjemahkan teks berikut. Setelah terjemahan, jelaskan singkat slang, idiom, atau nuansa budaya dalam teks asli:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Jelaskan seperti aku 5 tahun"
+ },
+ "promptEli5Text": {
+  "message": "Jelaskan konsep ini dengan bahasa yang sangat sederhana, seolah aku pemula. Gunakan analogi sehari-hari jika bisa:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Ringkas dalam poin"
+ },
+ "promptSummaryText": {
+  "message": "Ringkas teks di bawah ini dalam poin-poin singkat dan tonjolkan ide utamanya:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Selamat datang di Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Siap dipakai, sudah dalam bahasa Anda. <b>1.</b> Buka popup di situs mana pun dan aktifkan <b>Buka kunci salin</b>. <b>2.</b> Klik sebuah kolom, tempel teks di popup, lalu tekan <b>Ketik</b>. <b>3.</b> Gunakan <kbd>Alt+Shift+V</kbd> untuk tempel paksa dan klik kanan untuk menyalin, mengetik, dan bertanya ke AI."
+ }
+}

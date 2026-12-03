@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Kopioinnin avaus, pakotettu liittäminen ja automaattikirjoitus"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Avaa kopioinnin, liittämisen ja oikean klikkauksen suojatuilla sivuilla. Kirjoittaa tekstiä kirjain kerrallaan, lähettää tekoälylle."
+ },
+ "cmdTypeDraft": {
+  "message": "Kirjoita nykyinen teksti aktiiviseen kenttään"
+ },
+ "cmdTypeClipboard": {
+  "message": "Kirjoita leikepöytä (kirjain kerrallaan)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Pakota liittäminen"
+ },
+ "cmdToggleUnlock": {
+  "message": "Kopioinnin avaus päälle/pois nykyisellä sivustolla"
+ },
+ "cmdCapture": {
+  "message": "📸 Kaappaa alue tekoälylle"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Lähetä valinta viimeisimpään tekoälyvälilehteen"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Toista viimeisin toiminto"
+ },
+ "cmdStop": {
+  "message": "⏹ Lopeta kirjoitus"
+ },
+ "cancel": {
+  "message": "Peruuta"
+ },
+ "save": {
+  "message": "Tallenna"
+ },
+ "edit": {
+  "message": "Muokkaa"
+ },
+ "delete": {
+  "message": "Poista"
+ },
+ "confirmDelete": {
+  "message": "Poistetaanko tämä kohde?"
+ },
+ "confirmReset": {
+  "message": "Palautetaanko oletukset? Tätä ei voi kumota."
+ },
+ "captureHint": {
+  "message": "Valitse alue vetämällä · Esc peruuttaa"
+ },
+ "captureCopyOnly": {
+  "message": "Vain kopioi"
+ },
+ "errAiBox": {
+  "message": "Chat-kenttää ei löytynyt. Teksti kopioitiin — liitä se näppäimillä Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Kirjoitus on jo käynnissä."
+ },
+ "errClipboardEmpty": {
+  "message": "Leikepöytä on tyhjä."
+ },
+ "errCopyImage": {
+  "message": "Kuvaa ei voitu kopioida."
+ },
+ "errDebugger": {
+  "message": "Natiivitilaa ei voitu käynnistää (sulje tämän välilehden DevTools)."
+ },
+ "errEmpty": {
+  "message": "Kirjoita tai liitä ensin teksti."
+ },
+ "errNoField": {
+  "message": "Napsauta ensin tekstikenttää."
+ },
+ "errNoImage": {
+  "message": "Täältä ei löytynyt kuvaa."
+ },
+ "errNoSelection": {
+  "message": "Valitse ensin teksti."
+ },
+ "errNotSupported": {
+  "message": "Tämä sivu ei salli laajennuksia."
+ },
+ "errNothingToCopy": {
+  "message": "Täällä ei ole mitään kopioitavaa."
+ },
+ "menuAskAi": {
+  "message": "🤖 Kysy tekoälyltä"
+ },
+ "menuCapture": {
+  "message": "📸 Kaappaa alue tekoälylle"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Kopioi kuva"
+ },
+ "menuCopyText": {
+  "message": "📄 Kopioi teksti"
+ },
+ "menuForcePaste": {
+  "message": "📋 Pakota liittäminen"
+ },
+ "menuJustText": {
+  "message": "Vain teksti"
+ },
+ "menuLastAi": {
+  "message": "Viimeisin tekoälyvälilehti"
+ },
+ "menuRepeat": {
+  "message": "Toista"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Tallenna valinta snippetiksi"
+ },
+ "menuSettings": {
+  "message": "⚙️ Asetukset"
+ },
+ "menuType": {
+  "message": "⌨️ Kirjoita"
+ },
+ "menuTypeClipboard": {
+  "message": "Leikepöytä"
+ },
+ "menuTypeDraft": {
+  "message": "Nykyinen teksti"
+ },
+ "menuUnlockSite": {
+  "message": "Avaa kopiointi tällä sivustolla"
+ },
+ "newlineSkip": {
+  "message": "Ohita"
+ },
+ "optAction": {
+  "message": "Toiminto"
+ },
+ "optShortcut": {
+  "message": "Pikanäppäin"
+ },
+ "optAddPrompt": {
+  "message": "Uusi kehote"
+ },
+ "optAddSite": {
+  "message": "Lisää"
+ },
+ "optAi": {
+  "message": "Tekoälychatit"
+ },
+ "optAiHint": {
+  "message": "Valitse, mitkä chatit näkyvät kohdassa \"Kysy tekoälyltä\" ja kaappausvalikossa. Järjestä vetämällä."
+ },
+ "optAiAutoSend": {
+  "message": "Lähetä automaattisesti"
+ },
+ "optAiAutoSendHint": {
+  "message": "Painaa lähetä, kun viesti on täytetty."
+ },
+ "optAiReuse": {
+  "message": "Käytä avointa välilehteä uudelleen"
+ },
+ "optAiReuseHint": {
+  "message": "Käyttää jo avointa chat-välilehteä uuden avaamisen sijaan."
+ },
+ "optBackup": {
+  "message": "Varmuuskopio"
+ },
+ "optBackupHint": {
+  "message": "Vie tai tuo asetukset, sivustot, snippetit ja kehotteet."
+ },
+ "optCountdownHint": {
+  "message": "Aika napsauttaa kenttää ennen kirjoituksen alkua."
+ },
+ "optEditShortcuts": {
+  "message": "Muokkaa pikanäppäimiä"
+ },
+ "optEngine": {
+  "message": "Kirjoitusmoottori"
+ },
+ "optEngineDom": {
+  "message": "Vakio"
+ },
+ "optEngineNative": {
+  "message": "Natiivi"
+ },
+ "optEngineHint": {
+  "message": "<b>Vakio</b>: simuloidut tapahtumat, toimii useimmilla sivustoilla. <b>Natiivi</b>: lähettää aitoja näppäinpainalluksia (isTrusted) Chromen virheenkorjausprotokollan kautta — ohittaa bottitarkistukset, mutta näyttää palkin \"selainta korjataan virheiden varalta\"."
+ },
+ "optExport": {
+  "message": "Vie"
+ },
+ "optGeneral": {
+  "message": "Yleiset"
+ },
+ "optHumanizeHint": {
+  "message": "Luonnollisia taukoja välimerkkien ja välilyöntien jälkeen sekä silloin tällöin."
+ },
+ "optImport": {
+  "message": "Tuo"
+ },
+ "optImportFail": {
+  "message": "Virheellinen tiedosto."
+ },
+ "optImportOk": {
+  "message": "Varmuuskopio tuotu!"
+ },
+ "optIndicator": {
+  "message": "Näytä tilan ilmaisin"
+ },
+ "optIndicatorHint": {
+  "message": "Vihreä piste vasemmassa alakulmassa, kun kopiointi on avattu sivustolla."
+ },
+ "optIntervalHint": {
+  "message": "Satunnainen viive näppäinpainallusten välillä."
+ },
+ "optMaster": {
+  "message": "Salli suojatun tekstin kopiointi"
+ },
+ "optMasterHint": {
+  "message": "Päätoiminto: palauttaa valinnan, kopioinnin, liittämisen ja oikean napsautuksen suojatuille sivuille. Voi muuttaa joidenkin sivujen toimintaa — poista käytöstä, jos et tarvitse."
+ },
+ "optMenu": {
+  "message": "Pikavalikko"
+ },
+ "optMenuAskAiHint": {
+  "message": "Lähettää valitun tekstin tekoälychattiin pikakehotteiden kanssa."
+ },
+ "optMenuCaptureHint": {
+  "message": "Valitse näytön alue, kopioi kuva ja lähetä se tekoälylle."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Kopioi suojatut kuvat (myös kerrosten ja CSS-taustojen takaa)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Kopioi napsautetun elementin tekstin lisäämättä sivua rikkovia skriptejä."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Liittää kenttiin, jotka estävät liittämisen (syöttökentät, tekstieditorit, Monaco/CodeMirror/Ace, Google Docs, iframet). Ei päivärajaa."
+ },
+ "optMenuRepeatHint": {
+  "message": "Kohde, joka toistaa viimeisimmän toimintosi (tekoäly + kehote tai pakotettu liittäminen)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Pikakuvake tälle sivulle oikean napsautuksen valikossa."
+ },
+ "optMenuTypeHint": {
+  "message": "Kirjoittaa nykyisen tekstin, leikepöydän tai snippetin kenttään."
+ },
+ "optMenuWhenOff": {
+  "message": "Näytä valikko myös pois päältä ollessa"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Pitää valikon käytettävissä, vaikka päätoiminto olisi pois päältä."
+ },
+ "optMode": {
+  "message": "Missä avataan"
+ },
+ "optModeHint": {
+  "message": "Vain merkitsemilläsi sivustoilla tai kaikkialla (paitsi merkitsemättömillä)."
+ },
+ "optModeSites": {
+  "message": "Valitut sivustot"
+ },
+ "optModeGlobal": {
+  "message": "Kaikki sivustot"
+ },
+ "optNewPrompt": {
+  "message": "Uusi kehote"
+ },
+ "optNewlineHint": {
+  "message": "Miten rivinvaihdot kirjoitetaan. Käytä Vaihto+Enter chateissa, jotka lähettävät Enterillä."
+ },
+ "optNoSites": {
+  "message": "Ei vielä sääntöjä. Avaa sivusto ponnahdusikkunasta millä tahansa sivustolla."
+ },
+ "optNotSet": {
+  "message": "Ei asetettu"
+ },
+ "optOpenPopup": {
+  "message": "Avaa ponnahdusikkuna"
+ },
+ "optOverlay": {
+  "message": "Edistymispaneeli"
+ },
+ "optOverlayHint": {
+  "message": "Näyttää edistymisen, jäljellä olevan ajan, tauon ja pysäytyksen kirjoituksen aikana."
+ },
+ "optPrompts": {
+  "message": "Pikakehotteet"
+ },
+ "optPromptsHint": {
+  "message": "Ympäröivät valitun tekstin. Käytä <code>{text}</code> tekstin kohdalla. Järjestä vetämällä."
+ },
+ "optReset": {
+  "message": "Palauta oletukset"
+ },
+ "optResetPrompts": {
+  "message": "Palauta oletuskehotteet"
+ },
+ "optSaved": {
+  "message": "Tallennettu ✓"
+ },
+ "optShortcuts": {
+  "message": "Pikanäppäimet"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome sallii enintään 4 ehdotettua pikanäppäintä; aseta loput pikanäppäinsivulla."
+ },
+ "optSite": {
+  "message": "Sivusto"
+ },
+ "optSites": {
+  "message": "Sivustot"
+ },
+ "optSitesHint": {
+  "message": "Sivustokohtaiset säännöt (koskevat myös aliverkkotunnuksia)."
+ },
+ "optStats": {
+  "message": "Tilastot"
+ },
+ "optStripIndent": {
+  "message": "Ohita sisennys"
+ },
+ "optStripIndentHint": {
+  "message": "Poistaa välilyönnit rivien alusta — koodieditoreille, jotka sisentävät itse."
+ },
+ "optTyping": {
+  "message": "Kirjoitus"
+ },
+ "optTyposHint": {
+  "message": "Todennäköisyys painaa viereistä näppäintä ja korjata Askelpalautin-näppäimellä, kuin ihminen."
+ },
+ "optUnlockCss": {
+  "message": "Pakota tekstin valinta"
+ },
+ "optUnlockCssHint": {
+  "message": "Ohittaa CSS-säännön user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Avaa liittäminen"
+ },
+ "optUnlockPasteHint": {
+  "message": "Estää sivua estämästä Ctrl+V:tä avatuilla sivustoilla."
+ },
+ "overlayCountdown": {
+  "message": "aloitetaan…"
+ },
+ "overlayPause": {
+  "message": "Tauko"
+ },
+ "overlayResume": {
+  "message": "Jatka"
+ },
+ "overlayStop": {
+  "message": "Pysäytä (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Aggressiivinen tila"
+ },
+ "popupAggressiveHint": {
+  "message": "Itsepäisille sivuille. Vaatii uudelleenlatauksen."
+ },
+ "popupCapture": {
+  "message": "Kaappaus tekoälylle"
+ },
+ "popupChars": {
+  "message": "merkkiä"
+ },
+ "popupCountdown": {
+  "message": "Lähtölaskenta"
+ },
+ "popupCurrentSite": {
+  "message": "Nykyinen sivusto"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Liitä kirjoitettava teksti tähän… (Ctrl+Enter kirjoittaa)"
+ },
+ "popupForcePaste": {
+  "message": "Pakota liittäminen"
+ },
+ "popupHumanize": {
+  "message": "Inhimillinen"
+ },
+ "popupInterval": {
+  "message": "Väli"
+ },
+ "popupMasterOff": {
+  "message": "Avaus on poistettu käytöstä asetuksissa."
+ },
+ "popupNewline": {
+  "message": "Rivinvaihto"
+ },
+ "popupNoSite": {
+  "message": "Sivua ei tueta"
+ },
+ "popupNoSnippets": {
+  "message": "Ei vielä snippetejä. Luo uusi napsauttamalla ＋."
+ },
+ "popupReload": {
+  "message": "Lataa uudelleen"
+ },
+ "popupReloadNeeded": {
+  "message": "Lataa sivu uudelleen, jotta muutos tulee täysin voimaan."
+ },
+ "popupSearch": {
+  "message": "Hae snippetejä…"
+ },
+ "popupSettings": {
+  "message": "Asetukset"
+ },
+ "popupSnippetName": {
+  "message": "Nimi"
+ },
+ "popupSnippetText": {
+  "message": "Teksti"
+ },
+ "popupSpeed": {
+  "message": "Nopeus"
+ },
+ "popupStop": {
+  "message": "Pysäytä"
+ },
+ "popupTabSnippets": {
+  "message": "Snippetit"
+ },
+ "popupTabType": {
+  "message": "Kirjoita"
+ },
+ "popupTip": {
+  "message": "Napsauta sivun kenttää ja sitten <b>Kirjoita</b>. Pikanäppäimet: <kbd>Ctrl+Shift+Y</kbd> kirjoittaa · <kbd>Alt+Shift+V</kbd> pakottaa liittämisen · <kbd>Esc</kbd> pysäyttää."
+ },
+ "popupType": {
+  "message": "Kirjoita"
+ },
+ "popupTypeClipboard": {
+  "message": "Leikepöytä"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Kirjoittaa leikepöydän sisällön"
+ },
+ "popupTypos": {
+  "message": "Kirjoitusvirheet"
+ },
+ "popupUnlock": {
+  "message": "Avaa kopiointi"
+ },
+ "popupUnlockHint": {
+  "message": "Valitse, kopioi, liitä ja napsauta oikealla."
+ },
+ "popupUntitled": {
+  "message": "Nimetön"
+ },
+ "popupUseAsDraft": {
+  "message": "Käytä nykyisenä tekstinä"
+ },
+ "popupVarsHint": {
+  "message": "Muuttujat: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Oma"
+ },
+ "speedFast": {
+  "message": "Nopea"
+ },
+ "speedInstant": {
+  "message": "Heti"
+ },
+ "speedNormal": {
+  "message": "Normaali"
+ },
+ "speedSlow": {
+  "message": "Hidas"
+ },
+ "statAsks": {
+  "message": "tekoälykysymystä"
+ },
+ "statChars": {
+  "message": "kirjoitettua merkkiä"
+ },
+ "statCopies": {
+  "message": "kopiointia"
+ },
+ "statPastes": {
+  "message": "pakotettua liittämistä"
+ },
+ "statRuns": {
+  "message": "kirjoituskertaa"
+ },
+ "statusMax": {
+  "message": "MAKS"
+ },
+ "statusOff": {
+  "message": "POIS"
+ },
+ "statusOn": {
+  "message": "PÄÄLLÄ"
+ },
+ "statusStopped": {
+  "message": "Kirjoitus pysäytetty."
+ },
+ "toastCopied": {
+  "message": "Kopioitu! ($1 merkkiä)"
+ },
+ "toastImageCopied": {
+  "message": "Kuva kopioitu!"
+ },
+ "toastLocked": {
+  "message": "Kopiointi estetty taas sivustolla $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Snippet tallennettu!"
+ },
+ "toastUnlocked": {
+  "message": "Kopiointi avattu sivustolla $1"
+ },
+ "optLanguage": {
+  "message": "Kieli"
+ },
+ "optLanguageHint": {
+  "message": "Seuraa oletuksena selaimen kieltä. Kaikki kielet sisältyvät laajennukseen (vaihto heti, toimii ilman verkkoa)."
+ },
+ "optLanguageAuto": {
+  "message": "Automaattinen (selaimen kieli)"
+ },
+ "promptQuizName": {
+  "message": "Nopea vastaus (koe/visa)"
+ },
+ "promptQuizText": {
+  "message": "Toimi asiantuntijana. Anna minulle VAIN oikea ja suora vastaus. Ei turhia sanoja eikä pitkiä selityksiä, vain ratkaisu.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Korjaa ja ammattimaista"
+ },
+ "promptFixText": {
+  "message": "Korjaa alla olevan tekstin kielioppi- ja kirjoitusvirheet. Kirjoita se sitten uudelleen ammattimaiseksi, luontevaksi ja kohteliaaksi alkuperäisen merkityksen säilyttäen:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Käännä ja selitä vivahteet"
+ },
+ "promptTranslateText": {
+  "message": "Käännä seuraava teksti. Selitä käännöksen jälkeen lyhyesti alkuperäisen slangi, sanonnat tai kulttuuriset vivahteet:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Selitä kuin olisin 5-vuotias"
+ },
+ "promptEli5Text": {
+  "message": "Selitä tämä käsite hyvin yksinkertaisesti, kuin aloittelijalle. Käytä arkista vertausta, jos mahdollista:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Tiivistä ranskalaisin viivoin"
+ },
+ "promptSummaryText": {
+  "message": "Tiivistä alla oleva teksti lyhyiksi kohdiksi ja nosta esiin pääajatukset:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Tervetuloa Digitador+:aan!"
+ },
+ "welcomeText": {
+  "message": "Valmis käyttöön, jo omalla kielelläsi. <b>1.</b> Avaa ponnahdusikkuna millä tahansa sivustolla ja ota käyttöön <b>Avaa kopiointi</b>. <b>2.</b> Napsauta kenttää, liitä teksti ponnahdusikkunaan ja paina <b>Kirjoita</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> pakottaa liittämisen, ja oikealla napsautuksella voit kopioida, kirjoittaa ja kysyä tekoälyltä."
+ }
+}

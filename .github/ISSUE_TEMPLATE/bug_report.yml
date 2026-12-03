@@ -1,0 +1,55 @@
+name: 🐛 Bug
+description: Algo não funciona como deveria / Something is not working
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: O que aconteceu? / What happened?
+      description: Descreva o problema e o que você esperava.
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Site (URL)
+      description: Onde o problema acontece, se puder informar.
+      placeholder: https://exemplo.com/pagina
+  - type: dropdown
+    id: feature
+    attributes:
+      label: Recurso / Feature
+      multiple: true
+      options:
+        - Liberar cópia / Unlock copy
+        - Modo agressivo / Aggressive mode
+        - Colar à força / Force paste
+        - Digitador / Auto typer
+        - Motor nativo / Native engine
+        - Menu de contexto / Context menu
+        - IA / AI
+        - Captura / Screenshot
+        - Interface / Tradução
+        - Outro / Other
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Navegador e versão / Browser and version
+      placeholder: Chrome 131, Edge 131, Brave 1.73…
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versão da extensão / Extension version
+      placeholder: "1.0.0"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para reproduzir / Steps to reproduce
+      placeholder: |
+        1. Abrir…
+        2. Clicar em…
+        3. …

@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — ቅጂ መክፈቻ፣ በግድ መለጠፍ እና ራስ-ሰር መተየብ"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "በተጠበቁ ድረ-ገጾች ላይ መቅዳትን፣ መለጠፍን እና ቀኝ-ጠቅን ይከፍታል። ጽሑፍን ፊደል በፊደል ይተይባል እና ወደ AI ይልካል።"
+ },
+ "cmdTypeDraft": {
+  "message": "የአሁኑን ጽሑፍ በንቁ መስክ ውስጥ ተይብ"
+ },
+ "cmdTypeClipboard": {
+  "message": "ቅንጥብ ሰሌዳውን ተይብ (ፊደል በፊደል)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 በግድ ለጥፍ"
+ },
+ "cmdToggleUnlock": {
+  "message": "በአሁኑ ድረ-ገጽ ላይ የቅጂ መክፈቻን አብራ/አጥፋ"
+ },
+ "cmdCapture": {
+  "message": "📸 ለAI አካባቢ ቅረጽ"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 ምርጫውን ወደ መጨረሻው የAI ትር ላክ"
+ },
+ "cmdRepeat": {
+  "message": "⚡ የመጨረሻውን ድርጊት ድገም"
+ },
+ "cmdStop": {
+  "message": "⏹ መተየብን አቁም"
+ },
+ "cancel": {
+  "message": "ይቅር"
+ },
+ "save": {
+  "message": "አስቀምጥ"
+ },
+ "edit": {
+  "message": "አርትዕ"
+ },
+ "delete": {
+  "message": "ሰርዝ"
+ },
+ "confirmDelete": {
+  "message": "ይህ ንጥል ይሰረዝ?"
+ },
+ "confirmReset": {
+  "message": "ነባሪ ቅንብሮች ይመለሱ? ይህ ሊቀለበስ አይችልም።"
+ },
+ "captureHint": {
+  "message": "አካባቢ ለመምረጥ ይጎትቱ · Esc ይሰርዛል"
+ },
+ "captureCopyOnly": {
+  "message": "ቅዳ ብቻ"
+ },
+ "errAiBox": {
+  "message": "የውይይት ሳጥኑ አልተገኘም። ጽሑፉ ተቀድቷል — በCtrl+V ይለጥፉት።"
+ },
+ "errBusy": {
+  "message": "መተየብ አስቀድሞ በሂደት ላይ ነው።"
+ },
+ "errClipboardEmpty": {
+  "message": "ቅንጥብ ሰሌዳው ባዶ ነው።"
+ },
+ "errCopyImage": {
+  "message": "ምስሉን መቅዳት አልተቻለም።"
+ },
+ "errDebugger": {
+  "message": "ቤተኛ ሁነታ መጀመር አልቻለም (በዚህ ትር ላይ DevToolsን ይዝጉ)።"
+ },
+ "errEmpty": {
+  "message": "መጀመሪያ ጽሑፍ ይጻፉ ወይም ይለጥፉ።"
+ },
+ "errNoField": {
+  "message": "መጀመሪያ የጽሑፍ መስክ ላይ ጠቅ ያድርጉ።"
+ },
+ "errNoImage": {
+  "message": "እዚህ ምስል የለም።"
+ },
+ "errNoSelection": {
+  "message": "መጀመሪያ ጽሑፍ ይምረጡ።"
+ },
+ "errNotSupported": {
+  "message": "ይህ ገጽ ቅጥያዎችን አይፈቅድም።"
+ },
+ "errNothingToCopy": {
+  "message": "እዚህ የሚቀዳ ምንም ነገር የለም።"
+ },
+ "menuAskAi": {
+  "message": "🤖 AIን ጠይቅ"
+ },
+ "menuCapture": {
+  "message": "📸 ለAI አካባቢ ቅረጽ"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ ምስል ቅዳ"
+ },
+ "menuCopyText": {
+  "message": "📄 ጽሑፍ ቅዳ"
+ },
+ "menuForcePaste": {
+  "message": "📋 በግድ ለጥፍ"
+ },
+ "menuJustText": {
+  "message": "ጽሑፉን ብቻ"
+ },
+ "menuLastAi": {
+  "message": "የመጨረሻው የAI ትር"
+ },
+ "menuRepeat": {
+  "message": "ድገም"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 ምርጫውን እንደ ቅንጭብ አስቀምጥ"
+ },
+ "menuSettings": {
+  "message": "⚙️ ቅንብሮች"
+ },
+ "menuType": {
+  "message": "⌨️ ተይብ"
+ },
+ "menuTypeClipboard": {
+  "message": "ቅንጥብ ሰሌዳ"
+ },
+ "menuTypeDraft": {
+  "message": "የአሁኑ ጽሑፍ"
+ },
+ "menuUnlockSite": {
+  "message": "በዚህ ድረ-ገጽ ላይ መቅዳትን ክፈት"
+ },
+ "newlineSkip": {
+  "message": "ዝለል"
+ },
+ "optAction": {
+  "message": "ድርጊት"
+ },
+ "optShortcut": {
+  "message": "አቋራጭ"
+ },
+ "optAddPrompt": {
+  "message": "አዲስ ጥያቄ"
+ },
+ "optAddSite": {
+  "message": "አክል"
+ },
+ "optAi": {
+  "message": "የAI ውይይቶች"
+ },
+ "optAiHint": {
+  "message": "በ\"AIን ጠይቅ\" እና በመቅረጫ ምናሌ ውስጥ የትኞቹ ውይይቶች እንደሚታዩ ይምረጡ። ቅደም ተከተል ለመቀየር ይጎትቱ።"
+ },
+ "optAiAutoSend": {
+  "message": "በራስ-ሰር ላክ"
+ },
+ "optAiAutoSendHint": {
+  "message": "መልእክቱን ከሞላ በኋላ ላክን ይጫናል።"
+ },
+ "optAiReuse": {
+  "message": "የተከፈተ ትር እንደገና ተጠቀም"
+ },
+ "optAiReuseHint": {
+  "message": "አዲስ ከመክፈት ይልቅ አስቀድሞ የተከፈተ የውይይት ትር ይጠቀማል።"
+ },
+ "optBackup": {
+  "message": "ምትኬ"
+ },
+ "optBackupHint": {
+  "message": "ቅንብሮችን፣ ድረ-ገጾችን፣ ቅንጭቦችን እና ጥያቄዎችን ይላኩ ወይም ያስመጡ።"
+ },
+ "optCountdownHint": {
+  "message": "መተየብ ከመጀመሩ በፊት መስኩ ላይ ጠቅ ለማድረግ ጊዜ።"
+ },
+ "optEditShortcuts": {
+  "message": "አቋራጮችን አርትዕ"
+ },
+ "optEngine": {
+  "message": "የመተየቢያ ሞተር"
+ },
+ "optEngineDom": {
+  "message": "መደበኛ"
+ },
+ "optEngineNative": {
+  "message": "ቤተኛ"
+ },
+ "optEngineHint": {
+  "message": "<b>መደበኛ</b>: የተመሰሉ ክስተቶች፣ በአብዛኛዎቹ ድረ-ገጾች ላይ ይሰራል። <b>ቤተኛ</b>: ለእውነተኛ ቁልፍ ጭነቶች የChrome ማረሚያ ፕሮቶኮልን ይጠቀማል (isTrusted) — የፀረ-ቦት ፍተሻዎችን ያልፋል፣ ነገር ግን \"ይህን አሳሽ እያረመ ነው\" የሚል አሞሌ ያሳያል።"
+ },
+ "optExport": {
+  "message": "ላክ"
+ },
+ "optGeneral": {
+  "message": "አጠቃላይ"
+ },
+ "optHumanizeHint": {
+  "message": "ከሥርዓተ ነጥቦች፣ ከክፍተቶች በኋላ እና አልፎ አልፎ ተፈጥሯዊ ቆምታዎች።"
+ },
+ "optImport": {
+  "message": "አስመጣ"
+ },
+ "optImportFail": {
+  "message": "ልክ ያልሆነ ፋይል።"
+ },
+ "optImportOk": {
+  "message": "ምትኬው ገብቷል!"
+ },
+ "optIndicator": {
+  "message": "የሁኔታ አመልካች አሳይ"
+ },
+ "optIndicatorHint": {
+  "message": "በድረ-ገጹ ላይ መቅዳት ሲከፈት ከታች በግራ አረንጓዴ ነጥብ።"
+ },
+ "optIntervalHint": {
+  "message": "በቁልፍ ጭነቶች መካከል የዘፈቀደ መዘግየት።"
+ },
+ "optMaster": {
+  "message": "የተጠበቀ ጽሑፍ መቅዳትን ፍቀድ"
+ },
+ "optMasterHint": {
+  "message": "ዋና ባህሪ: በተጠበቁ ድረ-ገጾች ላይ መምረጥን፣ መቅዳትን፣ መለጠፍን እና ቀኝ-ጠቅን ይመልሳል። የአንዳንድ ድረ-ገጾችን ባህሪ ሊቀይር ይችላል — ካላስፈለገ ያጥፉት።"
+ },
+ "optMenu": {
+  "message": "የአውድ ምናሌ"
+ },
+ "optMenuAskAiHint": {
+  "message": "የተመረጠውን ጽሑፍ ከፈጣን ጥያቄዎች ጋር ወደ AI ውይይት ይልካል።"
+ },
+ "optMenuCaptureHint": {
+  "message": "የማያ ገጽ አካባቢ ይምረጡ፣ ምስሉን ይቅዱ እና ወደ AI ይላኩ።"
+ },
+ "optMenuCopyImageHint": {
+  "message": "የተጠበቁ ምስሎችን ይቀዳል (ከንብርብሮች እና ከCSS ዳራዎች ስር ቢሆኑም)።"
+ },
+ "optMenuCopyTextHint": {
+  "message": "ድረ-ገጹን የሚያበላሹ ስክሪፕቶችን ሳያስገባ የተጫነውን አካል ጽሑፍ ይቀዳል።"
+ },
+ "optMenuForcePasteHint": {
+  "message": "መለጠፍን በሚከለክሉ መስኮች ውስጥ ይለጥፋል (ግብዓቶች፣ የጽሑፍ አርታዒዎች፣ Monaco/CodeMirror/Ace፣ Google Docs፣ iframe)። የዕለት ገደብ የለም።"
+ },
+ "optMenuRepeatHint": {
+  "message": "የመጨረሻ ድርጊትዎን የሚደግም ንጥል (AI + ጥያቄ ወይም በግድ መለጠፍ)።"
+ },
+ "optMenuSettingsHint": {
+  "message": "በቀኝ-ጠቅ ምናሌ ውስጥ ወደዚህ ገጽ አቋራጭ።"
+ },
+ "optMenuTypeHint": {
+  "message": "የአሁኑን ጽሑፍ፣ ቅንጥብ ሰሌዳውን ወይም ቅንጭብ በመስኩ ውስጥ ይተይባል።"
+ },
+ "optMenuWhenOff": {
+  "message": "ሲጠፋም ምናሌውን አሳይ"
+ },
+ "optMenuWhenOffHint": {
+  "message": "ዋናው ባህሪ ሲጠፋም ምናሌው ይገኛል።"
+ },
+ "optMode": {
+  "message": "የት ይከፈት"
+ },
+ "optModeHint": {
+  "message": "በተመረጡ ድረ-ገጾች ላይ ብቻ ወይም በሁሉም ቦታ (ከተወገዱት በስተቀር)።"
+ },
+ "optModeSites": {
+  "message": "የተመረጡ ድረ-ገጾች"
+ },
+ "optModeGlobal": {
+  "message": "ሁሉም ድረ-ገጾች"
+ },
+ "optNewPrompt": {
+  "message": "አዲስ ጥያቄ"
+ },
+ "optNewlineHint": {
+  "message": "አዲስ መስመሮች እንዴት እንደሚተየቡ። በEnter በሚልኩ ውይይቶች ውስጥ Shift+Enter ይጠቀሙ።"
+ },
+ "optNoSites": {
+  "message": "እስካሁን ደንቦች የሉም። ማንኛውንም ድረ-ገጽ ለመክፈት እዚያ ብቅ-ባዩን ይጠቀሙ።"
+ },
+ "optNotSet": {
+  "message": "አልተዘጋጀም"
+ },
+ "optOpenPopup": {
+  "message": "ብቅ-ባዩን ክፈት"
+ },
+ "optOverlay": {
+  "message": "የሂደት ፓነል"
+ },
+ "optOverlayHint": {
+  "message": "በሚተየብበት ጊዜ ሂደትን፣ የቀረውን ጊዜ፣ ለአፍታ ማቆምን እና ማቆምን ያሳያል።"
+ },
+ "optPrompts": {
+  "message": "ፈጣን ጥያቄዎች"
+ },
+ "optPromptsHint": {
+  "message": "የተመረጠውን ጽሑፍ ይከብባሉ። በጽሑፉ ቦታ <code>{text}</code> ይጠቀሙ። ቅደም ተከተል ለመቀየር ይጎትቱ።"
+ },
+ "optReset": {
+  "message": "ነባሪውን መልስ"
+ },
+ "optResetPrompts": {
+  "message": "ነባሪ ጥያቄዎችን መልስ"
+ },
+ "optSaved": {
+  "message": "ተቀምጧል ✓"
+ },
+ "optShortcuts": {
+  "message": "አቋራጮች"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome እስከ 4 የተጠቆሙ አቋራጮችን ይፈቅዳል፤ የቀሩትን በአቋራጮች ገጽ ላይ ያዘጋጁ።"
+ },
+ "optSite": {
+  "message": "ድረ-ገጽ"
+ },
+ "optSites": {
+  "message": "ድረ-ገጾች"
+ },
+ "optSitesHint": {
+  "message": "የየድረ-ገጹ ደንቦች (ለንዑስ ጎራዎችም ይሠራሉ)።"
+ },
+ "optStats": {
+  "message": "ስታቲስቲክስ"
+ },
+ "optStripIndent": {
+  "message": "ገብን ችላ በል"
+ },
+ "optStripIndentHint": {
+  "message": "በመስመሮች መጀመሪያ ያሉ ክፍተቶችን ያስወግዳል — ራሳቸው ለሚያስገቡ የኮድ አርታዒዎች።"
+ },
+ "optTyping": {
+  "message": "መተየብ"
+ },
+ "optTyposHint": {
+  "message": "እንደ ሰው አጎራባች ቁልፍ ተጭኖ በBackspace የማረም ዕድል።"
+ },
+ "optUnlockCss": {
+  "message": "የጽሑፍ ምርጫን አስገድድ"
+ },
+ "optUnlockCssHint": {
+  "message": "CSS user-select: noneን ይሽራል።"
+ },
+ "optUnlockPaste": {
+  "message": "መለጠፍን ክፈት"
+ },
+ "optUnlockPasteHint": {
+  "message": "በተከፈቱ ድረ-ገጾች ላይ ድረ-ገጹ Ctrl+Vን እንዳይከለክል ያደርጋል።"
+ },
+ "overlayCountdown": {
+  "message": "በመጀመር ላይ…"
+ },
+ "overlayPause": {
+  "message": "ለአፍታ አቁም"
+ },
+ "overlayResume": {
+  "message": "ቀጥል"
+ },
+ "overlayStop": {
+  "message": "አቁም (Esc)"
+ },
+ "popupAggressive": {
+  "message": "ጠንካራ ሁነታ"
+ },
+ "popupAggressiveHint": {
+  "message": "ለግትር ድረ-ገጾች። እንደገና መጫን ያስፈልጋል።"
+ },
+ "popupCapture": {
+  "message": "ለAI ቅጽበታዊ ገጽ እይታ"
+ },
+ "popupChars": {
+  "message": "ቁምፊዎች"
+ },
+ "popupCountdown": {
+  "message": "ቆጠራ"
+ },
+ "popupCurrentSite": {
+  "message": "የአሁኑ ድረ-ገጽ"
+ },
+ "popupDraftPlaceholder": {
+  "message": "የሚተየበውን ጽሑፍ እዚህ ይለጥፉ… (ለመተየብ Ctrl+Enter)"
+ },
+ "popupForcePaste": {
+  "message": "በግድ ለጥፍ"
+ },
+ "popupHumanize": {
+  "message": "እንደ ሰው"
+ },
+ "popupInterval": {
+  "message": "ክፍተት"
+ },
+ "popupMasterOff": {
+  "message": "መክፈቻው በቅንብሮች ውስጥ ጠፍቷል።"
+ },
+ "popupNewline": {
+  "message": "አዲስ መስመር"
+ },
+ "popupNoSite": {
+  "message": "የማይደገፍ ገጽ"
+ },
+ "popupNoSnippets": {
+  "message": "እስካሁን ቅንጭቦች የሉም። ለመፍጠር ＋ ጠቅ ያድርጉ።"
+ },
+ "popupReload": {
+  "message": "እንደገና ጫን"
+ },
+ "popupReloadNeeded": {
+  "message": "ሙሉ በሙሉ እንዲተገበር ገጹን እንደገና ይጫኑ።"
+ },
+ "popupSearch": {
+  "message": "ቅንጭቦችን ፈልግ…"
+ },
+ "popupSettings": {
+  "message": "ቅንብሮች"
+ },
+ "popupSnippetName": {
+  "message": "ስም"
+ },
+ "popupSnippetText": {
+  "message": "ጽሑፍ"
+ },
+ "popupSpeed": {
+  "message": "ፍጥነት"
+ },
+ "popupStop": {
+  "message": "አቁም"
+ },
+ "popupTabSnippets": {
+  "message": "ቅንጭቦች"
+ },
+ "popupTabType": {
+  "message": "ተይብ"
+ },
+ "popupTip": {
+  "message": "የድረ-ገጹ መስክ ላይ ጠቅ ያድርጉ፣ ከዚያ <b>ተይብ</b>። አቋራጮች: <kbd>Ctrl+Shift+Y</kbd> ይተይባል · <kbd>Alt+Shift+V</kbd> በግድ ይለጥፋል · <kbd>Esc</kbd> ያቆማል።"
+ },
+ "popupType": {
+  "message": "ተይብ"
+ },
+ "popupTypeClipboard": {
+  "message": "ቅንጥብ ሰሌዳ"
+ },
+ "popupTypeClipboardHint": {
+  "message": "የቅንጥብ ሰሌዳውን ይዘት ይተይባል"
+ },
+ "popupTypos": {
+  "message": "ስህተቶች"
+ },
+ "popupUnlock": {
+  "message": "መቅዳትን ክፈት"
+ },
+ "popupUnlockHint": {
+  "message": "መምረጥ፣ መቅዳት፣ መለጠፍ እና ቀኝ-ጠቅ።"
+ },
+ "popupUntitled": {
+  "message": "ስም የለሽ"
+ },
+ "popupUseAsDraft": {
+  "message": "እንደ አሁኑ ጽሑፍ ተጠቀም"
+ },
+ "popupVarsHint": {
+  "message": "ተለዋዋጮች: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "ብጁ"
+ },
+ "speedFast": {
+  "message": "ፈጣን"
+ },
+ "speedInstant": {
+  "message": "ወዲያውኑ"
+ },
+ "speedNormal": {
+  "message": "መደበኛ"
+ },
+ "speedSlow": {
+  "message": "ቀርፋፋ"
+ },
+ "statAsks": {
+  "message": "የAI ጥያቄዎች"
+ },
+ "statChars": {
+  "message": "የተተየቡ ቁምፊዎች"
+ },
+ "statCopies": {
+  "message": "ቅጂዎች"
+ },
+ "statPastes": {
+  "message": "በግድ መለጠፎች"
+ },
+ "statRuns": {
+  "message": "መተየቦች"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "ጠፍቷል"
+ },
+ "statusOn": {
+  "message": "በርቷል"
+ },
+ "statusStopped": {
+  "message": "መተየብ ቆሟል።"
+ },
+ "toastCopied": {
+  "message": "ተቀድቷል! ($1 ቁምፊዎች)"
+ },
+ "toastImageCopied": {
+  "message": "ምስሉ ተቀድቷል!"
+ },
+ "toastLocked": {
+  "message": "በ$1 ላይ መቅዳት እንደገና ታግዷል"
+ },
+ "toastSnippetSaved": {
+  "message": "ቅንጭቡ ተቀምጧል!"
+ },
+ "toastUnlocked": {
+  "message": "በ$1 ላይ መቅዳት ተከፍቷል"
+ },
+ "optLanguage": {
+  "message": "ቋንቋ"
+ },
+ "optLanguageHint": {
+  "message": "በነባሪነት የአሳሹን ቋንቋ ይከተላል። ሁሉም ቋንቋዎች በቅጥያው ውስጥ ተካትተዋል (ፈጣን ለውጥ፣ ከመስመር ውጭ ይሰራል)።"
+ },
+ "optLanguageAuto": {
+  "message": "ራስ-ሰር (የአሳሽ ቋንቋ)"
+ },
+ "promptQuizName": {
+  "message": "ፈጣን መልስ (ፈተና/ጥያቄ)"
+ },
+ "promptQuizText": {
+  "message": "እንደ ባለሙያ ሁን። ትክክለኛውን እና ቀጥተኛውን መልስ ብቻ ስጠኝ። ዙሪያ ጥምጥም እና ረጅም ማብራሪያ አያስፈልግም፣ መፍትሄውን ብቻ።\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "አስተካክል እና ሙያዊ አድርግ"
+ },
+ "promptFixText": {
+  "message": "በሚከተለው ጽሑፍ ውስጥ ያሉትን የሰዋስው እና የፊደል ስህተቶች አስተካክል። ከዚያ የመጀመሪያውን ትርጉም ጠብቀህ ሙያዊ፣ ተፈጥሯዊ እና ጨዋ እንዲሆን እንደገና ጻፈው:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "ተርጉም እና ልዩነቶችን አብራራ"
+ },
+ "promptTranslateText": {
+  "message": "የሚከተለውን ጽሑፍ ተርጉም። ከትርጉሙ በኋላ በዋናው ውስጥ ያሉትን ቃላዊ ዘይቤዎች፣ ፈሊጦች ወይም ባህላዊ ልዩነቶች በአጭሩ አብራራ:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "ለ5 ዓመት ልጅ እንደምታስረዳ አብራራልኝ"
+ },
+ "promptEli5Text": {
+  "message": "ይህን ጽንሰ-ሀሳብ ለጀማሪ እንደሚገባ በጣም ቀላል በሆነ መንገድ አብራራ። ከተቻለ ከዕለት ተዕለት ሕይወት ምሳሌ ተጠቀም:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "በነጥቦች አጠቃልል"
+ },
+ "promptSummaryText": {
+  "message": "የሚከተለውን ጽሑፍ ዋና ሀሳቦችን በማጉላት በአጫጭር ነጥቦች አጠቃልል:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 ወደ Digitador+ እንኳን በደህና መጡ!"
+ },
+ "welcomeText": {
+  "message": "ለመጠቀም ዝግጁ፣ አስቀድሞ በቋንቋዎ። <b>1.</b> በማንኛውም ድረ-ገጽ ላይ ብቅ-ባዩን ይክፈቱ እና <b>መቅዳትን ክፈት</b>ን ያብሩ። <b>2.</b> መስክ ላይ ጠቅ ያድርጉ፣ ጽሑፉን በመስኮቱ ውስጥ ይለጥፉ እና <b>ተይብ</b>ን ይጫኑ። <b>3.</b> በግድ ለመለጠፍ <kbd>Alt+Shift+V</kbd>፣ ለመቅዳት፣ ለመተየብ እና AIን ለመጠየቅ ቀኝ-ጠቅ።"
+ }
+}

@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Odklep kopiranja, prisilno lepljenje in samodejno tipkanje"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Odklene kopiranje, lepljenje in desni klik na zaščitenih straneh. Tipka besedilo črko za črko in ga pošlje klepetom UI."
+ },
+ "cmdTypeDraft": {
+  "message": "Vtipkaj trenutno besedilo v aktivno polje"
+ },
+ "cmdTypeClipboard": {
+  "message": "Vtipkaj odložišče (črko za črko)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Prisilno prilepi"
+ },
+ "cmdToggleUnlock": {
+  "message": "Vklopi/izklopi odklep kopiranja na trenutni strani"
+ },
+ "cmdCapture": {
+  "message": "📸 Zajemi območje za UI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Pošlji izbor v zadnji zavihek UI"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Ponovi zadnje dejanje"
+ },
+ "cmdStop": {
+  "message": "⏹ Ustavi tipkanje"
+ },
+ "cancel": {
+  "message": "Prekliči"
+ },
+ "save": {
+  "message": "Shrani"
+ },
+ "edit": {
+  "message": "Uredi"
+ },
+ "delete": {
+  "message": "Izbriši"
+ },
+ "confirmDelete": {
+  "message": "Izbrišem ta element?"
+ },
+ "confirmReset": {
+  "message": "Obnovim privzete nastavitve? Tega ni mogoče razveljaviti."
+ },
+ "captureHint": {
+  "message": "Povlecite za izbor območja · Esc prekliče"
+ },
+ "captureCopyOnly": {
+  "message": "Samo kopiraj"
+ },
+ "errAiBox": {
+  "message": "Polja klepeta ni bilo mogoče najti. Besedilo je kopirano — prilepite ga s Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Tipkanje že poteka."
+ },
+ "errClipboardEmpty": {
+  "message": "Odložišče je prazno."
+ },
+ "errCopyImage": {
+  "message": "Slike ni bilo mogoče kopirati."
+ },
+ "errDebugger": {
+  "message": "Izvorni način se ni zagnal (zaprite DevTools na tem zavihku)."
+ },
+ "errEmpty": {
+  "message": "Najprej napišite ali prilepite besedilo."
+ },
+ "errNoField": {
+  "message": "Najprej kliknite v besedilno polje."
+ },
+ "errNoImage": {
+  "message": "Tukaj ni slike."
+ },
+ "errNoSelection": {
+  "message": "Najprej izberite besedilo."
+ },
+ "errNotSupported": {
+  "message": "Ta stran ne dovoli razširitev."
+ },
+ "errNothingToCopy": {
+  "message": "Tukaj ni ničesar za kopiranje."
+ },
+ "menuAskAi": {
+  "message": "🤖 Vprašaj UI"
+ },
+ "menuCapture": {
+  "message": "📸 Zajemi območje za UI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Kopiraj sliko"
+ },
+ "menuCopyText": {
+  "message": "📄 Kopiraj besedilo"
+ },
+ "menuForcePaste": {
+  "message": "📋 Prisilno prilepi"
+ },
+ "menuJustText": {
+  "message": "Samo besedilo"
+ },
+ "menuLastAi": {
+  "message": "Zadnji zavihek UI"
+ },
+ "menuRepeat": {
+  "message": "Ponovi"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Shrani izbor kot izrezek"
+ },
+ "menuSettings": {
+  "message": "⚙️ Nastavitve"
+ },
+ "menuType": {
+  "message": "⌨️ Vtipkaj"
+ },
+ "menuTypeClipboard": {
+  "message": "Odložišče"
+ },
+ "menuTypeDraft": {
+  "message": "Trenutno besedilo"
+ },
+ "menuUnlockSite": {
+  "message": "Odkleni kopiranje na tej strani"
+ },
+ "newlineSkip": {
+  "message": "Preskoči"
+ },
+ "optAction": {
+  "message": "Dejanje"
+ },
+ "optShortcut": {
+  "message": "Bližnjica"
+ },
+ "optAddPrompt": {
+  "message": "Nov poziv"
+ },
+ "optAddSite": {
+  "message": "Dodaj"
+ },
+ "optAi": {
+  "message": "Klepeti UI"
+ },
+ "optAiHint": {
+  "message": "Izberite, kateri klepeti se prikažejo v »Vprašaj UI« in meniju zajema. Povlecite za razvrstitev."
+ },
+ "optAiAutoSend": {
+  "message": "Samodejno pošlji"
+ },
+ "optAiAutoSendHint": {
+  "message": "Po izpolnitvi sporočila pritisne pošlji."
+ },
+ "optAiReuse": {
+  "message": "Uporabi odprt zavihek"
+ },
+ "optAiReuseHint": {
+  "message": "Uporabi že odprt zavihek klepeta namesto novega."
+ },
+ "optBackup": {
+  "message": "Varnostna kopija"
+ },
+ "optBackupHint": {
+  "message": "Izvozite ali uvozite nastavitve, strani, izrezke in pozive."
+ },
+ "optCountdownHint": {
+  "message": "Čas, da kliknete v polje, preden se tipkanje začne."
+ },
+ "optEditShortcuts": {
+  "message": "Uredi bližnjice"
+ },
+ "optEngine": {
+  "message": "Pogon tipkanja"
+ },
+ "optEngineDom": {
+  "message": "Standardni"
+ },
+ "optEngineNative": {
+  "message": "Izvorni"
+ },
+ "optEngineHint": {
+  "message": "<b>Standardni</b>: simulirani dogodki, deluje na večini strani. <b>Izvorni</b>: uporablja Chromov protokol za razhroščevanje za prave pritiske tipk (isTrusted) — prestane preverjanja proti botom, a prikaže vrstico »razhroščuje ta brskalnik«."
+ },
+ "optExport": {
+  "message": "Izvozi"
+ },
+ "optGeneral": {
+  "message": "Splošno"
+ },
+ "optHumanizeHint": {
+  "message": "Naravni premori po ločilih, presledkih in občasno."
+ },
+ "optImport": {
+  "message": "Uvozi"
+ },
+ "optImportFail": {
+  "message": "Neveljavna datoteka."
+ },
+ "optImportOk": {
+  "message": "Varnostna kopija uvožena!"
+ },
+ "optIndicator": {
+  "message": "Prikaži kazalnik stanja"
+ },
+ "optIndicatorHint": {
+  "message": "Zelena pika spodaj levo, ko je kopiranje na strani odklenjeno."
+ },
+ "optIntervalHint": {
+  "message": "Naključna zakasnitev med pritiski tipk."
+ },
+ "optMaster": {
+  "message": "Dovoli kopiranje zaščitenega besedila"
+ },
+ "optMasterHint": {
+  "message": "Glavna funkcija: vrne izbiranje, kopiranje, lepljenje in desni klik na zaščitenih straneh. Lahko spremeni delovanje nekaterih strani — izklopite, če je ne potrebujete."
+ },
+ "optMenu": {
+  "message": "Priročni meni"
+ },
+ "optMenuAskAiHint": {
+  "message": "Pošlje izbrano besedilo v klepet UI s hitrimi pozivi."
+ },
+ "optMenuCaptureHint": {
+  "message": "Izberite območje zaslona, kopirajte sliko in jo pošljite UI."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Kopira zaščitene slike (tudi za plastmi in ozadji CSS)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Kopira besedilo kliknjenega elementa brez vrivanja skript, ki pokvarijo stran."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Prilepi v polja, ki blokirajo lepljenje (vnosna polja, urejevalniki, Monaco/CodeMirror/Ace, Google Dokumenti, iframe). Brez dnevne omejitve."
+ },
+ "optMenuRepeatHint": {
+  "message": "Element, ki ponovi vaše zadnje dejanje (UI + poziv ali prisilno lepljenje)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Bližnjica do te strani v meniju desnega klika."
+ },
+ "optMenuTypeHint": {
+  "message": "Vtipka trenutno besedilo, odložišče ali izrezek v polje."
+ },
+ "optMenuWhenOff": {
+  "message": "Prikaži meni tudi, ko je izklopljeno"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Meni ostane na voljo tudi, ko je glavna funkcija izklopljena."
+ },
+ "optMode": {
+  "message": "Kje odkleniti"
+ },
+ "optModeHint": {
+  "message": "Samo na označenih straneh ali povsod (razen neoznačenih)."
+ },
+ "optModeSites": {
+  "message": "Izbrane strani"
+ },
+ "optModeGlobal": {
+  "message": "Vse strani"
+ },
+ "optNewPrompt": {
+  "message": "Nov poziv"
+ },
+ "optNewlineHint": {
+  "message": "Kako vtipkati nove vrstice. V klepetih, ki pošiljajo z Enter, uporabite Shift+Enter."
+ },
+ "optNoSites": {
+  "message": "Pravil še ni. Uporabite pojavno okno na kateri koli strani, da jo odklenete."
+ },
+ "optNotSet": {
+  "message": "Ni nastavljeno"
+ },
+ "optOpenPopup": {
+  "message": "Odpri pojavno okno"
+ },
+ "optOverlay": {
+  "message": "Plošča napredka"
+ },
+ "optOverlayHint": {
+  "message": "Med tipkanjem prikazuje napredek, preostali čas, premor in ustavitev."
+ },
+ "optPrompts": {
+  "message": "Hitri pozivi"
+ },
+ "optPromptsHint": {
+  "message": "Obdajo izbrano besedilo. Uporabite <code>{text}</code> na mestu besedila. Povlecite za razvrstitev."
+ },
+ "optReset": {
+  "message": "Obnovi privzeto"
+ },
+ "optResetPrompts": {
+  "message": "Obnovi privzete pozive"
+ },
+ "optSaved": {
+  "message": "Shranjeno ✓"
+ },
+ "optShortcuts": {
+  "message": "Bližnjice"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome dovoli največ 4 predlagane bližnjice; ostale nastavite na strani bližnjic."
+ },
+ "optSite": {
+  "message": "Stran"
+ },
+ "optSites": {
+  "message": "Strani"
+ },
+ "optSitesHint": {
+  "message": "Pravila po straneh (veljajo tudi za poddomene)."
+ },
+ "optStats": {
+  "message": "Statistika"
+ },
+ "optStripIndent": {
+  "message": "Prezri zamike"
+ },
+ "optStripIndentHint": {
+  "message": "Odstrani presledke na začetku vrstic — za urejevalnike kode, ki sami zamikajo."
+ },
+ "optTyping": {
+  "message": "Tipkanje"
+ },
+ "optTyposHint": {
+  "message": "Verjetnost pritiska sosednje tipke in popravka z vračalko, kot človek."
+ },
+ "optUnlockCss": {
+  "message": "Vsili izbiranje besedila"
+ },
+ "optUnlockCssHint": {
+  "message": "Preglasi CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Odkleni lepljenje"
+ },
+ "optUnlockPasteHint": {
+  "message": "Preprečuje strani, da blokira Ctrl+V na odklenjenih straneh."
+ },
+ "overlayCountdown": {
+  "message": "zagon…"
+ },
+ "overlayPause": {
+  "message": "Premor"
+ },
+ "overlayResume": {
+  "message": "Nadaljuj"
+ },
+ "overlayStop": {
+  "message": "Ustavi (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Agresivni način"
+ },
+ "popupAggressiveHint": {
+  "message": "Za trdovratne strani. Zahteva ponovno nalaganje."
+ },
+ "popupCapture": {
+  "message": "Posnetek za UI"
+ },
+ "popupChars": {
+  "message": "znakov"
+ },
+ "popupCountdown": {
+  "message": "Odštevanje"
+ },
+ "popupCurrentSite": {
+  "message": "Trenutna stran"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Sem prilepite besedilo za tipkanje… (Ctrl+Enter za tipkanje)"
+ },
+ "popupForcePaste": {
+  "message": "Prisilno prilepi"
+ },
+ "popupHumanize": {
+  "message": "Človeško"
+ },
+ "popupInterval": {
+  "message": "Interval"
+ },
+ "popupMasterOff": {
+  "message": "Odklep je izklopljen v nastavitvah."
+ },
+ "popupNewline": {
+  "message": "Nova vrstica"
+ },
+ "popupNoSite": {
+  "message": "Nepodprta stran"
+ },
+ "popupNoSnippets": {
+  "message": "Izrezkov še ni. Kliknite ＋ za ustvarjanje."
+ },
+ "popupReload": {
+  "message": "Znova naloži"
+ },
+ "popupReloadNeeded": {
+  "message": "Znova naložite stran za popolno uveljavitev."
+ },
+ "popupSearch": {
+  "message": "Išči izrezke…"
+ },
+ "popupSettings": {
+  "message": "Nastavitve"
+ },
+ "popupSnippetName": {
+  "message": "Ime"
+ },
+ "popupSnippetText": {
+  "message": "Besedilo"
+ },
+ "popupSpeed": {
+  "message": "Hitrost"
+ },
+ "popupStop": {
+  "message": "Ustavi"
+ },
+ "popupTabSnippets": {
+  "message": "Izrezki"
+ },
+ "popupTabType": {
+  "message": "Vtipkaj"
+ },
+ "popupTip": {
+  "message": "Kliknite v polje na strani, nato <b>Vtipkaj</b>. Bližnjice: <kbd>Ctrl+Shift+Y</kbd> tipka · <kbd>Alt+Shift+V</kbd> prisilno prilepi · <kbd>Esc</kbd> ustavi."
+ },
+ "popupType": {
+  "message": "Vtipkaj"
+ },
+ "popupTypeClipboard": {
+  "message": "Odložišče"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Vtipka vsebino odložišča"
+ },
+ "popupTypos": {
+  "message": "Napake"
+ },
+ "popupUnlock": {
+  "message": "Odkleni kopiranje"
+ },
+ "popupUnlockHint": {
+  "message": "Izbiranje, kopiranje, lepljenje in desni klik."
+ },
+ "popupUntitled": {
+  "message": "Brez imena"
+ },
+ "popupUseAsDraft": {
+  "message": "Uporabi kot trenutno besedilo"
+ },
+ "popupVarsHint": {
+  "message": "Spremenljivke: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Po meri"
+ },
+ "speedFast": {
+  "message": "Hitro"
+ },
+ "speedInstant": {
+  "message": "Takoj"
+ },
+ "speedNormal": {
+  "message": "Običajno"
+ },
+ "speedSlow": {
+  "message": "Počasi"
+ },
+ "statAsks": {
+  "message": "vprašanj UI"
+ },
+ "statChars": {
+  "message": "vtipkanih znakov"
+ },
+ "statCopies": {
+  "message": "kopiranj"
+ },
+ "statPastes": {
+  "message": "prisilnih lepljenj"
+ },
+ "statRuns": {
+  "message": "tipkanj"
+ },
+ "statusMax": {
+  "message": "MAKS"
+ },
+ "statusOff": {
+  "message": "IZKL"
+ },
+ "statusOn": {
+  "message": "VKL"
+ },
+ "statusStopped": {
+  "message": "Tipkanje ustavljeno."
+ },
+ "toastCopied": {
+  "message": "Kopirano! ($1 znakov)"
+ },
+ "toastImageCopied": {
+  "message": "Slika kopirana!"
+ },
+ "toastLocked": {
+  "message": "Kopiranje znova blokirano na $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Izrezek shranjen!"
+ },
+ "toastUnlocked": {
+  "message": "Kopiranje odklenjeno na $1"
+ },
+ "optLanguage": {
+  "message": "Jezik"
+ },
+ "optLanguageHint": {
+  "message": "Privzeto sledi jeziku brskalnika. Vsi jeziki so vključeni v razširitev (takojšnja menjava, deluje brez povezave)."
+ },
+ "optLanguageAuto": {
+  "message": "Samodejno (jezik brskalnika)"
+ },
+ "promptQuizName": {
+  "message": "Hiter odgovor (test/kviz)"
+ },
+ "promptQuizText": {
+  "message": "Obnašaj se kot strokovnjak. Daj mi SAMO pravilen in neposreden odgovor. Brez ovinkarjenja in dolgih razlag, samo rešitev.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Popravi in naredi profesionalno"
+ },
+ "promptFixText": {
+  "message": "Popravi slovnične in pravopisne napake v spodnjem besedilu. Nato ga prepiši, da bo zvenelo profesionalno, naravno in vljudno, ob ohranitvi pomena:\n\n»{text}«"
+ },
+ "promptTranslateName": {
+  "message": "Prevedi in pojasni odtenke"
+ },
+ "promptTranslateText": {
+  "message": "Prevedi naslednje besedilo. Po prevodu na kratko pojasni sleng, frazeme ali kulturne odtenke izvirnika:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Razloži mi kot petletniku"
+ },
+ "promptEli5Text": {
+  "message": "Razloži ta pojem zelo preprosto, kot začetniku. Če je mogoče, uporabi primerjavo iz vsakdanjega življenja:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Povzemi v alinejah"
+ },
+ "promptSummaryText": {
+  "message": "Povzemi spodnje besedilo v kratkih alinejah in izpostavi glavne ideje:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Dobrodošli v Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Pripravljeno za uporabo, že v vašem jeziku. <b>1.</b> Odprite pojavno okno na kateri koli strani in vklopite <b>Odkleni kopiranje</b>. <b>2.</b> Kliknite v polje, prilepite besedilo v okno in pritisnite <b>Vtipkaj</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> za prisilno lepljenje, desni klik za kopiranje, tipkanje in vprašanja UI."
+ }
+}

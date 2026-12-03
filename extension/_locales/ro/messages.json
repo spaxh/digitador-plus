@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Deblocare copiere, lipire forțată și tastare automată"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Deblochează copierea, lipirea și clicul dreapta pe site-uri protejate. Tastează text literă cu literă și trimite la chat-uri AI."
+ },
+ "cmdTypeDraft": {
+  "message": "Tastează textul curent în câmpul activ"
+ },
+ "cmdTypeClipboard": {
+  "message": "Tastează clipboardul (literă cu literă)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Lipire forțată"
+ },
+ "cmdToggleUnlock": {
+  "message": "Activează/dezactivează deblocarea copierii pe site-ul curent"
+ },
+ "cmdCapture": {
+  "message": "📸 Capturează o zonă pentru AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Trimite selecția la ultima filă AI"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Repetă ultima acțiune"
+ },
+ "cmdStop": {
+  "message": "⏹ Oprește tastarea"
+ },
+ "cancel": {
+  "message": "Anulează"
+ },
+ "save": {
+  "message": "Salvează"
+ },
+ "edit": {
+  "message": "Editează"
+ },
+ "delete": {
+  "message": "Șterge"
+ },
+ "confirmDelete": {
+  "message": "Ștergi acest element?"
+ },
+ "confirmReset": {
+  "message": "Restabilești setările implicite? Acțiunea nu poate fi anulată."
+ },
+ "captureHint": {
+  "message": "Trage pentru a selecta o zonă · Esc anulează"
+ },
+ "captureCopyOnly": {
+  "message": "Doar copiază"
+ },
+ "errAiBox": {
+  "message": "Caseta de chat nu a fost găsită. Textul a fost copiat — lipește-l cu Ctrl+V."
+ },
+ "errBusy": {
+  "message": "O tastare este deja în curs."
+ },
+ "errClipboardEmpty": {
+  "message": "Clipboardul este gol."
+ },
+ "errCopyImage": {
+  "message": "Imaginea nu a putut fi copiată."
+ },
+ "errDebugger": {
+  "message": "Modul nativ nu a putut porni (închide DevTools în această filă)."
+ },
+ "errEmpty": {
+  "message": "Scrie sau lipește mai întâi un text."
+ },
+ "errNoField": {
+  "message": "Fă mai întâi clic într-un câmp de text."
+ },
+ "errNoImage": {
+  "message": "Nu există nicio imagine aici."
+ },
+ "errNoSelection": {
+  "message": "Selectează mai întâi un text."
+ },
+ "errNotSupported": {
+  "message": "Această pagină nu permite extensii."
+ },
+ "errNothingToCopy": {
+  "message": "Nimic de copiat aici."
+ },
+ "menuAskAi": {
+  "message": "🤖 Întreabă AI"
+ },
+ "menuCapture": {
+  "message": "📸 Capturează o zonă pentru AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Copiază imaginea"
+ },
+ "menuCopyText": {
+  "message": "📄 Copiază textul"
+ },
+ "menuForcePaste": {
+  "message": "📋 Lipire forțată"
+ },
+ "menuJustText": {
+  "message": "Doar textul"
+ },
+ "menuLastAi": {
+  "message": "Ultima filă AI"
+ },
+ "menuRepeat": {
+  "message": "Repetă"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Salvează selecția ca snippet"
+ },
+ "menuSettings": {
+  "message": "⚙️ Setări"
+ },
+ "menuType": {
+  "message": "⌨️ Tastează"
+ },
+ "menuTypeClipboard": {
+  "message": "Clipboard"
+ },
+ "menuTypeDraft": {
+  "message": "Textul curent"
+ },
+ "menuUnlockSite": {
+  "message": "Deblochează copierea pe acest site"
+ },
+ "newlineSkip": {
+  "message": "Ignoră"
+ },
+ "optAction": {
+  "message": "Acțiune"
+ },
+ "optShortcut": {
+  "message": "Comandă rapidă"
+ },
+ "optAddPrompt": {
+  "message": "Prompt nou"
+ },
+ "optAddSite": {
+  "message": "Adaugă"
+ },
+ "optAi": {
+  "message": "Chat-uri AI"
+ },
+ "optAiHint": {
+  "message": "Alege ce chat-uri apar în „Întreabă AI” și în meniul de captură. Trage pentru a reordona."
+ },
+ "optAiAutoSend": {
+  "message": "Trimite automat"
+ },
+ "optAiAutoSendHint": {
+  "message": "Apasă trimite după completarea mesajului."
+ },
+ "optAiReuse": {
+  "message": "Refolosește fila deschisă"
+ },
+ "optAiReuseHint": {
+  "message": "Folosește o filă de chat deja deschisă în loc să deschidă una nouă."
+ },
+ "optBackup": {
+  "message": "Backup"
+ },
+ "optBackupHint": {
+  "message": "Exportă sau importă setări, site-uri, snippeturi și prompturi."
+ },
+ "optCountdownHint": {
+  "message": "Timp pentru a face clic în câmp înainte de a începe tastarea."
+ },
+ "optEditShortcuts": {
+  "message": "Editează comenzile rapide"
+ },
+ "optEngine": {
+  "message": "Motor de tastare"
+ },
+ "optEngineDom": {
+  "message": "Standard"
+ },
+ "optEngineNative": {
+  "message": "Nativ"
+ },
+ "optEngineHint": {
+  "message": "<b>Standard</b>: evenimente simulate, funcționează pe majoritatea site-urilor. <b>Nativ</b>: folosește protocolul de depanare Chrome pentru apăsări reale (isTrusted) — trece de verificările anti-bot, dar afișează bara „depanează acest browser”."
+ },
+ "optExport": {
+  "message": "Exportă"
+ },
+ "optGeneral": {
+  "message": "General"
+ },
+ "optHumanizeHint": {
+  "message": "Pauze naturale după punctuație, spații și din când în când."
+ },
+ "optImport": {
+  "message": "Importă"
+ },
+ "optImportFail": {
+  "message": "Fișier nevalid."
+ },
+ "optImportOk": {
+  "message": "Backup importat!"
+ },
+ "optIndicator": {
+  "message": "Afișează indicatorul de stare"
+ },
+ "optIndicatorHint": {
+  "message": "Punct verde în stânga jos când copierea este deblocată pe site."
+ },
+ "optIntervalHint": {
+  "message": "Întârziere aleatorie între apăsări."
+ },
+ "optMaster": {
+  "message": "Permite copierea textului protejat"
+ },
+ "optMasterHint": {
+  "message": "Funcția principală: reactivează selectarea, copierea, lipirea și clicul dreapta pe site-uri protejate. Poate schimba comportamentul unor site-uri — dezactiveaz-o dacă nu ai nevoie."
+ },
+ "optMenu": {
+  "message": "Meniu contextual"
+ },
+ "optMenuAskAiHint": {
+  "message": "Trimite textul selectat la un chat AI, cu prompturi rapide."
+ },
+ "optMenuCaptureHint": {
+  "message": "Selectează o zonă a ecranului, copiază imaginea și trimite-o la AI."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Copiază imagini protejate (chiar și sub straturi și fundaluri CSS)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Copiază textul elementului pe care ai dat clic fără a injecta scripturi care strică site-ul."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Lipește în câmpuri care blochează lipirea (inputuri, editoare de text, Monaco/CodeMirror/Ace, Google Docs, iframe). Fără limită zilnică."
+ },
+ "optMenuRepeatHint": {
+  "message": "Element care repetă ultima ta acțiune (AI + prompt sau lipire forțată)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Scurtătură către această pagină în meniul de clic dreapta."
+ },
+ "optMenuTypeHint": {
+  "message": "Tastează textul curent, clipboardul sau un snippet în câmp."
+ },
+ "optMenuWhenOff": {
+  "message": "Afișează meniul chiar dacă e dezactivat"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Păstrează meniul disponibil chiar și cu funcția principală oprită."
+ },
+ "optMode": {
+  "message": "Unde se deblochează"
+ },
+ "optModeHint": {
+  "message": "Doar pe site-urile bifate sau peste tot (cu excepția celor debifate)."
+ },
+ "optModeSites": {
+  "message": "Site-uri alese"
+ },
+ "optModeGlobal": {
+  "message": "Toate site-urile"
+ },
+ "optNewPrompt": {
+  "message": "Prompt nou"
+ },
+ "optNewlineHint": {
+  "message": "Cum se tastează rândurile noi. Folosește Shift+Enter în chat-urile care trimit cu Enter."
+ },
+ "optNoSites": {
+  "message": "Încă nu există reguli. Folosește fereastra pop-up pe orice site pentru a-l debloca."
+ },
+ "optNotSet": {
+  "message": "Nesetat"
+ },
+ "optOpenPopup": {
+  "message": "Deschide fereastra pop-up"
+ },
+ "optOverlay": {
+  "message": "Panou de progres"
+ },
+ "optOverlayHint": {
+  "message": "Afișează progresul, timpul rămas, pauză și oprire în timpul tastării."
+ },
+ "optPrompts": {
+  "message": "Prompturi rapide"
+ },
+ "optPromptsHint": {
+  "message": "Încadrează textul selectat. Folosește <code>{text}</code> unde vine textul. Trage pentru a reordona."
+ },
+ "optReset": {
+  "message": "Restabilește implicitele"
+ },
+ "optResetPrompts": {
+  "message": "Restabilește prompturile implicite"
+ },
+ "optSaved": {
+  "message": "Salvat ✓"
+ },
+ "optShortcuts": {
+  "message": "Comenzi rapide"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome permite cel mult 4 comenzi rapide sugerate; setează-le pe celelalte în pagina de comenzi rapide."
+ },
+ "optSite": {
+  "message": "Site"
+ },
+ "optSites": {
+  "message": "Site-uri"
+ },
+ "optSitesHint": {
+  "message": "Reguli pe site (se aplică și subdomeniilor)."
+ },
+ "optStats": {
+  "message": "Statistici"
+ },
+ "optStripIndent": {
+  "message": "Ignoră indentarea"
+ },
+ "optStripIndentHint": {
+  "message": "Elimină spațiile de la începutul rândurilor — pentru editoarele de cod care indentează singure."
+ },
+ "optTyping": {
+  "message": "Tastare"
+ },
+ "optTyposHint": {
+  "message": "Șansa de a apăsa o tastă vecină și a corecta cu Backspace, ca un om."
+ },
+ "optUnlockCss": {
+  "message": "Forțează selectarea textului"
+ },
+ "optUnlockCssHint": {
+  "message": "Suprascrie CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Deblochează lipirea"
+ },
+ "optUnlockPasteHint": {
+  "message": "Împiedică site-ul să blocheze Ctrl+V pe site-urile deblocate."
+ },
+ "overlayCountdown": {
+  "message": "pornire…"
+ },
+ "overlayPause": {
+  "message": "Pauză"
+ },
+ "overlayResume": {
+  "message": "Continuă"
+ },
+ "overlayStop": {
+  "message": "Oprește (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Mod agresiv"
+ },
+ "popupAggressiveHint": {
+  "message": "Pentru site-uri încăpățânate. Necesită reîncărcare."
+ },
+ "popupCapture": {
+  "message": "Captură pentru AI"
+ },
+ "popupChars": {
+  "message": "caractere"
+ },
+ "popupCountdown": {
+  "message": "Numărătoare inversă"
+ },
+ "popupCurrentSite": {
+  "message": "Site-ul curent"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Lipește aici textul de tastat… (Ctrl+Enter pentru a tasta)"
+ },
+ "popupForcePaste": {
+  "message": "Lipire forțată"
+ },
+ "popupHumanize": {
+  "message": "Uman"
+ },
+ "popupInterval": {
+  "message": "Interval"
+ },
+ "popupMasterOff": {
+  "message": "Deblocarea este dezactivată în setări."
+ },
+ "popupNewline": {
+  "message": "Rând nou"
+ },
+ "popupNoSite": {
+  "message": "Pagină neacceptată"
+ },
+ "popupNoSnippets": {
+  "message": "Încă nu ai snippeturi. Fă clic pe ＋ pentru a crea unul."
+ },
+ "popupReload": {
+  "message": "Reîncarcă"
+ },
+ "popupReloadNeeded": {
+  "message": "Reîncarcă pagina pentru a aplica complet."
+ },
+ "popupSearch": {
+  "message": "Caută snippeturi…"
+ },
+ "popupSettings": {
+  "message": "Setări"
+ },
+ "popupSnippetName": {
+  "message": "Nume"
+ },
+ "popupSnippetText": {
+  "message": "Text"
+ },
+ "popupSpeed": {
+  "message": "Viteză"
+ },
+ "popupStop": {
+  "message": "Oprește"
+ },
+ "popupTabSnippets": {
+  "message": "Snippeturi"
+ },
+ "popupTabType": {
+  "message": "Tastează"
+ },
+ "popupTip": {
+  "message": "Fă clic în câmpul site-ului, apoi pe <b>Tastează</b>. Comenzi: <kbd>Ctrl+Shift+Y</kbd> tastează · <kbd>Alt+Shift+V</kbd> lipire forțată · <kbd>Esc</kbd> oprește."
+ },
+ "popupType": {
+  "message": "Tastează"
+ },
+ "popupTypeClipboard": {
+  "message": "Clipboard"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Tastează conținutul clipboardului"
+ },
+ "popupTypos": {
+  "message": "Greșeli"
+ },
+ "popupUnlock": {
+  "message": "Deblochează copierea"
+ },
+ "popupUnlockHint": {
+  "message": "Selectare, copiere, lipire și clic dreapta."
+ },
+ "popupUntitled": {
+  "message": "Fără nume"
+ },
+ "popupUseAsDraft": {
+  "message": "Folosește ca text curent"
+ },
+ "popupVarsHint": {
+  "message": "Variabile: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Pers."
+ },
+ "speedFast": {
+  "message": "Rapidă"
+ },
+ "speedInstant": {
+  "message": "Instant"
+ },
+ "speedNormal": {
+  "message": "Normală"
+ },
+ "speedSlow": {
+  "message": "Lentă"
+ },
+ "statAsks": {
+  "message": "întrebări AI"
+ },
+ "statChars": {
+  "message": "caractere tastate"
+ },
+ "statCopies": {
+  "message": "copieri"
+ },
+ "statPastes": {
+  "message": "lipiri forțate"
+ },
+ "statRuns": {
+  "message": "tastări"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "OPRIT"
+ },
+ "statusOn": {
+  "message": "PORNIT"
+ },
+ "statusStopped": {
+  "message": "Tastare oprită."
+ },
+ "toastCopied": {
+  "message": "Copiat! ($1 caractere)"
+ },
+ "toastImageCopied": {
+  "message": "Imagine copiată!"
+ },
+ "toastLocked": {
+  "message": "Copierea a fost blocată din nou pe $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Snippet salvat!"
+ },
+ "toastUnlocked": {
+  "message": "Copierea a fost deblocată pe $1"
+ },
+ "optLanguage": {
+  "message": "Limbă"
+ },
+ "optLanguageHint": {
+  "message": "Implicit urmează limba browserului. Toate limbile sunt incluse în extensie (comutare instantanee, funcționează offline)."
+ },
+ "optLanguageAuto": {
+  "message": "Automat (limba browserului)"
+ },
+ "promptQuizName": {
+  "message": "Răspuns rapid (test/quiz)"
+ },
+ "promptQuizText": {
+  "message": "Comportă-te ca un expert. Dă-mi DOAR răspunsul corect și direct. Fără vorbe în plus sau explicații lungi, doar soluția.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Corectează și profesionalizează"
+ },
+ "promptFixText": {
+  "message": "Corectează greșelile de gramatică și ortografie din textul următor. Apoi rescrie-l să sune profesionist, natural și politicos, păstrând sensul original:\n\n„{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Tradu și explică nuanțele"
+ },
+ "promptTranslateText": {
+  "message": "Tradu textul următor. După traducere, explică pe scurt argoul, expresiile idiomatice sau nuanțele culturale din original:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Explică-mi ca unui copil de 5 ani"
+ },
+ "promptEli5Text": {
+  "message": "Explică acest concept în termeni foarte simpli, ca pentru un începător. Folosește o analogie din viața reală dacă se poate:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Rezumă în puncte"
+ },
+ "promptSummaryText": {
+  "message": "Rezumă textul de mai jos în puncte scurte, evidențiind ideile principale:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Bun venit în Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Gata de folosit, deja în limba ta. <b>1.</b> Deschide fereastra pop-up pe orice site și activează <b>Deblochează copierea</b>. <b>2.</b> Fă clic într-un câmp, lipește textul în fereastră și apasă <b>Tastează</b>. <b>3.</b> Folosește <kbd>Alt+Shift+V</kbd> pentru lipire forțată și clicul dreapta pentru a copia, tasta și întreba AI."
+ }
+}

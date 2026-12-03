@@ -1,0 +1,187 @@
+Digitador+ — Kopeerimise avamine, sundkleepimine ja automaatne tippimine
+Digitador+
+Avab kopeerimise, kleepimise ja paremkliki kaitstud saitidel. Tipib teksti täht-tähelt ja saadab selle tehisaru vestlustesse.
+Tipi praegune tekst aktiivsele väljale
+Tipi lõikelaud (täht-tähelt)
+📋 Sundkleebi
+Lülita kopeerimise avamine praegusel saidil sisse/välja
+📸 Jäädvusta ala tehisarule
+🎯 Saada valik viimasele tehisaru vahekaardile
+⚡ Korda viimast toimingut
+⏹ Peata tippimine
+Tühista
+Salvesta
+Muuda
+Kustuta
+Kas kustutada see üksus?
+Kas taastada vaikeseaded? Seda ei saa tagasi võtta.
+Lohista ala valimiseks · Esc tühistab
+Ainult kopeeri
+Vestluse välja ei leitud. Tekst kopeeriti — kleebi see klahvidega Ctrl+V.
+Tippimine juba käib.
+Lõikelaud on tühi.
+Pilti ei õnnestunud kopeerida.
+Natiivrežiimi ei õnnestunud käivitada (sulge selle vahekaardi DevTools).
+Kirjuta või kleebi kõigepealt tekst.
+Klõpsa kõigepealt tekstiväljal.
+Siin pole pilti.
+Vali kõigepealt tekst.
+See leht ei luba laiendusi.
+Siin pole midagi kopeerida.
+🤖 Küsi tehisarult
+📸 Jäädvusta ala tehisarule
+🖼️ Kopeeri pilt
+📄 Kopeeri tekst
+📋 Sundkleebi
+Ainult tekst
+Viimane tehisaru vahekaart
+Korda
+💾 Salvesta valik katkendina
+⚙️ Seaded
+⌨️ Tipi
+Lõikelaud
+Praegune tekst
+Ava kopeerimine sellel saidil
+Jäta vahele
+Toiming
+Otsetee
+Uus viip
+Lisa
+Tehisaru vestlused
+Vali, millised vestlused kuvatakse menüüs „Küsi tehisarult” ja jäädvustamisel. Lohista järjestuse muutmiseks.
+Saada automaatselt
+Vajutab pärast sõnumi täitmist „saada”.
+Kasuta avatud vahekaarti
+Kasutab juba avatud vestluse vahekaarti uue avamise asemel.
+Varukoopia
+Ekspordi või impordi seaded, saidid, katkendid ja viibad.
+Aeg väljale klõpsamiseks enne tippimise algust.
+Muuda otseteid
+Tippimismootor
+Tavaline
+Natiivne
+<b>Tavaline</b>: simuleeritud sündmused, töötab enamikul saitidel. <b>Natiivne</b>: kasutab päris klahvivajutuste jaoks Chrome'i silumisprotokolli (isTrusted) — läbib robotikontrollid, kuid kuvab riba „silub seda brauserit”.
+Ekspordi
+Üldine
+Loomulikud pausid kirjavahemärkide, tühikute järel ja aeg-ajalt.
+Impordi
+Vigane fail.
+Varukoopia imporditud!
+Kuva olekuindikaator
+Roheline täpp all vasakul, kui kopeerimine saidil on avatud.
+Juhuslik viivitus klahvivajutuste vahel.
+Luba kaitstud teksti kopeerimine
+Põhifunktsioon: taastab valimise, kopeerimise, kleepimise ja paremkliki kaitstud saitidel. Võib muuta mõne saidi käitumist — lülita välja, kui seda pole vaja.
+Kontekstimenüü
+Saadab valitud teksti kiirviipadega tehisaru vestlusesse.
+Vali ekraani ala, kopeeri pilt ja saada see tehisarule.
+Kopeerib kaitstud pilte (isegi kihtide ja CSS-taustade all).
+Kopeerib klõpsatud elemendi teksti ilma saiti rikkuvaid skripte lisamata.
+Kleebib väljadele, mis blokeerivad kleepimise (sisestusväljad, tekstiredaktorid, Monaco/CodeMirror/Ace, Google'i dokumendid, iframe'id). Ilma päevalimiidita.
+Üksus, mis kordab sinu viimast toimingut (tehisaru + viip või sundkleepimine).
+Otsetee sellele lehele paremkliki menüüs.
+Tipib väljale praeguse teksti, lõikelaua või katkendi.
+Näita menüüd ka siis, kui väljas
+Menüü jääb kättesaadavaks ka siis, kui põhifunktsioon on välja lülitatud.
+Kus avada
+Ainult märgitud saitidel või kõikjal (v.a märkimata).
+Valitud saidid
+Kõik saidid
+Uus viip
+Kuidas tippida reavahetusi. Vestlustes, mis saadavad Enteriga, kasuta Shift+Enter.
+Reegleid veel pole. Kasuta saidi avamiseks hüpikakent mis tahes saidil.
+Määramata
+Ava hüpikaken
+Edenemispaneel
+Kuvab tippimise ajal edenemist, järelejäänud aega, pausi ja peatamist.
+Kiirviibad
+Ümbritsevad valitud teksti. Kasuta <code>{text}</code> teksti asemel. Lohista järjestuse muutmiseks.
+Taasta vaikimisi
+Taasta vaikeviibad
+Salvestatud ✓
+Otseteed
+Chrome lubab kuni 4 soovitatud otseteed; ülejäänud määra otseteede lehel.
+Sait
+Saidid
+Saidipõhised reeglid (kehtivad ka alamdomeenidele).
+Statistika
+Eira taandeid
+Eemaldab ridade alguses olevad tühikud — koodiredaktoritele, mis ise taandavad.
+Tippimine
+Tõenäosus vajutada naaberklahvi ja parandada see tagasilükkeklahviga, nagu inimene.
+Sunni teksti valimine
+Alistab CSS-i user-select: none.
+Ava kleepimine
+Takistab saidil blokeerimast Ctrl+V avatud saitidel.
+käivitub…
+Paus
+Jätka
+Peata (Esc)
+Agressiivne režiim
+Kangekaelsetele saitidele. Vajab uuesti laadimist.
+Kuvatõmmis tehisarule
+märki
+Loendus
+Praegune sait
+Kleebi siia tipitav tekst… (Ctrl+Enter tippimiseks)
+Sundkleebi
+Inimlik
+Intervall
+Avamine on seadetes välja lülitatud.
+Reavahetus
+Toetamata leht
+Katkendeid veel pole. Klõpsa ＋ loomiseks.
+Laadi uuesti
+Laadi leht täielikuks rakendamiseks uuesti.
+Otsi katkendeid…
+Seaded
+Nimi
+Tekst
+Kiirus
+Peata
+Katkendid
+Tipi
+Klõpsa saidi väljal ja seejärel <b>Tipi</b>. Otseteed: <kbd>Ctrl+Shift+Y</kbd> tipib · <kbd>Alt+Shift+V</kbd> sundkleebib · <kbd>Esc</kbd> peatab.
+Tipi
+Lõikelaud
+Tipib lõikelaua sisu
+Vead
+Ava kopeerimine
+Valimine, kopeerimine, kleepimine ja paremklikk.
+Nimetu
+Kasuta praeguse tekstina
+Muutujad: {{date}} {{time}} {{datetime}} {{clipboard}}
+Kohandatud
+Kiire
+Kohene
+Tavaline
+Aeglane
+küsimust tehisarule
+tipitud märki
+kopeerimist
+sundkleepimist
+tippimist
+MAKS
+VÄLJAS
+SEES
+Tippimine peatati.
+Kopeeritud! ($1 märki)
+Pilt kopeeritud!
+Kopeerimine taas blokeeritud: $1
+Katkend salvestatud!
+Kopeerimine avatud: $1
+Keel
+Vaikimisi järgib brauseri keelt. Kõik keeled on laienduses kaasas (kohene vahetus, töötab võrguühenduseta).
+Automaatne (brauseri keel)
+Kiirvastus (test/viktoriin)
+Käitu eksperdina. Anna mulle AINULT õige ja otsene vastus. Ilma keerutamise ja pikkade selgitusteta, ainult lahendus.\n\n{text}
+Paranda ja muuda professionaalseks
+Paranda allpool oleva teksti grammatika- ja õigekirjavead. Seejärel kirjuta see ümber nii, et see kõlaks professionaalselt, loomulikult ja viisakalt, säilitades tähenduse:\n\n„{text}”
+Tõlgi ja selgita nüansse
+Tõlgi järgmine tekst. Pärast tõlget selgita lühidalt originaali släng, idioomid või kultuurilised nüansid:\n\n{text}
+Selgita nagu viieaastasele
+Selgita seda mõistet väga lihtsalt, nagu algajale. Kasuta võimalusel igapäevast analoogiat:\n\n{text}
+Kokkuvõte punktidena
+Võta allolev tekst kokku lühikeste punktidena, tuues esile peamised mõtted:\n\n{text}
+🎉 Tere tulemast Digitador+ kasutama!
+Kasutamiseks valmis, juba sinu keeles. <b>1.</b> Ava hüpikaken mis tahes saidil ja lülita sisse <b>Ava kopeerimine</b>. <b>2.</b> Klõpsa väljal, kleebi tekst aknasse ja vajuta <b>Tipi</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> sundkleepimiseks, paremklikk kopeerimiseks, tippimiseks ja tehisarult küsimiseks.

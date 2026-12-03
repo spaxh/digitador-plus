@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Розблокування копіювання, вставлення й автонабір тексту"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Розблоковує копіювання, вставлення й правий клік на захищених сайтах. Набирає текст по літерах і надсилає в ШІ-чати."
+ },
+ "cmdTypeDraft": {
+  "message": "Набрати поточний текст в активне поле"
+ },
+ "cmdTypeClipboard": {
+  "message": "Набрати вміст буфера обміну (по літерах)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Примусове вставлення"
+ },
+ "cmdToggleUnlock": {
+  "message": "Увімк/вимк розблокування копіювання на поточному сайті"
+ },
+ "cmdCapture": {
+  "message": "📸 Знімок області для ШІ"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Надіслати виділене в останню вкладку ШІ"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Повторити останню дію"
+ },
+ "cmdStop": {
+  "message": "⏹ Зупинити набір"
+ },
+ "cancel": {
+  "message": "Скасувати"
+ },
+ "save": {
+  "message": "Зберегти"
+ },
+ "edit": {
+  "message": "Змінити"
+ },
+ "delete": {
+  "message": "Видалити"
+ },
+ "confirmDelete": {
+  "message": "Видалити цей елемент?"
+ },
+ "confirmReset": {
+  "message": "Відновити налаштування за замовчуванням? Цю дію не можна скасувати."
+ },
+ "captureHint": {
+  "message": "Виділіть область мишею · Esc — скасувати"
+ },
+ "captureCopyOnly": {
+  "message": "Лише копіювати"
+ },
+ "errAiBox": {
+  "message": "Поле чату не знайдено. Текст скопійовано — вставте його через Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Набір уже триває."
+ },
+ "errClipboardEmpty": {
+  "message": "Буфер обміну порожній."
+ },
+ "errCopyImage": {
+  "message": "Не вдалося скопіювати зображення."
+ },
+ "errDebugger": {
+  "message": "Не вдалося запустити нативний режим (закрийте DevTools у цій вкладці)."
+ },
+ "errEmpty": {
+  "message": "Спочатку напишіть або вставте текст."
+ },
+ "errNoField": {
+  "message": "Спочатку клацніть по текстовому полю."
+ },
+ "errNoImage": {
+  "message": "Тут немає зображення."
+ },
+ "errNoSelection": {
+  "message": "Спочатку виділіть текст."
+ },
+ "errNotSupported": {
+  "message": "Ця сторінка не дозволяє розширення."
+ },
+ "errNothingToCopy": {
+  "message": "Тут нічого копіювати."
+ },
+ "menuAskAi": {
+  "message": "🤖 Запитати ШІ"
+ },
+ "menuCapture": {
+  "message": "📸 Знімок області для ШІ"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Копіювати зображення"
+ },
+ "menuCopyText": {
+  "message": "📄 Копіювати текст"
+ },
+ "menuForcePaste": {
+  "message": "📋 Примусове вставлення"
+ },
+ "menuJustText": {
+  "message": "Лише текст"
+ },
+ "menuLastAi": {
+  "message": "Остання вкладка ШІ"
+ },
+ "menuRepeat": {
+  "message": "Повторити"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Зберегти виділене як сніпет"
+ },
+ "menuSettings": {
+  "message": "⚙️ Налаштування"
+ },
+ "menuType": {
+  "message": "⌨️ Набрати"
+ },
+ "menuTypeClipboard": {
+  "message": "Буфер обміну"
+ },
+ "menuTypeDraft": {
+  "message": "Поточний текст"
+ },
+ "menuUnlockSite": {
+  "message": "Розблокувати копіювання на цьому сайті"
+ },
+ "newlineSkip": {
+  "message": "Пропускати"
+ },
+ "optAction": {
+  "message": "Дія"
+ },
+ "optShortcut": {
+  "message": "Комбінація клавіш"
+ },
+ "optAddPrompt": {
+  "message": "Новий промпт"
+ },
+ "optAddSite": {
+  "message": "Додати"
+ },
+ "optAi": {
+  "message": "ШІ-чати"
+ },
+ "optAiHint": {
+  "message": "Оберіть, які чати показувати в «Запитати ШІ» та в меню знімка. Перетягуйте для сортування."
+ },
+ "optAiAutoSend": {
+  "message": "Надсилати автоматично"
+ },
+ "optAiAutoSendHint": {
+  "message": "Натискає «Надіслати» після заповнення повідомлення."
+ },
+ "optAiReuse": {
+  "message": "Використовувати відкриту вкладку"
+ },
+ "optAiReuseHint": {
+  "message": "Використовує вже відкриту вкладку чату замість нової."
+ },
+ "optBackup": {
+  "message": "Резервна копія"
+ },
+ "optBackupHint": {
+  "message": "Експорт та імпорт налаштувань, сайтів, сніпетів і промптів."
+ },
+ "optCountdownHint": {
+  "message": "Час, щоб клацнути по полю перед початком набору."
+ },
+ "optEditShortcuts": {
+  "message": "Змінити комбінації клавіш"
+ },
+ "optEngine": {
+  "message": "Рушій набору"
+ },
+ "optEngineDom": {
+  "message": "Стандартний"
+ },
+ "optEngineNative": {
+  "message": "Нативний"
+ },
+ "optEngineHint": {
+  "message": "<b>Стандартний</b>: імітація подій, працює на більшості сайтів. <b>Нативний</b>: використовує протокол налагодження Chrome для справжніх натискань (isTrusted) — обходить антибот-перевірки, але показує панель «налагоджує цей браузер»."
+ },
+ "optExport": {
+  "message": "Експорт"
+ },
+ "optGeneral": {
+  "message": "Загальні"
+ },
+ "optHumanizeHint": {
+  "message": "Природні паузи після розділових знаків, пробілів і час від часу."
+ },
+ "optImport": {
+  "message": "Імпорт"
+ },
+ "optImportFail": {
+  "message": "Недійсний файл."
+ },
+ "optImportOk": {
+  "message": "Резервну копію імпортовано!"
+ },
+ "optIndicator": {
+  "message": "Показувати індикатор стану"
+ },
+ "optIndicatorHint": {
+  "message": "Зелена крапка внизу ліворуч, коли копіювання на сайті розблоковано."
+ },
+ "optIntervalHint": {
+  "message": "Випадкова затримка між натисканнями."
+ },
+ "optMaster": {
+  "message": "Дозволити копіювання захищеного тексту"
+ },
+ "optMasterHint": {
+  "message": "Основна функція: повертає виділення, копіювання, вставлення й правий клік на захищених сайтах. Може впливати на роботу деяких сайтів — вимкніть, якщо не потрібна."
+ },
+ "optMenu": {
+  "message": "Контекстне меню"
+ },
+ "optMenuAskAiHint": {
+  "message": "Надсилає виділений текст у ШІ-чат зі швидкими промптами."
+ },
+ "optMenuCaptureHint": {
+  "message": "Виділіть область екрана, скопіюйте зображення й надішліть його ШІ."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Копіює захищені зображення (навіть під шарами та CSS-фонами)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Копіює текст елемента під курсором, не впроваджуючи скрипти, що ламають сайт."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Вставляє в поля, де вставлення заборонене (inputs, візуальні редактори, Monaco/CodeMirror/Ace, Google Docs, iframe). Без денного ліміту."
+ },
+ "optMenuRepeatHint": {
+  "message": "Пункт, що повторює останню дію (ШІ + промпт або примусове вставлення)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Посилання на цю сторінку в меню правого кліку."
+ },
+ "optMenuTypeHint": {
+  "message": "Набирає поточний текст, буфер обміну або сніпет у поле."
+ },
+ "optMenuWhenOff": {
+  "message": "Показувати меню, навіть коли вимкнено"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Залишає меню доступним, коли основна функція вимкнена."
+ },
+ "optMode": {
+  "message": "Де розблоковувати"
+ },
+ "optModeHint": {
+  "message": "Лише на позначених сайтах або всюди (крім знятих)."
+ },
+ "optModeSites": {
+  "message": "Вибрані сайти"
+ },
+ "optModeGlobal": {
+  "message": "Усі сайти"
+ },
+ "optNewPrompt": {
+  "message": "Новий промпт"
+ },
+ "optNewlineHint": {
+  "message": "Як набирати переноси рядків. У чатах, що надсилають за Enter, використовуйте Shift+Enter."
+ },
+ "optNoSites": {
+  "message": "Правил ще немає. Відкрийте спливне вікно на будь-якому сайті, щоб розблокувати його."
+ },
+ "optNotSet": {
+  "message": "Не задано"
+ },
+ "optOpenPopup": {
+  "message": "Відкрити спливне вікно"
+ },
+ "optOverlay": {
+  "message": "Панель прогресу"
+ },
+ "optOverlayHint": {
+  "message": "Показує прогрес, час, що лишився, паузу й зупинку під час набору."
+ },
+ "optPrompts": {
+  "message": "Швидкі промпти"
+ },
+ "optPromptsHint": {
+  "message": "Обгортають виділений текст. Використовуйте <code>{text}</code> там, де має бути текст. Перетягуйте для сортування."
+ },
+ "optReset": {
+  "message": "Відновити за замовчуванням"
+ },
+ "optResetPrompts": {
+  "message": "Відновити стандартні промпти"
+ },
+ "optSaved": {
+  "message": "Збережено ✓"
+ },
+ "optShortcuts": {
+  "message": "Комбінації клавіш"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome дозволяє до 4 запропонованих комбінацій; інші призначте на сторінці комбінацій."
+ },
+ "optSite": {
+  "message": "Сайт"
+ },
+ "optSites": {
+  "message": "Сайти"
+ },
+ "optSitesHint": {
+  "message": "Правила для сайтів (діють і на піддомени)."
+ },
+ "optStats": {
+  "message": "Статистика"
+ },
+ "optStripIndent": {
+  "message": "Ігнорувати відступи"
+ },
+ "optStripIndentHint": {
+  "message": "Прибирає пробіли на початку рядків — для редакторів коду з автовідступом."
+ },
+ "optTyping": {
+  "message": "Набір"
+ },
+ "optTyposHint": {
+  "message": "Імовірність натиснути сусідню клавішу й виправити її Backspace, як людина."
+ },
+ "optUnlockCss": {
+  "message": "Примусове виділення тексту"
+ },
+ "optUnlockCssHint": {
+  "message": "Перевизначає CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Розблокувати вставлення"
+ },
+ "optUnlockPasteHint": {
+  "message": "Не дає сайту блокувати Ctrl+V на розблокованих сайтах."
+ },
+ "overlayCountdown": {
+  "message": "починаємо…"
+ },
+ "overlayPause": {
+  "message": "Пауза"
+ },
+ "overlayResume": {
+  "message": "Продовжити"
+ },
+ "overlayStop": {
+  "message": "Стоп (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Агресивний режим"
+ },
+ "popupAggressiveHint": {
+  "message": "Для впертих сайтів. Потрібне перезавантаження."
+ },
+ "popupCapture": {
+  "message": "Знімок для ШІ"
+ },
+ "popupChars": {
+  "message": "символів"
+ },
+ "popupCountdown": {
+  "message": "Відлік"
+ },
+ "popupCurrentSite": {
+  "message": "Поточний сайт"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Вставте сюди текст для набору… (Ctrl+Enter — набрати)"
+ },
+ "popupForcePaste": {
+  "message": "Примусове вставлення"
+ },
+ "popupHumanize": {
+  "message": "Як людина"
+ },
+ "popupInterval": {
+  "message": "Інтервал"
+ },
+ "popupMasterOff": {
+  "message": "Розблокування вимкнено в налаштуваннях."
+ },
+ "popupNewline": {
+  "message": "Перенос рядка"
+ },
+ "popupNoSite": {
+  "message": "Сторінка не підтримується"
+ },
+ "popupNoSnippets": {
+  "message": "Сніпетів ще немає. Натисніть ＋, щоб створити."
+ },
+ "popupReload": {
+  "message": "Перезавантажити"
+ },
+ "popupReloadNeeded": {
+  "message": "Перезавантажте сторінку, щоб застосувати повністю."
+ },
+ "popupSearch": {
+  "message": "Пошук сніпетів…"
+ },
+ "popupSettings": {
+  "message": "Налаштування"
+ },
+ "popupSnippetName": {
+  "message": "Назва"
+ },
+ "popupSnippetText": {
+  "message": "Текст"
+ },
+ "popupSpeed": {
+  "message": "Швидкість"
+ },
+ "popupStop": {
+  "message": "Стоп"
+ },
+ "popupTabSnippets": {
+  "message": "Сніпети"
+ },
+ "popupTabType": {
+  "message": "Набір"
+ },
+ "popupTip": {
+  "message": "Клацніть по полю на сайті, потім натисніть <b>Набрати</b>. Комбінації: <kbd>Ctrl+Shift+Y</kbd> набір · <kbd>Alt+Shift+V</kbd> примусове вставлення · <kbd>Esc</kbd> стоп."
+ },
+ "popupType": {
+  "message": "Набрати"
+ },
+ "popupTypeClipboard": {
+  "message": "Буфер"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Набирає вміст буфера обміну"
+ },
+ "popupTypos": {
+  "message": "Помилки"
+ },
+ "popupUnlock": {
+  "message": "Розблокувати копіювання"
+ },
+ "popupUnlockHint": {
+  "message": "Виділення, копіювання, вставлення й правий клік."
+ },
+ "popupUntitled": {
+  "message": "Без назви"
+ },
+ "popupUseAsDraft": {
+  "message": "Зробити поточним текстом"
+ },
+ "popupVarsHint": {
+  "message": "Змінні: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Свій"
+ },
+ "speedFast": {
+  "message": "Швидко"
+ },
+ "speedInstant": {
+  "message": "Миттєво"
+ },
+ "speedNormal": {
+  "message": "Звичайно"
+ },
+ "speedSlow": {
+  "message": "Повільно"
+ },
+ "statAsks": {
+  "message": "запитань до ШІ"
+ },
+ "statChars": {
+  "message": "набрано символів"
+ },
+ "statCopies": {
+  "message": "копіювань"
+ },
+ "statPastes": {
+  "message": "примусових вставлень"
+ },
+ "statRuns": {
+  "message": "сеансів набору"
+ },
+ "statusMax": {
+  "message": "МАКС"
+ },
+ "statusOff": {
+  "message": "ВИМК"
+ },
+ "statusOn": {
+  "message": "УВІМК"
+ },
+ "statusStopped": {
+  "message": "Набір зупинено."
+ },
+ "toastCopied": {
+  "message": "Скопійовано! ($1 симв.)"
+ },
+ "toastImageCopied": {
+  "message": "Зображення скопійовано!"
+ },
+ "toastLocked": {
+  "message": "Копіювання знову заблоковано на $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Сніпет збережено!"
+ },
+ "toastUnlocked": {
+  "message": "Копіювання розблоковано на $1"
+ },
+ "optLanguage": {
+  "message": "Мова"
+ },
+ "optLanguageHint": {
+  "message": "За замовчуванням використовується мова браузера. Усі мови вбудовані в розширення (миттєве перемикання, працює офлайн)."
+ },
+ "optLanguageAuto": {
+  "message": "Автоматично (мова браузера)"
+ },
+ "promptQuizName": {
+  "message": "Швидка відповідь (тест/вікторина)"
+ },
+ "promptQuizText": {
+  "message": "Дій як експерт. Дай мені ЛИШЕ правильну й пряму відповідь. Без води й довгих пояснень, тільки розв'язок.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Виправити й зробити професійним"
+ },
+ "promptFixText": {
+  "message": "Виправ граматичні та орфографічні помилки в тексті нижче. Потім перепиши його професійно, природно й ввічливо, зберігши початковий зміст:\n\n«{text}»"
+ },
+ "promptTranslateName": {
+  "message": "Перекласти й пояснити нюанси"
+ },
+ "promptTranslateText": {
+  "message": "Переклади наступний текст. Після перекладу коротко поясни сленг, ідіоми чи культурні нюанси оригіналу:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Поясни, як п'ятирічному"
+ },
+ "promptEli5Text": {
+  "message": "Поясни це поняття дуже простими словами, як новачкові. За можливості використай аналогію з життя:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Коротко по пунктах"
+ },
+ "promptSummaryText": {
+  "message": "Коротко виклади текст нижче у вигляді пунктів, виділивши головні ідеї:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Ласкаво просимо до Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Усе готово й уже вашою мовою. <b>1.</b> Відкрийте спливне вікно на будь-якому сайті й увімкніть <b>Розблокувати копіювання</b>. <b>2.</b> Клацніть по полю, вставте текст у спливне вікно й натисніть <b>Набрати</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> — примусове вставлення, правий клік — копіювання, набір і запитання до ШІ."
+ }
+}

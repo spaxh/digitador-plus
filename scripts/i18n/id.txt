@@ -1,0 +1,187 @@
+Digitador+ — Buka kunci salin, tempel paksa & ketik otomatis
+Digitador+
+Membuka kunci salin, tempel, dan klik kanan di situs yang dilindungi. Mengetik teks huruf demi huruf dan mengirim ke chat AI.
+Ketik teks saat ini ke kolom yang aktif
+Ketik isi papan klip (huruf demi huruf)
+📋 Tempel paksa
+Aktifkan/nonaktifkan buka kunci salin di situs ini
+📸 Tangkap area untuk AI
+🎯 Kirim pilihan ke tab AI terakhir
+⚡ Ulangi tindakan terakhir
+⏹ Hentikan pengetikan
+Batal
+Simpan
+Edit
+Hapus
+Hapus item ini?
+Pulihkan setelan default? Tindakan ini tidak dapat dibatalkan.
+Seret untuk memilih area · Esc untuk batal
+Salin saja
+Kotak chat tidak ditemukan. Teks sudah disalin — tempel dengan Ctrl+V.
+Pengetikan sedang berjalan.
+Papan klip kosong.
+Gagal menyalin gambar.
+Gagal memulai mode native (tutup DevTools di tab ini).
+Tulis atau tempel teks terlebih dahulu.
+Klik kolom teks terlebih dahulu.
+Tidak ada gambar di sini.
+Pilih teks terlebih dahulu.
+Halaman ini tidak mengizinkan ekstensi.
+Tidak ada yang bisa disalin di sini.
+🤖 Tanya AI
+📸 Tangkap area untuk AI
+🖼️ Salin gambar
+📄 Salin teks
+📋 Tempel paksa
+Teks saja
+Tab AI terakhir
+Ulangi
+💾 Simpan pilihan sebagai snippet
+⚙️ Setelan
+⌨️ Ketik
+Papan klip
+Teks saat ini
+Buka kunci salin di situs ini
+Abaikan
+Tindakan
+Pintasan
+Prompt baru
+Tambah
+Chat AI
+Pilih chat yang muncul di "Tanya AI" dan menu tangkapan. Seret untuk mengurutkan.
+Kirim otomatis
+Menekan kirim setelah pesan diisi.
+Gunakan ulang tab yang terbuka
+Memakai tab chat yang sudah terbuka alih-alih membuka yang baru.
+Cadangan
+Ekspor atau impor setelan, situs, snippet, dan prompt.
+Waktu untuk mengeklik kolom sebelum pengetikan dimulai.
+Edit pintasan
+Mesin ketik
+Standar
+Native
+<b>Standar</b>: peristiwa simulasi, berfungsi di sebagian besar situs. <b>Native</b>: memakai protokol debugging Chrome untuk mengirim ketukan tombol asli (isTrusted) — lolos pemeriksaan anti-bot, tetapi menampilkan bilah "sedang men-debug browser ini".
+Ekspor
+Umum
+Jeda alami setelah tanda baca, spasi, dan sesekali.
+Impor
+File tidak valid.
+Cadangan diimpor!
+Tampilkan indikator status
+Titik hijau di kiri bawah saat salin terbuka di situs.
+Jeda acak antar ketukan tombol.
+Izinkan menyalin teks yang dilindungi
+Fitur utama: mengaktifkan lagi pilih, salin, tempel, dan klik kanan di situs yang dilindungi. Dapat mengubah perilaku beberapa situs — matikan jika tidak perlu.
+Menu konteks
+Mengirim teks terpilih ke chat AI dengan prompt cepat.
+Pilih area layar, salin gambarnya, dan kirim ke AI.
+Menyalin gambar yang dilindungi (bahkan di balik lapisan dan latar CSS).
+Menyalin teks elemen yang diklik tanpa menyuntikkan skrip yang merusak situs.
+Menempel di kolom yang memblokir tempel (input, editor kaya, Monaco/CodeMirror/Ace, Google Dokumen, iframe). Tanpa batas harian.
+Item yang mengulangi tindakan terakhir Anda (AI + prompt, atau tempel paksa).
+Pintasan ke halaman ini di menu klik kanan.
+Mengetik teks saat ini, papan klip, atau snippet ke kolom.
+Tampilkan menu meski dinonaktifkan
+Menu tetap tersedia meski fitur utama mati.
+Tempat membuka kunci
+Hanya di situs yang Anda tandai, atau di semua situs (kecuali yang tidak dicentang).
+Situs pilihan
+Semua situs
+Prompt baru
+Cara mengetik baris baru. Gunakan Shift+Enter di chat yang mengirim dengan Enter.
+Belum ada aturan. Gunakan popup di situs mana pun untuk membukanya.
+Belum diatur
+Buka popup
+Panel progres
+Menampilkan progres, sisa waktu, jeda, dan berhenti saat mengetik.
+Prompt cepat
+Membungkus teks terpilih. Gunakan <code>{text}</code> di posisi teks. Seret untuk mengurutkan.
+Pulihkan default
+Pulihkan prompt default
+Tersimpan ✓
+Pintasan
+Chrome mengizinkan hingga 4 pintasan yang disarankan; atur sisanya di halaman pintasan.
+Situs
+Situs
+Aturan per situs (berlaku juga untuk subdomain).
+Statistik
+Abaikan indentasi
+Menghapus spasi di awal baris — untuk editor kode yang membuat indentasi sendiri.
+Mengetik
+Peluang menekan tombol di sebelahnya lalu membetulkannya dengan Backspace, seperti manusia.
+Paksa pemilihan teks
+Menimpa CSS user-select: none.
+Buka kunci tempel
+Mencegah situs memblokir Ctrl+V di situs yang dibuka kuncinya.
+memulai…
+Jeda
+Lanjutkan
+Berhenti (Esc)
+Mode agresif
+Untuk situs yang membandel. Perlu dimuat ulang.
+Tangkap untuk AI
+karakter
+Hitung mundur
+Situs saat ini
+Tempel teks yang akan diketik di sini… (Ctrl+Enter untuk mengetik)
+Tempel paksa
+Seperti manusia
+Interval
+Buka kunci dinonaktifkan di setelan.
+Baris baru
+Halaman tidak didukung
+Belum ada snippet. Klik ＋ untuk membuat.
+Muat ulang
+Muat ulang halaman agar diterapkan sepenuhnya.
+Cari snippet…
+Setelan
+Nama
+Teks
+Kecepatan
+Berhenti
+Snippet
+Ketik
+Klik kolom di situs, lalu <b>Ketik</b>. Pintasan: <kbd>Ctrl+Shift+Y</kbd> mengetik · <kbd>Alt+Shift+V</kbd> tempel paksa · <kbd>Esc</kbd> berhenti.
+Ketik
+Papan klip
+Mengetik isi papan klip
+Salah ketik
+Buka kunci salin
+Pilih, salin, tempel, dan klik kanan.
+Tanpa nama
+Gunakan sebagai teks saat ini
+Variabel: {{date}} {{time}} {{datetime}} {{clipboard}}
+Kustom
+Cepat
+Instan
+Normal
+Lambat
+pertanyaan AI
+karakter diketik
+salinan
+tempel paksa
+pengetikan
+MAKS
+MATI
+NYALA
+Pengetikan dihentikan.
+Tersalin! ($1 karakter)
+Gambar tersalin!
+Salin dikunci lagi di $1
+Snippet tersimpan!
+Salin dibuka di $1
+Bahasa
+Secara default mengikuti bahasa browser. Semua bahasa sudah ada di dalam ekstensi (ganti instan, berfungsi offline).
+Otomatis (bahasa browser)
+Jawaban cepat (ujian/kuis)
+Bertindaklah sebagai ahli. Berikan HANYA jawaban yang benar dan langsung. Tanpa basa-basi atau penjelasan panjang, cukup solusinya.\n\n{text}
+Perbaiki & buat profesional
+Perbaiki kesalahan tata bahasa dan ejaan pada teks berikut. Lalu tulis ulang agar terdengar profesional, alami, dan sopan, dengan tetap mempertahankan makna aslinya:\n\n"{text}"
+Terjemahkan & jelaskan nuansa
+Terjemahkan teks berikut. Setelah terjemahan, jelaskan singkat slang, idiom, atau nuansa budaya dalam teks asli:\n\n{text}
+Jelaskan seperti aku 5 tahun
+Jelaskan konsep ini dengan bahasa yang sangat sederhana, seolah aku pemula. Gunakan analogi sehari-hari jika bisa:\n\n{text}
+Ringkas dalam poin
+Ringkas teks di bawah ini dalam poin-poin singkat dan tonjolkan ide utamanya:\n\n{text}
+🎉 Selamat datang di Digitador+!
+Siap dipakai, sudah dalam bahasa Anda. <b>1.</b> Buka popup di situs mana pun dan aktifkan <b>Buka kunci salin</b>. <b>2.</b> Klik sebuah kolom, tempel teks di popup, lalu tekan <b>Ketik</b>. <b>3.</b> Gunakan <kbd>Alt+Shift+V</kbd> untuk tempel paksa dan klik kanan untuk menyalin, mengetik, dan bertanya ke AI.

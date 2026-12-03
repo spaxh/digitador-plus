@@ -1,0 +1,187 @@
+Digitador+ — Mở khóa sao chép, dán cưỡng bức và gõ tự động
+Digitador+
+Mở khóa sao chép, dán và nhấp chuột phải trên trang được bảo vệ. Gõ văn bản từng chữ, dán cưỡng bức và gửi tới chat AI.
+Gõ văn bản hiện tại vào ô đang chọn
+Gõ nội dung bộ nhớ tạm (từng chữ)
+📋 Dán cưỡng bức
+Bật/tắt mở khóa sao chép trên trang hiện tại
+📸 Chụp vùng màn hình cho AI
+🎯 Gửi phần chọn tới tab AI gần nhất
+⚡ Lặp lại thao tác cuối
+⏹ Dừng gõ
+Hủy
+Lưu
+Sửa
+Xóa
+Xóa mục này?
+Khôi phục mặc định? Không thể hoàn tác.
+Kéo để chọn vùng · Esc để hủy
+Chỉ sao chép
+Không tìm thấy ô chat. Văn bản đã được sao chép — dán bằng Ctrl+V.
+Đang có một lượt gõ.
+Bộ nhớ tạm trống.
+Không thể sao chép hình ảnh.
+Không thể bật chế độ gốc (hãy đóng DevTools ở tab này).
+Hãy viết hoặc dán văn bản trước.
+Hãy nhấp vào một ô văn bản trước.
+Không có hình ảnh ở đây.
+Hãy chọn văn bản trước.
+Trang này không cho phép tiện ích.
+Không có gì để sao chép.
+🤖 Hỏi AI
+📸 Chụp vùng màn hình cho AI
+🖼️ Sao chép hình ảnh
+📄 Sao chép văn bản
+📋 Dán cưỡng bức
+Chỉ văn bản
+Tab AI gần nhất
+Lặp lại
+💾 Lưu phần chọn thành snippet
+⚙️ Cài đặt
+⌨️ Gõ
+Bộ nhớ tạm
+Văn bản hiện tại
+Mở khóa sao chép trên trang này
+Bỏ qua
+Thao tác
+Phím tắt
+Prompt mới
+Thêm
+Chat AI
+Chọn các chat hiển thị trong "Hỏi AI" và menu chụp. Kéo để sắp xếp.
+Tự động gửi
+Nhấn gửi sau khi điền tin nhắn.
+Dùng lại tab đang mở
+Dùng tab chat đã mở thay vì mở tab mới.
+Sao lưu
+Xuất hoặc nhập cài đặt, trang, snippet và prompt.
+Thời gian để nhấp vào ô trước khi bắt đầu gõ.
+Sửa phím tắt
+Bộ máy gõ
+Tiêu chuẩn
+Gốc
+<b>Tiêu chuẩn</b>: sự kiện mô phỏng, chạy trên hầu hết các trang. <b>Gốc</b>: dùng giao thức gỡ lỗi của Chrome để gửi phím thật (isTrusted) — vượt kiểm tra chống bot nhưng hiện thanh "đang gỡ lỗi trình duyệt này".
+Xuất
+Chung
+Ngắt nghỉ tự nhiên sau dấu câu, khoảng trắng và thỉnh thoảng.
+Nhập
+Tệp không hợp lệ.
+Đã nhập bản sao lưu!
+Hiện chỉ báo trạng thái
+Chấm xanh ở góc dưới bên trái khi trang đã mở khóa sao chép.
+Độ trễ ngẫu nhiên giữa các lần gõ phím.
+Cho phép sao chép văn bản được bảo vệ
+Tính năng chính: bật lại chọn, sao chép, dán và nhấp chuột phải trên trang được bảo vệ. Có thể ảnh hưởng một số trang — tắt nếu không cần.
+Menu ngữ cảnh
+Gửi văn bản đã chọn tới chat AI kèm prompt nhanh.
+Chọn một vùng màn hình, sao chép ảnh và gửi tới AI.
+Sao chép ảnh được bảo vệ (kể cả nằm dưới lớp phủ và nền CSS).
+Sao chép văn bản của phần tử được nhấp mà không chèn script làm hỏng trang.
+Dán vào ô chặn dán (input, trình soạn thảo, Monaco/CodeMirror/Ace, Google Tài liệu, iframe). Không giới hạn mỗi ngày.
+Mục lặp lại thao tác cuối của bạn (AI + prompt hoặc dán cưỡng bức).
+Lối tắt tới trang này trong menu chuột phải.
+Gõ văn bản hiện tại, bộ nhớ tạm hoặc snippet vào ô.
+Vẫn hiện menu khi tắt
+Giữ menu khả dụng ngay cả khi tính năng chính tắt.
+Mở khóa ở đâu
+Chỉ trên trang bạn đánh dấu, hoặc mọi trang (trừ trang bỏ chọn).
+Trang đã chọn
+Mọi trang
+Prompt mới
+Cách gõ xuống dòng. Dùng Shift+Enter trong chat gửi bằng Enter.
+Chưa có quy tắc. Dùng popup trên bất kỳ trang nào để mở khóa.
+Chưa đặt
+Mở popup
+Bảng tiến trình
+Hiện tiến trình, thời gian còn lại, tạm dừng và dừng khi gõ.
+Prompt nhanh
+Bao quanh văn bản đã chọn. Dùng <code>{text}</code> ở vị trí văn bản. Kéo để sắp xếp.
+Khôi phục mặc định
+Khôi phục prompt mặc định
+Đã lưu ✓
+Phím tắt
+Chrome cho phép tối đa 4 phím tắt gợi ý; đặt các phím còn lại ở trang phím tắt.
+Trang
+Trang
+Quy tắc theo trang (áp dụng cả tên miền con).
+Thống kê
+Bỏ qua thụt lề
+Xóa khoảng trắng đầu dòng — cho trình soạn code tự thụt lề.
+Gõ phím
+Xác suất gõ nhầm phím bên cạnh rồi sửa bằng Backspace, như người thật.
+Buộc cho phép chọn văn bản
+Ghi đè CSS user-select: none.
+Mở khóa dán
+Ngăn trang chặn Ctrl+V trên các trang đã mở khóa.
+đang bắt đầu…
+Tạm dừng
+Tiếp tục
+Dừng (Esc)
+Chế độ mạnh
+Cho trang cứng đầu. Cần tải lại.
+Chụp cho AI
+ký tự
+Đếm ngược
+Trang hiện tại
+Dán văn bản cần gõ vào đây… (Ctrl+Enter để gõ)
+Dán cưỡng bức
+Như người
+Khoảng cách
+Mở khóa đang tắt trong cài đặt.
+Xuống dòng
+Trang không được hỗ trợ
+Chưa có snippet. Nhấp ＋ để tạo.
+Tải lại
+Tải lại trang để áp dụng đầy đủ.
+Tìm snippet…
+Cài đặt
+Tên
+Văn bản
+Tốc độ
+Dừng
+Snippet
+Gõ
+Nhấp vào ô trên trang, rồi nhấn <b>Gõ</b>. Phím tắt: <kbd>Ctrl+Shift+Y</kbd> gõ · <kbd>Alt+Shift+V</kbd> dán cưỡng bức · <kbd>Esc</kbd> dừng.
+Gõ
+Bộ nhớ tạm
+Gõ nội dung bộ nhớ tạm
+Lỗi gõ
+Mở khóa sao chép
+Chọn, sao chép, dán và nhấp chuột phải.
+Không tên
+Dùng làm văn bản hiện tại
+Biến: {{date}} {{time}} {{datetime}} {{clipboard}}
+Tùy chỉnh
+Nhanh
+Tức thì
+Thường
+Chậm
+câu hỏi AI
+ký tự đã gõ
+lần sao chép
+lần dán cưỡng bức
+lượt gõ
+TỐI ĐA
+TẮT
+BẬT
+Đã dừng gõ.
+Đã sao chép! ($1 ký tự)
+Đã sao chép ảnh!
+Đã khóa sao chép lại trên $1
+Đã lưu snippet!
+Đã mở khóa sao chép trên $1
+Ngôn ngữ
+Mặc định theo ngôn ngữ trình duyệt. Mọi ngôn ngữ đều có sẵn trong tiện ích (đổi tức thì, chạy ngoại tuyến).
+Tự động (ngôn ngữ trình duyệt)
+Trả lời nhanh (bài kiểm tra/quiz)
+Hãy đóng vai chuyên gia. CHỈ đưa tôi đáp án đúng và trực tiếp. Không vòng vo, không giải thích dài, chỉ lời giải.\n\n{text}
+Sửa lỗi & chuyên nghiệp hóa
+Sửa lỗi ngữ pháp và chính tả trong văn bản sau. Sau đó viết lại cho chuyên nghiệp, tự nhiên và lịch sự, giữ nguyên ý nghĩa ban đầu:\n\n"{text}"
+Dịch & giải thích sắc thái
+Dịch văn bản sau. Sau khi dịch, giải thích ngắn gọn tiếng lóng, thành ngữ hoặc sắc thái văn hóa trong bản gốc:\n\n{text}
+Giải thích như tôi 5 tuổi
+Giải thích khái niệm này bằng lời rất đơn giản, như thể tôi là người mới bắt đầu. Dùng một ví dụ đời thường nếu có thể:\n\n{text}
+Tóm tắt thành ý chính
+Tóm tắt văn bản dưới đây thành các gạch đầu dòng ngắn, làm nổi bật ý chính:\n\n{text}
+🎉 Chào mừng đến với Digitador+!
+Sẵn sàng sử dụng, đã ở ngôn ngữ của bạn. <b>1.</b> Mở popup trên bất kỳ trang nào và bật <b>Mở khóa sao chép</b>. <b>2.</b> Nhấp vào một ô, dán văn bản vào popup rồi nhấn <b>Gõ</b>. <b>3.</b> Dùng <kbd>Alt+Shift+V</kbd> để dán cưỡng bức và chuột phải để sao chép, gõ và hỏi AI.

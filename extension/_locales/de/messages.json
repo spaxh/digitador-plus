@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Kopieren freischalten, Einfügen erzwingen, Auto-Tippen"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Schaltet Kopieren, Einfügen und Rechtsklick auf geschützten Seiten frei. Tippt Text Zeichen für Zeichen und sendet an KI-Chats."
+ },
+ "cmdTypeDraft": {
+  "message": "Aktuellen Text in das fokussierte Feld tippen"
+ },
+ "cmdTypeClipboard": {
+  "message": "Zwischenablage tippen (Zeichen für Zeichen)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Einfügen erzwingen"
+ },
+ "cmdToggleUnlock": {
+  "message": "Kopierschutz auf der aktuellen Seite ein/aus"
+ },
+ "cmdCapture": {
+  "message": "📸 Bildschirmbereich für KI aufnehmen"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Auswahl an letzten KI-Tab senden"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Letzte Aktion wiederholen"
+ },
+ "cmdStop": {
+  "message": "⏹ Tippen stoppen"
+ },
+ "cancel": {
+  "message": "Abbrechen"
+ },
+ "save": {
+  "message": "Speichern"
+ },
+ "edit": {
+  "message": "Bearbeiten"
+ },
+ "delete": {
+  "message": "Löschen"
+ },
+ "confirmDelete": {
+  "message": "Dieses Element löschen?"
+ },
+ "confirmReset": {
+  "message": "Standardwerte wiederherstellen? Dies kann nicht rückgängig gemacht werden."
+ },
+ "captureHint": {
+  "message": "Ziehen, um einen Bereich auszuwählen · Esc bricht ab"
+ },
+ "captureCopyOnly": {
+  "message": "Nur kopieren"
+ },
+ "errAiBox": {
+  "message": "Chat-Eingabefeld nicht gefunden. Der Text wurde kopiert — mit Strg+V einfügen."
+ },
+ "errBusy": {
+  "message": "Es wird bereits getippt."
+ },
+ "errClipboardEmpty": {
+  "message": "Die Zwischenablage ist leer."
+ },
+ "errCopyImage": {
+  "message": "Bild konnte nicht kopiert werden."
+ },
+ "errDebugger": {
+  "message": "Nativer Modus konnte nicht starten (DevTools in diesem Tab schließen)."
+ },
+ "errEmpty": {
+  "message": "Schreibe oder füge zuerst einen Text ein."
+ },
+ "errNoField": {
+  "message": "Klicke zuerst in ein Textfeld."
+ },
+ "errNoImage": {
+  "message": "Hier wurde kein Bild gefunden."
+ },
+ "errNoSelection": {
+  "message": "Wähle zuerst einen Text aus."
+ },
+ "errNotSupported": {
+  "message": "Diese Seite erlaubt keine Erweiterungen."
+ },
+ "errNothingToCopy": {
+  "message": "Hier gibt es nichts zu kopieren."
+ },
+ "menuAskAi": {
+  "message": "🤖 KI fragen"
+ },
+ "menuCapture": {
+  "message": "📸 Bildschirmbereich für KI aufnehmen"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Bild kopieren"
+ },
+ "menuCopyText": {
+  "message": "📄 Text kopieren"
+ },
+ "menuForcePaste": {
+  "message": "📋 Einfügen erzwingen"
+ },
+ "menuJustText": {
+  "message": "Nur der Text"
+ },
+ "menuLastAi": {
+  "message": "Letzter KI-Tab"
+ },
+ "menuRepeat": {
+  "message": "Wiederholen"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Auswahl als Snippet speichern"
+ },
+ "menuSettings": {
+  "message": "⚙️ Einstellungen"
+ },
+ "menuType": {
+  "message": "⌨️ Tippen"
+ },
+ "menuTypeClipboard": {
+  "message": "Zwischenablage"
+ },
+ "menuTypeDraft": {
+  "message": "Aktueller Text"
+ },
+ "menuUnlockSite": {
+  "message": "Kopieren auf dieser Seite freischalten"
+ },
+ "newlineSkip": {
+  "message": "Ignorieren"
+ },
+ "optAction": {
+  "message": "Aktion"
+ },
+ "optShortcut": {
+  "message": "Tastenkürzel"
+ },
+ "optAddPrompt": {
+  "message": "Neuer Prompt"
+ },
+ "optAddSite": {
+  "message": "Hinzufügen"
+ },
+ "optAi": {
+  "message": "KI-Chats"
+ },
+ "optAiHint": {
+  "message": "Wähle, welche Chats in „KI fragen“ und im Aufnahme-Menü erscheinen. Ziehen zum Sortieren."
+ },
+ "optAiAutoSend": {
+  "message": "Automatisch senden"
+ },
+ "optAiAutoSendHint": {
+  "message": "Drückt nach dem Ausfüllen der Nachricht auf Senden."
+ },
+ "optAiReuse": {
+  "message": "Offenen Tab wiederverwenden"
+ },
+ "optAiReuseHint": {
+  "message": "Nutzt einen bereits geöffneten Chat-Tab, statt einen neuen zu öffnen."
+ },
+ "optBackup": {
+  "message": "Sicherung"
+ },
+ "optBackupHint": {
+  "message": "Einstellungen, Seiten, Snippets und Prompts exportieren oder importieren."
+ },
+ "optCountdownHint": {
+  "message": "Zeit, um vor dem Start in das Feld zu klicken."
+ },
+ "optEditShortcuts": {
+  "message": "Tastenkürzel bearbeiten"
+ },
+ "optEngine": {
+  "message": "Tipp-Engine"
+ },
+ "optEngineDom": {
+  "message": "Standard"
+ },
+ "optEngineNative": {
+  "message": "Nativ"
+ },
+ "optEngineHint": {
+  "message": "<b>Standard</b>: simulierte Ereignisse, funktioniert auf den meisten Seiten. <b>Nativ</b>: nutzt das Debugging-Protokoll von Chrome für echte Tastendrücke (isTrusted) — umgeht Anti-Bot-Prüfungen, zeigt aber die Leiste „debuggt diesen Browser“."
+ },
+ "optExport": {
+  "message": "Exportieren"
+ },
+ "optGeneral": {
+  "message": "Allgemein"
+ },
+ "optHumanizeHint": {
+  "message": "Natürliche Pausen nach Satzzeichen, Leerzeichen und ab und zu."
+ },
+ "optImport": {
+  "message": "Importieren"
+ },
+ "optImportFail": {
+  "message": "Ungültige Datei."
+ },
+ "optImportOk": {
+  "message": "Sicherung importiert!"
+ },
+ "optIndicator": {
+  "message": "Statusanzeige einblenden"
+ },
+ "optIndicatorHint": {
+  "message": "Grüner Punkt unten links, wenn Kopieren auf der Seite freigeschaltet ist."
+ },
+ "optIntervalHint": {
+  "message": "Zufällige Verzögerung zwischen Tastendrücken."
+ },
+ "optMaster": {
+  "message": "Kopieren von geschütztem Text erlauben"
+ },
+ "optMasterHint": {
+  "message": "Hauptfunktion: aktiviert Markieren, Kopieren, Einfügen und Rechtsklick auf geschützten Seiten wieder. Kann manche Seiten verändern — deaktivieren, wenn nicht benötigt."
+ },
+ "optMenu": {
+  "message": "Kontextmenü"
+ },
+ "optMenuAskAiHint": {
+  "message": "Sendet markierten Text mit Schnell-Prompts an einen KI-Chat."
+ },
+ "optMenuCaptureHint": {
+  "message": "Bildschirmbereich auswählen, Bild kopieren und an die KI senden."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Kopiert geschützte Bilder (auch hinter Ebenen und CSS-Hintergründen)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Kopiert den Text des angeklickten Elements, ohne Skripte einzuschleusen, die die Seite stören."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Fügt in Felder ein, die Einfügen blockieren (Inputs, Rich-Editoren, Monaco/CodeMirror/Ace, Google Docs, iframes). Ohne Tageslimit."
+ },
+ "optMenuRepeatHint": {
+  "message": "Eintrag, der deine letzte Aktion wiederholt (KI + Prompt oder Einfügen erzwingen)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Verknüpfung zu dieser Seite im Rechtsklick-Menü."
+ },
+ "optMenuTypeHint": {
+  "message": "Tippt den aktuellen Text, die Zwischenablage oder ein Snippet in das Feld."
+ },
+ "optMenuWhenOff": {
+  "message": "Menü auch im deaktivierten Zustand zeigen"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Hält das Menü verfügbar, auch wenn die Hauptfunktion aus ist."
+ },
+ "optMode": {
+  "message": "Wo freischalten"
+ },
+ "optModeHint": {
+  "message": "Nur auf markierten Seiten oder überall (außer den abgewählten)."
+ },
+ "optModeSites": {
+  "message": "Ausgewählte Seiten"
+ },
+ "optModeGlobal": {
+  "message": "Alle Seiten"
+ },
+ "optNewPrompt": {
+  "message": "Neuer Prompt"
+ },
+ "optNewlineHint": {
+  "message": "Wie Zeilenumbrüche getippt werden. Shift+Enter für Chats nutzen, die mit Enter senden."
+ },
+ "optNoSites": {
+  "message": "Noch keine Regeln. Nutze das Popup auf einer beliebigen Seite, um sie freizuschalten."
+ },
+ "optNotSet": {
+  "message": "Nicht festgelegt"
+ },
+ "optOpenPopup": {
+  "message": "Popup öffnen"
+ },
+ "optOverlay": {
+  "message": "Fortschrittsanzeige"
+ },
+ "optOverlayHint": {
+  "message": "Zeigt Fortschritt, Restzeit, Pause und Stopp beim Tippen."
+ },
+ "optPrompts": {
+  "message": "Schnell-Prompts"
+ },
+ "optPromptsHint": {
+  "message": "Umschließen den markierten Text. Nutze <code>{text}</code> dort, wo der Text hin soll. Ziehen zum Sortieren."
+ },
+ "optReset": {
+  "message": "Standardwerte wiederherstellen"
+ },
+ "optResetPrompts": {
+  "message": "Standard-Prompts wiederherstellen"
+ },
+ "optSaved": {
+  "message": "Gespeichert ✓"
+ },
+ "optShortcuts": {
+  "message": "Tastenkürzel"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome erlaubt bis zu 4 vorgeschlagene Kürzel; weitere legst du auf der Kürzel-Seite fest."
+ },
+ "optSite": {
+  "message": "Seite"
+ },
+ "optSites": {
+  "message": "Seiten"
+ },
+ "optSitesHint": {
+  "message": "Regeln pro Seite (gelten auch für Subdomains)."
+ },
+ "optStats": {
+  "message": "Statistik"
+ },
+ "optStripIndent": {
+  "message": "Einrückung ignorieren"
+ },
+ "optStripIndentHint": {
+  "message": "Entfernt Leerzeichen am Zeilenanfang — für Code-Editoren, die selbst einrücken."
+ },
+ "optTyping": {
+  "message": "Tippen"
+ },
+ "optTyposHint": {
+  "message": "Wahrscheinlichkeit, eine Nachbartaste zu treffen und mit Rücktaste zu korrigieren, wie ein Mensch."
+ },
+ "optUnlockCss": {
+  "message": "Textauswahl erzwingen"
+ },
+ "optUnlockCssHint": {
+  "message": "Überschreibt CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Einfügen freischalten"
+ },
+ "optUnlockPasteHint": {
+  "message": "Verhindert, dass die Seite Strg+V auf freigeschalteten Seiten blockiert."
+ },
+ "overlayCountdown": {
+  "message": "startet…"
+ },
+ "overlayPause": {
+  "message": "Pause"
+ },
+ "overlayResume": {
+  "message": "Weiter"
+ },
+ "overlayStop": {
+  "message": "Stopp (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Aggressiver Modus"
+ },
+ "popupAggressiveHint": {
+  "message": "Für hartnäckige Seiten. Neu laden nötig."
+ },
+ "popupCapture": {
+  "message": "KI-Aufnahme"
+ },
+ "popupChars": {
+  "message": "Zeichen"
+ },
+ "popupCountdown": {
+  "message": "Countdown"
+ },
+ "popupCurrentSite": {
+  "message": "Aktuelle Seite"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Füge hier den zu tippenden Text ein… (Strg+Enter zum Tippen)"
+ },
+ "popupForcePaste": {
+  "message": "Einfügen erzwingen"
+ },
+ "popupHumanize": {
+  "message": "Menschlich"
+ },
+ "popupInterval": {
+  "message": "Intervall"
+ },
+ "popupMasterOff": {
+  "message": "Das Freischalten ist in den Einstellungen deaktiviert."
+ },
+ "popupNewline": {
+  "message": "Zeilenumbruch"
+ },
+ "popupNoSite": {
+  "message": "Seite nicht unterstützt"
+ },
+ "popupNoSnippets": {
+  "message": "Noch keine Snippets. Klicke auf ＋, um eines zu erstellen."
+ },
+ "popupReload": {
+  "message": "Neu laden"
+ },
+ "popupReloadNeeded": {
+  "message": "Lade die Seite neu, um alles anzuwenden."
+ },
+ "popupSearch": {
+  "message": "Snippets suchen…"
+ },
+ "popupSettings": {
+  "message": "Einstellungen"
+ },
+ "popupSnippetName": {
+  "message": "Name"
+ },
+ "popupSnippetText": {
+  "message": "Text"
+ },
+ "popupSpeed": {
+  "message": "Tempo"
+ },
+ "popupStop": {
+  "message": "Stopp"
+ },
+ "popupTabSnippets": {
+  "message": "Snippets"
+ },
+ "popupTabType": {
+  "message": "Tippen"
+ },
+ "popupTip": {
+  "message": "Klicke in das Feld der Seite, dann auf <b>Tippen</b>. Kürzel: <kbd>Strg+Shift+Y</kbd> tippt · <kbd>Alt+Shift+V</kbd> fügt erzwungen ein · <kbd>Esc</kbd> stoppt."
+ },
+ "popupType": {
+  "message": "Tippen"
+ },
+ "popupTypeClipboard": {
+  "message": "Ablage"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Tippt den Inhalt der Zwischenablage"
+ },
+ "popupTypos": {
+  "message": "Tippfehler"
+ },
+ "popupUnlock": {
+  "message": "Kopieren freischalten"
+ },
+ "popupUnlockHint": {
+  "message": "Markieren, Kopieren, Einfügen und Rechtsklick."
+ },
+ "popupUntitled": {
+  "message": "Ohne Namen"
+ },
+ "popupUseAsDraft": {
+  "message": "Als aktuellen Text verwenden"
+ },
+ "popupVarsHint": {
+  "message": "Variablen: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Eigen"
+ },
+ "speedFast": {
+  "message": "Schnell"
+ },
+ "speedInstant": {
+  "message": "Sofort"
+ },
+ "speedNormal": {
+  "message": "Normal"
+ },
+ "speedSlow": {
+  "message": "Langsam"
+ },
+ "statAsks": {
+  "message": "KI-Fragen"
+ },
+ "statChars": {
+  "message": "getippte Zeichen"
+ },
+ "statCopies": {
+  "message": "Kopien"
+ },
+ "statPastes": {
+  "message": "erzwungene Einfügungen"
+ },
+ "statRuns": {
+  "message": "Tippvorgänge"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "AUS"
+ },
+ "statusOn": {
+  "message": "AN"
+ },
+ "statusStopped": {
+  "message": "Tippen gestoppt."
+ },
+ "toastCopied": {
+  "message": "Kopiert! ($1 Zeichen)"
+ },
+ "toastImageCopied": {
+  "message": "Bild kopiert!"
+ },
+ "toastLocked": {
+  "message": "Kopieren auf $1 wieder gesperrt"
+ },
+ "toastSnippetSaved": {
+  "message": "Snippet gespeichert!"
+ },
+ "toastUnlocked": {
+  "message": "Kopieren auf $1 freigeschaltet"
+ },
+ "optLanguage": {
+  "message": "Sprache"
+ },
+ "optLanguageHint": {
+  "message": "Folgt standardmäßig der Browsersprache. Alle Sprachen sind in der Erweiterung enthalten (sofortiger Wechsel, funktioniert offline)."
+ },
+ "optLanguageAuto": {
+  "message": "Automatisch (Browsersprache)"
+ },
+ "promptQuizName": {
+  "message": "Schnelle Antwort (Test/Quiz)"
+ },
+ "promptQuizText": {
+  "message": "Handle als Experte. Gib mir NUR die richtige, direkte Antwort darauf. Kein Geschwafel, keine langen Erklärungen, nur die Lösung.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Korrigieren & professionalisieren"
+ },
+ "promptFixText": {
+  "message": "Korrigiere Grammatik- und Rechtschreibfehler im folgenden Text. Formuliere ihn dann professionell, natürlich und höflich um, ohne den Sinn zu ändern:\n\n„{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Übersetzen & Nuancen erklären"
+ },
+ "promptTranslateText": {
+  "message": "Übersetze den folgenden Text. Erkläre nach der Übersetzung kurz Slang, Redewendungen oder kulturelle Nuancen im Original:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Erklär es mir, als wäre ich 5"
+ },
+ "promptEli5Text": {
+  "message": "Erkläre dieses Konzept ganz einfach, als wäre ich Anfänger. Nutze wenn möglich eine Analogie aus dem Alltag:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "In Stichpunkten zusammenfassen"
+ },
+ "promptSummaryText": {
+  "message": "Fasse den folgenden Text in kurzen Stichpunkten zusammen und hebe die Hauptideen hervor:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Willkommen bei Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Sofort einsatzbereit, schon in deiner Sprache. <b>1.</b> Öffne das Popup auf einer Seite und aktiviere <b>Kopieren freischalten</b>. <b>2.</b> Klicke in ein Feld, füge deinen Text im Popup ein und drücke <b>Tippen</b>. <b>3.</b> Mit <kbd>Alt+Shift+V</kbd> fügst du erzwungen ein, per Rechtsklick kopierst, tippst und fragst du die KI."
+ }
+}

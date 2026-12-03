@@ -1,0 +1,187 @@
+Digitador+ — Odemknutí kopírování, vynucené vložení a automatické psaní
+Digitador+
+Odemyká kopírování, vkládání a pravé kliknutí na chráněných webech. Píše text písmeno po písmenu a posílá ho do AI chatů.
+Napsat aktuální text do aktivního pole
+Napsat obsah schránky (písmeno po písmenu)
+📋 Vynutit vložení
+Zapnout/vypnout odemknutí kopírování na aktuálním webu
+📸 Zachytit oblast pro AI
+🎯 Poslat výběr do poslední karty AI
+⚡ Zopakovat poslední akci
+⏹ Zastavit psaní
+Zrušit
+Uložit
+Upravit
+Smazat
+Smazat tuto položku?
+Obnovit výchozí nastavení? Tuto akci nelze vrátit.
+Tažením vyberte oblast · Esc zruší
+Jen kopírovat
+Pole chatu nebylo nalezeno. Text byl zkopírován — vložte ho pomocí Ctrl+V.
+Psaní už probíhá.
+Schránka je prázdná.
+Obrázek nelze zkopírovat.
+Nativní režim nelze spustit (zavřete DevTools na této kartě).
+Nejdřív napište nebo vložte text.
+Nejdřív klikněte do textového pole.
+Zde nebyl nalezen žádný obrázek.
+Nejdřív vyberte text.
+Tato stránka nepovoluje rozšíření.
+Není co kopírovat.
+🤖 Zeptat se AI
+📸 Zachytit oblast pro AI
+🖼️ Kopírovat obrázek
+📄 Kopírovat text
+📋 Vynutit vložení
+Jen text
+Poslední karta AI
+Opakovat
+💾 Uložit výběr jako snippet
+⚙️ Nastavení
+⌨️ Napsat
+Schránka
+Aktuální text
+Odemknout kopírování na tomto webu
+Ignorovat
+Akce
+Zkratka
+Nový prompt
+Přidat
+AI chaty
+Vyberte, které chaty se zobrazí v „Zeptat se AI“ a v nabídce zachycení. Přetažením změníte pořadí.
+Odesílat automaticky
+Po vyplnění zprávy stiskne odeslat.
+Znovu použít otevřenou kartu
+Použije již otevřenou kartu chatu místo otevírání nové.
+Záloha
+Export nebo import nastavení, webů, snippetů a promptů.
+Čas na kliknutí do pole před začátkem psaní.
+Upravit zkratky
+Modul psaní
+Standardní
+Nativní
+<b>Standardní</b>: simulované události, funguje na většině webů. <b>Nativní</b>: používá ladicí protokol Chromu k posílání skutečných stisků kláves (isTrusted) — projde antibotovými kontrolami, ale zobrazí lištu „ladí tento prohlížeč“.
+Exportovat
+Obecné
+Přirozené pauzy po interpunkci, mezerách a občas.
+Importovat
+Neplatný soubor.
+Záloha importována!
+Zobrazit indikátor stavu
+Zelená tečka vlevo dole, když je kopírování na webu odemčené.
+Náhodná prodleva mezi stisky kláves.
+Povolit kopírování chráněného textu
+Hlavní funkce: obnoví výběr, kopírování, vkládání a pravé kliknutí na chráněných webech. Může ovlivnit chování některých webů — pokud ji nepotřebujete, vypněte ji.
+Kontextová nabídka
+Pošle vybraný text do AI chatu s rychlými prompty.
+Vyberte oblast obrazovky, zkopírujte obrázek a pošlete ho AI.
+Kopíruje chráněné obrázky (i za vrstvami a CSS pozadími).
+Zkopíruje text kliknutého prvku bez vkládání skriptů, které rozbíjejí web.
+Vkládá do polí, která vkládání blokují (vstupní pole, editory formátovaného textu, Monaco/CodeMirror/Ace, Google Dokumenty, iframe). Bez denního limitu.
+Položka, která zopakuje vaši poslední akci (AI + prompt nebo vynucené vložení).
+Zkratka na tuto stránku v nabídce pravého kliknutí.
+Napíše aktuální text, schránku nebo snippet do pole.
+Zobrazit nabídku i po vypnutí
+Ponechá nabídku dostupnou, i když je hlavní funkce vypnutá.
+Kde odemknout
+Jen na webech, které označíte, nebo všude (kromě odznačených).
+Vybrané weby
+Všechny weby
+Nový prompt
+Jak psát zalomení řádku. V chatech, které odesílají Enterem, použijte Shift+Enter.
+Zatím žádná pravidla. Odemkněte libovolný web pomocí vyskakovacího okna.
+Nenastaveno
+Otevřít vyskakovací okno
+Panel průběhu
+Během psaní zobrazuje průběh, zbývající čas, pozastavení a zastavení.
+Rychlé prompty
+Obalí vybraný text. Na místo textu napište <code>{text}</code>. Přetažením změníte pořadí.
+Obnovit výchozí
+Obnovit výchozí prompty
+Uloženo ✓
+Zkratky
+Chrome povoluje nejvýše 4 navrhované zkratky; ostatní nastavte na stránce zkratek.
+Web
+Weby
+Pravidla pro jednotlivé weby (platí i pro subdomény).
+Statistiky
+Ignorovat odsazení
+Odstraní mezery na začátku řádků — pro editory kódu, které odsazují samy.
+Psaní
+Pravděpodobnost stisku sousední klávesy a opravy klávesou Backspace, jako člověk.
+Vynutit výběr textu
+Přepíše CSS user-select: none.
+Odemknout vkládání
+Zabrání webu blokovat Ctrl+V na odemčených webech.
+spouštím…
+Pozastavit
+Pokračovat
+Zastavit (Esc)
+Agresivní režim
+Pro tvrdohlavé weby. Vyžaduje znovunačtení.
+Snímek pro AI
+znaků
+Odpočet
+Aktuální web
+Sem vložte text k napsání… (Ctrl+Enter pro psaní)
+Vynutit vložení
+Lidsky
+Interval
+Odemykání je v nastavení vypnuté.
+Zalomení řádku
+Nepodporovaná stránka
+Zatím žádné snippety. Klikněte na ＋ a vytvořte nový.
+Načíst znovu
+Načtěte stránku znovu, aby se vše projevilo.
+Hledat snippety…
+Nastavení
+Název
+Text
+Rychlost
+Zastavit
+Snippety
+Psaní
+Klikněte do pole na webu a pak na <b>Napsat</b>. Zkratky: <kbd>Ctrl+Shift+Y</kbd> píše · <kbd>Alt+Shift+V</kbd> vynutí vložení · <kbd>Esc</kbd> zastaví.
+Napsat
+Schránka
+Napíše obsah schránky
+Překlepy
+Odemknout kopírování
+Výběr, kopírování, vkládání a pravé kliknutí.
+Bez názvu
+Použít jako aktuální text
+Proměnné: {{date}} {{time}} {{datetime}} {{clipboard}}
+Vlastní
+Rychle
+Okamžitě
+Normálně
+Pomalu
+dotazů na AI
+napsaných znaků
+kopírování
+vynucených vložení
+psaní
+MAX
+VYP
+ZAP
+Psaní zastaveno.
+Zkopírováno! ($1 znaků)
+Obrázek zkopírován!
+Kopírování na $1 znovu zablokováno
+Snippet uložen!
+Kopírování na $1 odemčeno
+Jazyk
+Ve výchozím stavu podle jazyka prohlížeče. Všechny jazyky jsou součástí rozšíření (okamžité přepnutí, funguje offline).
+Automaticky (jazyk prohlížeče)
+Rychlá odpověď (test/kvíz)
+Chovej se jako expert. Dej mi POUZE správnou a přímou odpověď. Žádná vata, žádná dlouhá vysvětlení, jen řešení.\n\n{text}
+Opravit a zprofesionalizovat
+Oprav gramatické a pravopisné chyby v následujícím textu. Pak ho přepiš tak, aby zněl profesionálně, přirozeně a zdvořile, a zachovej původní význam:\n\n„{text}"
+Přeložit a vysvětlit nuance
+Přelož následující text. Po překladu stručně vysvětli slang, idiomy nebo kulturní nuance originálu:\n\n{text}
+Vysvětli mi to jako pětiletému
+Vysvětli tento pojem velmi jednoduše, jako začátečníkovi. Pokud to jde, použij přirovnání ze života:\n\n{text}
+Shrnout do bodů
+Shrň níže uvedený text do krátkých bodů a zdůrazni hlavní myšlenky:\n\n{text}
+🎉 Vítejte v Digitador+!
+Připraveno k použití, rovnou ve vašem jazyce. <b>1.</b> Na libovolném webu otevřete vyskakovací okno a zapněte <b>Odemknout kopírování</b>. <b>2.</b> Klikněte do pole, vložte text do okna a stiskněte <b>Napsat</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> vynutí vložení, pravým kliknutím můžete kopírovat, psát a ptát se AI.

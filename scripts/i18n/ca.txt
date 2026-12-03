@@ -1,0 +1,187 @@
+Digitador+ — Desbloqueja la còpia, enganxa a la força i autoescriptura
+Digitador+
+Desbloqueja copiar, enganxar i el clic dret en webs protegides. Escriu text lletra a lletra i l'envia a xats d'IA.
+Escriu el text actual al camp actiu
+Escriu el porta-retalls (lletra a lletra)
+📋 Enganxa a la força
+Activa/desactiva el desbloqueig de còpia al lloc actual
+📸 Captura una àrea per a la IA
+🎯 Envia la selecció a l'última pestanya d'IA
+⚡ Repeteix l'última acció
+⏹ Atura l'escriptura
+Cancel·la
+Desa
+Edita
+Suprimeix
+Vols suprimir aquest element?
+Vols restaurar la configuració per defecte? No es pot desfer.
+Arrossega per seleccionar una àrea · Esc cancel·la
+Només copia
+No s'ha trobat el quadre del xat. El text s'ha copiat — enganxa'l amb Ctrl+V.
+Ja s'està escrivint.
+El porta-retalls és buit.
+No s'ha pogut copiar la imatge.
+No s'ha pogut iniciar el mode natiu (tanca les DevTools en aquesta pestanya).
+Primer escriu o enganxa un text.
+Primer fes clic en un camp de text.
+Aquí no hi ha cap imatge.
+Primer selecciona un text.
+Aquesta pàgina no permet extensions.
+Aquí no hi ha res per copiar.
+🤖 Pregunta a la IA
+📸 Captura una àrea per a la IA
+🖼️ Copia la imatge
+📄 Copia el text
+📋 Enganxa a la força
+Només el text
+Última pestanya d'IA
+Repeteix
+💾 Desa la selecció com a fragment
+⚙️ Configuració
+⌨️ Escriu
+Porta-retalls
+Text actual
+Desbloqueja la còpia en aquest lloc
+Omet
+Acció
+Drecera
+Indicació nova
+Afegeix
+Xats d'IA
+Tria quins xats apareixen a «Pregunta a la IA» i al menú de captura. Arrossega per reordenar.
+Envia automàticament
+Prem enviar després d'omplir el missatge.
+Reutilitza una pestanya oberta
+Fa servir una pestanya del xat ja oberta en lloc d'obrir-ne una de nova.
+Còpia de seguretat
+Exporta o importa configuració, llocs, fragments i indicacions.
+Temps per fer clic al camp abans que comenci l'escriptura.
+Edita les dreceres
+Motor d'escriptura
+Estàndard
+Natiu
+<b>Estàndard</b>: esdeveniments simulats, funciona a la majoria de llocs. <b>Natiu</b>: fa servir el protocol de depuració de Chrome per a pulsacions reals (isTrusted) — supera comprovacions antibot, però mostra la barra «està depurant aquest navegador».
+Exporta
+General
+Pauses naturals després de puntuació, espais i de tant en tant.
+Importa
+Fitxer no vàlid.
+Còpia de seguretat importada!
+Mostra l'indicador d'estat
+Un punt verd a baix a l'esquerra quan la còpia està desbloquejada al lloc.
+Retard aleatori entre pulsacions.
+Permet copiar text protegit
+Funció principal: recupera seleccionar, copiar, enganxar i el clic dret en llocs protegits. Pot canviar el comportament d'alguns llocs — desactiva-ho si no ho necessites.
+Menú contextual
+Envia el text seleccionat a un xat d'IA amb indicacions ràpides.
+Selecciona una àrea de la pantalla, copia la imatge i envia-la a la IA.
+Copia imatges protegides (fins i tot sota capes i fons CSS).
+Copia el text de l'element clicat sense injectar scripts que trenquin el lloc.
+Enganxa en camps que bloquegen enganxar (camps d'entrada, editors de text, Monaco/CodeMirror/Ace, Google Docs, iframes). Sense límit diari.
+Element que repeteix la teva última acció (IA + indicació o enganxar a la força).
+Drecera a aquesta pàgina al menú del clic dret.
+Escriu el text actual, el porta-retalls o un fragment al camp.
+Mostra el menú encara que estigui desactivat
+Manté el menú disponible fins i tot amb la funció principal desactivada.
+On desbloquejar
+Només als llocs marcats o a tot arreu (excepte els desmarcats).
+Llocs seleccionats
+Tots els llocs
+Indicació nova
+Com escriure els salts de línia. En xats que envien amb Enter, fes servir Shift+Enter.
+Encara no hi ha regles. Fes servir la finestra emergent en qualsevol lloc per desbloquejar-lo.
+No definida
+Obre la finestra emergent
+Tauler de progrés
+Mostra el progrés, el temps restant, pausa i aturada mentre escriu.
+Indicacions ràpides
+Envolten el text seleccionat. Fes servir <code>{text}</code> on vagi el text. Arrossega per reordenar.
+Restaura per defecte
+Restaura les indicacions per defecte
+Desat ✓
+Dreceres
+Chrome permet fins a 4 dreceres suggerides; configura la resta a la pàgina de dreceres.
+Lloc
+Llocs
+Regles per lloc (també s'apliquen als subdominis).
+Estadístiques
+Ignora el sagnat
+Elimina els espais a l'inici de les línies — per a editors de codi que sagnen sols.
+Escriptura
+Probabilitat de prémer una tecla veïna i corregir-la amb Retrocés, com una persona.
+Força la selecció de text
+Substitueix el CSS user-select: none.
+Desbloqueja enganxar
+Impedeix que el lloc bloquegi Ctrl+V als llocs desbloquejats.
+iniciant…
+Pausa
+Continua
+Atura (Esc)
+Mode agressiu
+Per a llocs tossuts. Cal recarregar.
+Captura per a la IA
+caràcters
+Compte enrere
+Lloc actual
+Enganxa aquí el text per escriure… (Ctrl+Enter per escriure)
+Enganxa a la força
+Humà
+Interval
+El desbloqueig està desactivat a la configuració.
+Salt de línia
+Pàgina no compatible
+Encara no hi ha fragments. Fes clic a ＋ per crear-ne un.
+Recarrega
+Recarrega la pàgina per aplicar-ho del tot.
+Cerca fragments…
+Configuració
+Nom
+Text
+Velocitat
+Atura
+Fragments
+Escriu
+Fes clic al camp del lloc i després a <b>Escriu</b>. Dreceres: <kbd>Ctrl+Shift+Y</kbd> escriu · <kbd>Alt+Shift+V</kbd> enganxa a la força · <kbd>Esc</kbd> atura.
+Escriu
+Porta-retalls
+Escriu el contingut del porta-retalls
+Errors
+Desbloqueja la còpia
+Seleccionar, copiar, enganxar i clic dret.
+Sense nom
+Fes servir com a text actual
+Variables: {{date}} {{time}} {{datetime}} {{clipboard}}
+Personal.
+Ràpid
+Instantani
+Normal
+Lent
+preguntes a la IA
+caràcters escrits
+còpies
+enganxades forçades
+escriptures
+MÀX
+NO
+SÍ
+Escriptura aturada.
+Copiat! ($1 caràcters)
+Imatge copiada!
+Còpia bloquejada de nou a $1
+Fragment desat!
+Còpia desbloquejada a $1
+Idioma
+Per defecte segueix l'idioma del navegador. Tots els idiomes s'inclouen a l'extensió (canvi instantani, funciona sense connexió).
+Automàtic (idioma del navegador)
+Resposta ràpida (examen/qüestionari)
+Actua com a expert. Dona'm NOMÉS la resposta correcta i directa. Sense rodejos ni explicacions llargues, només la solució.\n\n{text}
+Corregeix i fes-ho professional
+Corregeix els errors gramaticals i d'ortografia del text següent. Després reescriu-lo perquè soni professional, natural i educat, mantenint el sentit original:\n\n«{text}»
+Tradueix i explica els matisos
+Tradueix el text següent. Després de la traducció, explica breument l'argot, les expressions o els matisos culturals de l'original:\n\n{text}
+Explica-m'ho com si tingués 5 anys
+Explica aquest concepte de manera molt simple, com a un principiant. Fes servir una analogia quotidiana si pots:\n\n{text}
+Resumeix en punts
+Resumeix el text següent en punts breus, destacant les idees principals:\n\n{text}
+🎉 Benvingut a Digitador+!
+Llest per fer servir, ja en el teu idioma. <b>1.</b> Obre la finestra emergent en qualsevol lloc i activa <b>Desbloqueja la còpia</b>. <b>2.</b> Fes clic en un camp, enganxa el text a la finestra i prem <b>Escriu</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> per enganxar a la força, clic dret per copiar, escriure i preguntar a la IA.

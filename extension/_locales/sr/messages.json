@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Откључавање копирања, присилно лепљење и аутокуцање"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Откључава копирање, лепљење и десни клик на заштићеним сајтовима. Куца текст слово по слово и шаље га AI ћаскањима."
+ },
+ "cmdTypeDraft": {
+  "message": "Укуцај тренутни текст у активно поље"
+ },
+ "cmdTypeClipboard": {
+  "message": "Укуцај оставу (слово по слово)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Присилно налепи"
+ },
+ "cmdToggleUnlock": {
+  "message": "Укључи/искључи откључавање копирања на тренутном сајту"
+ },
+ "cmdCapture": {
+  "message": "📸 Сними област за AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Пошаљи избор у последњу AI картицу"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Понови последњу радњу"
+ },
+ "cmdStop": {
+  "message": "⏹ Заустави куцање"
+ },
+ "cancel": {
+  "message": "Откажи"
+ },
+ "save": {
+  "message": "Сачувај"
+ },
+ "edit": {
+  "message": "Уреди"
+ },
+ "delete": {
+  "message": "Обриши"
+ },
+ "confirmDelete": {
+  "message": "Обрисати ову ставку?"
+ },
+ "confirmReset": {
+  "message": "Вратити подразумевана подешавања? Ово се не може опозвати."
+ },
+ "captureHint": {
+  "message": "Превуците да изаберете област · Esc отказује"
+ },
+ "captureCopyOnly": {
+  "message": "Само копирај"
+ },
+ "errAiBox": {
+  "message": "Поље ћаскања није пронађено. Текст је копиран — налепите га са Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Куцање је већ у току."
+ },
+ "errClipboardEmpty": {
+  "message": "Остава је празна."
+ },
+ "errCopyImage": {
+  "message": "Слика не може да се копира."
+ },
+ "errDebugger": {
+  "message": "Изворни режим није покренут (затворите DevTools на овој картици)."
+ },
+ "errEmpty": {
+  "message": "Прво напишите или налепите текст."
+ },
+ "errNoField": {
+  "message": "Прво кликните у поље за текст."
+ },
+ "errNoImage": {
+  "message": "Овде нема слике."
+ },
+ "errNoSelection": {
+  "message": "Прво изаберите текст."
+ },
+ "errNotSupported": {
+  "message": "Ова страница не дозвољава проширења."
+ },
+ "errNothingToCopy": {
+  "message": "Овде нема ничега за копирање."
+ },
+ "menuAskAi": {
+  "message": "🤖 Питај AI"
+ },
+ "menuCapture": {
+  "message": "📸 Сними област за AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Копирај слику"
+ },
+ "menuCopyText": {
+  "message": "📄 Копирај текст"
+ },
+ "menuForcePaste": {
+  "message": "📋 Присилно налепи"
+ },
+ "menuJustText": {
+  "message": "Само текст"
+ },
+ "menuLastAi": {
+  "message": "Последња AI картица"
+ },
+ "menuRepeat": {
+  "message": "Понови"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Сачувај избор као исечак"
+ },
+ "menuSettings": {
+  "message": "⚙️ Подешавања"
+ },
+ "menuType": {
+  "message": "⌨️ Укуцај"
+ },
+ "menuTypeClipboard": {
+  "message": "Остава"
+ },
+ "menuTypeDraft": {
+  "message": "Тренутни текст"
+ },
+ "menuUnlockSite": {
+  "message": "Откључај копирање на овом сајту"
+ },
+ "newlineSkip": {
+  "message": "Прескочи"
+ },
+ "optAction": {
+  "message": "Радња"
+ },
+ "optShortcut": {
+  "message": "Пречица"
+ },
+ "optAddPrompt": {
+  "message": "Нови упит"
+ },
+ "optAddSite": {
+  "message": "Додај"
+ },
+ "optAi": {
+  "message": "AI ћаскања"
+ },
+ "optAiHint": {
+  "message": "Изаберите која ћаскања се приказују у „Питај AI” и менију снимања. Превуците за промену редоследа."
+ },
+ "optAiAutoSend": {
+  "message": "Шаљи аутоматски"
+ },
+ "optAiAutoSendHint": {
+  "message": "Притисне „пошаљи” након попуњавања поруке."
+ },
+ "optAiReuse": {
+  "message": "Користи отворену картицу"
+ },
+ "optAiReuseHint": {
+  "message": "Користи већ отворену картицу ћаскања уместо нове."
+ },
+ "optBackup": {
+  "message": "Резервна копија"
+ },
+ "optBackupHint": {
+  "message": "Извезите или увезите подешавања, сајтове, исечке и упите."
+ },
+ "optCountdownHint": {
+  "message": "Време да кликнете у поље пре почетка куцања."
+ },
+ "optEditShortcuts": {
+  "message": "Уреди пречице"
+ },
+ "optEngine": {
+  "message": "Погон куцања"
+ },
+ "optEngineDom": {
+  "message": "Стандардни"
+ },
+ "optEngineNative": {
+  "message": "Изворни"
+ },
+ "optEngineHint": {
+  "message": "<b>Стандардни</b>: симулирани догађаји, ради на већини сајтова. <b>Изворни</b>: користи Chrome протокол за отклањање грешака за праве притиске тастера (isTrusted) — пролази анти-бот провере, али приказује траку „отклања грешке у овом прегледачу”."
+ },
+ "optExport": {
+  "message": "Извези"
+ },
+ "optGeneral": {
+  "message": "Опште"
+ },
+ "optHumanizeHint": {
+  "message": "Природне паузе после интерпункције, размака и повремено."
+ },
+ "optImport": {
+  "message": "Увези"
+ },
+ "optImportFail": {
+  "message": "Неважећа датотека."
+ },
+ "optImportOk": {
+  "message": "Резервна копија је увезена!"
+ },
+ "optIndicator": {
+  "message": "Прикажи индикатор стања"
+ },
+ "optIndicatorHint": {
+  "message": "Зелена тачка доле лево када је копирање на сајту откључано."
+ },
+ "optIntervalHint": {
+  "message": "Насумично кашњење између притисака тастера."
+ },
+ "optMaster": {
+  "message": "Дозволи копирање заштићеног текста"
+ },
+ "optMasterHint": {
+  "message": "Главна функција: враћа избор, копирање, лепљење и десни клик на заштићеним сајтовима. Може да промени понашање неких сајтова — искључите ако вам не треба."
+ },
+ "optMenu": {
+  "message": "Контекстни мени"
+ },
+ "optMenuAskAiHint": {
+  "message": "Шаље изабрани текст у AI ћаскање са брзим упитима."
+ },
+ "optMenuCaptureHint": {
+  "message": "Изаберите област екрана, копирајте слику и пошаљите је AI-ју."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Копира заштићене слике (чак и иза слојева и CSS позадина)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Копира текст кликнутог елемента без убацивања скрипти које кваре сајт."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Лепи у поља која блокирају лепљење (поља за унос, уређивачи текста, Monaco/CodeMirror/Ace, Google документи, iframe). Без дневног ограничења."
+ },
+ "optMenuRepeatHint": {
+  "message": "Ставка која понавља вашу последњу радњу (AI + упит или присилно лепљење)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Пречица до ове странице у менију десног клика."
+ },
+ "optMenuTypeHint": {
+  "message": "Укуцава тренутни текст, оставу или исечак у поље."
+ },
+ "optMenuWhenOff": {
+  "message": "Прикажи мени и када је искључено"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Мени остаје доступан и када је главна функција искључена."
+ },
+ "optMode": {
+  "message": "Где откључати"
+ },
+ "optModeHint": {
+  "message": "Само на означеним сајтовима или свуда (осим неозначених)."
+ },
+ "optModeSites": {
+  "message": "Изабрани сајтови"
+ },
+ "optModeGlobal": {
+  "message": "Сви сајтови"
+ },
+ "optNewPrompt": {
+  "message": "Нови упит"
+ },
+ "optNewlineHint": {
+  "message": "Како куцати нове редове. У ћаскањима која шаљу са Enter користите Shift+Enter."
+ },
+ "optNoSites": {
+  "message": "Још нема правила. Користите искачући прозор на било ком сајту да га откључате."
+ },
+ "optNotSet": {
+  "message": "Није подешено"
+ },
+ "optOpenPopup": {
+  "message": "Отвори искачући прозор"
+ },
+ "optOverlay": {
+  "message": "Панел напретка"
+ },
+ "optOverlayHint": {
+  "message": "Током куцања приказује напредак, преостало време, паузу и заустављање."
+ },
+ "optPrompts": {
+  "message": "Брзи упити"
+ },
+ "optPromptsHint": {
+  "message": "Окружују изабрани текст. Користите <code>{text}</code> на месту текста. Превуците за промену редоследа."
+ },
+ "optReset": {
+  "message": "Врати подразумевано"
+ },
+ "optResetPrompts": {
+  "message": "Врати подразумеване упите"
+ },
+ "optSaved": {
+  "message": "Сачувано ✓"
+ },
+ "optShortcuts": {
+  "message": "Пречице"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome дозвољава највише 4 предложене пречице; остале подесите на страници пречица."
+ },
+ "optSite": {
+  "message": "Сајт"
+ },
+ "optSites": {
+  "message": "Сајтови"
+ },
+ "optSitesHint": {
+  "message": "Правила по сајту (важе и за поддомене)."
+ },
+ "optStats": {
+  "message": "Статистика"
+ },
+ "optStripIndent": {
+  "message": "Занемари увлачење"
+ },
+ "optStripIndentHint": {
+  "message": "Уклања размаке на почетку редова — за уређиваче кода који сами увлаче."
+ },
+ "optTyping": {
+  "message": "Куцање"
+ },
+ "optTyposHint": {
+  "message": "Вероватноћа притиска суседног тастера и исправке тастером Backspace, као човек."
+ },
+ "optUnlockCss": {
+  "message": "Присили избор текста"
+ },
+ "optUnlockCssHint": {
+  "message": "Надјачава CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Откључај лепљење"
+ },
+ "optUnlockPasteHint": {
+  "message": "Спречава сајт да блокира Ctrl+V на откључаним сајтовима."
+ },
+ "overlayCountdown": {
+  "message": "покретање…"
+ },
+ "overlayPause": {
+  "message": "Пауза"
+ },
+ "overlayResume": {
+  "message": "Настави"
+ },
+ "overlayStop": {
+  "message": "Заустави (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Агресивни режим"
+ },
+ "popupAggressiveHint": {
+  "message": "За тврдоглаве сајтове. Потребно поновно учитавање."
+ },
+ "popupCapture": {
+  "message": "Снимак за AI"
+ },
+ "popupChars": {
+  "message": "знакова"
+ },
+ "popupCountdown": {
+  "message": "Одбројавање"
+ },
+ "popupCurrentSite": {
+  "message": "Тренутни сајт"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Овде налепите текст за куцање… (Ctrl+Enter за куцање)"
+ },
+ "popupForcePaste": {
+  "message": "Присилно налепи"
+ },
+ "popupHumanize": {
+  "message": "Људски"
+ },
+ "popupInterval": {
+  "message": "Интервал"
+ },
+ "popupMasterOff": {
+  "message": "Откључавање је искључено у подешавањима."
+ },
+ "popupNewline": {
+  "message": "Нови ред"
+ },
+ "popupNoSite": {
+  "message": "Неподржана страница"
+ },
+ "popupNoSnippets": {
+  "message": "Још нема исечака. Кликните ＋ да направите."
+ },
+ "popupReload": {
+  "message": "Поново учитај"
+ },
+ "popupReloadNeeded": {
+  "message": "Поново учитајте страницу за потпуну примену."
+ },
+ "popupSearch": {
+  "message": "Претражи исечке…"
+ },
+ "popupSettings": {
+  "message": "Подешавања"
+ },
+ "popupSnippetName": {
+  "message": "Назив"
+ },
+ "popupSnippetText": {
+  "message": "Текст"
+ },
+ "popupSpeed": {
+  "message": "Брзина"
+ },
+ "popupStop": {
+  "message": "Заустави"
+ },
+ "popupTabSnippets": {
+  "message": "Исечци"
+ },
+ "popupTabType": {
+  "message": "Укуцај"
+ },
+ "popupTip": {
+  "message": "Кликните у поље на сајту, затим <b>Укуцај</b>. Пречице: <kbd>Ctrl+Shift+Y</kbd> куца · <kbd>Alt+Shift+V</kbd> присилно лепи · <kbd>Esc</kbd> зауставља."
+ },
+ "popupType": {
+  "message": "Укуцај"
+ },
+ "popupTypeClipboard": {
+  "message": "Остава"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Укуцава садржај оставе"
+ },
+ "popupTypos": {
+  "message": "Грешке"
+ },
+ "popupUnlock": {
+  "message": "Откључај копирање"
+ },
+ "popupUnlockHint": {
+  "message": "Избор, копирање, лепљење и десни клик."
+ },
+ "popupUntitled": {
+  "message": "Без назива"
+ },
+ "popupUseAsDraft": {
+  "message": "Користи као тренутни текст"
+ },
+ "popupVarsHint": {
+  "message": "Променљиве: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Прилаг."
+ },
+ "speedFast": {
+  "message": "Брзо"
+ },
+ "speedInstant": {
+  "message": "Одмах"
+ },
+ "speedNormal": {
+  "message": "Нормално"
+ },
+ "speedSlow": {
+  "message": "Споро"
+ },
+ "statAsks": {
+  "message": "AI питања"
+ },
+ "statChars": {
+  "message": "укуцаних знакова"
+ },
+ "statCopies": {
+  "message": "копирања"
+ },
+ "statPastes": {
+  "message": "присилних лепљења"
+ },
+ "statRuns": {
+  "message": "куцања"
+ },
+ "statusMax": {
+  "message": "МАКС"
+ },
+ "statusOff": {
+  "message": "ИСКЉ"
+ },
+ "statusOn": {
+  "message": "УКЉ"
+ },
+ "statusStopped": {
+  "message": "Куцање је заустављено."
+ },
+ "toastCopied": {
+  "message": "Копирано! ($1 знакова)"
+ },
+ "toastImageCopied": {
+  "message": "Слика је копирана!"
+ },
+ "toastLocked": {
+  "message": "Копирање поново блокирано на $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Исечак је сачуван!"
+ },
+ "toastUnlocked": {
+  "message": "Копирање откључано на $1"
+ },
+ "optLanguage": {
+  "message": "Језик"
+ },
+ "optLanguageHint": {
+  "message": "Подразумевано прати језик прегледача. Сви језици су укључени у проширење (тренутна промена, ради ван мреже)."
+ },
+ "optLanguageAuto": {
+  "message": "Аутоматски (језик прегледача)"
+ },
+ "promptQuizName": {
+  "message": "Брз одговор (тест/квиз)"
+ },
+ "promptQuizText": {
+  "message": "Понашај се као стручњак. Дај ми САМО тачан и директан одговор. Без околишања и дугих објашњења, само решење.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Исправи и учини професионалним"
+ },
+ "promptFixText": {
+  "message": "Исправи граматичке и правописне грешке у следећем тексту. Затим га препиши тако да звучи професионално, природно и љубазно, задржавајући изворно значење:\n\n„{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Преведи и објасни нијансе"
+ },
+ "promptTranslateText": {
+  "message": "Преведи следећи текст. Након превода укратко објасни сленг, идиоме или културне нијансе оригинала:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Објасни ми као петогодишњаку"
+ },
+ "promptEli5Text": {
+  "message": "Објасни овај појам веома једноставно, као почетнику. Ако можеш, употреби поређење из свакодневног живота:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Сажми у тачкама"
+ },
+ "promptSummaryText": {
+  "message": "Сажми текст испод у кратким тачкама, истичући главне идеје:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Добро дошли у Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Спремно за употребу, већ на вашем језику. <b>1.</b> Отворите искачући прозор на било ком сајту и укључите <b>Откључај копирање</b>. <b>2.</b> Кликните у поље, налепите текст у прозор и притисните <b>Укуцај</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> за присилно лепљење, десни клик за копирање, куцање и питања AI-ју."
+ }
+}

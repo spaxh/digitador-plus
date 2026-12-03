@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Sblocca copia, incolla forzato e digitazione automatica"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Sblocca copia, incolla e clic destro sui siti protetti. Digita testo lettera per lettera, incolla a forza e invia alle chat IA."
+ },
+ "cmdTypeDraft": {
+  "message": "Digita il testo attuale nel campo attivo"
+ },
+ "cmdTypeClipboard": {
+  "message": "Digita gli appunti (lettera per lettera)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Incolla forzato"
+ },
+ "cmdToggleUnlock": {
+  "message": "Attiva/disattiva lo sblocco della copia sul sito attuale"
+ },
+ "cmdCapture": {
+  "message": "📸 Cattura area per l'IA"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Invia la selezione all'ultima scheda IA"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Ripeti l'ultima azione"
+ },
+ "cmdStop": {
+  "message": "⏹ Interrompi la digitazione"
+ },
+ "cancel": {
+  "message": "Annulla"
+ },
+ "save": {
+  "message": "Salva"
+ },
+ "edit": {
+  "message": "Modifica"
+ },
+ "delete": {
+  "message": "Elimina"
+ },
+ "confirmDelete": {
+  "message": "Eliminare questo elemento?"
+ },
+ "confirmReset": {
+  "message": "Ripristinare le impostazioni predefinite? L'operazione non è reversibile."
+ },
+ "captureHint": {
+  "message": "Trascina per selezionare un'area · Esc annulla"
+ },
+ "captureCopyOnly": {
+  "message": "Solo copia"
+ },
+ "errAiBox": {
+  "message": "Casella della chat non trovata. Il testo è stato copiato — incollalo con Ctrl+V."
+ },
+ "errBusy": {
+  "message": "È già in corso una digitazione."
+ },
+ "errClipboardEmpty": {
+  "message": "Gli appunti sono vuoti."
+ },
+ "errCopyImage": {
+  "message": "Impossibile copiare l'immagine."
+ },
+ "errDebugger": {
+  "message": "Impossibile avviare la modalità nativa (chiudi i DevTools in questa scheda)."
+ },
+ "errEmpty": {
+  "message": "Scrivi o incolla prima un testo."
+ },
+ "errNoField": {
+  "message": "Fai prima clic su un campo di testo."
+ },
+ "errNoImage": {
+  "message": "Nessuna immagine trovata qui."
+ },
+ "errNoSelection": {
+  "message": "Seleziona prima un testo."
+ },
+ "errNotSupported": {
+  "message": "Questa pagina non consente estensioni."
+ },
+ "errNothingToCopy": {
+  "message": "Niente da copiare qui."
+ },
+ "menuAskAi": {
+  "message": "🤖 Chiedi all'IA"
+ },
+ "menuCapture": {
+  "message": "📸 Cattura area per l'IA"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Copia immagine"
+ },
+ "menuCopyText": {
+  "message": "📄 Copia testo"
+ },
+ "menuForcePaste": {
+  "message": "📋 Incolla forzato"
+ },
+ "menuJustText": {
+  "message": "Solo il testo"
+ },
+ "menuLastAi": {
+  "message": "Ultima scheda IA"
+ },
+ "menuRepeat": {
+  "message": "Ripeti"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Salva selezione come snippet"
+ },
+ "menuSettings": {
+  "message": "⚙️ Impostazioni"
+ },
+ "menuType": {
+  "message": "⌨️ Digita"
+ },
+ "menuTypeClipboard": {
+  "message": "Appunti"
+ },
+ "menuTypeDraft": {
+  "message": "Testo attuale"
+ },
+ "menuUnlockSite": {
+  "message": "Sblocca la copia su questo sito"
+ },
+ "newlineSkip": {
+  "message": "Ignora"
+ },
+ "optAction": {
+  "message": "Azione"
+ },
+ "optShortcut": {
+  "message": "Scorciatoia"
+ },
+ "optAddPrompt": {
+  "message": "Nuovo prompt"
+ },
+ "optAddSite": {
+  "message": "Aggiungi"
+ },
+ "optAi": {
+  "message": "Chat IA"
+ },
+ "optAiHint": {
+  "message": "Scegli quali chat appaiono in \"Chiedi all'IA\" e nel menu di cattura. Trascina per riordinare."
+ },
+ "optAiAutoSend": {
+  "message": "Invia automaticamente"
+ },
+ "optAiAutoSendHint": {
+  "message": "Preme invio dopo aver compilato il messaggio."
+ },
+ "optAiReuse": {
+  "message": "Riusa la scheda aperta"
+ },
+ "optAiReuseHint": {
+  "message": "Usa una scheda della chat già aperta invece di aprirne una nuova."
+ },
+ "optBackup": {
+  "message": "Backup"
+ },
+ "optBackupHint": {
+  "message": "Esporta o importa impostazioni, siti, snippet e prompt."
+ },
+ "optCountdownHint": {
+  "message": "Tempo per fare clic sul campo prima di iniziare."
+ },
+ "optEditShortcuts": {
+  "message": "Modifica scorciatoie"
+ },
+ "optEngine": {
+  "message": "Motore di digitazione"
+ },
+ "optEngineDom": {
+  "message": "Standard"
+ },
+ "optEngineNative": {
+  "message": "Nativo"
+ },
+ "optEngineHint": {
+  "message": "<b>Standard</b>: eventi simulati, funziona sulla maggior parte dei siti. <b>Nativo</b>: usa il protocollo di debug di Chrome per inviare tasti reali (isTrusted) — supera i controlli anti-bot ma mostra la barra \"sta eseguendo il debug del browser\"."
+ },
+ "optExport": {
+  "message": "Esporta"
+ },
+ "optGeneral": {
+  "message": "Generale"
+ },
+ "optHumanizeHint": {
+  "message": "Pause naturali dopo punteggiatura, spazi e ogni tanto."
+ },
+ "optImport": {
+  "message": "Importa"
+ },
+ "optImportFail": {
+  "message": "File non valido."
+ },
+ "optImportOk": {
+  "message": "Backup importato!"
+ },
+ "optIndicator": {
+  "message": "Mostra indicatore di stato"
+ },
+ "optIndicatorHint": {
+  "message": "Pallino verde in basso a sinistra quando la copia è sbloccata sul sito."
+ },
+ "optIntervalHint": {
+  "message": "Ritardo casuale tra i tasti."
+ },
+ "optMaster": {
+  "message": "Consenti la copia di testo protetto"
+ },
+ "optMasterHint": {
+  "message": "Funzione principale: riattiva selezione, copia, incolla e clic destro sui siti protetti. Può alterare alcuni siti — disattivala se non serve."
+ },
+ "optMenu": {
+  "message": "Menu contestuale"
+ },
+ "optMenuAskAiHint": {
+  "message": "Invia il testo selezionato a una chat IA, con prompt rapidi."
+ },
+ "optMenuCaptureHint": {
+  "message": "Seleziona un'area dello schermo, copia l'immagine e inviala all'IA."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Copia immagini protette (anche dietro livelli e sfondi CSS)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Copia il testo dell'elemento cliccato senza iniettare script che rompono il sito."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Incolla nei campi che bloccano l'incolla (input, editor avanzati, Monaco/CodeMirror/Ace, Google Docs, iframe). Nessun limite giornaliero."
+ },
+ "optMenuRepeatHint": {
+  "message": "Voce che ripete l'ultima azione (IA + prompt o incolla forzato)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Collegamento a questa pagina nel menu del clic destro."
+ },
+ "optMenuTypeHint": {
+  "message": "Digita il testo attuale, gli appunti o uno snippet nel campo."
+ },
+ "optMenuWhenOff": {
+  "message": "Mostra il menu anche se disattivato"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Mantiene il menu disponibile anche con la funzione principale spenta."
+ },
+ "optMode": {
+  "message": "Dove sbloccare"
+ },
+ "optModeHint": {
+  "message": "Solo sui siti che selezioni, oppure ovunque (tranne quelli deselezionati)."
+ },
+ "optModeSites": {
+  "message": "Siti scelti"
+ },
+ "optModeGlobal": {
+  "message": "Tutti i siti"
+ },
+ "optNewPrompt": {
+  "message": "Nuovo prompt"
+ },
+ "optNewlineHint": {
+  "message": "Come digitare gli a capo. Usa Shift+Invio nelle chat che inviano con Invio."
+ },
+ "optNoSites": {
+  "message": "Nessuna regola ancora. Usa il popup su qualsiasi sito per sbloccarlo."
+ },
+ "optNotSet": {
+  "message": "Non impostata"
+ },
+ "optOpenPopup": {
+  "message": "Apri il popup"
+ },
+ "optOverlay": {
+  "message": "Pannello di avanzamento"
+ },
+ "optOverlayHint": {
+  "message": "Mostra avanzamento, tempo rimanente, pausa e stop durante la digitazione."
+ },
+ "optPrompts": {
+  "message": "Prompt rapidi"
+ },
+ "optPromptsHint": {
+  "message": "Racchiudono il testo selezionato. Usa <code>{text}</code> dove va il testo. Trascina per riordinare."
+ },
+ "optReset": {
+  "message": "Ripristina predefiniti"
+ },
+ "optResetPrompts": {
+  "message": "Ripristina prompt predefiniti"
+ },
+ "optSaved": {
+  "message": "Salvato ✓"
+ },
+ "optShortcuts": {
+  "message": "Scorciatoie"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome consente fino a 4 scorciatoie suggerite; imposta le altre nella pagina delle scorciatoie."
+ },
+ "optSite": {
+  "message": "Sito"
+ },
+ "optSites": {
+  "message": "Siti"
+ },
+ "optSitesHint": {
+  "message": "Regole per sito (valgono anche per i sottodomini)."
+ },
+ "optStats": {
+  "message": "Statistiche"
+ },
+ "optStripIndent": {
+  "message": "Ignora rientro"
+ },
+ "optStripIndentHint": {
+  "message": "Rimuove gli spazi a inizio riga — per editor di codice che indentano da soli."
+ },
+ "optTyping": {
+  "message": "Digitazione"
+ },
+ "optTyposHint": {
+  "message": "Probabilità di premere un tasto vicino e correggere con Backspace, come una persona."
+ },
+ "optUnlockCss": {
+  "message": "Forza la selezione del testo"
+ },
+ "optUnlockCssHint": {
+  "message": "Sovrascrive il CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Sblocca incolla"
+ },
+ "optUnlockPasteHint": {
+  "message": "Impedisce al sito di bloccare Ctrl+V sui siti sbloccati."
+ },
+ "overlayCountdown": {
+  "message": "avvio…"
+ },
+ "overlayPause": {
+  "message": "Pausa"
+ },
+ "overlayResume": {
+  "message": "Riprendi"
+ },
+ "overlayStop": {
+  "message": "Stop (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Modalità aggressiva"
+ },
+ "popupAggressiveHint": {
+  "message": "Per siti ostinati. Richiede il ricaricamento."
+ },
+ "popupCapture": {
+  "message": "Cattura per IA"
+ },
+ "popupChars": {
+  "message": "caratteri"
+ },
+ "popupCountdown": {
+  "message": "Conto alla rovescia"
+ },
+ "popupCurrentSite": {
+  "message": "Sito attuale"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Incolla qui il testo da digitare… (Ctrl+Invio per digitare)"
+ },
+ "popupForcePaste": {
+  "message": "Incolla forzato"
+ },
+ "popupHumanize": {
+  "message": "Umanizza"
+ },
+ "popupInterval": {
+  "message": "Intervallo"
+ },
+ "popupMasterOff": {
+  "message": "Lo sblocco è disattivato nelle impostazioni."
+ },
+ "popupNewline": {
+  "message": "A capo"
+ },
+ "popupNoSite": {
+  "message": "Pagina non supportata"
+ },
+ "popupNoSnippets": {
+  "message": "Ancora nessuno snippet. Fai clic su ＋ per crearne uno."
+ },
+ "popupReload": {
+  "message": "Ricarica"
+ },
+ "popupReloadNeeded": {
+  "message": "Ricarica la pagina per applicare completamente."
+ },
+ "popupSearch": {
+  "message": "Cerca snippet…"
+ },
+ "popupSettings": {
+  "message": "Impostazioni"
+ },
+ "popupSnippetName": {
+  "message": "Nome"
+ },
+ "popupSnippetText": {
+  "message": "Testo"
+ },
+ "popupSpeed": {
+  "message": "Velocità"
+ },
+ "popupStop": {
+  "message": "Stop"
+ },
+ "popupTabSnippets": {
+  "message": "Snippet"
+ },
+ "popupTabType": {
+  "message": "Digita"
+ },
+ "popupTip": {
+  "message": "Fai clic sul campo del sito, poi su <b>Digita</b>. Scorciatoie: <kbd>Ctrl+Shift+Y</kbd> digita · <kbd>Alt+Shift+V</kbd> incolla forzato · <kbd>Esc</kbd> ferma."
+ },
+ "popupType": {
+  "message": "Digita"
+ },
+ "popupTypeClipboard": {
+  "message": "Appunti"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Digita il contenuto degli appunti"
+ },
+ "popupTypos": {
+  "message": "Errori"
+ },
+ "popupUnlock": {
+  "message": "Sblocca copia"
+ },
+ "popupUnlockHint": {
+  "message": "Seleziona, copia, incolla e clic destro."
+ },
+ "popupUntitled": {
+  "message": "Senza nome"
+ },
+ "popupUseAsDraft": {
+  "message": "Usa come testo attuale"
+ },
+ "popupVarsHint": {
+  "message": "Variabili: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Pers."
+ },
+ "speedFast": {
+  "message": "Veloce"
+ },
+ "speedInstant": {
+  "message": "Istant."
+ },
+ "speedNormal": {
+  "message": "Normale"
+ },
+ "speedSlow": {
+  "message": "Lenta"
+ },
+ "statAsks": {
+  "message": "domande all'IA"
+ },
+ "statChars": {
+  "message": "caratteri digitati"
+ },
+ "statCopies": {
+  "message": "copie"
+ },
+ "statPastes": {
+  "message": "incolla forzati"
+ },
+ "statRuns": {
+  "message": "digitazioni"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "OFF"
+ },
+ "statusOn": {
+  "message": "ON"
+ },
+ "statusStopped": {
+  "message": "Digitazione interrotta."
+ },
+ "toastCopied": {
+  "message": "Copiato! ($1 caratteri)"
+ },
+ "toastImageCopied": {
+  "message": "Immagine copiata!"
+ },
+ "toastLocked": {
+  "message": "Copia di nuovo bloccata su $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Snippet salvato!"
+ },
+ "toastUnlocked": {
+  "message": "Copia sbloccata su $1"
+ },
+ "optLanguage": {
+  "message": "Lingua"
+ },
+ "optLanguageHint": {
+  "message": "Segue la lingua del browser per impostazione predefinita. Tutte le lingue sono incluse nell'estensione (cambio istantaneo, funziona offline)."
+ },
+ "optLanguageAuto": {
+  "message": "Automatica (lingua del browser)"
+ },
+ "promptQuizName": {
+  "message": "Risposta rapida (test/quiz)"
+ },
+ "promptQuizText": {
+  "message": "Agisci da esperto. Dammi SOLO la risposta corretta e diretta. Niente giri di parole né lunghe spiegazioni, solo la soluzione.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Correggi e rendi professionale"
+ },
+ "promptFixText": {
+  "message": "Correggi gli errori di grammatica e ortografia del testo seguente. Poi riscrivilo in modo professionale, naturale ed educato, mantenendo il significato originale:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Traduci e spiega le sfumature"
+ },
+ "promptTranslateText": {
+  "message": "Traduci il testo seguente. Dopo la traduzione, spiega brevemente slang, modi di dire o sfumature culturali dell'originale:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Spiegamelo come se avessi 5 anni"
+ },
+ "promptEli5Text": {
+  "message": "Spiega questo concetto in termini molto semplici, come se fossi un principiante. Usa un'analogia concreta se possibile:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Riassumi in punti"
+ },
+ "promptSummaryText": {
+  "message": "Riassumi il testo seguente in brevi punti, evidenziando le idee principali:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Benvenuto in Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Pronto all'uso, già nella tua lingua. <b>1.</b> Apri il popup su qualsiasi sito e attiva <b>Sblocca copia</b>. <b>2.</b> Fai clic su un campo, incolla il testo nel popup e premi <b>Digita</b>. <b>3.</b> Usa <kbd>Alt+Shift+V</kbd> per incollare a forza e il clic destro per copiare, digitare e chiedere all'IA."
+ }
+}

@@ -1,0 +1,187 @@
+Digitador+ — Débloquer la copie, coller forcé et frappe automatique
+Digitador+
+Débloque copier, coller et clic droit sur les sites protégés. Tape le texte lettre par lettre, colle de force et envoie aux IA.
+Taper le texte actuel dans le champ actif
+Taper le presse-papiers (lettre par lettre)
+📋 Coller de force
+Activer/désactiver le déblocage de la copie sur ce site
+📸 Capturer une zone pour l'IA
+🎯 Envoyer la sélection au dernier onglet d'IA
+⚡ Répéter la dernière action
+⏹ Arrêter la frappe
+Annuler
+Enregistrer
+Modifier
+Supprimer
+Supprimer cet élément ?
+Restaurer les paramètres par défaut ? Cette action est irréversible.
+Faites glisser pour sélectionner une zone · Échap pour annuler
+Copier seulement
+Zone de saisie du chat introuvable. Le texte a été copié — collez-le avec Ctrl+V.
+Une frappe est déjà en cours.
+Le presse-papiers est vide.
+Impossible de copier l'image.
+Impossible de démarrer le mode natif (fermez les DevTools de cet onglet).
+Écrivez ou collez d'abord un texte.
+Cliquez d'abord dans un champ de texte.
+Aucune image trouvée ici.
+Sélectionnez d'abord un texte.
+Cette page n'autorise pas les extensions.
+Rien à copier ici.
+🤖 Demander à l'IA
+📸 Capturer une zone pour l'IA
+🖼️ Copier l'image
+📄 Copier le texte
+📋 Coller de force
+Texte seul
+Dernier onglet d'IA
+Répéter
+💾 Enregistrer la sélection comme snippet
+⚙️ Paramètres
+⌨️ Taper
+Presse-papiers
+Texte actuel
+Débloquer la copie sur ce site
+Ignorer
+Action
+Raccourci
+Nouveau prompt
+Ajouter
+Chats d'IA
+Choisissez les chats affichés dans « Demander à l'IA » et dans le menu de capture. Faites glisser pour réordonner.
+Envoyer automatiquement
+Appuie sur envoyer après avoir rempli le message.
+Réutiliser l'onglet ouvert
+Utilise un onglet du chat déjà ouvert au lieu d'en ouvrir un nouveau.
+Sauvegarde
+Exportez ou importez paramètres, sites, snippets et prompts.
+Temps pour cliquer dans le champ avant le début de la frappe.
+Modifier les raccourcis
+Moteur de frappe
+Standard
+Natif
+<b>Standard</b> : événements simulés, fonctionne sur la plupart des sites. <b>Natif</b> : utilise le protocole de débogage de Chrome pour envoyer de vraies frappes (isTrusted) — passe les contrôles anti-bot mais affiche la barre « débogue ce navigateur ».
+Exporter
+Général
+Pauses naturelles après la ponctuation, les espaces et de temps en temps.
+Importer
+Fichier invalide.
+Sauvegarde importée !
+Afficher l'indicateur d'état
+Point vert en bas à gauche quand la copie est débloquée sur le site.
+Délai aléatoire entre les frappes.
+Autoriser la copie de texte protégé
+Fonction principale : réactive sélection, copie, collage et clic droit sur les sites protégés. Peut perturber certains sites — désactivez-la si vous n'en avez pas besoin.
+Menu contextuel
+Envoie le texte sélectionné à un chat d'IA, avec des prompts rapides.
+Sélectionnez une zone de l'écran, copiez l'image et envoyez-la à l'IA.
+Copie les images protégées (même derrière des calques et des fonds CSS).
+Copie le texte de l'élément cliqué sans injecter de scripts qui cassent le site.
+Colle dans les champs qui bloquent le collage (inputs, éditeurs riches, Monaco/CodeMirror/Ace, Google Docs, iframes). Sans limite quotidienne.
+Élément qui répète votre dernière action (IA + prompt, ou coller de force).
+Raccourci vers cette page dans le menu du clic droit.
+Tape le texte actuel, le presse-papiers ou un snippet dans le champ.
+Afficher le menu même désactivé
+Garde le menu disponible même si la fonction principale est désactivée.
+Où débloquer
+Seulement sur les sites cochés, ou partout (sauf les décochés).
+Sites choisis
+Tous les sites
+Nouveau prompt
+Comment taper les sauts de ligne. Utilisez Shift+Entrée dans les chats qui envoient avec Entrée.
+Aucune règle pour l'instant. Utilisez le popup sur n'importe quel site pour le débloquer.
+Non défini
+Ouvrir le popup
+Panneau de progression
+Affiche la progression, le temps restant, pause et arrêt pendant la frappe.
+Prompts rapides
+Ils entourent le texte sélectionné. Utilisez <code>{text}</code> à l'endroit du texte. Faites glisser pour réordonner.
+Restaurer les paramètres par défaut
+Restaurer les prompts par défaut
+Enregistré ✓
+Raccourcis
+Chrome autorise jusqu'à 4 raccourcis suggérés ; définissez les autres sur la page des raccourcis.
+Site
+Sites
+Règles par site (valables aussi pour les sous-domaines).
+Statistiques
+Ignorer l'indentation
+Supprime les espaces en début de ligne — pour les éditeurs de code qui indentent seuls.
+Frappe
+Probabilité de taper une touche voisine puis de corriger avec Retour arrière, comme un humain.
+Forcer la sélection de texte
+Remplace le CSS user-select: none.
+Débloquer le collage
+Empêche le site de bloquer Ctrl+V sur les sites débloqués.
+démarrage…
+Pause
+Reprendre
+Arrêter (Échap)
+Mode agressif
+Pour les sites récalcitrants. Rechargement requis.
+Capture pour l'IA
+caractères
+Compte à rebours
+Site actuel
+Collez ici le texte à taper… (Ctrl+Entrée pour taper)
+Coller de force
+Humaniser
+Intervalle
+Le déblocage est désactivé dans les paramètres.
+Saut de ligne
+Page non prise en charge
+Aucun snippet pour l'instant. Cliquez sur ＋ pour en créer un.
+Recharger
+Rechargez la page pour appliquer entièrement.
+Rechercher des snippets…
+Paramètres
+Nom
+Texte
+Vitesse
+Arrêter
+Snippets
+Taper
+Cliquez dans le champ du site, puis sur <b>Taper</b>. Raccourcis : <kbd>Ctrl+Shift+Y</kbd> tape · <kbd>Alt+Shift+V</kbd> colle de force · <kbd>Esc</kbd> arrête.
+Taper
+Presse-papiers
+Tape le contenu du presse-papiers
+Fautes
+Débloquer la copie
+Sélectionner, copier, coller et clic droit.
+Sans titre
+Utiliser comme texte actuel
+Variables : {{date}} {{time}} {{datetime}} {{clipboard}}
+Perso
+Rapide
+Instant.
+Normale
+Lente
+questions à l'IA
+caractères tapés
+copies
+collages forcés
+frappes
+MAX
+OFF
+ON
+Frappe arrêtée.
+Copié ! ($1 caractères)
+Image copiée !
+Copie de nouveau bloquée sur $1
+Snippet enregistré !
+Copie débloquée sur $1
+Langue
+Suit par défaut la langue du navigateur. Toutes les langues sont incluses dans l'extension (changement instantané, fonctionne hors ligne).
+Automatique (langue du navigateur)
+Réponse rapide (test/quiz)
+Agis comme un expert. Donne-moi UNIQUEMENT la réponse correcte et directe. Pas de blabla ni de longues explications, juste la solution.\n\n{text}
+Corriger et professionnaliser
+Corrige les fautes de grammaire et d'orthographe du texte suivant. Puis réécris-le pour qu'il soit professionnel, naturel et poli, en gardant le sens d'origine :\n\n"{text}"
+Traduire et expliquer les nuances
+Traduis le texte suivant. Après la traduction, explique brièvement l'argot, les expressions idiomatiques ou les nuances culturelles de l'original :\n\n{text}
+Explique-moi comme si j'avais 5 ans
+Explique ce concept en termes très simples, comme si j'étais débutant. Utilise une analogie concrète si possible :\n\n{text}
+Résumer en points clés
+Résume le texte ci-dessous en points courts, en mettant en avant les idées principales :\n\n{text}
+🎉 Bienvenue dans Digitador+ !
+Prêt à l'emploi, déjà dans votre langue. <b>1.</b> Ouvrez le popup sur n'importe quel site et activez <b>Débloquer la copie</b>. <b>2.</b> Cliquez dans un champ, collez votre texte dans le popup et appuyez sur <b>Taper</b>. <b>3.</b> Utilisez <kbd>Alt+Shift+V</kbd> pour coller de force et le clic droit pour copier, taper et demander à l'IA.

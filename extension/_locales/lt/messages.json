@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Kopijavimo atrakinimas, priverstinis įklijavimas, autorinkimas"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Atrakina kopijavimą, įklijavimą ir dešinį spustelėjimą apsaugotose svetainėse. Renka tekstą raidė po raidės ir siunčia DI."
+ },
+ "cmdTypeDraft": {
+  "message": "Įvesti dabartinį tekstą į aktyvų lauką"
+ },
+ "cmdTypeClipboard": {
+  "message": "Įvesti iškarpinę (raidė po raidės)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Priverstinai įklijuoti"
+ },
+ "cmdToggleUnlock": {
+  "message": "Įjungti/išjungti kopijavimo atrakinimą dabartinėje svetainėje"
+ },
+ "cmdCapture": {
+  "message": "📸 Užfiksuoti sritį DI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Siųsti pasirinkimą į paskutinį DI skirtuką"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Pakartoti paskutinį veiksmą"
+ },
+ "cmdStop": {
+  "message": "⏹ Sustabdyti rinkimą"
+ },
+ "cancel": {
+  "message": "Atšaukti"
+ },
+ "save": {
+  "message": "Išsaugoti"
+ },
+ "edit": {
+  "message": "Redaguoti"
+ },
+ "delete": {
+  "message": "Ištrinti"
+ },
+ "confirmDelete": {
+  "message": "Ištrinti šį elementą?"
+ },
+ "confirmReset": {
+  "message": "Atkurti numatytuosius nustatymus? To negalima atšaukti."
+ },
+ "captureHint": {
+  "message": "Vilkite, kad pasirinktumėte sritį · Esc atšaukia"
+ },
+ "captureCopyOnly": {
+  "message": "Tik kopijuoti"
+ },
+ "errAiBox": {
+  "message": "Pokalbio laukas nerastas. Tekstas nukopijuotas — įklijuokite su Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Rinkimas jau vyksta."
+ },
+ "errClipboardEmpty": {
+  "message": "Iškarpinė tuščia."
+ },
+ "errCopyImage": {
+  "message": "Nepavyko nukopijuoti paveikslėlio."
+ },
+ "errDebugger": {
+  "message": "Nepavyko paleisti savojo režimo (uždarykite DevTools šiame skirtuke)."
+ },
+ "errEmpty": {
+  "message": "Pirmiausia parašykite arba įklijuokite tekstą."
+ },
+ "errNoField": {
+  "message": "Pirmiausia spustelėkite teksto lauką."
+ },
+ "errNoImage": {
+  "message": "Čia nėra paveikslėlio."
+ },
+ "errNoSelection": {
+  "message": "Pirmiausia pažymėkite tekstą."
+ },
+ "errNotSupported": {
+  "message": "Šis puslapis neleidžia plėtinių."
+ },
+ "errNothingToCopy": {
+  "message": "Čia nėra ko kopijuoti."
+ },
+ "menuAskAi": {
+  "message": "🤖 Klausti DI"
+ },
+ "menuCapture": {
+  "message": "📸 Užfiksuoti sritį DI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Kopijuoti paveikslėlį"
+ },
+ "menuCopyText": {
+  "message": "📄 Kopijuoti tekstą"
+ },
+ "menuForcePaste": {
+  "message": "📋 Priverstinai įklijuoti"
+ },
+ "menuJustText": {
+  "message": "Tik tekstą"
+ },
+ "menuLastAi": {
+  "message": "Paskutinis DI skirtukas"
+ },
+ "menuRepeat": {
+  "message": "Pakartoti"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Išsaugoti pasirinkimą kaip ištrauką"
+ },
+ "menuSettings": {
+  "message": "⚙️ Nustatymai"
+ },
+ "menuType": {
+  "message": "⌨️ Įvesti"
+ },
+ "menuTypeClipboard": {
+  "message": "Iškarpinė"
+ },
+ "menuTypeDraft": {
+  "message": "Dabartinis tekstas"
+ },
+ "menuUnlockSite": {
+  "message": "Atrakinti kopijavimą šioje svetainėje"
+ },
+ "newlineSkip": {
+  "message": "Praleisti"
+ },
+ "optAction": {
+  "message": "Veiksmas"
+ },
+ "optShortcut": {
+  "message": "Spartusis klavišas"
+ },
+ "optAddPrompt": {
+  "message": "Nauja užklausa"
+ },
+ "optAddSite": {
+  "message": "Pridėti"
+ },
+ "optAi": {
+  "message": "DI pokalbiai"
+ },
+ "optAiHint": {
+  "message": "Pasirinkite, kurie pokalbiai rodomi „Klausti DI“ ir fiksavimo meniu. Vilkite, kad pakeistumėte tvarką."
+ },
+ "optAiAutoSend": {
+  "message": "Siųsti automatiškai"
+ },
+ "optAiAutoSendHint": {
+  "message": "Užpildžius žinutę paspaudžia „siųsti“."
+ },
+ "optAiReuse": {
+  "message": "Naudoti atidarytą skirtuką"
+ },
+ "optAiReuseHint": {
+  "message": "Naudoja jau atidarytą pokalbio skirtuką, užuot atidaręs naują."
+ },
+ "optBackup": {
+  "message": "Atsarginė kopija"
+ },
+ "optBackupHint": {
+  "message": "Eksportuokite arba importuokite nustatymus, svetaines, ištraukas ir užklausas."
+ },
+ "optCountdownHint": {
+  "message": "Laikas spustelėti lauką prieš prasidedant rinkimui."
+ },
+ "optEditShortcuts": {
+  "message": "Redaguoti sparčiuosius klavišus"
+ },
+ "optEngine": {
+  "message": "Rinkimo variklis"
+ },
+ "optEngineDom": {
+  "message": "Standartinis"
+ },
+ "optEngineNative": {
+  "message": "Savasis"
+ },
+ "optEngineHint": {
+  "message": "<b>Standartinis</b>: imituojami įvykiai, veikia daugumoje svetainių. <b>Savasis</b>: naudoja „Chrome“ derinimo protokolą tikriems klavišų paspaudimams (isTrusted) — apeina apsaugas nuo botų, bet rodo juostą „derina šią naršyklę“."
+ },
+ "optExport": {
+  "message": "Eksportuoti"
+ },
+ "optGeneral": {
+  "message": "Bendra"
+ },
+ "optHumanizeHint": {
+  "message": "Natūralios pauzės po skyrybos ženklų, tarpų ir kartais."
+ },
+ "optImport": {
+  "message": "Importuoti"
+ },
+ "optImportFail": {
+  "message": "Netinkamas failas."
+ },
+ "optImportOk": {
+  "message": "Atsarginė kopija importuota!"
+ },
+ "optIndicator": {
+  "message": "Rodyti būsenos indikatorių"
+ },
+ "optIndicatorHint": {
+  "message": "Žalias taškas apačioje kairėje, kai kopijavimas svetainėje atrakintas."
+ },
+ "optIntervalHint": {
+  "message": "Atsitiktinė delsa tarp klavišų paspaudimų."
+ },
+ "optMaster": {
+  "message": "Leisti kopijuoti apsaugotą tekstą"
+ },
+ "optMasterHint": {
+  "message": "Pagrindinė funkcija: grąžina žymėjimą, kopijavimą, įklijavimą ir dešinį spustelėjimą apsaugotose svetainėse. Gali pakeisti kai kurių svetainių elgseną — išjunkite, jei nereikia."
+ },
+ "optMenu": {
+  "message": "Kontekstinis meniu"
+ },
+ "optMenuAskAiHint": {
+  "message": "Siunčia pažymėtą tekstą į DI pokalbį su greitomis užklausomis."
+ },
+ "optMenuCaptureHint": {
+  "message": "Pasirinkite ekrano sritį, nukopijuokite vaizdą ir nusiųskite jį DI."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Kopijuoja apsaugotus paveikslėlius (net po sluoksniais ir CSS fonais)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Kopijuoja spustelėto elemento tekstą neįterpdamas scenarijų, kurie gadina svetainę."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Įklijuoja į laukus, kurie blokuoja įklijavimą (įvesties laukai, teksto redaktoriai, Monaco/CodeMirror/Ace, „Google“ dokumentai, iframe). Be dienos limito."
+ },
+ "optMenuRepeatHint": {
+  "message": "Elementas, kartojantis paskutinį jūsų veiksmą (DI + užklausa arba priverstinis įklijavimas)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Nuoroda į šį puslapį dešiniojo spustelėjimo meniu."
+ },
+ "optMenuTypeHint": {
+  "message": "Įveda dabartinį tekstą, iškarpinę arba ištrauką į lauką."
+ },
+ "optMenuWhenOff": {
+  "message": "Rodyti meniu net kai išjungta"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Meniu lieka pasiekiamas net išjungus pagrindinę funkciją."
+ },
+ "optMode": {
+  "message": "Kur atrakinti"
+ },
+ "optModeHint": {
+  "message": "Tik pažymėtose svetainėse arba visur (išskyrus atžymėtas)."
+ },
+ "optModeSites": {
+  "message": "Pasirinktos svetainės"
+ },
+ "optModeGlobal": {
+  "message": "Visos svetainės"
+ },
+ "optNewPrompt": {
+  "message": "Nauja užklausa"
+ },
+ "optNewlineHint": {
+  "message": "Kaip įvesti naujas eilutes. Pokalbiuose, kurie siunčia su Enter, naudokite Shift+Enter."
+ },
+ "optNoSites": {
+  "message": "Taisyklių dar nėra. Naudokite iššokantįjį langą bet kurioje svetainėje, kad ją atrakintumėte."
+ },
+ "optNotSet": {
+  "message": "Nenustatyta"
+ },
+ "optOpenPopup": {
+  "message": "Atidaryti iššokantįjį langą"
+ },
+ "optOverlay": {
+  "message": "Eigos skydelis"
+ },
+ "optOverlayHint": {
+  "message": "Rinkimo metu rodo eigą, likusį laiką, pauzę ir sustabdymą."
+ },
+ "optPrompts": {
+  "message": "Greitos užklausos"
+ },
+ "optPromptsHint": {
+  "message": "Apgaubia pažymėtą tekstą. Naudokite <code>{text}</code> ten, kur turi būti tekstas. Vilkite, kad pakeistumėte tvarką."
+ },
+ "optReset": {
+  "message": "Atkurti numatytąsias"
+ },
+ "optResetPrompts": {
+  "message": "Atkurti numatytąsias užklausas"
+ },
+ "optSaved": {
+  "message": "Išsaugota ✓"
+ },
+ "optShortcuts": {
+  "message": "Spartieji klavišai"
+ },
+ "optShortcutsHint": {
+  "message": "„Chrome“ leidžia iki 4 siūlomų sparčiųjų klavišų; kitus nustatykite sparčiųjų klavišų puslapyje."
+ },
+ "optSite": {
+  "message": "Svetainė"
+ },
+ "optSites": {
+  "message": "Svetainės"
+ },
+ "optSitesHint": {
+  "message": "Taisyklės pagal svetainę (galioja ir subdomenams)."
+ },
+ "optStats": {
+  "message": "Statistika"
+ },
+ "optStripIndent": {
+  "message": "Ignoruoti įtraukas"
+ },
+ "optStripIndentHint": {
+  "message": "Pašalina tarpus eilučių pradžioje — kodo redaktoriams, kurie patys įtraukia."
+ },
+ "optTyping": {
+  "message": "Rinkimas"
+ },
+ "optTyposHint": {
+  "message": "Tikimybė paspausti gretimą klavišą ir pataisyti jį Backspace, kaip žmogus."
+ },
+ "optUnlockCss": {
+  "message": "Priverstinis teksto žymėjimas"
+ },
+ "optUnlockCssHint": {
+  "message": "Nepaiso CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Atrakinti įklijavimą"
+ },
+ "optUnlockPasteHint": {
+  "message": "Neleidžia svetainei blokuoti Ctrl+V atrakintose svetainėse."
+ },
+ "overlayCountdown": {
+  "message": "paleidžiama…"
+ },
+ "overlayPause": {
+  "message": "Pauzė"
+ },
+ "overlayResume": {
+  "message": "Tęsti"
+ },
+ "overlayStop": {
+  "message": "Sustabdyti (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Agresyvus režimas"
+ },
+ "popupAggressiveHint": {
+  "message": "Užsispyrusioms svetainėms. Reikia perkrauti."
+ },
+ "popupCapture": {
+  "message": "Momentinė nuotrauka DI"
+ },
+ "popupChars": {
+  "message": "simbolių"
+ },
+ "popupCountdown": {
+  "message": "Atgalinis skaičiavimas"
+ },
+ "popupCurrentSite": {
+  "message": "Dabartinė svetainė"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Įklijuokite čia tekstą rinkimui… (Ctrl+Enter įvesti)"
+ },
+ "popupForcePaste": {
+  "message": "Priverstinai įklijuoti"
+ },
+ "popupHumanize": {
+  "message": "Žmogiškas"
+ },
+ "popupInterval": {
+  "message": "Intervalas"
+ },
+ "popupMasterOff": {
+  "message": "Atrakinimas išjungtas nustatymuose."
+ },
+ "popupNewline": {
+  "message": "Nauja eilutė"
+ },
+ "popupNoSite": {
+  "message": "Nepalaikomas puslapis"
+ },
+ "popupNoSnippets": {
+  "message": "Ištraukų dar nėra. Spustelėkite ＋, kad sukurtumėte."
+ },
+ "popupReload": {
+  "message": "Perkrauti"
+ },
+ "popupReloadNeeded": {
+  "message": "Perkraukite puslapį, kad visiškai pritaikytumėte."
+ },
+ "popupSearch": {
+  "message": "Ieškoti ištraukų…"
+ },
+ "popupSettings": {
+  "message": "Nustatymai"
+ },
+ "popupSnippetName": {
+  "message": "Pavadinimas"
+ },
+ "popupSnippetText": {
+  "message": "Tekstas"
+ },
+ "popupSpeed": {
+  "message": "Greitis"
+ },
+ "popupStop": {
+  "message": "Sustabdyti"
+ },
+ "popupTabSnippets": {
+  "message": "Ištraukos"
+ },
+ "popupTabType": {
+  "message": "Įvesti"
+ },
+ "popupTip": {
+  "message": "Spustelėkite svetainės lauką, tada <b>Įvesti</b>. Spartieji klavišai: <kbd>Ctrl+Shift+Y</kbd> įveda · <kbd>Alt+Shift+V</kbd> priverstinai įklijuoja · <kbd>Esc</kbd> sustabdo."
+ },
+ "popupType": {
+  "message": "Įvesti"
+ },
+ "popupTypeClipboard": {
+  "message": "Iškarpinė"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Įveda iškarpinės turinį"
+ },
+ "popupTypos": {
+  "message": "Klaidos"
+ },
+ "popupUnlock": {
+  "message": "Atrakinti kopijavimą"
+ },
+ "popupUnlockHint": {
+  "message": "Žymėjimas, kopijavimas, įklijavimas ir dešinysis spustelėjimas."
+ },
+ "popupUntitled": {
+  "message": "Be pavadinimo"
+ },
+ "popupUseAsDraft": {
+  "message": "Naudoti kaip dabartinį tekstą"
+ },
+ "popupVarsHint": {
+  "message": "Kintamieji: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Pasirinkt."
+ },
+ "speedFast": {
+  "message": "Greitai"
+ },
+ "speedInstant": {
+  "message": "Akimirksniu"
+ },
+ "speedNormal": {
+  "message": "Įprastai"
+ },
+ "speedSlow": {
+  "message": "Lėtai"
+ },
+ "statAsks": {
+  "message": "DI klausimai"
+ },
+ "statChars": {
+  "message": "įvesti simboliai"
+ },
+ "statCopies": {
+  "message": "kopijavimai"
+ },
+ "statPastes": {
+  "message": "priverstiniai įklijavimai"
+ },
+ "statRuns": {
+  "message": "rinkimai"
+ },
+ "statusMax": {
+  "message": "MAKS"
+ },
+ "statusOff": {
+  "message": "IŠJ"
+ },
+ "statusOn": {
+  "message": "ĮJ"
+ },
+ "statusStopped": {
+  "message": "Rinkimas sustabdytas."
+ },
+ "toastCopied": {
+  "message": "Nukopijuota! ($1 simb.)"
+ },
+ "toastImageCopied": {
+  "message": "Paveikslėlis nukopijuotas!"
+ },
+ "toastLocked": {
+  "message": "Kopijavimas vėl užblokuotas: $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Ištrauka išsaugota!"
+ },
+ "toastUnlocked": {
+  "message": "Kopijavimas atrakintas: $1"
+ },
+ "optLanguage": {
+  "message": "Kalba"
+ },
+ "optLanguageHint": {
+  "message": "Pagal numatytuosius nustatymus atitinka naršyklės kalbą. Visos kalbos įtrauktos į plėtinį (akimirksniu keičiama, veikia neprisijungus)."
+ },
+ "optLanguageAuto": {
+  "message": "Automatiškai (naršyklės kalba)"
+ },
+ "promptQuizName": {
+  "message": "Greitas atsakymas (testas/viktorina)"
+ },
+ "promptQuizText": {
+  "message": "Elkis kaip ekspertas. Pateik man TIK teisingą ir tiesioginį atsakymą. Be ilgų paaiškinimų, tik sprendimą.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Pataisyk ir padaryk profesionalų"
+ },
+ "promptFixText": {
+  "message": "Pataisyk toliau pateikto teksto gramatikos ir rašybos klaidas. Tada perrašyk jį, kad skambėtų profesionaliai, natūraliai ir mandagiai, išlaikant prasmę:\n\n„{text}“"
+ },
+ "promptTranslateName": {
+  "message": "Išversk ir paaiškink niuansus"
+ },
+ "promptTranslateText": {
+  "message": "Išversk šį tekstą. Po vertimo trumpai paaiškink originalo žargoną, idiomas ar kultūrinius niuansus:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Paaiškink kaip penkiamečiui"
+ },
+ "promptEli5Text": {
+  "message": "Paaiškink šią sąvoką labai paprastai, kaip pradedančiajam. Jei įmanoma, panaudok kasdienę analogiją:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Santrauka punktais"
+ },
+ "promptSummaryText": {
+  "message": "Apibendrink toliau pateiktą tekstą trumpais punktais, išryškindamas pagrindines mintis:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Sveiki atvykę į Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Paruošta naudoti, jau jūsų kalba. <b>1.</b> Atidarykite iššokantįjį langą bet kurioje svetainėje ir įjunkite <b>Atrakinti kopijavimą</b>. <b>2.</b> Spustelėkite lauką, įklijuokite tekstą į langą ir paspauskite <b>Įvesti</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> priverstiniam įklijavimui, dešinysis spustelėjimas kopijuoti, įvesti ir klausti DI."
+ }
+}

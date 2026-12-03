@@ -1,0 +1,187 @@
+Digitador+ — Lås kopiering op, gennemtving indsæt og autoskriv
+Digitador+
+Låser kopiering, indsæt og højreklik op på beskyttede sider. Skriver tekst bogstav for bogstav og sender til AI-chats.
+Skriv den aktuelle tekst i det markerede felt
+Skriv udklipsholderen (bogstav for bogstav)
+📋 Gennemtving indsæt
+Slå kopioplåsning til/fra på det aktuelle websted
+📸 Tag område til AI
+🎯 Send markeringen til seneste AI-fane
+⚡ Gentag seneste handling
+⏹ Stop skrivningen
+Annuller
+Gem
+Rediger
+Slet
+Slet dette element?
+Gendan standardindstillinger? Dette kan ikke fortrydes.
+Træk for at markere et område · Esc annullerer
+Kun kopiér
+Chatfeltet blev ikke fundet. Teksten er kopieret — indsæt med Ctrl+V.
+Der skrives allerede.
+Udklipsholderen er tom.
+Kunne ikke kopiere billedet.
+Kunne ikke starte native tilstand (luk DevTools på denne fane).
+Skriv eller indsæt en tekst først.
+Klik i et tekstfelt først.
+Der blev ikke fundet noget billede her.
+Markér en tekst først.
+Denne side tillader ikke udvidelser.
+Intet at kopiere her.
+🤖 Spørg AI
+📸 Tag område til AI
+🖼️ Kopiér billede
+📄 Kopiér tekst
+📋 Gennemtving indsæt
+Kun teksten
+Seneste AI-fane
+Gentag
+💾 Gem markering som snippet
+⚙️ Indstillinger
+⌨️ Skriv
+Udklipsholder
+Aktuel tekst
+Lås kopiering op på dette websted
+Ignorer
+Handling
+Genvej
+Ny prompt
+Tilføj
+AI-chats
+Vælg hvilke chats der vises i "Spørg AI" og optagemenuen. Træk for at ændre rækkefølge.
+Send automatisk
+Trykker på send, når beskeden er udfyldt.
+Genbrug åben fane
+Bruger en allerede åben chatfane i stedet for at åbne en ny.
+Sikkerhedskopi
+Eksportér eller importér indstillinger, websteder, snippets og prompts.
+Tid til at klikke i feltet, før skrivningen starter.
+Rediger genveje
+Skrivemotor
+Standard
+Native
+<b>Standard</b>: simulerede hændelser, virker på de fleste websteder. <b>Native</b>: bruger Chromes fejlfindingsprotokol til at sende ægte tastetryk (isTrusted) — klarer anti-bot-tjek, men viser bjælken "fejlfinder denne browser".
+Eksportér
+Generelt
+Naturlige pauser efter tegnsætning, mellemrum og en gang imellem.
+Importér
+Ugyldig fil.
+Sikkerhedskopien er importeret!
+Vis statusindikator
+Grøn prik nederst til venstre, når kopiering er låst op på siden.
+Tilfældig forsinkelse mellem tastetryk.
+Tillad kopiering af beskyttet tekst
+Hovedfunktion: genaktiverer markering, kopiering, indsæt og højreklik på beskyttede sider. Kan ændre visse siders adfærd — slå fra, hvis du ikke har brug for den.
+Genvejsmenu
+Sender markeret tekst til en AI-chat med hurtige prompts.
+Markér et område af skærmen, kopiér billedet og send det til AI.
+Kopierer beskyttede billeder (også bag lag og CSS-baggrunde).
+Kopierer teksten i det klikkede element uden at indsætte scripts, der ødelægger siden.
+Indsætter i felter, der blokerer indsæt (inputfelter, teksteditorer, Monaco/CodeMirror/Ace, Google Docs, iframes). Ingen daglig grænse.
+Element, der gentager din seneste handling (AI + prompt eller gennemtvunget indsæt).
+Genvej til denne side i højreklikmenuen.
+Skriver den aktuelle tekst, udklipsholderen eller et snippet i feltet.
+Vis menuen, selv når den er slået fra
+Holder menuen tilgængelig, selv når hovedfunktionen er slået fra.
+Hvor skal der låses op
+Kun på websteder, du markerer, eller overalt (undtagen dem uden markering).
+Valgte websteder
+Alle websteder
+Ny prompt
+Hvordan linjeskift skrives. Brug Shift+Enter i chats, der sender med Enter.
+Ingen regler endnu. Brug pop op-vinduet på et websted for at låse det op.
+Ikke angivet
+Åbn pop op-vinduet
+Statuspanel
+Viser fremskridt, resterende tid, pause og stop under skrivningen.
+Hurtige prompts
+Omslutter den markerede tekst. Brug <code>{text}</code>, hvor teksten skal stå. Træk for at ændre rækkefølge.
+Gendan standard
+Gendan standardprompts
+Gemt ✓
+Genveje
+Chrome tillader højst 4 foreslåede genveje; angiv resten på siden med genveje.
+Websted
+Websteder
+Regler pr. websted (gælder også underdomæner).
+Statistik
+Ignorer indrykning
+Fjerner mellemrum i starten af linjer — til kodeeditorer, der selv indrykker.
+Skrivning
+Chance for at ramme en nabotast og rette med Backspace, som et menneske.
+Gennemtving tekstmarkering
+Tilsidesætter CSS user-select: none.
+Lås indsæt op
+Forhindrer siden i at blokere Ctrl+V på oplåste websteder.
+starter…
+Pause
+Fortsæt
+Stop (Esc)
+Aggressiv tilstand
+Til stædige sider. Kræver genindlæsning.
+AI-skærmbillede
+tegn
+Nedtælling
+Aktuelt websted
+Indsæt teksten, der skal skrives, her… (Ctrl+Enter for at skrive)
+Gennemtving indsæt
+Menneskelig
+Interval
+Oplåsning er slået fra i indstillingerne.
+Linjeskift
+Siden understøttes ikke
+Ingen snippets endnu. Klik på ＋ for at oprette et.
+Genindlæs
+Genindlæs siden for at anvende fuldt ud.
+Søg i snippets…
+Indstillinger
+Navn
+Tekst
+Hastighed
+Stop
+Snippets
+Skriv
+Klik i sidens felt og derefter på <b>Skriv</b>. Genveje: <kbd>Ctrl+Shift+Y</kbd> skriver · <kbd>Alt+Shift+V</kbd> gennemtvinger indsæt · <kbd>Esc</kbd> stopper.
+Skriv
+Udklip
+Skriver udklipsholderens indhold
+Tastefejl
+Lås kopiering op
+Markér, kopiér, indsæt og højreklik.
+Unavngivet
+Brug som aktuel tekst
+Variabler: {{date}} {{time}} {{datetime}} {{clipboard}}
+Egen
+Hurtig
+Øjeblikkelig
+Normal
+Langsom
+AI-spørgsmål
+skrevne tegn
+kopieringer
+gennemtvungne indsætninger
+skrivninger
+MAKS
+FRA
+TIL
+Skrivningen er stoppet.
+Kopieret! ($1 tegn)
+Billedet er kopieret!
+Kopiering låst igen på $1
+Snippet gemt!
+Kopiering låst op på $1
+Sprog
+Følger som standard browserens sprog. Alle sprog følger med udvidelsen (skift med det samme, virker offline).
+Automatisk (browserens sprog)
+Hurtigt svar (prøve/quiz)
+Opfør dig som en ekspert. Giv mig KUN det korrekte, direkte svar. Ingen fyld, ingen lange forklaringer, kun løsningen.\n\n{text}
+Ret og gør professionel
+Ret grammatik- og stavefejl i teksten nedenfor. Omskriv den derefter, så den lyder professionel, naturlig og høflig, uden at ændre betydningen:\n\n"{text}"
+Oversæt og forklar nuancer
+Oversæt følgende tekst. Forklar efter oversættelsen kort slang, idiomer eller kulturelle nuancer i originalen:\n\n{text}
+Forklar det, som om jeg var 5
+Forklar dette begreb meget enkelt, som til en begynder. Brug en hverdagssammenligning, hvis det er muligt:\n\n{text}
+Opsummer i punkter
+Opsummer teksten nedenfor i korte punkter og fremhæv hovedpointerne:\n\n{text}
+🎉 Velkommen til Digitador+!
+Klar til brug, allerede på dit sprog. <b>1.</b> Åbn pop op-vinduet på et websted og slå <b>Lås kopiering op</b> til. <b>2.</b> Klik i et felt, indsæt teksten i pop op-vinduet, og tryk på <b>Skriv</b>. <b>3.</b> Brug <kbd>Alt+Shift+V</kbd> til at gennemtvinge indsæt og højreklik for at kopiere, skrive og spørge AI.

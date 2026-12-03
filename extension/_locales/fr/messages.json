@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Débloquer la copie, coller forcé et frappe automatique"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Débloque copier, coller et clic droit sur les sites protégés. Tape le texte lettre par lettre, colle de force et envoie aux IA."
+ },
+ "cmdTypeDraft": {
+  "message": "Taper le texte actuel dans le champ actif"
+ },
+ "cmdTypeClipboard": {
+  "message": "Taper le presse-papiers (lettre par lettre)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Coller de force"
+ },
+ "cmdToggleUnlock": {
+  "message": "Activer/désactiver le déblocage de la copie sur ce site"
+ },
+ "cmdCapture": {
+  "message": "📸 Capturer une zone pour l'IA"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Envoyer la sélection au dernier onglet d'IA"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Répéter la dernière action"
+ },
+ "cmdStop": {
+  "message": "⏹ Arrêter la frappe"
+ },
+ "cancel": {
+  "message": "Annuler"
+ },
+ "save": {
+  "message": "Enregistrer"
+ },
+ "edit": {
+  "message": "Modifier"
+ },
+ "delete": {
+  "message": "Supprimer"
+ },
+ "confirmDelete": {
+  "message": "Supprimer cet élément ?"
+ },
+ "confirmReset": {
+  "message": "Restaurer les paramètres par défaut ? Cette action est irréversible."
+ },
+ "captureHint": {
+  "message": "Faites glisser pour sélectionner une zone · Échap pour annuler"
+ },
+ "captureCopyOnly": {
+  "message": "Copier seulement"
+ },
+ "errAiBox": {
+  "message": "Zone de saisie du chat introuvable. Le texte a été copié — collez-le avec Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Une frappe est déjà en cours."
+ },
+ "errClipboardEmpty": {
+  "message": "Le presse-papiers est vide."
+ },
+ "errCopyImage": {
+  "message": "Impossible de copier l'image."
+ },
+ "errDebugger": {
+  "message": "Impossible de démarrer le mode natif (fermez les DevTools de cet onglet)."
+ },
+ "errEmpty": {
+  "message": "Écrivez ou collez d'abord un texte."
+ },
+ "errNoField": {
+  "message": "Cliquez d'abord dans un champ de texte."
+ },
+ "errNoImage": {
+  "message": "Aucune image trouvée ici."
+ },
+ "errNoSelection": {
+  "message": "Sélectionnez d'abord un texte."
+ },
+ "errNotSupported": {
+  "message": "Cette page n'autorise pas les extensions."
+ },
+ "errNothingToCopy": {
+  "message": "Rien à copier ici."
+ },
+ "menuAskAi": {
+  "message": "🤖 Demander à l'IA"
+ },
+ "menuCapture": {
+  "message": "📸 Capturer une zone pour l'IA"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Copier l'image"
+ },
+ "menuCopyText": {
+  "message": "📄 Copier le texte"
+ },
+ "menuForcePaste": {
+  "message": "📋 Coller de force"
+ },
+ "menuJustText": {
+  "message": "Texte seul"
+ },
+ "menuLastAi": {
+  "message": "Dernier onglet d'IA"
+ },
+ "menuRepeat": {
+  "message": "Répéter"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Enregistrer la sélection comme snippet"
+ },
+ "menuSettings": {
+  "message": "⚙️ Paramètres"
+ },
+ "menuType": {
+  "message": "⌨️ Taper"
+ },
+ "menuTypeClipboard": {
+  "message": "Presse-papiers"
+ },
+ "menuTypeDraft": {
+  "message": "Texte actuel"
+ },
+ "menuUnlockSite": {
+  "message": "Débloquer la copie sur ce site"
+ },
+ "newlineSkip": {
+  "message": "Ignorer"
+ },
+ "optAction": {
+  "message": "Action"
+ },
+ "optShortcut": {
+  "message": "Raccourci"
+ },
+ "optAddPrompt": {
+  "message": "Nouveau prompt"
+ },
+ "optAddSite": {
+  "message": "Ajouter"
+ },
+ "optAi": {
+  "message": "Chats d'IA"
+ },
+ "optAiHint": {
+  "message": "Choisissez les chats affichés dans « Demander à l'IA » et dans le menu de capture. Faites glisser pour réordonner."
+ },
+ "optAiAutoSend": {
+  "message": "Envoyer automatiquement"
+ },
+ "optAiAutoSendHint": {
+  "message": "Appuie sur envoyer après avoir rempli le message."
+ },
+ "optAiReuse": {
+  "message": "Réutiliser l'onglet ouvert"
+ },
+ "optAiReuseHint": {
+  "message": "Utilise un onglet du chat déjà ouvert au lieu d'en ouvrir un nouveau."
+ },
+ "optBackup": {
+  "message": "Sauvegarde"
+ },
+ "optBackupHint": {
+  "message": "Exportez ou importez paramètres, sites, snippets et prompts."
+ },
+ "optCountdownHint": {
+  "message": "Temps pour cliquer dans le champ avant le début de la frappe."
+ },
+ "optEditShortcuts": {
+  "message": "Modifier les raccourcis"
+ },
+ "optEngine": {
+  "message": "Moteur de frappe"
+ },
+ "optEngineDom": {
+  "message": "Standard"
+ },
+ "optEngineNative": {
+  "message": "Natif"
+ },
+ "optEngineHint": {
+  "message": "<b>Standard</b> : événements simulés, fonctionne sur la plupart des sites. <b>Natif</b> : utilise le protocole de débogage de Chrome pour envoyer de vraies frappes (isTrusted) — passe les contrôles anti-bot mais affiche la barre « débogue ce navigateur »."
+ },
+ "optExport": {
+  "message": "Exporter"
+ },
+ "optGeneral": {
+  "message": "Général"
+ },
+ "optHumanizeHint": {
+  "message": "Pauses naturelles après la ponctuation, les espaces et de temps en temps."
+ },
+ "optImport": {
+  "message": "Importer"
+ },
+ "optImportFail": {
+  "message": "Fichier invalide."
+ },
+ "optImportOk": {
+  "message": "Sauvegarde importée !"
+ },
+ "optIndicator": {
+  "message": "Afficher l'indicateur d'état"
+ },
+ "optIndicatorHint": {
+  "message": "Point vert en bas à gauche quand la copie est débloquée sur le site."
+ },
+ "optIntervalHint": {
+  "message": "Délai aléatoire entre les frappes."
+ },
+ "optMaster": {
+  "message": "Autoriser la copie de texte protégé"
+ },
+ "optMasterHint": {
+  "message": "Fonction principale : réactive sélection, copie, collage et clic droit sur les sites protégés. Peut perturber certains sites — désactivez-la si vous n'en avez pas besoin."
+ },
+ "optMenu": {
+  "message": "Menu contextuel"
+ },
+ "optMenuAskAiHint": {
+  "message": "Envoie le texte sélectionné à un chat d'IA, avec des prompts rapides."
+ },
+ "optMenuCaptureHint": {
+  "message": "Sélectionnez une zone de l'écran, copiez l'image et envoyez-la à l'IA."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Copie les images protégées (même derrière des calques et des fonds CSS)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Copie le texte de l'élément cliqué sans injecter de scripts qui cassent le site."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Colle dans les champs qui bloquent le collage (inputs, éditeurs riches, Monaco/CodeMirror/Ace, Google Docs, iframes). Sans limite quotidienne."
+ },
+ "optMenuRepeatHint": {
+  "message": "Élément qui répète votre dernière action (IA + prompt, ou coller de force)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Raccourci vers cette page dans le menu du clic droit."
+ },
+ "optMenuTypeHint": {
+  "message": "Tape le texte actuel, le presse-papiers ou un snippet dans le champ."
+ },
+ "optMenuWhenOff": {
+  "message": "Afficher le menu même désactivé"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Garde le menu disponible même si la fonction principale est désactivée."
+ },
+ "optMode": {
+  "message": "Où débloquer"
+ },
+ "optModeHint": {
+  "message": "Seulement sur les sites cochés, ou partout (sauf les décochés)."
+ },
+ "optModeSites": {
+  "message": "Sites choisis"
+ },
+ "optModeGlobal": {
+  "message": "Tous les sites"
+ },
+ "optNewPrompt": {
+  "message": "Nouveau prompt"
+ },
+ "optNewlineHint": {
+  "message": "Comment taper les sauts de ligne. Utilisez Shift+Entrée dans les chats qui envoient avec Entrée."
+ },
+ "optNoSites": {
+  "message": "Aucune règle pour l'instant. Utilisez le popup sur n'importe quel site pour le débloquer."
+ },
+ "optNotSet": {
+  "message": "Non défini"
+ },
+ "optOpenPopup": {
+  "message": "Ouvrir le popup"
+ },
+ "optOverlay": {
+  "message": "Panneau de progression"
+ },
+ "optOverlayHint": {
+  "message": "Affiche la progression, le temps restant, pause et arrêt pendant la frappe."
+ },
+ "optPrompts": {
+  "message": "Prompts rapides"
+ },
+ "optPromptsHint": {
+  "message": "Ils entourent le texte sélectionné. Utilisez <code>{text}</code> à l'endroit du texte. Faites glisser pour réordonner."
+ },
+ "optReset": {
+  "message": "Restaurer les paramètres par défaut"
+ },
+ "optResetPrompts": {
+  "message": "Restaurer les prompts par défaut"
+ },
+ "optSaved": {
+  "message": "Enregistré ✓"
+ },
+ "optShortcuts": {
+  "message": "Raccourcis"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome autorise jusqu'à 4 raccourcis suggérés ; définissez les autres sur la page des raccourcis."
+ },
+ "optSite": {
+  "message": "Site"
+ },
+ "optSites": {
+  "message": "Sites"
+ },
+ "optSitesHint": {
+  "message": "Règles par site (valables aussi pour les sous-domaines)."
+ },
+ "optStats": {
+  "message": "Statistiques"
+ },
+ "optStripIndent": {
+  "message": "Ignorer l'indentation"
+ },
+ "optStripIndentHint": {
+  "message": "Supprime les espaces en début de ligne — pour les éditeurs de code qui indentent seuls."
+ },
+ "optTyping": {
+  "message": "Frappe"
+ },
+ "optTyposHint": {
+  "message": "Probabilité de taper une touche voisine puis de corriger avec Retour arrière, comme un humain."
+ },
+ "optUnlockCss": {
+  "message": "Forcer la sélection de texte"
+ },
+ "optUnlockCssHint": {
+  "message": "Remplace le CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Débloquer le collage"
+ },
+ "optUnlockPasteHint": {
+  "message": "Empêche le site de bloquer Ctrl+V sur les sites débloqués."
+ },
+ "overlayCountdown": {
+  "message": "démarrage…"
+ },
+ "overlayPause": {
+  "message": "Pause"
+ },
+ "overlayResume": {
+  "message": "Reprendre"
+ },
+ "overlayStop": {
+  "message": "Arrêter (Échap)"
+ },
+ "popupAggressive": {
+  "message": "Mode agressif"
+ },
+ "popupAggressiveHint": {
+  "message": "Pour les sites récalcitrants. Rechargement requis."
+ },
+ "popupCapture": {
+  "message": "Capture pour l'IA"
+ },
+ "popupChars": {
+  "message": "caractères"
+ },
+ "popupCountdown": {
+  "message": "Compte à rebours"
+ },
+ "popupCurrentSite": {
+  "message": "Site actuel"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Collez ici le texte à taper… (Ctrl+Entrée pour taper)"
+ },
+ "popupForcePaste": {
+  "message": "Coller de force"
+ },
+ "popupHumanize": {
+  "message": "Humaniser"
+ },
+ "popupInterval": {
+  "message": "Intervalle"
+ },
+ "popupMasterOff": {
+  "message": "Le déblocage est désactivé dans les paramètres."
+ },
+ "popupNewline": {
+  "message": "Saut de ligne"
+ },
+ "popupNoSite": {
+  "message": "Page non prise en charge"
+ },
+ "popupNoSnippets": {
+  "message": "Aucun snippet pour l'instant. Cliquez sur ＋ pour en créer un."
+ },
+ "popupReload": {
+  "message": "Recharger"
+ },
+ "popupReloadNeeded": {
+  "message": "Rechargez la page pour appliquer entièrement."
+ },
+ "popupSearch": {
+  "message": "Rechercher des snippets…"
+ },
+ "popupSettings": {
+  "message": "Paramètres"
+ },
+ "popupSnippetName": {
+  "message": "Nom"
+ },
+ "popupSnippetText": {
+  "message": "Texte"
+ },
+ "popupSpeed": {
+  "message": "Vitesse"
+ },
+ "popupStop": {
+  "message": "Arrêter"
+ },
+ "popupTabSnippets": {
+  "message": "Snippets"
+ },
+ "popupTabType": {
+  "message": "Taper"
+ },
+ "popupTip": {
+  "message": "Cliquez dans le champ du site, puis sur <b>Taper</b>. Raccourcis : <kbd>Ctrl+Shift+Y</kbd> tape · <kbd>Alt+Shift+V</kbd> colle de force · <kbd>Esc</kbd> arrête."
+ },
+ "popupType": {
+  "message": "Taper"
+ },
+ "popupTypeClipboard": {
+  "message": "Presse-papiers"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Tape le contenu du presse-papiers"
+ },
+ "popupTypos": {
+  "message": "Fautes"
+ },
+ "popupUnlock": {
+  "message": "Débloquer la copie"
+ },
+ "popupUnlockHint": {
+  "message": "Sélectionner, copier, coller et clic droit."
+ },
+ "popupUntitled": {
+  "message": "Sans titre"
+ },
+ "popupUseAsDraft": {
+  "message": "Utiliser comme texte actuel"
+ },
+ "popupVarsHint": {
+  "message": "Variables : {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Perso"
+ },
+ "speedFast": {
+  "message": "Rapide"
+ },
+ "speedInstant": {
+  "message": "Instant."
+ },
+ "speedNormal": {
+  "message": "Normale"
+ },
+ "speedSlow": {
+  "message": "Lente"
+ },
+ "statAsks": {
+  "message": "questions à l'IA"
+ },
+ "statChars": {
+  "message": "caractères tapés"
+ },
+ "statCopies": {
+  "message": "copies"
+ },
+ "statPastes": {
+  "message": "collages forcés"
+ },
+ "statRuns": {
+  "message": "frappes"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "OFF"
+ },
+ "statusOn": {
+  "message": "ON"
+ },
+ "statusStopped": {
+  "message": "Frappe arrêtée."
+ },
+ "toastCopied": {
+  "message": "Copié ! ($1 caractères)"
+ },
+ "toastImageCopied": {
+  "message": "Image copiée !"
+ },
+ "toastLocked": {
+  "message": "Copie de nouveau bloquée sur $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Snippet enregistré !"
+ },
+ "toastUnlocked": {
+  "message": "Copie débloquée sur $1"
+ },
+ "optLanguage": {
+  "message": "Langue"
+ },
+ "optLanguageHint": {
+  "message": "Suit par défaut la langue du navigateur. Toutes les langues sont incluses dans l'extension (changement instantané, fonctionne hors ligne)."
+ },
+ "optLanguageAuto": {
+  "message": "Automatique (langue du navigateur)"
+ },
+ "promptQuizName": {
+  "message": "Réponse rapide (test/quiz)"
+ },
+ "promptQuizText": {
+  "message": "Agis comme un expert. Donne-moi UNIQUEMENT la réponse correcte et directe. Pas de blabla ni de longues explications, juste la solution.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Corriger et professionnaliser"
+ },
+ "promptFixText": {
+  "message": "Corrige les fautes de grammaire et d'orthographe du texte suivant. Puis réécris-le pour qu'il soit professionnel, naturel et poli, en gardant le sens d'origine :\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Traduire et expliquer les nuances"
+ },
+ "promptTranslateText": {
+  "message": "Traduis le texte suivant. Après la traduction, explique brièvement l'argot, les expressions idiomatiques ou les nuances culturelles de l'original :\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Explique-moi comme si j'avais 5 ans"
+ },
+ "promptEli5Text": {
+  "message": "Explique ce concept en termes très simples, comme si j'étais débutant. Utilise une analogie concrète si possible :\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Résumer en points clés"
+ },
+ "promptSummaryText": {
+  "message": "Résume le texte ci-dessous en points courts, en mettant en avant les idées principales :\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Bienvenue dans Digitador+ !"
+ },
+ "welcomeText": {
+  "message": "Prêt à l'emploi, déjà dans votre langue. <b>1.</b> Ouvrez le popup sur n'importe quel site et activez <b>Débloquer la copie</b>. <b>2.</b> Cliquez dans un champ, collez votre texte dans le popup et appuyez sur <b>Taper</b>. <b>3.</b> Utilisez <kbd>Alt+Shift+V</kbd> pour coller de force et le clic droit pour copier, taper et demander à l'IA."
+ }
+}

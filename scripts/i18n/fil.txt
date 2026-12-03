@@ -1,0 +1,187 @@
+Digitador+ — I-unlock ang kopya, sapilitang paste at awtomatikong pag-type
+Digitador+
+Ina-unlock ang kopya, paste at right-click sa mga protektadong site. Nagta-type ng teksto letra por letra at ipinapadala sa AI.
+I-type ang kasalukuyang teksto sa aktibong field
+I-type ang clipboard (letra por letra)
+📋 Sapilitang i-paste
+I-on/i-off ang pag-unlock ng kopya sa kasalukuyang site
+📸 Kunan ang isang bahagi para sa AI
+🎯 Ipadala ang pinili sa huling tab ng AI
+⚡ Ulitin ang huling aksyon
+⏹ Ihinto ang pag-type
+Kanselahin
+I-save
+I-edit
+Burahin
+Burahin ang item na ito?
+Ibalik ang mga default na setting? Hindi na ito maaaring bawiin.
+I-drag para pumili ng bahagi · Esc para kanselahin
+Kopyahin lang
+Hindi nakita ang chat box. Nakopya ang teksto — i-paste gamit ang Ctrl+V.
+May tina-type na.
+Walang laman ang clipboard.
+Hindi makopya ang larawan.
+Hindi masimulan ang native mode (isara ang DevTools sa tab na ito).
+Sumulat o mag-paste muna ng teksto.
+Mag-click muna sa isang text field.
+Walang larawan dito.
+Pumili muna ng teksto.
+Hindi pinapayagan ng pahinang ito ang mga extension.
+Walang makokopya dito.
+🤖 Itanong sa AI
+📸 Kunan ang isang bahagi para sa AI
+🖼️ Kopyahin ang larawan
+📄 Kopyahin ang teksto
+📋 Sapilitang i-paste
+Teksto lang
+Huling tab ng AI
+Ulitin
+💾 I-save ang pinili bilang snippet
+⚙️ Mga setting
+⌨️ I-type
+Clipboard
+Kasalukuyang teksto
+I-unlock ang kopya sa site na ito
+Laktawan
+Aksyon
+Shortcut
+Bagong prompt
+Idagdag
+Mga AI chat
+Piliin kung aling mga chat ang lalabas sa "Itanong sa AI" at sa menu ng pagkuha. I-drag para ayusin.
+Awtomatikong ipadala
+Pinipindot ang send pagkatapos punan ang mensahe.
+Gamitin muli ang bukas na tab
+Ginagamit ang bukas nang tab ng chat sa halip na magbukas ng bago.
+Backup
+I-export o i-import ang mga setting, site, snippet at prompt.
+Oras para mag-click sa field bago magsimula ang pag-type.
+I-edit ang mga shortcut
+Engine ng pag-type
+Karaniwan
+Native
+<b>Karaniwan</b>: mga simulated na event, gumagana sa karamihan ng site. <b>Native</b>: gumagamit ng debugging protocol ng Chrome para sa tunay na pagpindot (isTrusted) — nakakalusot sa mga anti-bot check, pero nagpapakita ng bar na "nagde-debug sa browser na ito".
+I-export
+Pangkalahatan
+Natural na paghinto pagkatapos ng bantas, espasyo at paminsan-minsan.
+I-import
+Di-wastong file.
+Na-import ang backup!
+Ipakita ang indicator ng status
+Berdeng tuldok sa ibabang kaliwa kapag naka-unlock ang kopya sa site.
+Random na pagitan sa pagitan ng mga pagpindot.
+Payagan ang pagkopya ng protektadong teksto
+Pangunahing feature: ibinabalik ang pagpili, pagkopya, pag-paste at right-click sa mga protektadong site. Maaaring magbago ang kilos ng ilang site — i-off kung hindi kailangan.
+Context menu
+Ipinapadala ang napiling teksto sa isang AI chat gamit ang mabibilis na prompt.
+Pumili ng bahagi ng screen, kopyahin ang larawan at ipadala sa AI.
+Kinokopya ang mga protektadong larawan (kahit nasa ilalim ng mga layer at CSS background).
+Kinokopya ang teksto ng na-click na elemento nang hindi nag-iinject ng script na sumisira sa site.
+Nagpe-paste sa mga field na humaharang sa pag-paste (input, text editor, Monaco/CodeMirror/Ace, Google Docs, iframe). Walang pang-araw-araw na limitasyon.
+Item na umuulit sa huli mong aksyon (AI + prompt o sapilitang pag-paste).
+Shortcut papunta sa pahinang ito sa right-click menu.
+Tina-type ang kasalukuyang teksto, clipboard o snippet sa field.
+Ipakita ang menu kahit naka-off
+Nananatiling available ang menu kahit naka-off ang pangunahing feature.
+Saan mag-unlock
+Sa mga minarkahang site lang o kahit saan (maliban sa mga inalisan ng marka).
+Mga piniling site
+Lahat ng site
+Bagong prompt
+Paano i-type ang mga bagong linya. Sa mga chat na nagpapadala gamit ang Enter, gamitin ang Shift+Enter.
+Wala pang patakaran. Gamitin ang popup sa anumang site para i-unlock ito.
+Hindi nakatakda
+Buksan ang popup
+Panel ng progreso
+Ipinapakita ang progreso, natitirang oras, pause at stop habang nagta-type.
+Mabibilis na prompt
+Binabalot ang napiling teksto. Gamitin ang <code>{text}</code> kung saan ilalagay ang teksto. I-drag para ayusin.
+Ibalik ang default
+Ibalik ang mga default na prompt
+Na-save ✓
+Mga shortcut
+Pinapayagan ng Chrome ang hanggang 4 na iminungkahing shortcut; itakda ang iba sa pahina ng mga shortcut.
+Site
+Mga site
+Mga patakaran bawat site (saklaw din ang mga subdomain).
+Istatistika
+Huwag pansinin ang indent
+Inaalis ang mga espasyo sa simula ng mga linya — para sa mga code editor na kusang nag-i-indent.
+Pag-type
+Posibilidad na mapindot ang katabing key at itama gamit ang Backspace, parang tao.
+Pilitin ang pagpili ng teksto
+Ino-override ang CSS user-select: none.
+I-unlock ang pag-paste
+Pinipigilan ang site na harangin ang Ctrl+V sa mga naka-unlock na site.
+nagsisimula…
+I-pause
+Ituloy
+Ihinto (Esc)
+Agresibong mode
+Para sa matitigas na site. Kailangang i-reload.
+Snapshot para sa AI
+character
+Countdown
+Kasalukuyang site
+I-paste dito ang tekstong ita-type… (Ctrl+Enter para mag-type)
+Sapilitang i-paste
+Parang tao
+Pagitan
+Naka-off ang pag-unlock sa mga setting.
+Bagong linya
+Hindi suportadong pahina
+Wala pang snippet. I-click ang ＋ para gumawa.
+I-reload
+I-reload ang pahina para ganap na mailapat.
+Maghanap ng snippet…
+Mga setting
+Pangalan
+Teksto
+Bilis
+Ihinto
+Mga snippet
+I-type
+Mag-click sa field ng site, pagkatapos ay <b>I-type</b>. Mga shortcut: <kbd>Ctrl+Shift+Y</kbd> nagta-type · <kbd>Alt+Shift+V</kbd> sapilitang pag-paste · <kbd>Esc</kbd> humihinto.
+I-type
+Clipboard
+Tina-type ang laman ng clipboard
+Mga mali
+I-unlock ang kopya
+Pagpili, pagkopya, pag-paste at right-click.
+Walang pangalan
+Gamitin bilang kasalukuyang teksto
+Mga variable: {{date}} {{time}} {{datetime}} {{clipboard}}
+Custom
+Mabilis
+Agad
+Normal
+Mabagal
+tanong sa AI
+na-type na character
+pagkopya
+sapilitang pag-paste
+pag-type
+MAX
+OFF
+ON
+Huminto ang pag-type.
+Nakopya! ($1 character)
+Nakopya ang larawan!
+Muling hinarangan ang kopya sa $1
+Na-save ang snippet!
+Na-unlock ang kopya sa $1
+Wika
+Bilang default, sinusunod ang wika ng browser. Kasama sa extension ang lahat ng wika (agad na pagpapalit, gumagana offline).
+Awtomatiko (wika ng browser)
+Mabilis na sagot (pagsusulit/quiz)
+Kumilos bilang eksperto. Ibigay mo sa akin ANG tama at direktang sagot LAMANG. Walang paligoy-ligoy o mahabang paliwanag, solusyon lang.\n\n{text}
+Itama at gawing propesyonal
+Itama ang mga mali sa gramatika at baybay sa tekstong nasa ibaba. Pagkatapos, isulat itong muli para maging propesyonal, natural at magalang, habang pinapanatili ang orihinal na kahulugan:\n\n"{text}"
+Isalin at ipaliwanag ang mga nuance
+Isalin ang sumusunod na teksto. Pagkatapos isalin, ipaliwanag nang maikli ang slang, idyoma o kultural na nuance ng orihinal:\n\n{text}
+Ipaliwanag na parang 5 taong gulang ako
+Ipaliwanag ang konseptong ito nang napakasimple, parang sa baguhan. Gumamit ng halimbawa mula sa araw-araw na buhay kung maaari:\n\n{text}
+Ibuod sa mga bullet
+Ibuod ang tekstong nasa ibaba sa maiikling bullet, na binibigyang-diin ang mga pangunahing ideya:\n\n{text}
+🎉 Maligayang pagdating sa Digitador+!
+Handa nang gamitin, nasa wika mo na. <b>1.</b> Buksan ang popup sa anumang site at i-on ang <b>I-unlock ang kopya</b>. <b>2.</b> Mag-click sa isang field, i-paste ang teksto sa window at pindutin ang <b>I-type</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> para sa sapilitang pag-paste, right-click para kopyahin, i-type at magtanong sa AI.

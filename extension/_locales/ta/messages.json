@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — நகல் திறப்பு, கட்டாய ஒட்டல், தானியங்கி தட்டச்சு"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "பாதுகாக்கப்பட்ட தளங்களில் நகல், ஒட்டல், வலது-கிளிக்கைத் திறக்கும். உரையை எழுத்து எழுத்தாகத் தட்டச்சு செய்து AI-க்கு அனுப்பும்."
+ },
+ "cmdTypeDraft": {
+  "message": "தற்போதைய உரையைச் செயலில் உள்ள புலத்தில் தட்டச்சு செய்"
+ },
+ "cmdTypeClipboard": {
+  "message": "கிளிப்போர்டைத் தட்டச்சு செய் (எழுத்து எழுத்தாக)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 கட்டாயமாக ஒட்டு"
+ },
+ "cmdToggleUnlock": {
+  "message": "தற்போதைய தளத்தில் நகல் திறப்பை இயக்கு/முடக்கு"
+ },
+ "cmdCapture": {
+  "message": "📸 AI-க்காக ஒரு பகுதியைப் பிடி"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 தேர்வைக் கடைசி AI தாவலுக்கு அனுப்பு"
+ },
+ "cmdRepeat": {
+  "message": "⚡ கடைசிச் செயலை மீண்டும் செய்"
+ },
+ "cmdStop": {
+  "message": "⏹ தட்டச்சை நிறுத்து"
+ },
+ "cancel": {
+  "message": "ரத்துசெய்"
+ },
+ "save": {
+  "message": "சேமி"
+ },
+ "edit": {
+  "message": "திருத்து"
+ },
+ "delete": {
+  "message": "நீக்கு"
+ },
+ "confirmDelete": {
+  "message": "இந்த உருப்படியை நீக்கவா?"
+ },
+ "confirmReset": {
+  "message": "இயல்புநிலை அமைப்புகளை மீட்டமைக்கவா? இதைத் திரும்பப் பெற முடியாது."
+ },
+ "captureHint": {
+  "message": "பகுதியைத் தேர்ந்தெடுக்க இழுக்கவும் · Esc ரத்துசெய்யும்"
+ },
+ "captureCopyOnly": {
+  "message": "நகலெடு மட்டும்"
+ },
+ "errAiBox": {
+  "message": "அரட்டைப் பெட்டி கிடைக்கவில்லை. உரை நகலெடுக்கப்பட்டது — Ctrl+V மூலம் ஒட்டவும்."
+ },
+ "errBusy": {
+  "message": "தட்டச்சு ஏற்கனவே நடக்கிறது."
+ },
+ "errClipboardEmpty": {
+  "message": "கிளிப்போர்டு காலியாக உள்ளது."
+ },
+ "errCopyImage": {
+  "message": "படத்தை நகலெடுக்க முடியவில்லை."
+ },
+ "errDebugger": {
+  "message": "நேட்டிவ் பயன்முறையைத் தொடங்க முடியவில்லை (இந்தத் தாவலில் DevTools-ஐ மூடவும்)."
+ },
+ "errEmpty": {
+  "message": "முதலில் உரையை எழுதவும் அல்லது ஒட்டவும்."
+ },
+ "errNoField": {
+  "message": "முதலில் ஒரு உரைப் புலத்தில் கிளிக் செய்யவும்."
+ },
+ "errNoImage": {
+  "message": "இங்கே படம் இல்லை."
+ },
+ "errNoSelection": {
+  "message": "முதலில் உரையைத் தேர்ந்தெடுக்கவும்."
+ },
+ "errNotSupported": {
+  "message": "இந்தப் பக்கம் நீட்டிப்புகளை அனுமதிக்காது."
+ },
+ "errNothingToCopy": {
+  "message": "இங்கே நகலெடுக்க எதுவும் இல்லை."
+ },
+ "menuAskAi": {
+  "message": "🤖 AI-யிடம் கேள்"
+ },
+ "menuCapture": {
+  "message": "📸 AI-க்காக ஒரு பகுதியைப் பிடி"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ படத்தை நகலெடு"
+ },
+ "menuCopyText": {
+  "message": "📄 உரையை நகலெடு"
+ },
+ "menuForcePaste": {
+  "message": "📋 கட்டாயமாக ஒட்டு"
+ },
+ "menuJustText": {
+  "message": "உரை மட்டும்"
+ },
+ "menuLastAi": {
+  "message": "கடைசி AI தாவல்"
+ },
+ "menuRepeat": {
+  "message": "மீண்டும் செய்"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 தேர்வைத் துணுக்காகச் சேமி"
+ },
+ "menuSettings": {
+  "message": "⚙️ அமைப்புகள்"
+ },
+ "menuType": {
+  "message": "⌨️ தட்டச்சு செய்"
+ },
+ "menuTypeClipboard": {
+  "message": "கிளிப்போர்டு"
+ },
+ "menuTypeDraft": {
+  "message": "தற்போதைய உரை"
+ },
+ "menuUnlockSite": {
+  "message": "இந்தத் தளத்தில் நகலைத் திற"
+ },
+ "newlineSkip": {
+  "message": "தவிர்"
+ },
+ "optAction": {
+  "message": "செயல்"
+ },
+ "optShortcut": {
+  "message": "குறுக்குவழி"
+ },
+ "optAddPrompt": {
+  "message": "புதிய ப்ராம்ப்ட்"
+ },
+ "optAddSite": {
+  "message": "சேர்"
+ },
+ "optAi": {
+  "message": "AI அரட்டைகள்"
+ },
+ "optAiHint": {
+  "message": "\"AI-யிடம் கேள்\" மற்றும் பிடிப்பு மெனுவில் எந்த அரட்டைகள் தோன்ற வேண்டும் எனத் தேர்வுசெய்யவும். வரிசையை மாற்ற இழுக்கவும்."
+ },
+ "optAiAutoSend": {
+  "message": "தானாக அனுப்பு"
+ },
+ "optAiAutoSendHint": {
+  "message": "செய்தியை நிரப்பிய பின் அனுப்பு என்பதை அழுத்தும்."
+ },
+ "optAiReuse": {
+  "message": "திறந்த தாவலை மீண்டும் பயன்படுத்து"
+ },
+ "optAiReuseHint": {
+  "message": "புதியதைத் திறக்காமல் ஏற்கனவே திறந்த அரட்டைத் தாவலைப் பயன்படுத்தும்."
+ },
+ "optBackup": {
+  "message": "காப்புப்பிரதி"
+ },
+ "optBackupHint": {
+  "message": "அமைப்புகள், தளங்கள், துணுக்குகள், ப்ராம்ப்ட்களை ஏற்றுமதி அல்லது இறக்குமதி செய்யவும்."
+ },
+ "optCountdownHint": {
+  "message": "தட்டச்சு தொடங்கும் முன் புலத்தில் கிளிக் செய்ய நேரம்."
+ },
+ "optEditShortcuts": {
+  "message": "குறுக்குவழிகளைத் திருத்து"
+ },
+ "optEngine": {
+  "message": "தட்டச்சு இயந்திரம்"
+ },
+ "optEngineDom": {
+  "message": "நிலையான"
+ },
+ "optEngineNative": {
+  "message": "நேட்டிவ்"
+ },
+ "optEngineHint": {
+  "message": "<b>நிலையான</b>: உருவகப்படுத்திய நிகழ்வுகள், பெரும்பாலான தளங்களில் வேலை செய்யும். <b>நேட்டிவ்</b>: உண்மையான விசை அழுத்தங்களுக்கு Chrome-இன் பிழைதிருத்த நெறிமுறையைப் பயன்படுத்தும் (isTrusted) — பாட்-எதிர்ப்புச் சோதனைகளைக் கடக்கும், ஆனால் \"இந்த உலாவியைப் பிழைதிருத்துகிறது\" பட்டியைக் காட்டும்."
+ },
+ "optExport": {
+  "message": "ஏற்றுமதி"
+ },
+ "optGeneral": {
+  "message": "பொது"
+ },
+ "optHumanizeHint": {
+  "message": "நிறுத்தக்குறிகள், இடைவெளிகளுக்குப் பின்னும் அவ்வப்போதும் இயல்பான இடைநிறுத்தங்கள்."
+ },
+ "optImport": {
+  "message": "இறக்குமதி"
+ },
+ "optImportFail": {
+  "message": "தவறான கோப்பு."
+ },
+ "optImportOk": {
+  "message": "காப்புப்பிரதி இறக்குமதி செய்யப்பட்டது!"
+ },
+ "optIndicator": {
+  "message": "நிலைக் குறிகாட்டியைக் காட்டு"
+ },
+ "optIndicatorHint": {
+  "message": "தளத்தில் நகல் திறந்திருக்கும்போது கீழ் இடதுபுறம் பச்சைப் புள்ளி."
+ },
+ "optIntervalHint": {
+  "message": "விசை அழுத்தங்களுக்கு இடையே சீரற்ற தாமதம்."
+ },
+ "optMaster": {
+  "message": "பாதுகாக்கப்பட்ட உரையை நகலெடுக்க அனுமதி"
+ },
+ "optMasterHint": {
+  "message": "முதன்மை அம்சம்: பாதுகாக்கப்பட்ட தளங்களில் தேர்வு, நகல், ஒட்டல், வலது-கிளிக்கை மீட்டெடுக்கும். சில தளங்களின் நடத்தையை மாற்றலாம் — தேவையில்லை எனில் முடக்கவும்."
+ },
+ "optMenu": {
+  "message": "சூழல் மெனு"
+ },
+ "optMenuAskAiHint": {
+  "message": "தேர்ந்தெடுத்த உரையை விரைவு ப்ராம்ப்ட்களுடன் AI அரட்டைக்கு அனுப்பும்."
+ },
+ "optMenuCaptureHint": {
+  "message": "திரையின் ஒரு பகுதியைத் தேர்ந்தெடுத்து, படத்தை நகலெடுத்து AI-க்கு அனுப்பவும்."
+ },
+ "optMenuCopyImageHint": {
+  "message": "பாதுகாக்கப்பட்ட படங்களை நகலெடுக்கும் (அடுக்குகள், CSS பின்னணிகளுக்குக் கீழும்)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "தளத்தைக் கெடுக்கும் ஸ்கிரிப்ட்களைச் செருகாமல் கிளிக் செய்த உறுப்பின் உரையை நகலெடுக்கும்."
+ },
+ "optMenuForcePasteHint": {
+  "message": "ஒட்டலைத் தடுக்கும் புலங்களில் ஒட்டும் (உள்ளீடுகள், உரைத் திருத்திகள், Monaco/CodeMirror/Ace, Google Docs, iframe). தினசரி வரம்பு இல்லை."
+ },
+ "optMenuRepeatHint": {
+  "message": "உங்கள் கடைசிச் செயலை மீண்டும் செய்யும் உருப்படி (AI + ப்ராம்ப்ட் அல்லது கட்டாய ஒட்டல்)."
+ },
+ "optMenuSettingsHint": {
+  "message": "வலது-கிளிக் மெனுவில் இந்தப் பக்கத்திற்கான குறுக்குவழி."
+ },
+ "optMenuTypeHint": {
+  "message": "தற்போதைய உரை, கிளிப்போர்டு அல்லது துணுக்கைப் புலத்தில் தட்டச்சு செய்யும்."
+ },
+ "optMenuWhenOff": {
+  "message": "முடக்கியிருந்தாலும் மெனுவைக் காட்டு"
+ },
+ "optMenuWhenOffHint": {
+  "message": "முதன்மை அம்சம் முடக்கப்பட்டிருந்தாலும் மெனு கிடைக்கும்."
+ },
+ "optMode": {
+  "message": "எங்கே திறப்பது"
+ },
+ "optModeHint": {
+  "message": "குறிக்கப்பட்ட தளங்களில் மட்டும் அல்லது எல்லா இடங்களிலும் (குறி நீக்கியவை தவிர)."
+ },
+ "optModeSites": {
+  "message": "தேர்ந்தெடுத்த தளங்கள்"
+ },
+ "optModeGlobal": {
+  "message": "எல்லாத் தளங்களும்"
+ },
+ "optNewPrompt": {
+  "message": "புதிய ப்ராம்ப்ட்"
+ },
+ "optNewlineHint": {
+  "message": "புதிய வரிகளை எப்படித் தட்டச்சு செய்வது. Enter மூலம் அனுப்பும் அரட்டைகளில் Shift+Enter பயன்படுத்தவும்."
+ },
+ "optNoSites": {
+  "message": "இன்னும் விதிகள் இல்லை. எந்தத் தளத்தையும் திறக்க அங்கே பாப்அப்பைப் பயன்படுத்தவும்."
+ },
+ "optNotSet": {
+  "message": "அமைக்கப்படவில்லை"
+ },
+ "optOpenPopup": {
+  "message": "பாப்அப்பைத் திற"
+ },
+ "optOverlay": {
+  "message": "முன்னேற்றப் பலகம்"
+ },
+ "optOverlayHint": {
+  "message": "தட்டச்சின்போது முன்னேற்றம், மீதி நேரம், இடைநிறுத்தம், நிறுத்தம் ஆகியவற்றைக் காட்டும்."
+ },
+ "optPrompts": {
+  "message": "விரைவு ப்ராம்ப்ட்கள்"
+ },
+ "optPromptsHint": {
+  "message": "தேர்ந்தெடுத்த உரையைச் சூழும். உரை வர வேண்டிய இடத்தில் <code>{text}</code> பயன்படுத்தவும். வரிசையை மாற்ற இழுக்கவும்."
+ },
+ "optReset": {
+  "message": "இயல்புநிலையை மீட்டமை"
+ },
+ "optResetPrompts": {
+  "message": "இயல்புநிலை ப்ராம்ப்ட்களை மீட்டமை"
+ },
+ "optSaved": {
+  "message": "சேமிக்கப்பட்டது ✓"
+ },
+ "optShortcuts": {
+  "message": "குறுக்குவழிகள்"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome அதிகபட்சம் 4 பரிந்துரைக் குறுக்குவழிகளை அனுமதிக்கிறது; மற்றவற்றைக் குறுக்குவழிப் பக்கத்தில் அமைக்கவும்."
+ },
+ "optSite": {
+  "message": "தளம்"
+ },
+ "optSites": {
+  "message": "தளங்கள்"
+ },
+ "optSitesHint": {
+  "message": "தள வாரியான விதிகள் (துணை டொமைன்களுக்கும் பொருந்தும்)."
+ },
+ "optStats": {
+  "message": "புள்ளிவிவரங்கள்"
+ },
+ "optStripIndent": {
+  "message": "உள்தள்ளலைப் புறக்கணி"
+ },
+ "optStripIndentHint": {
+  "message": "வரிகளின் தொடக்கத்தில் உள்ள இடைவெளிகளை நீக்கும் — தானாக உள்தள்ளும் குறியீட்டுத் திருத்திகளுக்கு."
+ },
+ "optTyping": {
+  "message": "தட்டச்சு"
+ },
+ "optTyposHint": {
+  "message": "மனிதனைப் போல அருகிலுள்ள விசையை அழுத்தி Backspace மூலம் திருத்தும் வாய்ப்பு."
+ },
+ "optUnlockCss": {
+  "message": "உரைத் தேர்வைக் கட்டாயப்படுத்து"
+ },
+ "optUnlockCssHint": {
+  "message": "CSS user-select: none-ஐ மீறும்."
+ },
+ "optUnlockPaste": {
+  "message": "ஒட்டலைத் திற"
+ },
+ "optUnlockPasteHint": {
+  "message": "திறக்கப்பட்ட தளங்களில் Ctrl+V-ஐத் தளம் தடுப்பதைத் தவிர்க்கும்."
+ },
+ "overlayCountdown": {
+  "message": "தொடங்குகிறது…"
+ },
+ "overlayPause": {
+  "message": "இடைநிறுத்து"
+ },
+ "overlayResume": {
+  "message": "தொடர்"
+ },
+ "overlayStop": {
+  "message": "நிறுத்து (Esc)"
+ },
+ "popupAggressive": {
+  "message": "தீவிரப் பயன்முறை"
+ },
+ "popupAggressiveHint": {
+  "message": "பிடிவாதமான தளங்களுக்கு. மீண்டும் ஏற்ற வேண்டும்."
+ },
+ "popupCapture": {
+  "message": "AI-க்கான ஸ்னாப்ஷாட்"
+ },
+ "popupChars": {
+  "message": "எழுத்துகள்"
+ },
+ "popupCountdown": {
+  "message": "கவுண்ட்டவுன்"
+ },
+ "popupCurrentSite": {
+  "message": "தற்போதைய தளம்"
+ },
+ "popupDraftPlaceholder": {
+  "message": "தட்டச்சு செய்ய வேண்டிய உரையை இங்கே ஒட்டவும்… (தட்டச்சுக்கு Ctrl+Enter)"
+ },
+ "popupForcePaste": {
+  "message": "கட்டாயமாக ஒட்டு"
+ },
+ "popupHumanize": {
+  "message": "மனிதனைப் போல"
+ },
+ "popupInterval": {
+  "message": "இடைவேளை"
+ },
+ "popupMasterOff": {
+  "message": "அமைப்புகளில் திறப்பு முடக்கப்பட்டுள்ளது."
+ },
+ "popupNewline": {
+  "message": "புதிய வரி"
+ },
+ "popupNoSite": {
+  "message": "ஆதரிக்கப்படாத பக்கம்"
+ },
+ "popupNoSnippets": {
+  "message": "இன்னும் துணுக்குகள் இல்லை. உருவாக்க ＋ கிளிக் செய்யவும்."
+ },
+ "popupReload": {
+  "message": "மீண்டும் ஏற்று"
+ },
+ "popupReloadNeeded": {
+  "message": "முழுமையாகப் பொருந்த பக்கத்தை மீண்டும் ஏற்றவும்."
+ },
+ "popupSearch": {
+  "message": "துணுக்குகளைத் தேடு…"
+ },
+ "popupSettings": {
+  "message": "அமைப்புகள்"
+ },
+ "popupSnippetName": {
+  "message": "பெயர்"
+ },
+ "popupSnippetText": {
+  "message": "உரை"
+ },
+ "popupSpeed": {
+  "message": "வேகம்"
+ },
+ "popupStop": {
+  "message": "நிறுத்து"
+ },
+ "popupTabSnippets": {
+  "message": "துணுக்குகள்"
+ },
+ "popupTabType": {
+  "message": "தட்டச்சு செய்"
+ },
+ "popupTip": {
+  "message": "தளத்தின் புலத்தில் கிளிக் செய்து, பின் <b>தட்டச்சு செய்</b>. குறுக்குவழிகள்: <kbd>Ctrl+Shift+Y</kbd> தட்டச்சு · <kbd>Alt+Shift+V</kbd> கட்டாய ஒட்டல் · <kbd>Esc</kbd> நிறுத்தம்."
+ },
+ "popupType": {
+  "message": "தட்டச்சு செய்"
+ },
+ "popupTypeClipboard": {
+  "message": "கிளிப்போர்டு"
+ },
+ "popupTypeClipboardHint": {
+  "message": "கிளிப்போர்டு உள்ளடக்கத்தைத் தட்டச்சு செய்யும்"
+ },
+ "popupTypos": {
+  "message": "பிழைகள்"
+ },
+ "popupUnlock": {
+  "message": "நகலைத் திற"
+ },
+ "popupUnlockHint": {
+  "message": "தேர்வு, நகல், ஒட்டல், வலது-கிளிக்."
+ },
+ "popupUntitled": {
+  "message": "பெயரில்லை"
+ },
+ "popupUseAsDraft": {
+  "message": "தற்போதைய உரையாகப் பயன்படுத்து"
+ },
+ "popupVarsHint": {
+  "message": "மாறிகள்: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "தனிப்பயன்"
+ },
+ "speedFast": {
+  "message": "வேகம்"
+ },
+ "speedInstant": {
+  "message": "உடனடி"
+ },
+ "speedNormal": {
+  "message": "இயல்பு"
+ },
+ "speedSlow": {
+  "message": "மெதுவாக"
+ },
+ "statAsks": {
+  "message": "AI கேள்விகள்"
+ },
+ "statChars": {
+  "message": "தட்டச்சு செய்த எழுத்துகள்"
+ },
+ "statCopies": {
+  "message": "நகல்கள்"
+ },
+ "statPastes": {
+  "message": "கட்டாய ஒட்டல்கள்"
+ },
+ "statRuns": {
+  "message": "தட்டச்சுகள்"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "அணை"
+ },
+ "statusOn": {
+  "message": "இயக்கு"
+ },
+ "statusStopped": {
+  "message": "தட்டச்சு நிறுத்தப்பட்டது."
+ },
+ "toastCopied": {
+  "message": "நகலெடுக்கப்பட்டது! ($1 எழுத்துகள்)"
+ },
+ "toastImageCopied": {
+  "message": "படம் நகலெடுக்கப்பட்டது!"
+ },
+ "toastLocked": {
+  "message": "$1 இல் நகல் மீண்டும் தடுக்கப்பட்டது"
+ },
+ "toastSnippetSaved": {
+  "message": "துணுக்கு சேமிக்கப்பட்டது!"
+ },
+ "toastUnlocked": {
+  "message": "$1 இல் நகல் திறக்கப்பட்டது"
+ },
+ "optLanguage": {
+  "message": "மொழி"
+ },
+ "optLanguageHint": {
+  "message": "இயல்பாக உலாவியின் மொழியைப் பின்பற்றும். எல்லா மொழிகளும் நீட்டிப்பில் உள்ளன (உடனடி மாற்றம், இணையமின்றி வேலை செய்யும்)."
+ },
+ "optLanguageAuto": {
+  "message": "தானியங்கி (உலாவியின் மொழி)"
+ },
+ "promptQuizName": {
+  "message": "விரைவு பதில் (தேர்வு/வினாடி வினா)"
+ },
+ "promptQuizText": {
+  "message": "ஒரு நிபுணராகச் செயல்படு. சரியான மற்றும் நேரடியான பதிலை மட்டும் கொடு. சுற்றிவளைப்பும் நீண்ட விளக்கமும் வேண்டாம், தீர்வு மட்டும்.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "திருத்தி தொழில்முறையாக்கு"
+ },
+ "promptFixText": {
+  "message": "கீழே உள்ள உரையின் இலக்கண, எழுத்துப் பிழைகளைத் திருத்து. பின் அசல் பொருளைக் காத்து, அதைத் தொழில்முறையாகவும் இயல்பாகவும் கண்ணியமாகவும் ஒலிக்கும்படி மீண்டும் எழுது:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "மொழிபெயர்த்து நுணுக்கங்களை விளக்கு"
+ },
+ "promptTranslateText": {
+  "message": "பின்வரும் உரையை மொழிபெயர். மொழிபெயர்ப்புக்குப் பின், அசலில் உள்ள கொச்சைச் சொற்கள், மரபுத்தொடர்கள் அல்லது பண்பாட்டு நுணுக்கங்களைச் சுருக்கமாக விளக்கு:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "5 வயதுக் குழந்தைக்குச் சொல்வது போல் விளக்கு"
+ },
+ "promptEli5Text": {
+  "message": "இந்தக் கருத்தை ஒரு தொடக்கநிலையாளருக்குப் புரியும்படி மிக எளிமையாக விளக்கு. முடிந்தால் அன்றாட வாழ்க்கை உவமையைப் பயன்படுத்து:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "புள்ளிகளாகச் சுருக்கு"
+ },
+ "promptSummaryText": {
+  "message": "கீழே உள்ள உரையை முக்கியக் கருத்துகளை முன்னிலைப்படுத்திச் சிறு புள்ளிகளாகச் சுருக்கு:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Digitador+-க்கு வரவேற்கிறோம்!"
+ },
+ "welcomeText": {
+  "message": "பயன்படுத்தத் தயார், ஏற்கனவே உங்கள் மொழியில். <b>1.</b> எந்தத் தளத்திலும் பாப்அப்பைத் திறந்து <b>நகலைத் திற</b> என்பதை இயக்கவும். <b>2.</b> ஒரு புலத்தில் கிளிக் செய்து, உரையைச் சாளரத்தில் ஒட்டி <b>தட்டச்சு செய்</b> அழுத்தவும். <b>3.</b> கட்டாய ஒட்டலுக்கு <kbd>Alt+Shift+V</kbd>, நகல், தட்டச்சு, AI கேள்விகளுக்கு வலது-கிளிக்."
+ }
+}

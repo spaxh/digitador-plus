@@ -1,0 +1,187 @@
+Digitador+ — Kopyalama kilidini aç, zorla yapıştır ve otomatik yaz
+Digitador+
+Korumalı sitelerde kopyalama, yapıştırma ve sağ tık kilidini açar. Metni harf harf yazar, zorla yapıştırır, YZ sohbetlerine yollar.
+Geçerli metni odaktaki alana yaz
+Panoyu yaz (harf harf)
+📋 Zorla yapıştır
+Geçerli sitede kopyalama kilidini aç/kapat
+📸 YZ için alan yakala
+🎯 Seçimi son YZ sekmesine gönder
+⚡ Son işlemi tekrarla
+⏹ Yazmayı durdur
+İptal
+Kaydet
+Düzenle
+Sil
+Bu öğe silinsin mi?
+Varsayılanlar geri yüklensin mi? Bu işlem geri alınamaz.
+Alan seçmek için sürükleyin · Esc iptal eder
+Yalnızca kopyala
+Sohbet kutusu bulunamadı. Metin kopyalandı — Ctrl+V ile yapıştırın.
+Zaten bir yazma işlemi sürüyor.
+Pano boş.
+Görsel kopyalanamadı.
+Yerel mod başlatılamadı (bu sekmedeki DevTools'u kapatın).
+Önce bir metin yazın veya yapıştırın.
+Önce bir metin alanına tıklayın.
+Burada görsel bulunamadı.
+Önce bir metin seçin.
+Bu sayfa uzantılara izin vermiyor.
+Burada kopyalanacak bir şey yok.
+🤖 YZ'ye sor
+📸 YZ için alan yakala
+🖼️ Görseli kopyala
+📄 Metni kopyala
+📋 Zorla yapıştır
+Yalnızca metin
+Son YZ sekmesi
+Tekrarla
+💾 Seçimi snippet olarak kaydet
+⚙️ Ayarlar
+⌨️ Yaz
+Pano
+Geçerli metin
+Bu sitede kopyalama kilidini aç
+Yok say
+İşlem
+Kısayol
+Yeni istem
+Ekle
+YZ sohbetleri
+"YZ'ye sor" ve yakalama menüsünde hangi sohbetlerin görüneceğini seçin. Sıralamak için sürükleyin.
+Otomatik gönder
+Mesajı doldurduktan sonra gönder'e basar.
+Açık sekmeyi yeniden kullan
+Yeni sekme açmak yerine zaten açık olan sohbet sekmesini kullanır.
+Yedekleme
+Ayarları, siteleri, snippet'leri ve istemleri dışa veya içe aktarın.
+Yazma başlamadan önce alana tıklama süresi.
+Kısayolları düzenle
+Yazma motoru
+Standart
+Yerel
+<b>Standart</b>: benzetilmiş olaylar, çoğu sitede çalışır. <b>Yerel</b>: gerçek tuş vuruşları (isTrusted) göndermek için Chrome'un hata ayıklama protokolünü kullanır — bot korumalarını aşar ama "bu tarayıcıda hata ayıklıyor" çubuğunu gösterir.
+Dışa aktar
+Genel
+Noktalama işaretlerinden, boşluklardan sonra ve ara sıra doğal duraklamalar.
+İçe aktar
+Geçersiz dosya.
+Yedek içe aktarıldı!
+Durum göstergesini göster
+Sitede kopyalama açıkken sol altta yeşil nokta.
+Tuş vuruşları arasında rastgele gecikme.
+Korumalı metni kopyalamaya izin ver
+Ana özellik: korumalı sitelerde seçme, kopyalama, yapıştırma ve sağ tıkı yeniden etkinleştirir. Bazı sitelerin davranışını değiştirebilir — gerekmiyorsa kapatın.
+Bağlam menüsü
+Seçili metni hızlı istemlerle bir YZ sohbetine gönderir.
+Ekrandan bir alan seçin, görseli kopyalayın ve YZ'ye gönderin.
+Korumalı görselleri kopyalar (katmanların ve CSS arka planlarının arkasındakiler dahil).
+Tıklanan öğenin metnini, siteyi bozan betikler eklemeden kopyalar.
+Yapıştırmayı engelleyen alanlara yapıştırır (inputlar, zengin editörler, Monaco/CodeMirror/Ace, Google Dokümanlar, iframe). Günlük sınır yok.
+Son işleminizi (YZ + istem veya zorla yapıştırma) tekrarlayan öğe.
+Sağ tık menüsünde bu sayfaya kısayol.
+Geçerli metni, panoyu veya bir snippet'i alana yazar.
+Kapalıyken de menüyü göster
+Ana özellik kapalıyken de menüyü kullanılabilir tutar.
+Nerede açılsın
+Yalnızca işaretlediğiniz sitelerde veya her yerde (işareti kaldırılanlar hariç).
+Seçili siteler
+Tüm siteler
+Yeni istem
+Satır sonlarının nasıl yazılacağı. Enter ile gönderen sohbetlerde Shift+Enter kullanın.
+Henüz kural yok. Kilidini açmak için herhangi bir sitede açılır pencereyi kullanın.
+Ayarlanmadı
+Açılır pencereyi aç
+İlerleme paneli
+Yazarken ilerlemeyi, kalan süreyi, duraklat ve durdur düğmelerini gösterir.
+Hızlı istemler
+Seçili metni sarar. Metnin geleceği yere <code>{text}</code> yazın. Sıralamak için sürükleyin.
+Varsayılanları geri yükle
+Varsayılan istemleri geri yükle
+Kaydedildi ✓
+Kısayollar
+Chrome en fazla 4 önerilen kısayola izin verir; diğerlerini kısayollar sayfasından ayarlayın.
+Site
+Siteler
+Site bazlı kurallar (alt alan adlarına da uygulanır).
+İstatistikler
+Girintiyi yok say
+Satır başındaki boşlukları kaldırır — kendiliğinden girinti yapan kod editörleri için.
+Yazma
+Bir insan gibi komşu tuşa basıp Backspace ile düzeltme olasılığı.
+Metin seçimini zorla
+CSS user-select: none kuralını geçersiz kılar.
+Yapıştırma kilidini aç
+Kilidi açılmış sitelerde Ctrl+V'nin engellenmesini önler.
+başlıyor…
+Duraklat
+Devam
+Durdur (Esc)
+Agresif mod
+İnatçı siteler için. Yeniden yükleme gerekir.
+YZ için yakala
+karakter
+Geri sayım
+Geçerli site
+Yazılacak metni buraya yapıştırın… (yazmak için Ctrl+Enter)
+Zorla yapıştır
+İnsansı
+Aralık
+Kilit açma ayarlarda kapalı.
+Satır sonu
+Desteklenmeyen sayfa
+Henüz snippet yok. Oluşturmak için ＋'ya tıklayın.
+Yeniden yükle
+Tamamen uygulamak için sayfayı yeniden yükleyin.
+Snippet ara…
+Ayarlar
+Ad
+Metin
+Hız
+Durdur
+Snippet'ler
+Yaz
+Sitedeki alana tıklayın, sonra <b>Yaz</b>'a basın. Kısayollar: <kbd>Ctrl+Shift+Y</kbd> yazar · <kbd>Alt+Shift+V</kbd> zorla yapıştırır · <kbd>Esc</kbd> durdurur.
+Yaz
+Pano
+Panonun içeriğini yazar
+Yazım hatası
+Kopyalama kilidini aç
+Seçme, kopyalama, yapıştırma ve sağ tık.
+Adsız
+Geçerli metin olarak kullan
+Değişkenler: {{date}} {{time}} {{datetime}} {{clipboard}}
+Özel
+Hızlı
+Anında
+Normal
+Yavaş
+YZ sorusu
+yazılan karakter
+kopyalama
+zorla yapıştırma
+yazma
+MAKS
+KAPALI
+AÇIK
+Yazma durduruldu.
+Kopyalandı! ($1 karakter)
+Görsel kopyalandı!
+$1 sitesinde kopyalama yeniden kilitlendi
+Snippet kaydedildi!
+$1 sitesinde kopyalama kilidi açıldı
+Dil
+Varsayılan olarak tarayıcı dilini izler. Tüm diller uzantının içinde gelir (anında geçiş, çevrimdışı çalışır).
+Otomatik (tarayıcı dili)
+Hızlı cevap (sınav/test)
+Bir uzman gibi davran. Bana YALNIZCA doğru ve doğrudan cevabı ver. Laf kalabalığı ve uzun açıklama yok, sadece çözüm.\n\n{text}
+Düzelt ve profesyonelleştir
+Aşağıdaki metindeki dil bilgisi ve yazım hatalarını düzelt. Ardından anlamını koruyarak profesyonel, doğal ve kibar görünecek şekilde yeniden yaz:\n\n"{text}"
+Çevir ve nüansları açıkla
+Aşağıdaki metni çevir. Çeviriden sonra orijinaldeki argoyu, deyimleri veya kültürel nüansları kısaca açıkla:\n\n{text}
+5 yaşındaymışım gibi açıkla
+Bu kavramı yeni başlayan biriymişim gibi çok basit bir dille açıkla. Mümkünse günlük hayattan bir benzetme kullan:\n\n{text}
+Maddeler halinde özetle
+Aşağıdaki metni ana fikirleri vurgulayarak kısa maddeler halinde özetle:\n\n{text}
+🎉 Digitador+'ya hoş geldiniz!
+Kullanıma hazır, hem de kendi dilinizde. <b>1.</b> Herhangi bir sitede açılır pencereyi açın ve <b>Kopyalama kilidini aç</b>'ı etkinleştirin. <b>2.</b> Bir alana tıklayın, metninizi pencereye yapıştırın ve <b>Yaz</b>'a basın. <b>3.</b> Zorla yapıştırmak için <kbd>Alt+Shift+V</kbd>, kopyalamak, yazmak ve YZ'ye sormak için sağ tık.

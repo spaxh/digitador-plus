@@ -1,0 +1,187 @@
+Digitador+ — Desbloqueio de cópia, colar à força e escrita automática
+Digitador+
+Libera copiar, colar e clique direito em sites protegidos. Escreve texto letra a letra, cola à força e envia para chats de IA.
+Escrever o texto atual no campo selecionado
+Escrever a área de transferência (letra a letra)
+📋 Colar à força
+Liberar/bloquear cópia no site atual
+📸 Capturar área para IA
+🎯 Enviar seleção para o último separador de IA
+⚡ Repetir última ação
+⏹ Parar escrita
+Cancelar
+Guardar
+Editar
+Eliminar
+Eliminar este item?
+Restaurar os padrões? Esta ação não pode ser desfeita.
+Arraste para selecionar uma área · Esc cancela
+Só copiar
+Não encontrei a caixa de mensagem do chat. O texto foi copiado — cole com Ctrl+V.
+Já existe uma escrita em andamento.
+A área de transferência está vazia.
+Não foi possível copiar a imagem.
+Não foi possível iniciar o modo nativo (feche o DevTools deste separador).
+Escreva ou cole um texto primeiro.
+Clique em um campo de texto antes.
+Nenhuma imagem encontrada aqui.
+Selecione um texto primeiro.
+Esta página não permite extensões.
+Nada para copiar aqui.
+🤖 Perguntar à IA
+📸 Capturar área para IA
+🖼️ Copiar imagem
+📄 Copiar texto
+📋 Colar à força
+Só o texto
+Último separador de IA
+Repetir
+💾 Guardar seleção como snippet
+⚙️ Definições
+⌨️ Escrever
+Área de transferência
+Texto atual
+Liberar cópia neste site
+Ignorar
+Ação
+Atalho
+Novo prompt
+Adicionar
+Chats de IA
+Escolha quais chats aparecem no menu "Perguntar à IA" e na captura de ecrã. Arraste para reordenar.
+Enviar automaticamente
+Depois de preencher a mensagem, aperta enviar sozinho.
+Reaproveitar separador aberto
+Usa um separador já aberto do chat em vez de abrir outro.
+Backup
+Exporte ou importe definições, sites, snippets e prompts.
+Tempo para você clicar no campo antes de começar.
+Editar atalhos
+Motor de escrita
+Padrão
+Nativo
+<b>Padrão</b>: eventos simulados, funciona na maioria dos sites. <b>Nativo</b>: usa o protocolo de depuração do Chrome para gerar teclas reais (isTrusted) — passa por verificações anti-bot, mas mostra o aviso "está depurando este navegador".
+Exportar
+Geral
+Pausas naturais após pontuação, espaços e de vez em quando.
+Importar
+Ficheiro inválido.
+Backup importado!
+Mostrar indicador de status
+Bolinha verde no canto inferior esquerdo quando a cópia está liberada no site.
+Atraso aleatório entre cada tecla.
+Habilitar cópia de texto protegido
+Função principal: libera selecionar, copiar, colar e clique direito em sites com proteção. Pode alterar o comportamento de alguns sites — desative se não precisar.
+Menu de contexto
+Envia o texto selecionado para um chat de IA, com prompts rápidos.
+Seleciona uma área da ecrã, copia a imagem e envia para a IA.
+Copia imagens protegidas (inclusive escondidas atrás de camadas e fundos CSS).
+Copia o texto do elemento clicado sem injetar scripts que quebram o site.
+Cola em campos que bloqueiam colar (inputs, editores ricos, Monaco/CodeMirror/Ace, Google Docs, iframes). Sem limite diário.
+Item que repete a última ação (IA + prompt, ou colar à força).
+Atalho para esta página no clique direito.
+Escreve o texto atual, a área de transferência ou um snippet no campo.
+Mostrar menu mesmo desativado
+Mantém o menu disponível mesmo com a função principal desligada.
+Onde liberar
+Só nos sites que você marcar, ou em todos (exceto os desmarcados).
+Sites escolhidos
+Todos os sites
+Novo prompt
+Como escrever quebras de linha. Utilize Shift+Enter em chats que enviam com Enter.
+Nenhuma regra ainda. Utilize o popup em qualquer site para liberar.
+Não definido
+Abrir o popup
+Painel de progresso
+Mostra progresso, tempo restante, pausar e parar durante a escrita.
+Prompts rápidos
+Envolvem o texto selecionado. Utilize <code>{text}</code> onde o texto deve entrar. Arraste para reordenar.
+Restaurar padrões
+Restaurar prompts padrão
+Guardado ✓
+Atalhos
+O Chrome permite definir até 4 atalhos sugeridos; os demais você define na página de atalhos.
+Site
+Sites
+Regras por site (valem também para subdomínios).
+Estatísticas
+Ignorar indentação
+Remove espaços no início das linhas — para editores de código que indentam sozinhos.
+Escrita
+Chance de errar uma tecla vizinha e corrigir com Backspace, como uma pessoa.
+Forçar seleção de texto
+Sobrescreve o CSS user-select: none.
+Liberar colar
+Impede que o site bloqueie Ctrl+V nos sites liberados.
+começando…
+Pausar
+Continuar
+Parar (Esc)
+Modo agressivo
+Para sites teimosos. Requer recarregar.
+Capturar p/ IA
+caracteres
+Contagem decrescente
+Site atual
+Cole aqui o texto que será digitado… (Ctrl+Enter para escrever)
+Colar à força
+Humanizar
+Intervalo
+O desbloqueio está desligado nas definições.
+Quebra de linha
+Página não suportada
+Nenhum snippet ainda. Clique em ＋ para criar.
+Recarregar
+Recarregue a página para aplicar totalmente.
+Buscar snippets…
+Definições
+Nome
+Texto
+Velocidade
+Parar
+Snippets
+Escrever
+Clique no campo do site, depois em <b>Escrever</b>. Atalhos: <kbd>Ctrl+Shift+Y</kbd> escreve · <kbd>Alt+Shift+V</kbd> cola à força · <kbd>Esc</kbd> para.
+Escrever
+Clipboard
+Escreve o conteúdo da área de transferência
+Erros
+Liberar cópia
+Selecionar, copiar, colar e clique direito.
+Sem nome
+Usar como texto atual
+Variáveis: {{data}} {{hora}} {{datahora}} {{clipboard}}
+Pers.
+Rápido
+Instant.
+Normal
+Lento
+perguntas à IA
+caracteres escritos
+cópias
+colagens forçadas
+escritas
+MÁXIMO
+DESLIGADO
+LIBERADO
+Escrita interrompida.
+Copiado! ($1 caracteres)
+Imagem copiada!
+Cópia bloqueada de novo em $1
+Snippet guardado!
+Cópia liberada em $1
+Idioma
+Por padrão segue o idioma do navegador. Todos os idiomas já vêm dentro da extensão (troca instantânea, funciona offline).
+Automático (idioma do navegador)
+Resposta rápida (prova/quiz)
+Aja como um especialista. Me dê APENAS a resposta correta e direta para isto. Sem enrolação, sem explicações longas, só a solução.\n\n{text}
+Corrigir e profissionalizar
+Corrija erros de gramática e ortografia do texto abaixo. Depois, reescreva para soar profissional, natural e educado, mantendo o sentido original:\n\n"{text}"
+Traduzir e explicar nuances
+Traduza o texto a seguir. Depois da tradução, explique brevemente gírias, expressões idiomáticas ou nuances culturais do original:\n\n{text}
+Explique como se eu tivesse 5 anos
+Explique este conceito em termos bem simples, como se eu fosse iniciante. Utilize uma analogia do dia a dia se possível:\n\n{text}
+Resumir em tópicos
+Resuma o texto abaixo em tópicos curtos, destacando as ideias principais:\n\n{text}
+🎉 Bem-vindo ao Digitador+!
+Pronto para usar, já no seu idioma. <b>1.</b> Abra o popup em qualquer site e ative <b>Liberar cópia</b>. <b>2.</b> Clique em um campo, cole o texto no popup e aperte <b>Escrever</b>. <b>3.</b> Utilize <kbd>Alt+Shift+V</kbd> para colar à força e o clique direito para copiar, escrever e perguntar à IA.

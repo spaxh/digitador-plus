@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — కాపీ అన్‌లాక్, బలవంతపు పేస్ట్, ఆటో టైపింగ్"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "రక్షిత సైట్‌లలో కాపీ, పేస్ట్, రైట్-క్లిక్‌ను అన్‌లాక్ చేస్తుంది. టెక్స్ట్‌ను అక్షరం అక్షరంగా టైప్ చేసి AI చాట్‌లకు పంపుతుంది."
+ },
+ "cmdTypeDraft": {
+  "message": "ప్రస్తుత టెక్స్ట్‌ను సక్రియ ఫీల్డ్‌లో టైప్ చేయి"
+ },
+ "cmdTypeClipboard": {
+  "message": "క్లిప్‌బోర్డ్‌ను టైప్ చేయి (అక్షరం అక్షరంగా)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 బలవంతంగా పేస్ట్ చేయి"
+ },
+ "cmdToggleUnlock": {
+  "message": "ప్రస్తుత సైట్‌లో కాపీ అన్‌లాక్‌ను ఆన్/ఆఫ్ చేయి"
+ },
+ "cmdCapture": {
+  "message": "📸 AI కోసం ప్రాంతాన్ని క్యాప్చర్ చేయి"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 ఎంపికను చివరి AI ట్యాబ్‌కు పంపు"
+ },
+ "cmdRepeat": {
+  "message": "⚡ చివరి చర్యను మళ్లీ చేయి"
+ },
+ "cmdStop": {
+  "message": "⏹ టైపింగ్ ఆపు"
+ },
+ "cancel": {
+  "message": "రద్దు చేయి"
+ },
+ "save": {
+  "message": "సేవ్ చేయి"
+ },
+ "edit": {
+  "message": "సవరించు"
+ },
+ "delete": {
+  "message": "తొలగించు"
+ },
+ "confirmDelete": {
+  "message": "ఈ అంశాన్ని తొలగించాలా?"
+ },
+ "confirmReset": {
+  "message": "డిఫాల్ట్ సెట్టింగ్‌లను పునరుద్ధరించాలా? దీన్ని రద్దు చేయలేరు."
+ },
+ "captureHint": {
+  "message": "ప్రాంతాన్ని ఎంచుకోవడానికి లాగండి · Esc రద్దు చేస్తుంది"
+ },
+ "captureCopyOnly": {
+  "message": "కాపీ మాత్రమే"
+ },
+ "errAiBox": {
+  "message": "చాట్ బాక్స్ కనబడలేదు. టెక్స్ట్ కాపీ అయింది — Ctrl+Vతో పేస్ట్ చేయండి."
+ },
+ "errBusy": {
+  "message": "టైపింగ్ ఇప్పటికే జరుగుతోంది."
+ },
+ "errClipboardEmpty": {
+  "message": "క్లిప్‌బోర్డ్ ఖాళీగా ఉంది."
+ },
+ "errCopyImage": {
+  "message": "చిత్రాన్ని కాపీ చేయలేకపోయింది."
+ },
+ "errDebugger": {
+  "message": "నేటివ్ మోడ్ ప్రారంభం కాలేదు (ఈ ట్యాబ్‌లో DevTools మూసివేయండి)."
+ },
+ "errEmpty": {
+  "message": "ముందుగా టెక్స్ట్ రాయండి లేదా పేస్ట్ చేయండి."
+ },
+ "errNoField": {
+  "message": "ముందుగా టెక్స్ట్ ఫీల్డ్‌లో క్లిక్ చేయండి."
+ },
+ "errNoImage": {
+  "message": "ఇక్కడ చిత్రం లేదు."
+ },
+ "errNoSelection": {
+  "message": "ముందుగా టెక్స్ట్‌ను ఎంచుకోండి."
+ },
+ "errNotSupported": {
+  "message": "ఈ పేజీ ఎక్స్‌టెన్షన్‌లను అనుమతించదు."
+ },
+ "errNothingToCopy": {
+  "message": "ఇక్కడ కాపీ చేయడానికి ఏమీ లేదు."
+ },
+ "menuAskAi": {
+  "message": "🤖 AIని అడుగు"
+ },
+ "menuCapture": {
+  "message": "📸 AI కోసం ప్రాంతాన్ని క్యాప్చర్ చేయి"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ చిత్రాన్ని కాపీ చేయి"
+ },
+ "menuCopyText": {
+  "message": "📄 టెక్స్ట్ కాపీ చేయి"
+ },
+ "menuForcePaste": {
+  "message": "📋 బలవంతంగా పేస్ట్ చేయి"
+ },
+ "menuJustText": {
+  "message": "టెక్స్ట్ మాత్రమే"
+ },
+ "menuLastAi": {
+  "message": "చివరి AI ట్యాబ్"
+ },
+ "menuRepeat": {
+  "message": "మళ్లీ చేయి"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 ఎంపికను స్నిప్పెట్‌గా సేవ్ చేయి"
+ },
+ "menuSettings": {
+  "message": "⚙️ సెట్టింగ్‌లు"
+ },
+ "menuType": {
+  "message": "⌨️ టైప్ చేయి"
+ },
+ "menuTypeClipboard": {
+  "message": "క్లిప్‌బోర్డ్"
+ },
+ "menuTypeDraft": {
+  "message": "ప్రస్తుత టెక్స్ట్"
+ },
+ "menuUnlockSite": {
+  "message": "ఈ సైట్‌లో కాపీని అన్‌లాక్ చేయి"
+ },
+ "newlineSkip": {
+  "message": "దాటవేయి"
+ },
+ "optAction": {
+  "message": "చర్య"
+ },
+ "optShortcut": {
+  "message": "షార్ట్‌కట్"
+ },
+ "optAddPrompt": {
+  "message": "కొత్త ప్రాంప్ట్"
+ },
+ "optAddSite": {
+  "message": "జోడించు"
+ },
+ "optAi": {
+  "message": "AI చాట్‌లు"
+ },
+ "optAiHint": {
+  "message": "\"AIని అడుగు\" మరియు క్యాప్చర్ మెనూలో ఏ చాట్‌లు కనిపించాలో ఎంచుకోండి. క్రమం మార్చడానికి లాగండి."
+ },
+ "optAiAutoSend": {
+  "message": "ఆటోమేటిక్‌గా పంపు"
+ },
+ "optAiAutoSendHint": {
+  "message": "సందేశం నింపిన తర్వాత పంపు నొక్కుతుంది."
+ },
+ "optAiReuse": {
+  "message": "తెరిచిన ట్యాబ్‌ను మళ్లీ వాడు"
+ },
+ "optAiReuseHint": {
+  "message": "కొత్తది తెరవకుండా ఇప్పటికే తెరిచిన చాట్ ట్యాబ్‌ను వాడుతుంది."
+ },
+ "optBackup": {
+  "message": "బ్యాకప్"
+ },
+ "optBackupHint": {
+  "message": "సెట్టింగ్‌లు, సైట్‌లు, స్నిప్పెట్‌లు, ప్రాంప్ట్‌లను ఎగుమతి లేదా దిగుమతి చేయండి."
+ },
+ "optCountdownHint": {
+  "message": "టైపింగ్ మొదలయ్యే ముందు ఫీల్డ్‌లో క్లిక్ చేయడానికి సమయం."
+ },
+ "optEditShortcuts": {
+  "message": "షార్ట్‌కట్‌లను సవరించు"
+ },
+ "optEngine": {
+  "message": "టైపింగ్ ఇంజిన్"
+ },
+ "optEngineDom": {
+  "message": "ప్రామాణిక"
+ },
+ "optEngineNative": {
+  "message": "నేటివ్"
+ },
+ "optEngineHint": {
+  "message": "<b>ప్రామాణిక</b>: అనుకరించిన ఈవెంట్‌లు, చాలా సైట్‌లలో పనిచేస్తుంది. <b>నేటివ్</b>: నిజమైన కీ ప్రెస్‌ల కోసం Chrome డీబగ్గింగ్ ప్రోటోకాల్ వాడుతుంది (isTrusted) — యాంటీ-బాట్ తనిఖీలను దాటుతుంది, కానీ \"ఈ బ్రౌజర్‌ను డీబగ్ చేస్తోంది\" బార్ చూపిస్తుంది."
+ },
+ "optExport": {
+  "message": "ఎగుమతి"
+ },
+ "optGeneral": {
+  "message": "సాధారణం"
+ },
+ "optHumanizeHint": {
+  "message": "విరామ చిహ్నాలు, ఖాళీల తర్వాత మరియు అప్పుడప్పుడు సహజ విరామాలు."
+ },
+ "optImport": {
+  "message": "దిగుమతి"
+ },
+ "optImportFail": {
+  "message": "చెల్లని ఫైల్."
+ },
+ "optImportOk": {
+  "message": "బ్యాకప్ దిగుమతి అయింది!"
+ },
+ "optIndicator": {
+  "message": "స్థితి సూచికను చూపు"
+ },
+ "optIndicatorHint": {
+  "message": "సైట్‌లో కాపీ అన్‌లాక్ అయినప్పుడు కింద ఎడమవైపు ఆకుపచ్చ చుక్క."
+ },
+ "optIntervalHint": {
+  "message": "కీ ప్రెస్‌ల మధ్య యాదృచ్ఛిక ఆలస్యం."
+ },
+ "optMaster": {
+  "message": "రక్షిత టెక్స్ట్‌ను కాపీ చేయడానికి అనుమతించు"
+ },
+ "optMasterHint": {
+  "message": "ప్రధాన ఫీచర్: రక్షిత సైట్‌లలో ఎంపిక, కాపీ, పేస్ట్, రైట్-క్లిక్‌ను తిరిగి తెస్తుంది. కొన్ని సైట్‌ల ప్రవర్తన మారవచ్చు — అవసరం లేకపోతే ఆఫ్ చేయండి."
+ },
+ "optMenu": {
+  "message": "సందర్భ మెనూ"
+ },
+ "optMenuAskAiHint": {
+  "message": "ఎంచుకున్న టెక్స్ట్‌ను త్వరిత ప్రాంప్ట్‌లతో AI చాట్‌కు పంపుతుంది."
+ },
+ "optMenuCaptureHint": {
+  "message": "స్క్రీన్‌లో ఒక ప్రాంతాన్ని ఎంచుకుని, చిత్రాన్ని కాపీ చేసి AIకి పంపండి."
+ },
+ "optMenuCopyImageHint": {
+  "message": "రక్షిత చిత్రాలను కాపీ చేస్తుంది (లేయర్‌లు, CSS నేపథ్యాల కింద ఉన్నా)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "సైట్‌ను పాడుచేసే స్క్రిప్ట్‌లు చొప్పించకుండా క్లిక్ చేసిన అంశం టెక్స్ట్‌ను కాపీ చేస్తుంది."
+ },
+ "optMenuForcePasteHint": {
+  "message": "పేస్ట్‌ను అడ్డుకునే ఫీల్డ్‌లలో పేస్ట్ చేస్తుంది (ఇన్‌పుట్‌లు, టెక్స్ట్ ఎడిటర్‌లు, Monaco/CodeMirror/Ace, Google Docs, iframe). రోజువారీ పరిమితి లేదు."
+ },
+ "optMenuRepeatHint": {
+  "message": "మీ చివరి చర్యను మళ్లీ చేసే అంశం (AI + ప్రాంప్ట్ లేదా బలవంతపు పేస్ట్)."
+ },
+ "optMenuSettingsHint": {
+  "message": "రైట్-క్లిక్ మెనూలో ఈ పేజీకి షార్ట్‌కట్."
+ },
+ "optMenuTypeHint": {
+  "message": "ప్రస్తుత టెక్స్ట్, క్లిప్‌బోర్డ్ లేదా స్నిప్పెట్‌ను ఫీల్డ్‌లో టైప్ చేస్తుంది."
+ },
+ "optMenuWhenOff": {
+  "message": "ఆఫ్‌లో ఉన్నా మెనూ చూపు"
+ },
+ "optMenuWhenOffHint": {
+  "message": "ప్రధాన ఫీచర్ ఆఫ్‌లో ఉన్నా మెనూ అందుబాటులో ఉంటుంది."
+ },
+ "optMode": {
+  "message": "ఎక్కడ అన్‌లాక్ చేయాలి"
+ },
+ "optModeHint": {
+  "message": "గుర్తించిన సైట్‌లలో మాత్రమే లేదా అన్నిచోట్లా (గుర్తు తీసినవి తప్ప)."
+ },
+ "optModeSites": {
+  "message": "ఎంచుకున్న సైట్‌లు"
+ },
+ "optModeGlobal": {
+  "message": "అన్ని సైట్‌లు"
+ },
+ "optNewPrompt": {
+  "message": "కొత్త ప్రాంప్ట్"
+ },
+ "optNewlineHint": {
+  "message": "కొత్త లైన్‌లను ఎలా టైప్ చేయాలి. Enterతో పంపే చాట్‌లలో Shift+Enter వాడండి."
+ },
+ "optNoSites": {
+  "message": "ఇంకా నియమాలు లేవు. ఏ సైట్‌నైనా అన్‌లాక్ చేయడానికి అక్కడ పాప్‌అప్ వాడండి."
+ },
+ "optNotSet": {
+  "message": "సెట్ చేయలేదు"
+ },
+ "optOpenPopup": {
+  "message": "పాప్‌అప్ తెరువు"
+ },
+ "optOverlay": {
+  "message": "పురోగతి ప్యానెల్"
+ },
+ "optOverlayHint": {
+  "message": "టైపింగ్ సమయంలో పురోగతి, మిగిలిన సమయం, విరామం, ఆపు చూపిస్తుంది."
+ },
+ "optPrompts": {
+  "message": "త్వరిత ప్రాంప్ట్‌లు"
+ },
+ "optPromptsHint": {
+  "message": "ఎంచుకున్న టెక్స్ట్‌ను చుట్టుముడతాయి. టెక్స్ట్ స్థానంలో <code>{text}</code> వాడండి. క్రమం మార్చడానికి లాగండి."
+ },
+ "optReset": {
+  "message": "డిఫాల్ట్‌ను పునరుద్ధరించు"
+ },
+ "optResetPrompts": {
+  "message": "డిఫాల్ట్ ప్రాంప్ట్‌లను పునరుద్ధరించు"
+ },
+ "optSaved": {
+  "message": "సేవ్ అయింది ✓"
+ },
+ "optShortcuts": {
+  "message": "షార్ట్‌కట్‌లు"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome గరిష్టంగా 4 సూచించిన షార్ట్‌కట్‌లను అనుమతిస్తుంది; మిగిలినవి షార్ట్‌కట్‌ల పేజీలో సెట్ చేయండి."
+ },
+ "optSite": {
+  "message": "సైట్"
+ },
+ "optSites": {
+  "message": "సైట్‌లు"
+ },
+ "optSitesHint": {
+  "message": "ప్రతి సైట్ నియమాలు (సబ్‌డొమైన్‌లకూ వర్తిస్తాయి)."
+ },
+ "optStats": {
+  "message": "గణాంకాలు"
+ },
+ "optStripIndent": {
+  "message": "ఇండెంట్‌ను విస్మరించు"
+ },
+ "optStripIndentHint": {
+  "message": "లైన్‌ల ప్రారంభంలోని ఖాళీలను తొలగిస్తుంది — స్వయంగా ఇండెంట్ చేసే కోడ్ ఎడిటర్‌ల కోసం."
+ },
+ "optTyping": {
+  "message": "టైపింగ్"
+ },
+ "optTyposHint": {
+  "message": "మనిషిలా పక్క కీని నొక్కి Backspaceతో సరిచేసే అవకాశం."
+ },
+ "optUnlockCss": {
+  "message": "టెక్స్ట్ ఎంపికను బలవంతం చేయి"
+ },
+ "optUnlockCssHint": {
+  "message": "CSS user-select: noneను అధిగమిస్తుంది."
+ },
+ "optUnlockPaste": {
+  "message": "పేస్ట్‌ను అన్‌లాక్ చేయి"
+ },
+ "optUnlockPasteHint": {
+  "message": "అన్‌లాక్ చేసిన సైట్‌లలో Ctrl+Vను సైట్ అడ్డుకోకుండా నిరోధిస్తుంది."
+ },
+ "overlayCountdown": {
+  "message": "ప్రారంభమవుతోంది…"
+ },
+ "overlayPause": {
+  "message": "విరామం"
+ },
+ "overlayResume": {
+  "message": "కొనసాగించు"
+ },
+ "overlayStop": {
+  "message": "ఆపు (Esc)"
+ },
+ "popupAggressive": {
+  "message": "దూకుడు మోడ్"
+ },
+ "popupAggressiveHint": {
+  "message": "మొండి సైట్‌ల కోసం. రీలోడ్ అవసరం."
+ },
+ "popupCapture": {
+  "message": "AI కోసం స్నాప్‌షాట్"
+ },
+ "popupChars": {
+  "message": "అక్షరాలు"
+ },
+ "popupCountdown": {
+  "message": "కౌంట్‌డౌన్"
+ },
+ "popupCurrentSite": {
+  "message": "ప్రస్తుత సైట్"
+ },
+ "popupDraftPlaceholder": {
+  "message": "టైప్ చేయాల్సిన టెక్స్ట్‌ను ఇక్కడ పేస్ట్ చేయండి… (టైప్ చేయడానికి Ctrl+Enter)"
+ },
+ "popupForcePaste": {
+  "message": "బలవంతంగా పేస్ట్ చేయి"
+ },
+ "popupHumanize": {
+  "message": "మనిషిలా"
+ },
+ "popupInterval": {
+  "message": "విరామ సమయం"
+ },
+ "popupMasterOff": {
+  "message": "సెట్టింగ్‌లలో అన్‌లాక్ ఆఫ్‌లో ఉంది."
+ },
+ "popupNewline": {
+  "message": "కొత్త లైన్"
+ },
+ "popupNoSite": {
+  "message": "మద్దతు లేని పేజీ"
+ },
+ "popupNoSnippets": {
+  "message": "ఇంకా స్నిప్పెట్‌లు లేవు. సృష్టించడానికి ＋ క్లిక్ చేయండి."
+ },
+ "popupReload": {
+  "message": "రీలోడ్"
+ },
+ "popupReloadNeeded": {
+  "message": "పూర్తిగా వర్తింపజేయడానికి పేజీని రీలోడ్ చేయండి."
+ },
+ "popupSearch": {
+  "message": "స్నిప్పెట్‌లను వెతుకు…"
+ },
+ "popupSettings": {
+  "message": "సెట్టింగ్‌లు"
+ },
+ "popupSnippetName": {
+  "message": "పేరు"
+ },
+ "popupSnippetText": {
+  "message": "టెక్స్ట్"
+ },
+ "popupSpeed": {
+  "message": "వేగం"
+ },
+ "popupStop": {
+  "message": "ఆపు"
+ },
+ "popupTabSnippets": {
+  "message": "స్నిప్పెట్‌లు"
+ },
+ "popupTabType": {
+  "message": "టైప్ చేయి"
+ },
+ "popupTip": {
+  "message": "సైట్ ఫీల్డ్‌లో క్లిక్ చేసి, తర్వాత <b>టైప్ చేయి</b>. షార్ట్‌కట్‌లు: <kbd>Ctrl+Shift+Y</kbd> టైప్ · <kbd>Alt+Shift+V</kbd> బలవంతపు పేస్ట్ · <kbd>Esc</kbd> ఆపు."
+ },
+ "popupType": {
+  "message": "టైప్ చేయి"
+ },
+ "popupTypeClipboard": {
+  "message": "క్లిప్‌బోర్డ్"
+ },
+ "popupTypeClipboardHint": {
+  "message": "క్లిప్‌బోర్డ్ కంటెంట్‌ను టైప్ చేస్తుంది"
+ },
+ "popupTypos": {
+  "message": "తప్పులు"
+ },
+ "popupUnlock": {
+  "message": "కాపీని అన్‌లాక్ చేయి"
+ },
+ "popupUnlockHint": {
+  "message": "ఎంపిక, కాపీ, పేస్ట్, రైట్-క్లిక్."
+ },
+ "popupUntitled": {
+  "message": "పేరు లేదు"
+ },
+ "popupUseAsDraft": {
+  "message": "ప్రస్తుత టెక్స్ట్‌గా వాడు"
+ },
+ "popupVarsHint": {
+  "message": "వేరియబుల్స్: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "అనుకూల"
+ },
+ "speedFast": {
+  "message": "వేగంగా"
+ },
+ "speedInstant": {
+  "message": "తక్షణం"
+ },
+ "speedNormal": {
+  "message": "సాధారణం"
+ },
+ "speedSlow": {
+  "message": "నెమ్మదిగా"
+ },
+ "statAsks": {
+  "message": "AI ప్రశ్నలు"
+ },
+ "statChars": {
+  "message": "టైప్ చేసిన అక్షరాలు"
+ },
+ "statCopies": {
+  "message": "కాపీలు"
+ },
+ "statPastes": {
+  "message": "బలవంతపు పేస్ట్‌లు"
+ },
+ "statRuns": {
+  "message": "టైపింగ్‌లు"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "ఆఫ్"
+ },
+ "statusOn": {
+  "message": "ఆన్"
+ },
+ "statusStopped": {
+  "message": "టైపింగ్ ఆపబడింది."
+ },
+ "toastCopied": {
+  "message": "కాపీ అయింది! ($1 అక్షరాలు)"
+ },
+ "toastImageCopied": {
+  "message": "చిత్రం కాపీ అయింది!"
+ },
+ "toastLocked": {
+  "message": "$1లో కాపీ మళ్లీ నిరోధించబడింది"
+ },
+ "toastSnippetSaved": {
+  "message": "స్నిప్పెట్ సేవ్ అయింది!"
+ },
+ "toastUnlocked": {
+  "message": "$1లో కాపీ అన్‌లాక్ అయింది"
+ },
+ "optLanguage": {
+  "message": "భాష"
+ },
+ "optLanguageHint": {
+  "message": "డిఫాల్ట్‌గా బ్రౌజర్ భాషను అనుసరిస్తుంది. అన్ని భాషలు ఎక్స్‌టెన్షన్‌లో ఉన్నాయి (తక్షణ మార్పు, ఆఫ్‌లైన్‌లో పనిచేస్తుంది)."
+ },
+ "optLanguageAuto": {
+  "message": "ఆటోమేటిక్ (బ్రౌజర్ భాష)"
+ },
+ "promptQuizName": {
+  "message": "త్వరిత సమాధానం (పరీక్ష/క్విజ్)"
+ },
+ "promptQuizText": {
+  "message": "నిపుణుడిలా వ్యవహరించు. నాకు సరైన, నేరుగా ఉండే సమాధానం మాత్రమే ఇవ్వు. డొంకతిరుగుడు, పొడవైన వివరణలు వద్దు, పరిష్కారం మాత్రమే.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "సరిచేసి వృత్తిపరంగా మార్చు"
+ },
+ "promptFixText": {
+  "message": "కింది టెక్స్ట్‌లోని వ్యాకరణ, అక్షర దోషాలను సరిచేయి. తర్వాత అసలు అర్థాన్ని కాపాడుతూ, అది వృత్తిపరంగా, సహజంగా, మర్యాదగా వినిపించేలా మళ్లీ రాయి:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "అనువదించి సూక్ష్మాంశాలు వివరించు"
+ },
+ "promptTranslateText": {
+  "message": "కింది టెక్స్ట్‌ను అనువదించు. అనువాదం తర్వాత, అసలులోని యాస, జాతీయాలు లేదా సాంస్కృతిక సూక్ష్మాంశాలను క్లుప్తంగా వివరించు:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "5 ఏళ్ల పిల్లవాడికి చెప్పినట్లు వివరించు"
+ },
+ "promptEli5Text": {
+  "message": "ఈ భావనను ప్రారంభకుడికి అర్థమయ్యేలా చాలా సరళంగా వివరించు. వీలైతే రోజువారీ జీవితం నుండి ఉపమానం వాడు:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "పాయింట్లలో సారాంశం"
+ },
+ "promptSummaryText": {
+  "message": "కింది టెక్స్ట్‌ను ముఖ్య ఆలోచనలను హైలైట్ చేస్తూ చిన్న పాయింట్లలో సంగ్రహించు:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Digitador+కు స్వాగతం!"
+ },
+ "welcomeText": {
+  "message": "ఉపయోగించడానికి సిద్ధం, ఇప్పటికే మీ భాషలో. <b>1.</b> ఏ సైట్‌లోనైనా పాప్‌అప్ తెరిచి <b>కాపీని అన్‌లాక్ చేయి</b> ఆన్ చేయండి. <b>2.</b> ఫీల్డ్‌లో క్లిక్ చేసి, టెక్స్ట్‌ను విండోలో పేస్ట్ చేసి <b>టైప్ చేయి</b> నొక్కండి. <b>3.</b> బలవంతపు పేస్ట్ కోసం <kbd>Alt+Shift+V</kbd>, కాపీ, టైప్, AI ప్రశ్నల కోసం రైట్-క్లిక్."
+ }
+}

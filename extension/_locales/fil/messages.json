@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — I-unlock ang kopya, sapilitang paste at awtomatikong pag-type"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Ina-unlock ang kopya, paste at right-click sa mga protektadong site. Nagta-type ng teksto letra por letra at ipinapadala sa AI."
+ },
+ "cmdTypeDraft": {
+  "message": "I-type ang kasalukuyang teksto sa aktibong field"
+ },
+ "cmdTypeClipboard": {
+  "message": "I-type ang clipboard (letra por letra)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Sapilitang i-paste"
+ },
+ "cmdToggleUnlock": {
+  "message": "I-on/i-off ang pag-unlock ng kopya sa kasalukuyang site"
+ },
+ "cmdCapture": {
+  "message": "📸 Kunan ang isang bahagi para sa AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Ipadala ang pinili sa huling tab ng AI"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Ulitin ang huling aksyon"
+ },
+ "cmdStop": {
+  "message": "⏹ Ihinto ang pag-type"
+ },
+ "cancel": {
+  "message": "Kanselahin"
+ },
+ "save": {
+  "message": "I-save"
+ },
+ "edit": {
+  "message": "I-edit"
+ },
+ "delete": {
+  "message": "Burahin"
+ },
+ "confirmDelete": {
+  "message": "Burahin ang item na ito?"
+ },
+ "confirmReset": {
+  "message": "Ibalik ang mga default na setting? Hindi na ito maaaring bawiin."
+ },
+ "captureHint": {
+  "message": "I-drag para pumili ng bahagi · Esc para kanselahin"
+ },
+ "captureCopyOnly": {
+  "message": "Kopyahin lang"
+ },
+ "errAiBox": {
+  "message": "Hindi nakita ang chat box. Nakopya ang teksto — i-paste gamit ang Ctrl+V."
+ },
+ "errBusy": {
+  "message": "May tina-type na."
+ },
+ "errClipboardEmpty": {
+  "message": "Walang laman ang clipboard."
+ },
+ "errCopyImage": {
+  "message": "Hindi makopya ang larawan."
+ },
+ "errDebugger": {
+  "message": "Hindi masimulan ang native mode (isara ang DevTools sa tab na ito)."
+ },
+ "errEmpty": {
+  "message": "Sumulat o mag-paste muna ng teksto."
+ },
+ "errNoField": {
+  "message": "Mag-click muna sa isang text field."
+ },
+ "errNoImage": {
+  "message": "Walang larawan dito."
+ },
+ "errNoSelection": {
+  "message": "Pumili muna ng teksto."
+ },
+ "errNotSupported": {
+  "message": "Hindi pinapayagan ng pahinang ito ang mga extension."
+ },
+ "errNothingToCopy": {
+  "message": "Walang makokopya dito."
+ },
+ "menuAskAi": {
+  "message": "🤖 Itanong sa AI"
+ },
+ "menuCapture": {
+  "message": "📸 Kunan ang isang bahagi para sa AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Kopyahin ang larawan"
+ },
+ "menuCopyText": {
+  "message": "📄 Kopyahin ang teksto"
+ },
+ "menuForcePaste": {
+  "message": "📋 Sapilitang i-paste"
+ },
+ "menuJustText": {
+  "message": "Teksto lang"
+ },
+ "menuLastAi": {
+  "message": "Huling tab ng AI"
+ },
+ "menuRepeat": {
+  "message": "Ulitin"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 I-save ang pinili bilang snippet"
+ },
+ "menuSettings": {
+  "message": "⚙️ Mga setting"
+ },
+ "menuType": {
+  "message": "⌨️ I-type"
+ },
+ "menuTypeClipboard": {
+  "message": "Clipboard"
+ },
+ "menuTypeDraft": {
+  "message": "Kasalukuyang teksto"
+ },
+ "menuUnlockSite": {
+  "message": "I-unlock ang kopya sa site na ito"
+ },
+ "newlineSkip": {
+  "message": "Laktawan"
+ },
+ "optAction": {
+  "message": "Aksyon"
+ },
+ "optShortcut": {
+  "message": "Shortcut"
+ },
+ "optAddPrompt": {
+  "message": "Bagong prompt"
+ },
+ "optAddSite": {
+  "message": "Idagdag"
+ },
+ "optAi": {
+  "message": "Mga AI chat"
+ },
+ "optAiHint": {
+  "message": "Piliin kung aling mga chat ang lalabas sa \"Itanong sa AI\" at sa menu ng pagkuha. I-drag para ayusin."
+ },
+ "optAiAutoSend": {
+  "message": "Awtomatikong ipadala"
+ },
+ "optAiAutoSendHint": {
+  "message": "Pinipindot ang send pagkatapos punan ang mensahe."
+ },
+ "optAiReuse": {
+  "message": "Gamitin muli ang bukas na tab"
+ },
+ "optAiReuseHint": {
+  "message": "Ginagamit ang bukas nang tab ng chat sa halip na magbukas ng bago."
+ },
+ "optBackup": {
+  "message": "Backup"
+ },
+ "optBackupHint": {
+  "message": "I-export o i-import ang mga setting, site, snippet at prompt."
+ },
+ "optCountdownHint": {
+  "message": "Oras para mag-click sa field bago magsimula ang pag-type."
+ },
+ "optEditShortcuts": {
+  "message": "I-edit ang mga shortcut"
+ },
+ "optEngine": {
+  "message": "Engine ng pag-type"
+ },
+ "optEngineDom": {
+  "message": "Karaniwan"
+ },
+ "optEngineNative": {
+  "message": "Native"
+ },
+ "optEngineHint": {
+  "message": "<b>Karaniwan</b>: mga simulated na event, gumagana sa karamihan ng site. <b>Native</b>: gumagamit ng debugging protocol ng Chrome para sa tunay na pagpindot (isTrusted) — nakakalusot sa mga anti-bot check, pero nagpapakita ng bar na \"nagde-debug sa browser na ito\"."
+ },
+ "optExport": {
+  "message": "I-export"
+ },
+ "optGeneral": {
+  "message": "Pangkalahatan"
+ },
+ "optHumanizeHint": {
+  "message": "Natural na paghinto pagkatapos ng bantas, espasyo at paminsan-minsan."
+ },
+ "optImport": {
+  "message": "I-import"
+ },
+ "optImportFail": {
+  "message": "Di-wastong file."
+ },
+ "optImportOk": {
+  "message": "Na-import ang backup!"
+ },
+ "optIndicator": {
+  "message": "Ipakita ang indicator ng status"
+ },
+ "optIndicatorHint": {
+  "message": "Berdeng tuldok sa ibabang kaliwa kapag naka-unlock ang kopya sa site."
+ },
+ "optIntervalHint": {
+  "message": "Random na pagitan sa pagitan ng mga pagpindot."
+ },
+ "optMaster": {
+  "message": "Payagan ang pagkopya ng protektadong teksto"
+ },
+ "optMasterHint": {
+  "message": "Pangunahing feature: ibinabalik ang pagpili, pagkopya, pag-paste at right-click sa mga protektadong site. Maaaring magbago ang kilos ng ilang site — i-off kung hindi kailangan."
+ },
+ "optMenu": {
+  "message": "Context menu"
+ },
+ "optMenuAskAiHint": {
+  "message": "Ipinapadala ang napiling teksto sa isang AI chat gamit ang mabibilis na prompt."
+ },
+ "optMenuCaptureHint": {
+  "message": "Pumili ng bahagi ng screen, kopyahin ang larawan at ipadala sa AI."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Kinokopya ang mga protektadong larawan (kahit nasa ilalim ng mga layer at CSS background)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Kinokopya ang teksto ng na-click na elemento nang hindi nag-iinject ng script na sumisira sa site."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Nagpe-paste sa mga field na humaharang sa pag-paste (input, text editor, Monaco/CodeMirror/Ace, Google Docs, iframe). Walang pang-araw-araw na limitasyon."
+ },
+ "optMenuRepeatHint": {
+  "message": "Item na umuulit sa huli mong aksyon (AI + prompt o sapilitang pag-paste)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Shortcut papunta sa pahinang ito sa right-click menu."
+ },
+ "optMenuTypeHint": {
+  "message": "Tina-type ang kasalukuyang teksto, clipboard o snippet sa field."
+ },
+ "optMenuWhenOff": {
+  "message": "Ipakita ang menu kahit naka-off"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Nananatiling available ang menu kahit naka-off ang pangunahing feature."
+ },
+ "optMode": {
+  "message": "Saan mag-unlock"
+ },
+ "optModeHint": {
+  "message": "Sa mga minarkahang site lang o kahit saan (maliban sa mga inalisan ng marka)."
+ },
+ "optModeSites": {
+  "message": "Mga piniling site"
+ },
+ "optModeGlobal": {
+  "message": "Lahat ng site"
+ },
+ "optNewPrompt": {
+  "message": "Bagong prompt"
+ },
+ "optNewlineHint": {
+  "message": "Paano i-type ang mga bagong linya. Sa mga chat na nagpapadala gamit ang Enter, gamitin ang Shift+Enter."
+ },
+ "optNoSites": {
+  "message": "Wala pang patakaran. Gamitin ang popup sa anumang site para i-unlock ito."
+ },
+ "optNotSet": {
+  "message": "Hindi nakatakda"
+ },
+ "optOpenPopup": {
+  "message": "Buksan ang popup"
+ },
+ "optOverlay": {
+  "message": "Panel ng progreso"
+ },
+ "optOverlayHint": {
+  "message": "Ipinapakita ang progreso, natitirang oras, pause at stop habang nagta-type."
+ },
+ "optPrompts": {
+  "message": "Mabibilis na prompt"
+ },
+ "optPromptsHint": {
+  "message": "Binabalot ang napiling teksto. Gamitin ang <code>{text}</code> kung saan ilalagay ang teksto. I-drag para ayusin."
+ },
+ "optReset": {
+  "message": "Ibalik ang default"
+ },
+ "optResetPrompts": {
+  "message": "Ibalik ang mga default na prompt"
+ },
+ "optSaved": {
+  "message": "Na-save ✓"
+ },
+ "optShortcuts": {
+  "message": "Mga shortcut"
+ },
+ "optShortcutsHint": {
+  "message": "Pinapayagan ng Chrome ang hanggang 4 na iminungkahing shortcut; itakda ang iba sa pahina ng mga shortcut."
+ },
+ "optSite": {
+  "message": "Site"
+ },
+ "optSites": {
+  "message": "Mga site"
+ },
+ "optSitesHint": {
+  "message": "Mga patakaran bawat site (saklaw din ang mga subdomain)."
+ },
+ "optStats": {
+  "message": "Istatistika"
+ },
+ "optStripIndent": {
+  "message": "Huwag pansinin ang indent"
+ },
+ "optStripIndentHint": {
+  "message": "Inaalis ang mga espasyo sa simula ng mga linya — para sa mga code editor na kusang nag-i-indent."
+ },
+ "optTyping": {
+  "message": "Pag-type"
+ },
+ "optTyposHint": {
+  "message": "Posibilidad na mapindot ang katabing key at itama gamit ang Backspace, parang tao."
+ },
+ "optUnlockCss": {
+  "message": "Pilitin ang pagpili ng teksto"
+ },
+ "optUnlockCssHint": {
+  "message": "Ino-override ang CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "I-unlock ang pag-paste"
+ },
+ "optUnlockPasteHint": {
+  "message": "Pinipigilan ang site na harangin ang Ctrl+V sa mga naka-unlock na site."
+ },
+ "overlayCountdown": {
+  "message": "nagsisimula…"
+ },
+ "overlayPause": {
+  "message": "I-pause"
+ },
+ "overlayResume": {
+  "message": "Ituloy"
+ },
+ "overlayStop": {
+  "message": "Ihinto (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Agresibong mode"
+ },
+ "popupAggressiveHint": {
+  "message": "Para sa matitigas na site. Kailangang i-reload."
+ },
+ "popupCapture": {
+  "message": "Snapshot para sa AI"
+ },
+ "popupChars": {
+  "message": "character"
+ },
+ "popupCountdown": {
+  "message": "Countdown"
+ },
+ "popupCurrentSite": {
+  "message": "Kasalukuyang site"
+ },
+ "popupDraftPlaceholder": {
+  "message": "I-paste dito ang tekstong ita-type… (Ctrl+Enter para mag-type)"
+ },
+ "popupForcePaste": {
+  "message": "Sapilitang i-paste"
+ },
+ "popupHumanize": {
+  "message": "Parang tao"
+ },
+ "popupInterval": {
+  "message": "Pagitan"
+ },
+ "popupMasterOff": {
+  "message": "Naka-off ang pag-unlock sa mga setting."
+ },
+ "popupNewline": {
+  "message": "Bagong linya"
+ },
+ "popupNoSite": {
+  "message": "Hindi suportadong pahina"
+ },
+ "popupNoSnippets": {
+  "message": "Wala pang snippet. I-click ang ＋ para gumawa."
+ },
+ "popupReload": {
+  "message": "I-reload"
+ },
+ "popupReloadNeeded": {
+  "message": "I-reload ang pahina para ganap na mailapat."
+ },
+ "popupSearch": {
+  "message": "Maghanap ng snippet…"
+ },
+ "popupSettings": {
+  "message": "Mga setting"
+ },
+ "popupSnippetName": {
+  "message": "Pangalan"
+ },
+ "popupSnippetText": {
+  "message": "Teksto"
+ },
+ "popupSpeed": {
+  "message": "Bilis"
+ },
+ "popupStop": {
+  "message": "Ihinto"
+ },
+ "popupTabSnippets": {
+  "message": "Mga snippet"
+ },
+ "popupTabType": {
+  "message": "I-type"
+ },
+ "popupTip": {
+  "message": "Mag-click sa field ng site, pagkatapos ay <b>I-type</b>. Mga shortcut: <kbd>Ctrl+Shift+Y</kbd> nagta-type · <kbd>Alt+Shift+V</kbd> sapilitang pag-paste · <kbd>Esc</kbd> humihinto."
+ },
+ "popupType": {
+  "message": "I-type"
+ },
+ "popupTypeClipboard": {
+  "message": "Clipboard"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Tina-type ang laman ng clipboard"
+ },
+ "popupTypos": {
+  "message": "Mga mali"
+ },
+ "popupUnlock": {
+  "message": "I-unlock ang kopya"
+ },
+ "popupUnlockHint": {
+  "message": "Pagpili, pagkopya, pag-paste at right-click."
+ },
+ "popupUntitled": {
+  "message": "Walang pangalan"
+ },
+ "popupUseAsDraft": {
+  "message": "Gamitin bilang kasalukuyang teksto"
+ },
+ "popupVarsHint": {
+  "message": "Mga variable: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Custom"
+ },
+ "speedFast": {
+  "message": "Mabilis"
+ },
+ "speedInstant": {
+  "message": "Agad"
+ },
+ "speedNormal": {
+  "message": "Normal"
+ },
+ "speedSlow": {
+  "message": "Mabagal"
+ },
+ "statAsks": {
+  "message": "tanong sa AI"
+ },
+ "statChars": {
+  "message": "na-type na character"
+ },
+ "statCopies": {
+  "message": "pagkopya"
+ },
+ "statPastes": {
+  "message": "sapilitang pag-paste"
+ },
+ "statRuns": {
+  "message": "pag-type"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "OFF"
+ },
+ "statusOn": {
+  "message": "ON"
+ },
+ "statusStopped": {
+  "message": "Huminto ang pag-type."
+ },
+ "toastCopied": {
+  "message": "Nakopya! ($1 character)"
+ },
+ "toastImageCopied": {
+  "message": "Nakopya ang larawan!"
+ },
+ "toastLocked": {
+  "message": "Muling hinarangan ang kopya sa $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Na-save ang snippet!"
+ },
+ "toastUnlocked": {
+  "message": "Na-unlock ang kopya sa $1"
+ },
+ "optLanguage": {
+  "message": "Wika"
+ },
+ "optLanguageHint": {
+  "message": "Bilang default, sinusunod ang wika ng browser. Kasama sa extension ang lahat ng wika (agad na pagpapalit, gumagana offline)."
+ },
+ "optLanguageAuto": {
+  "message": "Awtomatiko (wika ng browser)"
+ },
+ "promptQuizName": {
+  "message": "Mabilis na sagot (pagsusulit/quiz)"
+ },
+ "promptQuizText": {
+  "message": "Kumilos bilang eksperto. Ibigay mo sa akin ANG tama at direktang sagot LAMANG. Walang paligoy-ligoy o mahabang paliwanag, solusyon lang.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Itama at gawing propesyonal"
+ },
+ "promptFixText": {
+  "message": "Itama ang mga mali sa gramatika at baybay sa tekstong nasa ibaba. Pagkatapos, isulat itong muli para maging propesyonal, natural at magalang, habang pinapanatili ang orihinal na kahulugan:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Isalin at ipaliwanag ang mga nuance"
+ },
+ "promptTranslateText": {
+  "message": "Isalin ang sumusunod na teksto. Pagkatapos isalin, ipaliwanag nang maikli ang slang, idyoma o kultural na nuance ng orihinal:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Ipaliwanag na parang 5 taong gulang ako"
+ },
+ "promptEli5Text": {
+  "message": "Ipaliwanag ang konseptong ito nang napakasimple, parang sa baguhan. Gumamit ng halimbawa mula sa araw-araw na buhay kung maaari:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Ibuod sa mga bullet"
+ },
+ "promptSummaryText": {
+  "message": "Ibuod ang tekstong nasa ibaba sa maiikling bullet, na binibigyang-diin ang mga pangunahing ideya:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Maligayang pagdating sa Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Handa nang gamitin, nasa wika mo na. <b>1.</b> Buksan ang popup sa anumang site at i-on ang <b>I-unlock ang kopya</b>. <b>2.</b> Mag-click sa isang field, i-paste ang teksto sa window at pindutin ang <b>I-type</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> para sa sapilitang pag-paste, right-click para kopyahin, i-type at magtanong sa AI."
+ }
+}

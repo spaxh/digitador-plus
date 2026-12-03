@@ -5,6 +5,16 @@
 <h1 align="center">Digitador+</h1>
 
 <p align="center">
+  <a href="https://github.com/spaxh/digitador-plus/actions/workflows/ci.yml"><img src="https://github.com/spaxh/digitador-plus/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/spaxh/digitador-plus/releases"><img src="https://img.shields.io/github/v/release/spaxh/digitador-plus?label=release" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT"></a>
+  <img src="https://img.shields.io/badge/Manifest-V3-blue" alt="Manifest V3">
+  <img src="https://img.shields.io/badge/idiomas-51-orange" alt="51 idiomas">
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-bem--vindos-brightgreen" alt="PRs bem-vindos"></a>
+  <a href="https://github.com/spaxh/digitador-plus/stargazers"><img src="https://img.shields.io/github/stars/spaxh/digitador-plus?style=social" alt="Stars"></a>
+</p>
+
+<p align="center">
   Extensão para <b>Chrome / Edge / Brave / Opera</b> (Manifest V3) que libera <b>copiar, colar, selecionar e clique direito</b> em sites protegidos,
   <b>cola à força</b> em campos que bloqueiam o Ctrl+V, <b>digita textos letra por letra</b> como uma pessoa e envia textos e capturas de tela para <b>chats de IA</b>.
 </p>
@@ -12,6 +22,10 @@
 <p align="center">
   100% gratuito · sem limites diários · sem servidores · sem rastreamento · código aberto (MIT)
 </p>
+
+> **🇬🇧 English:** Digitador+ is a free, open-source **Chrome / Edge / Brave / Opera extension** (Manifest V3) that **re-enables copy, paste, text selection and right-click** on protected websites, **force-pastes** into fields that block Ctrl+V, works as an **auto typer** that types text letter by letter like a human (typos + corrections, native `isTrusted` keystrokes), and sends text or screenshots to **AI chats** (ChatGPT, Claude, Gemini, DeepSeek, Copilot, Perplexity…). An open alternative to "Allow Copy", "Enable Right Click" and auto-typer extensions — no daily limits, no servers, no tracking. UI in **51 languages**, picked automatically from your browser.
+
+<p align="center"><a href="#-instalação-modo-desenvolvedor"><b>⬇️ Instalar</b></a> · <a href="#-recursos"><b>✨ Recursos</b></a> · <a href="#-idiomas"><b>🌍 Idiomas</b></a> · <a href="CONTRIBUTING.md"><b>🤝 Contribuir</b></a></p>
 
 ---
 
@@ -59,9 +73,17 @@
 - Escolha quais chats aparecem e em que ordem, e se a extensão deve reaproveitar uma aba já aberta.
 
 ### ⚙️ Extras
-- Interface em **português** e **inglês** (segue o idioma do navegador), com tema claro/escuro automático.
+- Interface em **51 idiomas** (veja abaixo), com tema claro/escuro automático e suporte a idiomas da direita para a esquerda.
 - **Backup**: exporte e importe configurações, sites, snippets e prompts em JSON.
 - **Estatísticas** de uso (só locais).
+
+## 🌍 Idiomas
+
+Todos os idiomas já vêm **dentro da extensão**: assim que ela é instalada, o navegador escolhe o seu idioma na hora, sem download e funcionando offline. A página de boas-vindas abre traduzida e você pode trocar o idioma da interface a qualquer momento em **Opções → Geral → Idioma**.
+
+አማርኛ · العربية · Български · বাংলা · Català · Čeština · Dansk · Deutsch · Ελληνικά · English · Español · Eesti · فارسی · Suomi · Filipino · Français · ગુજરાતી · עברית · हिन्दी · Hrvatski · Magyar · Bahasa Indonesia · Italiano · 日本語 · ಕನ್ನಡ · 한국어 · Lietuvių · Latviešu · മലയാളം · मराठी · Bahasa Melayu · Nederlands · Norsk · Polski · Português (Brasil) · Português (Portugal) · Română · Русский · Slovenčina · Slovenščina · Српски · Svenska · Kiswahili · தமிழ் · తెలుగు · ไทย · Türkçe · Українська · Tiếng Việt · 简体中文 · 繁體中文
+
+As traduções foram feitas sem serviço de tradução automática e podem ter imprecisões. **Falante nativo? Sua revisão é muito bem-vinda:** veja [como traduzir](CONTRIBUTING.md#-traduções).
 
 ## ⌨️ Atalhos padrão
 
@@ -115,7 +137,7 @@ extension/
 │   └── ai-fill.js         # preenche e envia a mensagem no chat de IA
 ├── offscreen/             # leitura/escrita da área de transferência
 ├── popup/  options/
-└── _locales/{pt_BR,en}/   # gerados por scripts/locales.py
+└── _locales/<idioma>/     # 51 idiomas, gerados por scripts/locales.py a partir de scripts/i18n/
 ```
 
 ```bash
@@ -136,7 +158,7 @@ npm run build
 
 `npm test` carrega a extensão num Chromium real e testa a digitação (textarea, input controlado, contenteditable, erros corrigidos, `Esc`), o desbloqueio normal, ao vivo e agressivo, o colar à força, a digitação da área de transferência, o copiar texto, os menus e a renderização do popup e das opções. `npm run build` gera o `.zip` da loja em `dist/`.
 
-Para editar textos da interface, altere `scripts/locales.py` e rode `npm run locales`.
+Os textos da interface ficam em `scripts/i18n/<idioma>.txt` (uma mensagem por linha, na ordem de `scripts/i18n/keys.txt`). Depois de editar, rode `npm run locales` para validar e gerar `_locales/`.
 
 ### Permissões e por quê
 
@@ -157,10 +179,23 @@ Nada sai do seu navegador: a extensão não tem servidor, analytics nem telemetr
 - [ ] Versão para Firefox
 - [ ] Publicação na Chrome Web Store / Edge Add-ons
 
+## 🤝 Contribuindo
+
+Contribuições são muito bem-vindas, de correções de digitação a novos recursos:
+
+- 🐛 [Relatar um bug](../../issues/new?template=bug_report.yml) — de preferência com o site em que aconteceu.
+- 💡 [Sugerir um recurso](../../issues/new?template=feature_request.yml)
+- 🌍 [Melhorar uma tradução](../../issues/new?template=translation.yml) ou abrir um PR direto em `scripts/i18n/`.
+- 🔧 Procure issues marcadas como [`good first issue`](../../issues?q=is%3Aopen+label%3A%22good+first+issue%22) e [`help wanted`](../../issues?q=is%3Aopen+label%3A%22help+wanted%22).
+
+Leia o [guia de contribuição](CONTRIBUTING.md) e o [código de conduta](CODE_OF_CONDUCT.md). Se o projeto te ajudou, deixe uma ⭐ — isso ajuda outras pessoas a encontrá-lo.
+
 ## ⚖️ Aviso
 
 Use com responsabilidade. Respeite os direitos autorais e as regras das plataformas e instituições que você usa.
 
 ## 📄 Licença
 
-[MIT](LICENSE)
+[MIT](LICENSE) — use, modifique e redistribua à vontade.
+
+<sub>Palavras-chave: allow copy, enable copy, enable right click, disable right click blocker, unlock copy paste, force paste, paste blocker bypass, auto typer, autotyper, typing simulator, human typing, type clipboard, chrome extension, edge extension, manifest v3, chatgpt, ai assistant, liberar cópia, colar à força, digitador automático, digitar texto letra por letra.</sub>

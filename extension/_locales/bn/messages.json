@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — কপি আনলক, জোর করে পেস্ট ও স্বয়ংক্রিয় টাইপিং"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "সুরক্ষিত সাইটে কপি, পেস্ট ও রাইট-ক্লিক আনলক করে। লেখা অক্ষরে অক্ষরে টাইপ করে এবং AI চ্যাটে পাঠায়।"
+ },
+ "cmdTypeDraft": {
+  "message": "বর্তমান লেখা সক্রিয় ঘরে টাইপ করুন"
+ },
+ "cmdTypeClipboard": {
+  "message": "ক্লিপবোর্ড টাইপ করুন (অক্ষরে অক্ষরে)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 জোর করে পেস্ট"
+ },
+ "cmdToggleUnlock": {
+  "message": "বর্তমান সাইটে কপি আনলক চালু/বন্ধ করুন"
+ },
+ "cmdCapture": {
+  "message": "📸 AI-এর জন্য অংশ ক্যাপচার"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 নির্বাচিত অংশ শেষ AI ট্যাবে পাঠান"
+ },
+ "cmdRepeat": {
+  "message": "⚡ শেষ কাজটি আবার করুন"
+ },
+ "cmdStop": {
+  "message": "⏹ টাইপিং থামান"
+ },
+ "cancel": {
+  "message": "বাতিল"
+ },
+ "save": {
+  "message": "সংরক্ষণ"
+ },
+ "edit": {
+  "message": "সম্পাদনা"
+ },
+ "delete": {
+  "message": "মুছুন"
+ },
+ "confirmDelete": {
+  "message": "এই আইটেমটি মুছবেন?"
+ },
+ "confirmReset": {
+  "message": "ডিফল্ট সেটিংস ফিরিয়ে আনবেন? এটি আর ফেরানো যাবে না।"
+ },
+ "captureHint": {
+  "message": "অংশ বাছতে টেনে আনুন · Esc বাতিল করে"
+ },
+ "captureCopyOnly": {
+  "message": "শুধু কপি"
+ },
+ "errAiBox": {
+  "message": "চ্যাট বক্স পাওয়া যায়নি। লেখা কপি হয়েছে — Ctrl+V দিয়ে পেস্ট করুন।"
+ },
+ "errBusy": {
+  "message": "টাইপিং ইতিমধ্যে চলছে।"
+ },
+ "errClipboardEmpty": {
+  "message": "ক্লিপবোর্ড খালি।"
+ },
+ "errCopyImage": {
+  "message": "ছবিটি কপি করা যায়নি।"
+ },
+ "errDebugger": {
+  "message": "নেটিভ মোড চালু হয়নি (এই ট্যাবে DevTools বন্ধ করুন)।"
+ },
+ "errEmpty": {
+  "message": "আগে লেখা লিখুন বা পেস্ট করুন।"
+ },
+ "errNoField": {
+  "message": "আগে একটি লেখার ঘরে ক্লিক করুন।"
+ },
+ "errNoImage": {
+  "message": "এখানে কোনো ছবি নেই।"
+ },
+ "errNoSelection": {
+  "message": "আগে লেখা নির্বাচন করুন।"
+ },
+ "errNotSupported": {
+  "message": "এই পৃষ্ঠা এক্সটেনশন অনুমতি দেয় না।"
+ },
+ "errNothingToCopy": {
+  "message": "এখানে কপি করার কিছু নেই।"
+ },
+ "menuAskAi": {
+  "message": "🤖 AI-কে জিজ্ঞাসা করুন"
+ },
+ "menuCapture": {
+  "message": "📸 AI-এর জন্য অংশ ক্যাপচার"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ ছবি কপি"
+ },
+ "menuCopyText": {
+  "message": "📄 লেখা কপি"
+ },
+ "menuForcePaste": {
+  "message": "📋 জোর করে পেস্ট"
+ },
+ "menuJustText": {
+  "message": "শুধু লেখা"
+ },
+ "menuLastAi": {
+  "message": "শেষ AI ট্যাব"
+ },
+ "menuRepeat": {
+  "message": "আবার করুন"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 নির্বাচিত অংশ স্নিপেট হিসেবে সংরক্ষণ"
+ },
+ "menuSettings": {
+  "message": "⚙️ সেটিংস"
+ },
+ "menuType": {
+  "message": "⌨️ টাইপ করুন"
+ },
+ "menuTypeClipboard": {
+  "message": "ক্লিপবোর্ড"
+ },
+ "menuTypeDraft": {
+  "message": "বর্তমান লেখা"
+ },
+ "menuUnlockSite": {
+  "message": "এই সাইটে কপি আনলক করুন"
+ },
+ "newlineSkip": {
+  "message": "এড়িয়ে যান"
+ },
+ "optAction": {
+  "message": "কাজ"
+ },
+ "optShortcut": {
+  "message": "শর্টকাট"
+ },
+ "optAddPrompt": {
+  "message": "নতুন প্রম্পট"
+ },
+ "optAddSite": {
+  "message": "যোগ করুন"
+ },
+ "optAi": {
+  "message": "AI চ্যাট"
+ },
+ "optAiHint": {
+  "message": "\"AI-কে জিজ্ঞাসা করুন\" ও ক্যাপচার মেনুতে কোন চ্যাট দেখাবে বেছে নিন। ক্রম বদলাতে টেনে আনুন।"
+ },
+ "optAiAutoSend": {
+  "message": "স্বয়ংক্রিয়ভাবে পাঠান"
+ },
+ "optAiAutoSendHint": {
+  "message": "বার্তা ভরার পর পাঠান চাপে।"
+ },
+ "optAiReuse": {
+  "message": "খোলা ট্যাব আবার ব্যবহার করুন"
+ },
+ "optAiReuseHint": {
+  "message": "নতুন না খুলে আগে থেকে খোলা চ্যাট ট্যাব ব্যবহার করে।"
+ },
+ "optBackup": {
+  "message": "ব্যাকআপ"
+ },
+ "optBackupHint": {
+  "message": "সেটিংস, সাইট, স্নিপেট ও প্রম্পট এক্সপোর্ট বা ইমপোর্ট করুন।"
+ },
+ "optCountdownHint": {
+  "message": "টাইপিং শুরুর আগে ঘরে ক্লিক করার সময়।"
+ },
+ "optEditShortcuts": {
+  "message": "শর্টকাট সম্পাদনা"
+ },
+ "optEngine": {
+  "message": "টাইপিং ইঞ্জিন"
+ },
+ "optEngineDom": {
+  "message": "সাধারণ"
+ },
+ "optEngineNative": {
+  "message": "নেটিভ"
+ },
+ "optEngineHint": {
+  "message": "<b>সাধারণ</b>: সিমুলেটেড ইভেন্ট, বেশিরভাগ সাইটে কাজ করে। <b>নেটিভ</b>: আসল কী-প্রেসের জন্য Chrome-এর ডিবাগিং প্রোটোকল ব্যবহার করে (isTrusted) — অ্যান্টি-বট যাচাই পেরোয়, তবে \"এই ব্রাউজার ডিবাগ করছে\" বার দেখায়।"
+ },
+ "optExport": {
+  "message": "এক্সপোর্ট"
+ },
+ "optGeneral": {
+  "message": "সাধারণ"
+ },
+ "optHumanizeHint": {
+  "message": "যতিচিহ্ন, স্পেসের পরে ও মাঝে মাঝে স্বাভাবিক বিরতি।"
+ },
+ "optImport": {
+  "message": "ইমপোর্ট"
+ },
+ "optImportFail": {
+  "message": "অবৈধ ফাইল।"
+ },
+ "optImportOk": {
+  "message": "ব্যাকআপ ইমপোর্ট হয়েছে!"
+ },
+ "optIndicator": {
+  "message": "অবস্থা নির্দেশক দেখান"
+ },
+ "optIndicatorHint": {
+  "message": "সাইটে কপি আনলক থাকলে নিচে বাঁয়ে সবুজ বিন্দু।"
+ },
+ "optIntervalHint": {
+  "message": "কী-প্রেসের মাঝে এলোমেলো বিলম্ব।"
+ },
+ "optMaster": {
+  "message": "সুরক্ষিত লেখা কপি করার অনুমতি দিন"
+ },
+ "optMasterHint": {
+  "message": "প্রধান বৈশিষ্ট্য: সুরক্ষিত সাইটে নির্বাচন, কপি, পেস্ট ও রাইট-ক্লিক ফিরিয়ে আনে। কিছু সাইটের আচরণ বদলাতে পারে — দরকার না হলে বন্ধ রাখুন।"
+ },
+ "optMenu": {
+  "message": "প্রসঙ্গ মেনু"
+ },
+ "optMenuAskAiHint": {
+  "message": "নির্বাচিত লেখা দ্রুত প্রম্পটসহ AI চ্যাটে পাঠায়।"
+ },
+ "optMenuCaptureHint": {
+  "message": "স্ক্রিনের একটি অংশ বাছুন, ছবি কপি করুন এবং AI-তে পাঠান।"
+ },
+ "optMenuCopyImageHint": {
+  "message": "সুরক্ষিত ছবি কপি করে (স্তর ও CSS পটভূমির নিচে থাকলেও)।"
+ },
+ "optMenuCopyTextHint": {
+  "message": "সাইট নষ্ট করে এমন স্ক্রিপ্ট না ঢুকিয়ে ক্লিক করা উপাদানের লেখা কপি করে।"
+ },
+ "optMenuForcePasteHint": {
+  "message": "পেস্ট আটকানো ঘরে পেস্ট করে (ইনপুট, টেক্সট এডিটর, Monaco/CodeMirror/Ace, Google Docs, iframe)। দৈনিক সীমা নেই।"
+ },
+ "optMenuRepeatHint": {
+  "message": "আপনার শেষ কাজ আবার করার আইটেম (AI + প্রম্পট বা জোর করে পেস্ট)।"
+ },
+ "optMenuSettingsHint": {
+  "message": "রাইট-ক্লিক মেনুতে এই পৃষ্ঠার শর্টকাট।"
+ },
+ "optMenuTypeHint": {
+  "message": "বর্তমান লেখা, ক্লিপবোর্ড বা স্নিপেট ঘরে টাইপ করে।"
+ },
+ "optMenuWhenOff": {
+  "message": "বন্ধ থাকলেও মেনু দেখান"
+ },
+ "optMenuWhenOffHint": {
+  "message": "প্রধান বৈশিষ্ট্য বন্ধ থাকলেও মেনু পাওয়া যায়।"
+ },
+ "optMode": {
+  "message": "কোথায় আনলক হবে"
+ },
+ "optModeHint": {
+  "message": "শুধু চিহ্নিত সাইটে বা সব জায়গায় (অচিহ্নিত ছাড়া)।"
+ },
+ "optModeSites": {
+  "message": "নির্বাচিত সাইট"
+ },
+ "optModeGlobal": {
+  "message": "সব সাইট"
+ },
+ "optNewPrompt": {
+  "message": "নতুন প্রম্পট"
+ },
+ "optNewlineHint": {
+  "message": "নতুন লাইন কীভাবে টাইপ হবে। যেসব চ্যাট Enter-এ পাঠায় সেখানে Shift+Enter ব্যবহার করুন।"
+ },
+ "optNoSites": {
+  "message": "এখনও কোনো নিয়ম নেই। যেকোনো সাইট আনলক করতে সেখানে পপআপ ব্যবহার করুন।"
+ },
+ "optNotSet": {
+  "message": "নির্ধারিত নয়"
+ },
+ "optOpenPopup": {
+  "message": "পপআপ খুলুন"
+ },
+ "optOverlay": {
+  "message": "অগ্রগতি প্যানেল"
+ },
+ "optOverlayHint": {
+  "message": "টাইপ করার সময় অগ্রগতি, বাকি সময়, বিরতি ও থামানো দেখায়।"
+ },
+ "optPrompts": {
+  "message": "দ্রুত প্রম্পট"
+ },
+ "optPromptsHint": {
+  "message": "নির্বাচিত লেখাকে ঘিরে রাখে। লেখার জায়গায় <code>{text}</code> ব্যবহার করুন। ক্রম বদলাতে টেনে আনুন।"
+ },
+ "optReset": {
+  "message": "ডিফল্ট ফিরিয়ে আনুন"
+ },
+ "optResetPrompts": {
+  "message": "ডিফল্ট প্রম্পট ফিরিয়ে আনুন"
+ },
+ "optSaved": {
+  "message": "সংরক্ষিত ✓"
+ },
+ "optShortcuts": {
+  "message": "শর্টকাট"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome সর্বোচ্চ ৪টি প্রস্তাবিত শর্টকাট দেয়; বাকিগুলো শর্টকাট পৃষ্ঠায় সেট করুন।"
+ },
+ "optSite": {
+  "message": "সাইট"
+ },
+ "optSites": {
+  "message": "সাইটসমূহ"
+ },
+ "optSitesHint": {
+  "message": "প্রতি সাইটের নিয়ম (সাবডোমেনেও প্রযোজ্য)।"
+ },
+ "optStats": {
+  "message": "পরিসংখ্যান"
+ },
+ "optStripIndent": {
+  "message": "ইন্ডেন্ট উপেক্ষা করুন"
+ },
+ "optStripIndentHint": {
+  "message": "লাইনের শুরুর স্পেস সরায় — যেসব কোড এডিটর নিজে ইন্ডেন্ট করে তাদের জন্য।"
+ },
+ "optTyping": {
+  "message": "টাইপিং"
+ },
+ "optTyposHint": {
+  "message": "মানুষের মতো পাশের কী চেপে Backspace দিয়ে ঠিক করার সম্ভাবনা।"
+ },
+ "optUnlockCss": {
+  "message": "জোর করে লেখা নির্বাচন"
+ },
+ "optUnlockCssHint": {
+  "message": "CSS user-select: none উপেক্ষা করে।"
+ },
+ "optUnlockPaste": {
+  "message": "পেস্ট আনলক করুন"
+ },
+ "optUnlockPasteHint": {
+  "message": "আনলক করা সাইটে Ctrl+V আটকাতে বাধা দেয়।"
+ },
+ "overlayCountdown": {
+  "message": "শুরু হচ্ছে…"
+ },
+ "overlayPause": {
+  "message": "বিরতি"
+ },
+ "overlayResume": {
+  "message": "চালিয়ে যান"
+ },
+ "overlayStop": {
+  "message": "থামান (Esc)"
+ },
+ "popupAggressive": {
+  "message": "আগ্রাসী মোড"
+ },
+ "popupAggressiveHint": {
+  "message": "একগুঁয়ে সাইটের জন্য। রিলোড দরকার।"
+ },
+ "popupCapture": {
+  "message": "AI-এর জন্য স্ন্যাপশট"
+ },
+ "popupChars": {
+  "message": "অক্ষর"
+ },
+ "popupCountdown": {
+  "message": "কাউন্টডাউন"
+ },
+ "popupCurrentSite": {
+  "message": "বর্তমান সাইট"
+ },
+ "popupDraftPlaceholder": {
+  "message": "টাইপ করার লেখা এখানে পেস্ট করুন… (টাইপ করতে Ctrl+Enter)"
+ },
+ "popupForcePaste": {
+  "message": "জোর করে পেস্ট"
+ },
+ "popupHumanize": {
+  "message": "মানুষের মতো"
+ },
+ "popupInterval": {
+  "message": "বিরতিকাল"
+ },
+ "popupMasterOff": {
+  "message": "সেটিংসে আনলক বন্ধ আছে।"
+ },
+ "popupNewline": {
+  "message": "নতুন লাইন"
+ },
+ "popupNoSite": {
+  "message": "অসমর্থিত পৃষ্ঠা"
+ },
+ "popupNoSnippets": {
+  "message": "এখনও কোনো স্নিপেট নেই। তৈরি করতে ＋ ক্লিক করুন।"
+ },
+ "popupReload": {
+  "message": "রিলোড"
+ },
+ "popupReloadNeeded": {
+  "message": "পুরোপুরি প্রয়োগ করতে পৃষ্ঠা রিলোড করুন।"
+ },
+ "popupSearch": {
+  "message": "স্নিপেট খুঁজুন…"
+ },
+ "popupSettings": {
+  "message": "সেটিংস"
+ },
+ "popupSnippetName": {
+  "message": "নাম"
+ },
+ "popupSnippetText": {
+  "message": "লেখা"
+ },
+ "popupSpeed": {
+  "message": "গতি"
+ },
+ "popupStop": {
+  "message": "থামান"
+ },
+ "popupTabSnippets": {
+  "message": "স্নিপেট"
+ },
+ "popupTabType": {
+  "message": "টাইপ করুন"
+ },
+ "popupTip": {
+  "message": "সাইটের ঘরে ক্লিক করুন, তারপর <b>টাইপ করুন</b>। শর্টকাট: <kbd>Ctrl+Shift+Y</kbd> টাইপ করে · <kbd>Alt+Shift+V</kbd> জোর করে পেস্ট · <kbd>Esc</kbd> থামায়।"
+ },
+ "popupType": {
+  "message": "টাইপ করুন"
+ },
+ "popupTypeClipboard": {
+  "message": "ক্লিপবোর্ড"
+ },
+ "popupTypeClipboardHint": {
+  "message": "ক্লিপবোর্ডের বিষয়বস্তু টাইপ করে"
+ },
+ "popupTypos": {
+  "message": "ভুল"
+ },
+ "popupUnlock": {
+  "message": "কপি আনলক করুন"
+ },
+ "popupUnlockHint": {
+  "message": "নির্বাচন, কপি, পেস্ট ও রাইট-ক্লিক।"
+ },
+ "popupUntitled": {
+  "message": "নামহীন"
+ },
+ "popupUseAsDraft": {
+  "message": "বর্তমান লেখা হিসেবে ব্যবহার করুন"
+ },
+ "popupVarsHint": {
+  "message": "চলক: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "কাস্টম"
+ },
+ "speedFast": {
+  "message": "দ্রুত"
+ },
+ "speedInstant": {
+  "message": "তাৎক্ষণিক"
+ },
+ "speedNormal": {
+  "message": "স্বাভাবিক"
+ },
+ "speedSlow": {
+  "message": "ধীর"
+ },
+ "statAsks": {
+  "message": "AI প্রশ্ন"
+ },
+ "statChars": {
+  "message": "টাইপ করা অক্ষর"
+ },
+ "statCopies": {
+  "message": "কপি"
+ },
+ "statPastes": {
+  "message": "জোর করে পেস্ট"
+ },
+ "statRuns": {
+  "message": "টাইপিং"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "বন্ধ"
+ },
+ "statusOn": {
+  "message": "চালু"
+ },
+ "statusStopped": {
+  "message": "টাইপিং থামানো হয়েছে।"
+ },
+ "toastCopied": {
+  "message": "কপি হয়েছে! ($1 অক্ষর)"
+ },
+ "toastImageCopied": {
+  "message": "ছবি কপি হয়েছে!"
+ },
+ "toastLocked": {
+  "message": "$1-এ কপি আবার আটকানো হয়েছে"
+ },
+ "toastSnippetSaved": {
+  "message": "স্নিপেট সংরক্ষিত!"
+ },
+ "toastUnlocked": {
+  "message": "$1-এ কপি আনলক হয়েছে"
+ },
+ "optLanguage": {
+  "message": "ভাষা"
+ },
+ "optLanguageHint": {
+  "message": "ডিফল্টভাবে ব্রাউজারের ভাষা অনুসরণ করে। সব ভাষা এক্সটেনশনে অন্তর্ভুক্ত (তাৎক্ষণিক পরিবর্তন, অফলাইনে কাজ করে)।"
+ },
+ "optLanguageAuto": {
+  "message": "স্বয়ংক্রিয় (ব্রাউজারের ভাষা)"
+ },
+ "promptQuizName": {
+  "message": "দ্রুত উত্তর (পরীক্ষা/কুইজ)"
+ },
+ "promptQuizText": {
+  "message": "একজন বিশেষজ্ঞের মতো আচরণ করো। আমাকে শুধু সঠিক ও সরাসরি উত্তর দাও। কোনো বাড়তি কথা বা দীর্ঘ ব্যাখ্যা নয়, শুধু সমাধান।\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "সংশোধন করে পেশাদার করুন"
+ },
+ "promptFixText": {
+  "message": "নিচের লেখার ব্যাকরণ ও বানান ভুল সংশোধন করো। তারপর মূল অর্থ ঠিক রেখে লেখাটি পেশাদার, স্বাভাবিক ও ভদ্র শোনায় এমনভাবে আবার লেখো:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "অনুবাদ করে সূক্ষ্মতা ব্যাখ্যা করুন"
+ },
+ "promptTranslateText": {
+  "message": "নিচের লেখাটি অনুবাদ করো। অনুবাদের পর মূল লেখার অপভাষা, বাগধারা বা সাংস্কৃতিক সূক্ষ্মতা সংক্ষেপে ব্যাখ্যা করো:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "৫ বছরের শিশুর মতো বুঝিয়ে দিন"
+ },
+ "promptEli5Text": {
+  "message": "এই ধারণাটি একজন নতুন শিক্ষার্থীর মতো খুব সহজভাবে বুঝিয়ে দাও। সম্ভব হলে দৈনন্দিন জীবনের উপমা ব্যবহার করো:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "বুলেট পয়েন্টে সারাংশ"
+ },
+ "promptSummaryText": {
+  "message": "নিচের লেখাটির মূল ধারণাগুলো তুলে ধরে ছোট বুলেট পয়েন্টে সারাংশ দাও:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Digitador+-এ স্বাগতম!"
+ },
+ "welcomeText": {
+  "message": "ব্যবহারের জন্য প্রস্তুত, ইতিমধ্যে আপনার ভাষায়। <b>1.</b> যেকোনো সাইটে পপআপ খুলুন এবং <b>কপি আনলক করুন</b> চালু করুন। <b>2.</b> একটি ঘরে ক্লিক করুন, লেখা উইন্ডোতে পেস্ট করুন এবং <b>টাইপ করুন</b> চাপুন। <b>3.</b> জোর করে পেস্টের জন্য <kbd>Alt+Shift+V</kbd>, কপি, টাইপ ও AI-কে প্রশ্ন করতে রাইট-ক্লিক।"
+ }
+}

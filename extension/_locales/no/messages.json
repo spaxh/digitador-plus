@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Lås opp kopiering, tving innliming og autoskriving"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Låser opp kopiering, innliming og høyreklikk på beskyttede sider. Skriver tekst bokstav for bokstav og sender til AI-chatter."
+ },
+ "cmdTypeDraft": {
+  "message": "Skriv gjeldende tekst i det markerte feltet"
+ },
+ "cmdTypeClipboard": {
+  "message": "Skriv utklippstavlen (bokstav for bokstav)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Tving innliming"
+ },
+ "cmdToggleUnlock": {
+  "message": "Slå kopiopplåsing på/av på gjeldende nettsted"
+ },
+ "cmdCapture": {
+  "message": "📸 Ta bilde av område for AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Send markeringen til siste AI-fane"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Gjenta siste handling"
+ },
+ "cmdStop": {
+  "message": "⏹ Stopp skrivingen"
+ },
+ "cancel": {
+  "message": "Avbryt"
+ },
+ "save": {
+  "message": "Lagre"
+ },
+ "edit": {
+  "message": "Rediger"
+ },
+ "delete": {
+  "message": "Slett"
+ },
+ "confirmDelete": {
+  "message": "Slette dette elementet?"
+ },
+ "confirmReset": {
+  "message": "Gjenopprette standardinnstillinger? Dette kan ikke angres."
+ },
+ "captureHint": {
+  "message": "Dra for å markere et område · Esc avbryter"
+ },
+ "captureCopyOnly": {
+  "message": "Bare kopier"
+ },
+ "errAiBox": {
+  "message": "Fant ikke chatfeltet. Teksten er kopiert — lim inn med Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Skriving pågår allerede."
+ },
+ "errClipboardEmpty": {
+  "message": "Utklippstavlen er tom."
+ },
+ "errCopyImage": {
+  "message": "Kunne ikke kopiere bildet."
+ },
+ "errDebugger": {
+  "message": "Kunne ikke starte innebygd modus (lukk DevTools i denne fanen)."
+ },
+ "errEmpty": {
+  "message": "Skriv eller lim inn en tekst først."
+ },
+ "errNoField": {
+  "message": "Klikk i et tekstfelt først."
+ },
+ "errNoImage": {
+  "message": "Fant ikke noe bilde her."
+ },
+ "errNoSelection": {
+  "message": "Marker en tekst først."
+ },
+ "errNotSupported": {
+  "message": "Denne siden tillater ikke utvidelser."
+ },
+ "errNothingToCopy": {
+  "message": "Ingenting å kopiere her."
+ },
+ "menuAskAi": {
+  "message": "🤖 Spør AI"
+ },
+ "menuCapture": {
+  "message": "📸 Ta bilde av område for AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Kopier bilde"
+ },
+ "menuCopyText": {
+  "message": "📄 Kopier tekst"
+ },
+ "menuForcePaste": {
+  "message": "📋 Tving innliming"
+ },
+ "menuJustText": {
+  "message": "Bare teksten"
+ },
+ "menuLastAi": {
+  "message": "Siste AI-fane"
+ },
+ "menuRepeat": {
+  "message": "Gjenta"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Lagre markering som snippet"
+ },
+ "menuSettings": {
+  "message": "⚙️ Innstillinger"
+ },
+ "menuType": {
+  "message": "⌨️ Skriv"
+ },
+ "menuTypeClipboard": {
+  "message": "Utklippstavle"
+ },
+ "menuTypeDraft": {
+  "message": "Gjeldende tekst"
+ },
+ "menuUnlockSite": {
+  "message": "Lås opp kopiering på dette nettstedet"
+ },
+ "newlineSkip": {
+  "message": "Ignorer"
+ },
+ "optAction": {
+  "message": "Handling"
+ },
+ "optShortcut": {
+  "message": "Snarvei"
+ },
+ "optAddPrompt": {
+  "message": "Ny prompt"
+ },
+ "optAddSite": {
+  "message": "Legg til"
+ },
+ "optAi": {
+  "message": "AI-chatter"
+ },
+ "optAiHint": {
+  "message": "Velg hvilke chatter som vises i «Spør AI» og bildemenyen. Dra for å endre rekkefølge."
+ },
+ "optAiAutoSend": {
+  "message": "Send automatisk"
+ },
+ "optAiAutoSendHint": {
+  "message": "Trykker på send når meldingen er fylt ut."
+ },
+ "optAiReuse": {
+  "message": "Gjenbruk åpen fane"
+ },
+ "optAiReuseHint": {
+  "message": "Bruker en allerede åpen chatfane i stedet for å åpne en ny."
+ },
+ "optBackup": {
+  "message": "Sikkerhetskopi"
+ },
+ "optBackupHint": {
+  "message": "Eksporter eller importer innstillinger, nettsteder, snippets og prompter."
+ },
+ "optCountdownHint": {
+  "message": "Tid til å klikke i feltet før skrivingen starter."
+ },
+ "optEditShortcuts": {
+  "message": "Rediger snarveier"
+ },
+ "optEngine": {
+  "message": "Skrivemotor"
+ },
+ "optEngineDom": {
+  "message": "Standard"
+ },
+ "optEngineNative": {
+  "message": "Innebygd"
+ },
+ "optEngineHint": {
+  "message": "<b>Standard</b>: simulerte hendelser, fungerer på de fleste nettsteder. <b>Innebygd</b>: bruker Chromes feilsøkingsprotokoll for å sende ekte tastetrykk (isTrusted) — består anti-bot-sjekker, men viser linjen «feilsøker denne nettleseren»."
+ },
+ "optExport": {
+  "message": "Eksporter"
+ },
+ "optGeneral": {
+  "message": "Generelt"
+ },
+ "optHumanizeHint": {
+  "message": "Naturlige pauser etter tegnsetting, mellomrom og av og til."
+ },
+ "optImport": {
+  "message": "Importer"
+ },
+ "optImportFail": {
+  "message": "Ugyldig fil."
+ },
+ "optImportOk": {
+  "message": "Sikkerhetskopien er importert!"
+ },
+ "optIndicator": {
+  "message": "Vis statusindikator"
+ },
+ "optIndicatorHint": {
+  "message": "Grønn prikk nede til venstre når kopiering er låst opp på siden."
+ },
+ "optIntervalHint": {
+  "message": "Tilfeldig forsinkelse mellom tastetrykk."
+ },
+ "optMaster": {
+  "message": "Tillat kopiering av beskyttet tekst"
+ },
+ "optMasterHint": {
+  "message": "Hovedfunksjon: aktiverer markering, kopiering, innliming og høyreklikk på nytt på beskyttede sider. Kan endre enkelte siders oppførsel — slå av hvis du ikke trenger den."
+ },
+ "optMenu": {
+  "message": "Hurtigmeny"
+ },
+ "optMenuAskAiHint": {
+  "message": "Sender markert tekst til en AI-chat med hurtigprompter."
+ },
+ "optMenuCaptureHint": {
+  "message": "Marker et område av skjermen, kopier bildet og send det til AI."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Kopierer beskyttede bilder (også bak lag og CSS-bakgrunner)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Kopierer teksten i elementet du klikket på, uten å legge inn skript som ødelegger siden."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Limer inn i felt som blokkerer innliming (inndatafelt, tekstredigerere, Monaco/CodeMirror/Ace, Google Dokumenter, iframes). Ingen daglig grense."
+ },
+ "optMenuRepeatHint": {
+  "message": "Element som gjentar siste handling (AI + prompt eller tvunget innliming)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Snarvei til denne siden i høyreklikkmenyen."
+ },
+ "optMenuTypeHint": {
+  "message": "Skriver gjeldende tekst, utklippstavlen eller et snippet i feltet."
+ },
+ "optMenuWhenOff": {
+  "message": "Vis menyen selv når den er slått av"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Holder menyen tilgjengelig selv når hovedfunksjonen er av."
+ },
+ "optMode": {
+  "message": "Hvor skal det låses opp"
+ },
+ "optModeHint": {
+  "message": "Bare på nettsteder du markerer, eller overalt (unntatt de uten markering)."
+ },
+ "optModeSites": {
+  "message": "Valgte nettsteder"
+ },
+ "optModeGlobal": {
+  "message": "Alle nettsteder"
+ },
+ "optNewPrompt": {
+  "message": "Ny prompt"
+ },
+ "optNewlineHint": {
+  "message": "Hvordan linjeskift skrives. Bruk Shift+Enter i chatter som sender med Enter."
+ },
+ "optNoSites": {
+  "message": "Ingen regler ennå. Bruk popup-vinduet på et nettsted for å låse det opp."
+ },
+ "optNotSet": {
+  "message": "Ikke angitt"
+ },
+ "optOpenPopup": {
+  "message": "Åpne popup-vinduet"
+ },
+ "optOverlay": {
+  "message": "Fremdriftspanel"
+ },
+ "optOverlayHint": {
+  "message": "Viser fremdrift, gjenstående tid, pause og stopp under skrivingen."
+ },
+ "optPrompts": {
+  "message": "Hurtigprompter"
+ },
+ "optPromptsHint": {
+  "message": "Omslutter den markerte teksten. Bruk <code>{text}</code> der teksten skal stå. Dra for å endre rekkefølge."
+ },
+ "optReset": {
+  "message": "Gjenopprett standard"
+ },
+ "optResetPrompts": {
+  "message": "Gjenopprett standardprompter"
+ },
+ "optSaved": {
+  "message": "Lagret ✓"
+ },
+ "optShortcuts": {
+  "message": "Snarveier"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome tillater maks 4 foreslåtte snarveier; angi resten på snarveisiden."
+ },
+ "optSite": {
+  "message": "Nettsted"
+ },
+ "optSites": {
+  "message": "Nettsteder"
+ },
+ "optSitesHint": {
+  "message": "Regler per nettsted (gjelder også underdomener)."
+ },
+ "optStats": {
+  "message": "Statistikk"
+ },
+ "optStripIndent": {
+  "message": "Ignorer innrykk"
+ },
+ "optStripIndentHint": {
+  "message": "Fjerner mellomrom i starten av linjer — for koderedigerere som rykker inn selv."
+ },
+ "optTyping": {
+  "message": "Skriving"
+ },
+ "optTyposHint": {
+  "message": "Sjanse for å treffe en nabotast og rette med Backspace, som et menneske."
+ },
+ "optUnlockCss": {
+  "message": "Tving tekstmarkering"
+ },
+ "optUnlockCssHint": {
+  "message": "Overstyrer CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Lås opp innliming"
+ },
+ "optUnlockPasteHint": {
+  "message": "Hindrer siden i å blokkere Ctrl+V på opplåste nettsteder."
+ },
+ "overlayCountdown": {
+  "message": "starter…"
+ },
+ "overlayPause": {
+  "message": "Pause"
+ },
+ "overlayResume": {
+  "message": "Fortsett"
+ },
+ "overlayStop": {
+  "message": "Stopp (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Aggressiv modus"
+ },
+ "popupAggressiveHint": {
+  "message": "For sta sider. Krever ny innlasting."
+ },
+ "popupCapture": {
+  "message": "AI-skjermbilde"
+ },
+ "popupChars": {
+  "message": "tegn"
+ },
+ "popupCountdown": {
+  "message": "Nedtelling"
+ },
+ "popupCurrentSite": {
+  "message": "Gjeldende nettsted"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Lim inn teksten som skal skrives her… (Ctrl+Enter for å skrive)"
+ },
+ "popupForcePaste": {
+  "message": "Tving innliming"
+ },
+ "popupHumanize": {
+  "message": "Menneskelig"
+ },
+ "popupInterval": {
+  "message": "Intervall"
+ },
+ "popupMasterOff": {
+  "message": "Opplåsing er slått av i innstillingene."
+ },
+ "popupNewline": {
+  "message": "Linjeskift"
+ },
+ "popupNoSite": {
+  "message": "Siden støttes ikke"
+ },
+ "popupNoSnippets": {
+  "message": "Ingen snippets ennå. Klikk på ＋ for å lage et."
+ },
+ "popupReload": {
+  "message": "Last inn på nytt"
+ },
+ "popupReloadNeeded": {
+  "message": "Last inn siden på nytt for å bruke fullt ut."
+ },
+ "popupSearch": {
+  "message": "Søk i snippets…"
+ },
+ "popupSettings": {
+  "message": "Innstillinger"
+ },
+ "popupSnippetName": {
+  "message": "Navn"
+ },
+ "popupSnippetText": {
+  "message": "Tekst"
+ },
+ "popupSpeed": {
+  "message": "Hastighet"
+ },
+ "popupStop": {
+  "message": "Stopp"
+ },
+ "popupTabSnippets": {
+  "message": "Snippets"
+ },
+ "popupTabType": {
+  "message": "Skriv"
+ },
+ "popupTip": {
+  "message": "Klikk i feltet på siden og deretter på <b>Skriv</b>. Snarveier: <kbd>Ctrl+Shift+Y</kbd> skriver · <kbd>Alt+Shift+V</kbd> tvinger innliming · <kbd>Esc</kbd> stopper."
+ },
+ "popupType": {
+  "message": "Skriv"
+ },
+ "popupTypeClipboard": {
+  "message": "Utklipp"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Skriver innholdet i utklippstavlen"
+ },
+ "popupTypos": {
+  "message": "Skrivefeil"
+ },
+ "popupUnlock": {
+  "message": "Lås opp kopiering"
+ },
+ "popupUnlockHint": {
+  "message": "Marker, kopier, lim inn og høyreklikk."
+ },
+ "popupUntitled": {
+  "message": "Uten navn"
+ },
+ "popupUseAsDraft": {
+  "message": "Bruk som gjeldende tekst"
+ },
+ "popupVarsHint": {
+  "message": "Variabler: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Egen"
+ },
+ "speedFast": {
+  "message": "Rask"
+ },
+ "speedInstant": {
+  "message": "Umiddelbar"
+ },
+ "speedNormal": {
+  "message": "Normal"
+ },
+ "speedSlow": {
+  "message": "Treg"
+ },
+ "statAsks": {
+  "message": "AI-spørsmål"
+ },
+ "statChars": {
+  "message": "skrevne tegn"
+ },
+ "statCopies": {
+  "message": "kopieringer"
+ },
+ "statPastes": {
+  "message": "tvungne innlimninger"
+ },
+ "statRuns": {
+  "message": "skriveøkter"
+ },
+ "statusMax": {
+  "message": "MAKS"
+ },
+ "statusOff": {
+  "message": "AV"
+ },
+ "statusOn": {
+  "message": "PÅ"
+ },
+ "statusStopped": {
+  "message": "Skrivingen er stoppet."
+ },
+ "toastCopied": {
+  "message": "Kopiert! ($1 tegn)"
+ },
+ "toastImageCopied": {
+  "message": "Bildet er kopiert!"
+ },
+ "toastLocked": {
+  "message": "Kopiering låst igjen på $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Snippet lagret!"
+ },
+ "toastUnlocked": {
+  "message": "Kopiering låst opp på $1"
+ },
+ "optLanguage": {
+  "message": "Språk"
+ },
+ "optLanguageHint": {
+  "message": "Følger nettleserens språk som standard. Alle språk følger med utvidelsen (bytt umiddelbart, fungerer uten nett)."
+ },
+ "optLanguageAuto": {
+  "message": "Automatisk (nettleserens språk)"
+ },
+ "promptQuizName": {
+  "message": "Raskt svar (prøve/quiz)"
+ },
+ "promptQuizText": {
+  "message": "Opptre som en ekspert. Gi meg BARE det riktige, direkte svaret. Ikke noe fyll, ingen lange forklaringer, bare løsningen.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Rett og gjør profesjonell"
+ },
+ "promptFixText": {
+  "message": "Rett grammatikk- og skrivefeil i teksten nedenfor. Skriv den deretter om slik at den høres profesjonell, naturlig og høflig ut, uten å endre meningen:\n\n«{text}»"
+ },
+ "promptTranslateName": {
+  "message": "Oversett og forklar nyanser"
+ },
+ "promptTranslateText": {
+  "message": "Oversett følgende tekst. Forklar etter oversettelsen kort slang, idiomer eller kulturelle nyanser i originalen:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Forklar som om jeg var 5"
+ },
+ "promptEli5Text": {
+  "message": "Forklar dette begrepet veldig enkelt, som for en nybegynner. Bruk en sammenligning fra hverdagen om mulig:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Oppsummer i punkter"
+ },
+ "promptSummaryText": {
+  "message": "Oppsummer teksten nedenfor i korte punkter og fremhev hovedpoengene:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Velkommen til Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Klar til bruk, allerede på ditt språk. <b>1.</b> Åpne popup-vinduet på et nettsted og slå på <b>Lås opp kopiering</b>. <b>2.</b> Klikk i et felt, lim inn teksten i popup-vinduet og trykk på <b>Skriv</b>. <b>3.</b> Bruk <kbd>Alt+Shift+V</kbd> for å tvinge innliming og høyreklikk for å kopiere, skrive og spørre AI."
+ }
+}

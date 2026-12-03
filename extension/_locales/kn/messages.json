@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — ನಕಲು ಅನ್‌ಲಾಕ್, ಬಲವಂತದ ಅಂಟಿಸುವಿಕೆ, ಸ್ವಯಂ ಟೈಪಿಂಗ್"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "ಸಂರಕ್ಷಿತ ಸೈಟ್‌ಗಳಲ್ಲಿ ನಕಲು, ಅಂಟಿಸು ಮತ್ತು ಬಲ-ಕ್ಲಿಕ್ ಅನ್‌ಲಾಕ್ ಮಾಡುತ್ತದೆ. ಪಠ್ಯವನ್ನು ಅಕ್ಷರ ಅಕ್ಷರವಾಗಿ ಟೈಪ್ ಮಾಡಿ AIಗೆ ಕಳುಹಿಸುತ್ತದೆ."
+ },
+ "cmdTypeDraft": {
+  "message": "ಪ್ರಸ್ತುತ ಪಠ್ಯವನ್ನು ಸಕ್ರಿಯ ಕ್ಷೇತ್ರದಲ್ಲಿ ಟೈಪ್ ಮಾಡಿ"
+ },
+ "cmdTypeClipboard": {
+  "message": "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಟೈಪ್ ಮಾಡಿ (ಅಕ್ಷರ ಅಕ್ಷರವಾಗಿ)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 ಬಲವಂತವಾಗಿ ಅಂಟಿಸಿ"
+ },
+ "cmdToggleUnlock": {
+  "message": "ಪ್ರಸ್ತುತ ಸೈಟ್‌ನಲ್ಲಿ ನಕಲು ಅನ್‌ಲಾಕ್ ಆನ್/ಆಫ್ ಮಾಡಿ"
+ },
+ "cmdCapture": {
+  "message": "📸 AIಗಾಗಿ ಪ್ರದೇಶ ಸೆರೆಹಿಡಿಯಿರಿ"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 ಆಯ್ಕೆಯನ್ನು ಕೊನೆಯ AI ಟ್ಯಾಬ್‌ಗೆ ಕಳುಹಿಸಿ"
+ },
+ "cmdRepeat": {
+  "message": "⚡ ಕೊನೆಯ ಕ್ರಿಯೆ ಪುನರಾವರ್ತಿಸಿ"
+ },
+ "cmdStop": {
+  "message": "⏹ ಟೈಪಿಂಗ್ ನಿಲ್ಲಿಸಿ"
+ },
+ "cancel": {
+  "message": "ರದ್ದುಮಾಡಿ"
+ },
+ "save": {
+  "message": "ಉಳಿಸಿ"
+ },
+ "edit": {
+  "message": "ಸಂಪಾದಿಸಿ"
+ },
+ "delete": {
+  "message": "ಅಳಿಸಿ"
+ },
+ "confirmDelete": {
+  "message": "ಈ ಐಟಂ ಅಳಿಸಬೇಕೇ?"
+ },
+ "confirmReset": {
+  "message": "ಡೀಫಾಲ್ಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಬೇಕೇ? ಇದನ್ನು ರದ್ದುಗೊಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+ },
+ "captureHint": {
+  "message": "ಪ್ರದೇಶ ಆಯ್ಕೆಗೆ ಎಳೆಯಿರಿ · Esc ರದ್ದುಗೊಳಿಸುತ್ತದೆ"
+ },
+ "captureCopyOnly": {
+  "message": "ನಕಲು ಮಾತ್ರ"
+ },
+ "errAiBox": {
+  "message": "ಚಾಟ್ ಬಾಕ್ಸ್ ಸಿಗಲಿಲ್ಲ. ಪಠ್ಯ ನಕಲಾಗಿದೆ — Ctrl+V ಮೂಲಕ ಅಂಟಿಸಿ."
+ },
+ "errBusy": {
+  "message": "ಟೈಪಿಂಗ್ ಈಗಾಗಲೇ ನಡೆಯುತ್ತಿದೆ."
+ },
+ "errClipboardEmpty": {
+  "message": "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಖಾಲಿಯಾಗಿದೆ."
+ },
+ "errCopyImage": {
+  "message": "ಚಿತ್ರವನ್ನು ನಕಲಿಸಲಾಗಲಿಲ್ಲ."
+ },
+ "errDebugger": {
+  "message": "ನೇಟಿವ್ ಮೋಡ್ ಪ್ರಾರಂಭವಾಗಲಿಲ್ಲ (ಈ ಟ್ಯಾಬ್‌ನಲ್ಲಿ DevTools ಮುಚ್ಚಿ)."
+ },
+ "errEmpty": {
+  "message": "ಮೊದಲು ಪಠ್ಯ ಬರೆಯಿರಿ ಅಥವಾ ಅಂಟಿಸಿ."
+ },
+ "errNoField": {
+  "message": "ಮೊದಲು ಪಠ್ಯ ಕ್ಷೇತ್ರದಲ್ಲಿ ಕ್ಲಿಕ್ ಮಾಡಿ."
+ },
+ "errNoImage": {
+  "message": "ಇಲ್ಲಿ ಚಿತ್ರವಿಲ್ಲ."
+ },
+ "errNoSelection": {
+  "message": "ಮೊದಲು ಪಠ್ಯ ಆಯ್ಕೆಮಾಡಿ."
+ },
+ "errNotSupported": {
+  "message": "ಈ ಪುಟ ವಿಸ್ತರಣೆಗಳನ್ನು ಅನುಮತಿಸುವುದಿಲ್ಲ."
+ },
+ "errNothingToCopy": {
+  "message": "ಇಲ್ಲಿ ನಕಲಿಸಲು ಏನೂ ಇಲ್ಲ."
+ },
+ "menuAskAi": {
+  "message": "🤖 AI ಅನ್ನು ಕೇಳಿ"
+ },
+ "menuCapture": {
+  "message": "📸 AIಗಾಗಿ ಪ್ರದೇಶ ಸೆರೆಹಿಡಿಯಿರಿ"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ ಚಿತ್ರ ನಕಲಿಸಿ"
+ },
+ "menuCopyText": {
+  "message": "📄 ಪಠ್ಯ ನಕಲಿಸಿ"
+ },
+ "menuForcePaste": {
+  "message": "📋 ಬಲವಂತವಾಗಿ ಅಂಟಿಸಿ"
+ },
+ "menuJustText": {
+  "message": "ಪಠ್ಯ ಮಾತ್ರ"
+ },
+ "menuLastAi": {
+  "message": "ಕೊನೆಯ AI ಟ್ಯಾಬ್"
+ },
+ "menuRepeat": {
+  "message": "ಪುನರಾವರ್ತಿಸಿ"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 ಆಯ್ಕೆಯನ್ನು ತುಣುಕಾಗಿ ಉಳಿಸಿ"
+ },
+ "menuSettings": {
+  "message": "⚙️ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+ },
+ "menuType": {
+  "message": "⌨️ ಟೈಪ್ ಮಾಡಿ"
+ },
+ "menuTypeClipboard": {
+  "message": "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್"
+ },
+ "menuTypeDraft": {
+  "message": "ಪ್ರಸ್ತುತ ಪಠ್ಯ"
+ },
+ "menuUnlockSite": {
+  "message": "ಈ ಸೈಟ್‌ನಲ್ಲಿ ನಕಲು ಅನ್‌ಲಾಕ್ ಮಾಡಿ"
+ },
+ "newlineSkip": {
+  "message": "ಬಿಟ್ಟುಬಿಡಿ"
+ },
+ "optAction": {
+  "message": "ಕ್ರಿಯೆ"
+ },
+ "optShortcut": {
+  "message": "ಶಾರ್ಟ್‌ಕಟ್"
+ },
+ "optAddPrompt": {
+  "message": "ಹೊಸ ಪ್ರಾಂಪ್ಟ್"
+ },
+ "optAddSite": {
+  "message": "ಸೇರಿಸಿ"
+ },
+ "optAi": {
+  "message": "AI ಚಾಟ್‌ಗಳು"
+ },
+ "optAiHint": {
+  "message": "\"AI ಅನ್ನು ಕೇಳಿ\" ಮತ್ತು ಸೆರೆಹಿಡಿಯುವ ಮೆನುವಿನಲ್ಲಿ ಯಾವ ಚಾಟ್‌ಗಳು ಕಾಣಬೇಕು ಎಂದು ಆಯ್ಕೆಮಾಡಿ. ಕ್ರಮ ಬದಲಿಸಲು ಎಳೆಯಿರಿ."
+ },
+ "optAiAutoSend": {
+  "message": "ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಕಳುಹಿಸಿ"
+ },
+ "optAiAutoSendHint": {
+  "message": "ಸಂದೇಶ ತುಂಬಿದ ನಂತರ ಕಳುಹಿಸು ಒತ್ತುತ್ತದೆ."
+ },
+ "optAiReuse": {
+  "message": "ತೆರೆದ ಟ್ಯಾಬ್ ಮರುಬಳಸಿ"
+ },
+ "optAiReuseHint": {
+  "message": "ಹೊಸದನ್ನು ತೆರೆಯುವ ಬದಲು ಈಗಾಗಲೇ ತೆರೆದ ಚಾಟ್ ಟ್ಯಾಬ್ ಬಳಸುತ್ತದೆ."
+ },
+ "optBackup": {
+  "message": "ಬ್ಯಾಕಪ್"
+ },
+ "optBackupHint": {
+  "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ಸೈಟ್‌ಗಳು, ತುಣುಕುಗಳು ಮತ್ತು ಪ್ರಾಂಪ್ಟ್‌ಗಳನ್ನು ರಫ್ತು ಅಥವಾ ಆಮದು ಮಾಡಿ."
+ },
+ "optCountdownHint": {
+  "message": "ಟೈಪಿಂಗ್ ಪ್ರಾರಂಭವಾಗುವ ಮೊದಲು ಕ್ಷೇತ್ರದಲ್ಲಿ ಕ್ಲಿಕ್ ಮಾಡಲು ಸಮಯ."
+ },
+ "optEditShortcuts": {
+  "message": "ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ಸಂಪಾದಿಸಿ"
+ },
+ "optEngine": {
+  "message": "ಟೈಪಿಂಗ್ ಎಂಜಿನ್"
+ },
+ "optEngineDom": {
+  "message": "ಪ್ರಮಾಣಿತ"
+ },
+ "optEngineNative": {
+  "message": "ನೇಟಿವ್"
+ },
+ "optEngineHint": {
+  "message": "<b>ಪ್ರಮಾಣಿತ</b>: ಅನುಕರಿಸಿದ ಈವೆಂಟ್‌ಗಳು, ಹೆಚ್ಚಿನ ಸೈಟ್‌ಗಳಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ. <b>ನೇಟಿವ್</b>: ನಿಜವಾದ ಕೀ ಒತ್ತುವಿಕೆಗಳಿಗೆ Chrome ಡೀಬಗ್ಗಿಂಗ್ ಪ್ರೋಟೋಕಾಲ್ ಬಳಸುತ್ತದೆ (isTrusted) — ಬಾಟ್-ವಿರೋಧಿ ಪರಿಶೀಲನೆಗಳನ್ನು ದಾಟುತ್ತದೆ, ಆದರೆ \"ಈ ಬ್ರೌಸರ್ ಅನ್ನು ಡೀಬಗ್ ಮಾಡುತ್ತಿದೆ\" ಪಟ್ಟಿ ತೋರಿಸುತ್ತದೆ."
+ },
+ "optExport": {
+  "message": "ರಫ್ತು"
+ },
+ "optGeneral": {
+  "message": "ಸಾಮಾನ್ಯ"
+ },
+ "optHumanizeHint": {
+  "message": "ವಿರಾಮ ಚಿಹ್ನೆ, ಸ್ಪೇಸ್ ನಂತರ ಮತ್ತು ಆಗಾಗ ಸಹಜ ವಿರಾಮಗಳು."
+ },
+ "optImport": {
+  "message": "ಆಮದು"
+ },
+ "optImportFail": {
+  "message": "ಅಮಾನ್ಯ ಫೈಲ್."
+ },
+ "optImportOk": {
+  "message": "ಬ್ಯಾಕಪ್ ಆಮದಾಗಿದೆ!"
+ },
+ "optIndicator": {
+  "message": "ಸ್ಥಿತಿ ಸೂಚಕ ತೋರಿಸಿ"
+ },
+ "optIndicatorHint": {
+  "message": "ಸೈಟ್‌ನಲ್ಲಿ ನಕಲು ಅನ್‌ಲಾಕ್ ಆಗಿರುವಾಗ ಕೆಳಗೆ ಎಡಭಾಗದಲ್ಲಿ ಹಸಿರು ಚುಕ್ಕೆ."
+ },
+ "optIntervalHint": {
+  "message": "ಕೀ ಒತ್ತುವಿಕೆಗಳ ನಡುವೆ ಯಾದೃಚ್ಛಿಕ ವಿಳಂಬ."
+ },
+ "optMaster": {
+  "message": "ಸಂರಕ್ಷಿತ ಪಠ್ಯ ನಕಲಿಸಲು ಅನುಮತಿಸಿ"
+ },
+ "optMasterHint": {
+  "message": "ಮುಖ್ಯ ವೈಶಿಷ್ಟ್ಯ: ಸಂರಕ್ಷಿತ ಸೈಟ್‌ಗಳಲ್ಲಿ ಆಯ್ಕೆ, ನಕಲು, ಅಂಟಿಸು ಮತ್ತು ಬಲ-ಕ್ಲಿಕ್ ಮರಳಿ ತರುತ್ತದೆ. ಕೆಲವು ಸೈಟ್‌ಗಳ ವರ್ತನೆ ಬದಲಾಗಬಹುದು — ಬೇಡವಾದರೆ ಆಫ್ ಮಾಡಿ."
+ },
+ "optMenu": {
+  "message": "ಸಂದರ್ಭ ಮೆನು"
+ },
+ "optMenuAskAiHint": {
+  "message": "ಆಯ್ಕೆಮಾಡಿದ ಪಠ್ಯವನ್ನು ತ್ವರಿತ ಪ್ರಾಂಪ್ಟ್‌ಗಳೊಂದಿಗೆ AI ಚಾಟ್‌ಗೆ ಕಳುಹಿಸುತ್ತದೆ."
+ },
+ "optMenuCaptureHint": {
+  "message": "ಪರದೆಯ ಪ್ರದೇಶ ಆಯ್ಕೆಮಾಡಿ, ಚಿತ್ರ ನಕಲಿಸಿ ಮತ್ತು AIಗೆ ಕಳುಹಿಸಿ."
+ },
+ "optMenuCopyImageHint": {
+  "message": "ಸಂರಕ್ಷಿತ ಚಿತ್ರಗಳನ್ನು ನಕಲಿಸುತ್ತದೆ (ಪದರಗಳು ಮತ್ತು CSS ಹಿನ್ನೆಲೆಗಳ ಕೆಳಗಿದ್ದರೂ)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "ಸೈಟ್ ಕೆಡಿಸುವ ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳನ್ನು ಸೇರಿಸದೆ ಕ್ಲಿಕ್ ಮಾಡಿದ ಅಂಶದ ಪಠ್ಯ ನಕಲಿಸುತ್ತದೆ."
+ },
+ "optMenuForcePasteHint": {
+  "message": "ಅಂಟಿಸುವಿಕೆ ತಡೆಯುವ ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ಅಂಟಿಸುತ್ತದೆ (ಇನ್‌ಪುಟ್‌ಗಳು, ಪಠ್ಯ ಸಂಪಾದಕಗಳು, Monaco/CodeMirror/Ace, Google Docs, iframe). ದೈನಂದಿನ ಮಿತಿ ಇಲ್ಲ."
+ },
+ "optMenuRepeatHint": {
+  "message": "ನಿಮ್ಮ ಕೊನೆಯ ಕ್ರಿಯೆ ಪುನರಾವರ್ತಿಸುವ ಐಟಂ (AI + ಪ್ರಾಂಪ್ಟ್ ಅಥವಾ ಬಲವಂತದ ಅಂಟಿಸುವಿಕೆ)."
+ },
+ "optMenuSettingsHint": {
+  "message": "ಬಲ-ಕ್ಲಿಕ್ ಮೆನುವಿನಲ್ಲಿ ಈ ಪುಟಕ್ಕೆ ಶಾರ್ಟ್‌ಕಟ್."
+ },
+ "optMenuTypeHint": {
+  "message": "ಪ್ರಸ್ತುತ ಪಠ್ಯ, ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ಅಥವಾ ತುಣುಕನ್ನು ಕ್ಷೇತ್ರದಲ್ಲಿ ಟೈಪ್ ಮಾಡುತ್ತದೆ."
+ },
+ "optMenuWhenOff": {
+  "message": "ಆಫ್ ಇದ್ದರೂ ಮೆನು ತೋರಿಸಿ"
+ },
+ "optMenuWhenOffHint": {
+  "message": "ಮುಖ್ಯ ವೈಶಿಷ್ಟ್ಯ ಆಫ್ ಇದ್ದರೂ ಮೆನು ಲಭ್ಯವಿರುತ್ತದೆ."
+ },
+ "optMode": {
+  "message": "ಎಲ್ಲಿ ಅನ್‌ಲಾಕ್ ಮಾಡಬೇಕು"
+ },
+ "optModeHint": {
+  "message": "ಗುರುತಿಸಿದ ಸೈಟ್‌ಗಳಲ್ಲಿ ಮಾತ್ರ ಅಥವಾ ಎಲ್ಲೆಡೆ (ಗುರುತು ತೆಗೆದವು ಹೊರತುಪಡಿಸಿ)."
+ },
+ "optModeSites": {
+  "message": "ಆಯ್ಕೆಮಾಡಿದ ಸೈಟ್‌ಗಳು"
+ },
+ "optModeGlobal": {
+  "message": "ಎಲ್ಲಾ ಸೈಟ್‌ಗಳು"
+ },
+ "optNewPrompt": {
+  "message": "ಹೊಸ ಪ್ರಾಂಪ್ಟ್"
+ },
+ "optNewlineHint": {
+  "message": "ಹೊಸ ಸಾಲುಗಳನ್ನು ಹೇಗೆ ಟೈಪ್ ಮಾಡಬೇಕು. Enter ನಿಂದ ಕಳುಹಿಸುವ ಚಾಟ್‌ಗಳಲ್ಲಿ Shift+Enter ಬಳಸಿ."
+ },
+ "optNoSites": {
+  "message": "ಇನ್ನೂ ನಿಯಮಗಳಿಲ್ಲ. ಯಾವುದೇ ಸೈಟ್ ಅನ್‌ಲಾಕ್ ಮಾಡಲು ಅಲ್ಲಿ ಪಾಪ್‌ಅಪ್ ಬಳಸಿ."
+ },
+ "optNotSet": {
+  "message": "ಹೊಂದಿಸಿಲ್ಲ"
+ },
+ "optOpenPopup": {
+  "message": "ಪಾಪ್‌ಅಪ್ ತೆರೆಯಿರಿ"
+ },
+ "optOverlay": {
+  "message": "ಪ್ರಗತಿ ಫಲಕ"
+ },
+ "optOverlayHint": {
+  "message": "ಟೈಪ್ ಮಾಡುವಾಗ ಪ್ರಗತಿ, ಉಳಿದ ಸಮಯ, ವಿರಾಮ ಮತ್ತು ನಿಲ್ಲಿಸು ತೋರಿಸುತ್ತದೆ."
+ },
+ "optPrompts": {
+  "message": "ತ್ವರಿತ ಪ್ರಾಂಪ್ಟ್‌ಗಳು"
+ },
+ "optPromptsHint": {
+  "message": "ಆಯ್ಕೆಮಾಡಿದ ಪಠ್ಯವನ್ನು ಸುತ್ತುವರಿಯುತ್ತವೆ. ಪಠ್ಯದ ಸ್ಥಳದಲ್ಲಿ <code>{text}</code> ಬಳಸಿ. ಕ್ರಮ ಬದಲಿಸಲು ಎಳೆಯಿರಿ."
+ },
+ "optReset": {
+  "message": "ಡೀಫಾಲ್ಟ್ ಮರುಸ್ಥಾಪಿಸಿ"
+ },
+ "optResetPrompts": {
+  "message": "ಡೀಫಾಲ್ಟ್ ಪ್ರಾಂಪ್ಟ್‌ಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ"
+ },
+ "optSaved": {
+  "message": "ಉಳಿಸಲಾಗಿದೆ ✓"
+ },
+ "optShortcuts": {
+  "message": "ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome ಗರಿಷ್ಠ 4 ಸೂಚಿತ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ಅನುಮತಿಸುತ್ತದೆ; ಉಳಿದವನ್ನು ಶಾರ್ಟ್‌ಕಟ್ ಪುಟದಲ್ಲಿ ಹೊಂದಿಸಿ."
+ },
+ "optSite": {
+  "message": "ಸೈಟ್"
+ },
+ "optSites": {
+  "message": "ಸೈಟ್‌ಗಳು"
+ },
+ "optSitesHint": {
+  "message": "ಪ್ರತಿ ಸೈಟ್ ನಿಯಮಗಳು (ಉಪಡೊಮೇನ್‌ಗಳಿಗೂ ಅನ್ವಯ)."
+ },
+ "optStats": {
+  "message": "ಅಂಕಿಅಂಶಗಳು"
+ },
+ "optStripIndent": {
+  "message": "ಇಂಡೆಂಟ್ ನಿರ್ಲಕ್ಷಿಸಿ"
+ },
+ "optStripIndentHint": {
+  "message": "ಸಾಲುಗಳ ಆರಂಭದ ಸ್ಪೇಸ್ ತೆಗೆದುಹಾಕುತ್ತದೆ — ತಾವಾಗಿ ಇಂಡೆಂಟ್ ಮಾಡುವ ಕೋಡ್ ಸಂಪಾದಕಗಳಿಗೆ."
+ },
+ "optTyping": {
+  "message": "ಟೈಪಿಂಗ್"
+ },
+ "optTyposHint": {
+  "message": "ಮನುಷ್ಯನಂತೆ ಪಕ್ಕದ ಕೀ ಒತ್ತಿ Backspace ನಿಂದ ಸರಿಪಡಿಸುವ ಸಾಧ್ಯತೆ."
+ },
+ "optUnlockCss": {
+  "message": "ಪಠ್ಯ ಆಯ್ಕೆಯನ್ನು ಬಲವಂತಗೊಳಿಸಿ"
+ },
+ "optUnlockCssHint": {
+  "message": "CSS user-select: none ಅನ್ನು ಅತಿಕ್ರಮಿಸುತ್ತದೆ."
+ },
+ "optUnlockPaste": {
+  "message": "ಅಂಟಿಸುವಿಕೆ ಅನ್‌ಲಾಕ್ ಮಾಡಿ"
+ },
+ "optUnlockPasteHint": {
+  "message": "ಅನ್‌ಲಾಕ್ ಮಾಡಿದ ಸೈಟ್‌ಗಳಲ್ಲಿ Ctrl+V ತಡೆಯದಂತೆ ಸೈಟ್ ಅನ್ನು ತಡೆಯುತ್ತದೆ."
+ },
+ "overlayCountdown": {
+  "message": "ಪ್ರಾರಂಭವಾಗುತ್ತಿದೆ…"
+ },
+ "overlayPause": {
+  "message": "ವಿರಾಮ"
+ },
+ "overlayResume": {
+  "message": "ಮುಂದುವರಿಸಿ"
+ },
+ "overlayStop": {
+  "message": "ನಿಲ್ಲಿಸಿ (Esc)"
+ },
+ "popupAggressive": {
+  "message": "ಆಕ್ರಮಣಕಾರಿ ಮೋಡ್"
+ },
+ "popupAggressiveHint": {
+  "message": "ಹಠಮಾರಿ ಸೈಟ್‌ಗಳಿಗೆ. ಮರುಲೋಡ್ ಅಗತ್ಯ."
+ },
+ "popupCapture": {
+  "message": "AIಗಾಗಿ ಸ್ನ್ಯಾಪ್‌ಶಾಟ್"
+ },
+ "popupChars": {
+  "message": "ಅಕ್ಷರಗಳು"
+ },
+ "popupCountdown": {
+  "message": "ಕೌಂಟ್‌ಡೌನ್"
+ },
+ "popupCurrentSite": {
+  "message": "ಪ್ರಸ್ತುತ ಸೈಟ್"
+ },
+ "popupDraftPlaceholder": {
+  "message": "ಟೈಪ್ ಮಾಡಬೇಕಾದ ಪಠ್ಯವನ್ನು ಇಲ್ಲಿ ಅಂಟಿಸಿ… (ಟೈಪ್ ಮಾಡಲು Ctrl+Enter)"
+ },
+ "popupForcePaste": {
+  "message": "ಬಲವಂತವಾಗಿ ಅಂಟಿಸಿ"
+ },
+ "popupHumanize": {
+  "message": "ಮನುಷ್ಯನಂತೆ"
+ },
+ "popupInterval": {
+  "message": "ಮಧ್ಯಂತರ"
+ },
+ "popupMasterOff": {
+  "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಅನ್‌ಲಾಕ್ ಆಫ್ ಆಗಿದೆ."
+ },
+ "popupNewline": {
+  "message": "ಹೊಸ ಸಾಲು"
+ },
+ "popupNoSite": {
+  "message": "ಬೆಂಬಲವಿಲ್ಲದ ಪುಟ"
+ },
+ "popupNoSnippets": {
+  "message": "ಇನ್ನೂ ತುಣುಕುಗಳಿಲ್ಲ. ರಚಿಸಲು ＋ ಕ್ಲಿಕ್ ಮಾಡಿ."
+ },
+ "popupReload": {
+  "message": "ಮರುಲೋಡ್"
+ },
+ "popupReloadNeeded": {
+  "message": "ಪೂರ್ಣವಾಗಿ ಅನ್ವಯಿಸಲು ಪುಟ ಮರುಲೋಡ್ ಮಾಡಿ."
+ },
+ "popupSearch": {
+  "message": "ತುಣುಕುಗಳನ್ನು ಹುಡುಕಿ…"
+ },
+ "popupSettings": {
+  "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+ },
+ "popupSnippetName": {
+  "message": "ಹೆಸರು"
+ },
+ "popupSnippetText": {
+  "message": "ಪಠ್ಯ"
+ },
+ "popupSpeed": {
+  "message": "ವೇಗ"
+ },
+ "popupStop": {
+  "message": "ನಿಲ್ಲಿಸಿ"
+ },
+ "popupTabSnippets": {
+  "message": "ತುಣುಕುಗಳು"
+ },
+ "popupTabType": {
+  "message": "ಟೈಪ್ ಮಾಡಿ"
+ },
+ "popupTip": {
+  "message": "ಸೈಟ್‌ನ ಕ್ಷೇತ್ರದಲ್ಲಿ ಕ್ಲಿಕ್ ಮಾಡಿ, ನಂತರ <b>ಟೈಪ್ ಮಾಡಿ</b>. ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು: <kbd>Ctrl+Shift+Y</kbd> ಟೈಪ್ · <kbd>Alt+Shift+V</kbd> ಬಲವಂತದ ಅಂಟಿಸುವಿಕೆ · <kbd>Esc</kbd> ನಿಲ್ಲಿಸು."
+ },
+ "popupType": {
+  "message": "ಟೈಪ್ ಮಾಡಿ"
+ },
+ "popupTypeClipboard": {
+  "message": "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್"
+ },
+ "popupTypeClipboardHint": {
+  "message": "ಕ್ಲಿಪ್‌ಬೋರ್ಡ್ ವಿಷಯ ಟೈಪ್ ಮಾಡುತ್ತದೆ"
+ },
+ "popupTypos": {
+  "message": "ತಪ್ಪುಗಳು"
+ },
+ "popupUnlock": {
+  "message": "ನಕಲು ಅನ್‌ಲಾಕ್ ಮಾಡಿ"
+ },
+ "popupUnlockHint": {
+  "message": "ಆಯ್ಕೆ, ನಕಲು, ಅಂಟಿಸು ಮತ್ತು ಬಲ-ಕ್ಲಿಕ್."
+ },
+ "popupUntitled": {
+  "message": "ಹೆಸರಿಲ್ಲ"
+ },
+ "popupUseAsDraft": {
+  "message": "ಪ್ರಸ್ತುತ ಪಠ್ಯವಾಗಿ ಬಳಸಿ"
+ },
+ "popupVarsHint": {
+  "message": "ಚರಗಳು: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "ಕಸ್ಟಮ್"
+ },
+ "speedFast": {
+  "message": "ವೇಗ"
+ },
+ "speedInstant": {
+  "message": "ತಕ್ಷಣ"
+ },
+ "speedNormal": {
+  "message": "ಸಾಮಾನ್ಯ"
+ },
+ "speedSlow": {
+  "message": "ನಿಧಾನ"
+ },
+ "statAsks": {
+  "message": "AI ಪ್ರಶ್ನೆಗಳು"
+ },
+ "statChars": {
+  "message": "ಟೈಪ್ ಮಾಡಿದ ಅಕ್ಷರಗಳು"
+ },
+ "statCopies": {
+  "message": "ನಕಲುಗಳು"
+ },
+ "statPastes": {
+  "message": "ಬಲವಂತದ ಅಂಟಿಸುವಿಕೆಗಳು"
+ },
+ "statRuns": {
+  "message": "ಟೈಪಿಂಗ್‌ಗಳು"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "ಆಫ್"
+ },
+ "statusOn": {
+  "message": "ಆನ್"
+ },
+ "statusStopped": {
+  "message": "ಟೈಪಿಂಗ್ ನಿಲ್ಲಿಸಲಾಗಿದೆ."
+ },
+ "toastCopied": {
+  "message": "ನಕಲಾಗಿದೆ! ($1 ಅಕ್ಷರಗಳು)"
+ },
+ "toastImageCopied": {
+  "message": "ಚಿತ್ರ ನಕಲಾಗಿದೆ!"
+ },
+ "toastLocked": {
+  "message": "$1 ನಲ್ಲಿ ನಕಲು ಮತ್ತೆ ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ"
+ },
+ "toastSnippetSaved": {
+  "message": "ತುಣುಕು ಉಳಿಸಲಾಗಿದೆ!"
+ },
+ "toastUnlocked": {
+  "message": "$1 ನಲ್ಲಿ ನಕಲು ಅನ್‌ಲಾಕ್ ಆಗಿದೆ"
+ },
+ "optLanguage": {
+  "message": "ಭಾಷೆ"
+ },
+ "optLanguageHint": {
+  "message": "ಡೀಫಾಲ್ಟ್ ಆಗಿ ಬ್ರೌಸರ್ ಭಾಷೆ ಅನುಸರಿಸುತ್ತದೆ. ಎಲ್ಲಾ ಭಾಷೆಗಳು ವಿಸ್ತರಣೆಯಲ್ಲಿ ಸೇರಿವೆ (ತಕ್ಷಣ ಬದಲಾವಣೆ, ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ)."
+ },
+ "optLanguageAuto": {
+  "message": "ಸ್ವಯಂಚಾಲಿತ (ಬ್ರೌಸರ್ ಭಾಷೆ)"
+ },
+ "promptQuizName": {
+  "message": "ತ್ವರಿತ ಉತ್ತರ (ಪರೀಕ್ಷೆ/ಕ್ವಿಜ್)"
+ },
+ "promptQuizText": {
+  "message": "ತಜ್ಞನಂತೆ ವರ್ತಿಸು. ನನಗೆ ಸರಿಯಾದ ಮತ್ತು ನೇರ ಉತ್ತರವನ್ನು ಮಾತ್ರ ನೀಡು. ಸುತ್ತುಬಳಸು ಮತ್ತು ದೀರ್ಘ ವಿವರಣೆ ಬೇಡ, ಪರಿಹಾರ ಮಾತ್ರ.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "ಸರಿಪಡಿಸಿ ವೃತ್ತಿಪರಗೊಳಿಸಿ"
+ },
+ "promptFixText": {
+  "message": "ಕೆಳಗಿನ ಪಠ್ಯದ ವ್ಯಾಕರಣ ಮತ್ತು ಕಾಗುಣಿತ ದೋಷಗಳನ್ನು ಸರಿಪಡಿಸು. ನಂತರ ಮೂಲ ಅರ್ಥ ಉಳಿಸಿಕೊಂಡು ಅದು ವೃತ್ತಿಪರ, ಸಹಜ ಮತ್ತು ವಿನಯಪೂರ್ವಕವಾಗಿ ಕೇಳಿಸುವಂತೆ ಮತ್ತೆ ಬರೆ:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "ಅನುವಾದಿಸಿ ಸೂಕ್ಷ್ಮತೆಗಳನ್ನು ವಿವರಿಸಿ"
+ },
+ "promptTranslateText": {
+  "message": "ಕೆಳಗಿನ ಪಠ್ಯವನ್ನು ಅನುವಾದಿಸು. ಅನುವಾದದ ನಂತರ ಮೂಲದಲ್ಲಿನ ಆಡುಭಾಷೆ, ನುಡಿಗಟ್ಟುಗಳು ಅಥವಾ ಸಾಂಸ್ಕೃತಿಕ ಸೂಕ್ಷ್ಮತೆಗಳನ್ನು ಸಂಕ್ಷಿಪ್ತವಾಗಿ ವಿವರಿಸು:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "5 ವರ್ಷದ ಮಗುವಿಗೆ ಹೇಳುವಂತೆ ವಿವರಿಸಿ"
+ },
+ "promptEli5Text": {
+  "message": "ಈ ಪರಿಕಲ್ಪನೆಯನ್ನು ಆರಂಭಿಕರಿಗೆ ಅರ್ಥವಾಗುವಂತೆ ತುಂಬಾ ಸರಳವಾಗಿ ವಿವರಿಸು. ಸಾಧ್ಯವಾದರೆ ದಿನನಿತ್ಯದ ಜೀವನದ ಉಪಮೆ ಬಳಸು:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "ಅಂಶಗಳಲ್ಲಿ ಸಾರಾಂಶ"
+ },
+ "promptSummaryText": {
+  "message": "ಕೆಳಗಿನ ಪಠ್ಯವನ್ನು ಮುಖ್ಯ ವಿಚಾರಗಳನ್ನು ಎತ್ತಿ ತೋರಿಸುತ್ತಾ ಚಿಕ್ಕ ಅಂಶಗಳಲ್ಲಿ ಸಂಕ್ಷೇಪಿಸು:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Digitador+ ಗೆ ಸ್ವಾಗತ!"
+ },
+ "welcomeText": {
+  "message": "ಬಳಸಲು ಸಿದ್ಧ, ಈಗಾಗಲೇ ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ. <b>1.</b> ಯಾವುದೇ ಸೈಟ್‌ನಲ್ಲಿ ಪಾಪ್‌ಅಪ್ ತೆರೆದು <b>ನಕಲು ಅನ್‌ಲಾಕ್ ಮಾಡಿ</b> ಆನ್ ಮಾಡಿ. <b>2.</b> ಕ್ಷೇತ್ರದಲ್ಲಿ ಕ್ಲಿಕ್ ಮಾಡಿ, ಪಠ್ಯವನ್ನು ವಿಂಡೋದಲ್ಲಿ ಅಂಟಿಸಿ ಮತ್ತು <b>ಟೈಪ್ ಮಾಡಿ</b> ಒತ್ತಿ. <b>3.</b> ಬಲವಂತದ ಅಂಟಿಸುವಿಕೆಗೆ <kbd>Alt+Shift+V</kbd>, ನಕಲು, ಟೈಪ್ ಮತ್ತು AI ಪ್ರಶ್ನೆಗಳಿಗೆ ಬಲ-ಕ್ಲಿಕ್."
+ }
+}

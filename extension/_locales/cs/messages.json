@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Odemknutí kopírování, vynucené vložení a automatické psaní"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Odemyká kopírování, vkládání a pravé kliknutí na chráněných webech. Píše text písmeno po písmenu a posílá ho do AI chatů."
+ },
+ "cmdTypeDraft": {
+  "message": "Napsat aktuální text do aktivního pole"
+ },
+ "cmdTypeClipboard": {
+  "message": "Napsat obsah schránky (písmeno po písmenu)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Vynutit vložení"
+ },
+ "cmdToggleUnlock": {
+  "message": "Zapnout/vypnout odemknutí kopírování na aktuálním webu"
+ },
+ "cmdCapture": {
+  "message": "📸 Zachytit oblast pro AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Poslat výběr do poslední karty AI"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Zopakovat poslední akci"
+ },
+ "cmdStop": {
+  "message": "⏹ Zastavit psaní"
+ },
+ "cancel": {
+  "message": "Zrušit"
+ },
+ "save": {
+  "message": "Uložit"
+ },
+ "edit": {
+  "message": "Upravit"
+ },
+ "delete": {
+  "message": "Smazat"
+ },
+ "confirmDelete": {
+  "message": "Smazat tuto položku?"
+ },
+ "confirmReset": {
+  "message": "Obnovit výchozí nastavení? Tuto akci nelze vrátit."
+ },
+ "captureHint": {
+  "message": "Tažením vyberte oblast · Esc zruší"
+ },
+ "captureCopyOnly": {
+  "message": "Jen kopírovat"
+ },
+ "errAiBox": {
+  "message": "Pole chatu nebylo nalezeno. Text byl zkopírován — vložte ho pomocí Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Psaní už probíhá."
+ },
+ "errClipboardEmpty": {
+  "message": "Schránka je prázdná."
+ },
+ "errCopyImage": {
+  "message": "Obrázek nelze zkopírovat."
+ },
+ "errDebugger": {
+  "message": "Nativní režim nelze spustit (zavřete DevTools na této kartě)."
+ },
+ "errEmpty": {
+  "message": "Nejdřív napište nebo vložte text."
+ },
+ "errNoField": {
+  "message": "Nejdřív klikněte do textového pole."
+ },
+ "errNoImage": {
+  "message": "Zde nebyl nalezen žádný obrázek."
+ },
+ "errNoSelection": {
+  "message": "Nejdřív vyberte text."
+ },
+ "errNotSupported": {
+  "message": "Tato stránka nepovoluje rozšíření."
+ },
+ "errNothingToCopy": {
+  "message": "Není co kopírovat."
+ },
+ "menuAskAi": {
+  "message": "🤖 Zeptat se AI"
+ },
+ "menuCapture": {
+  "message": "📸 Zachytit oblast pro AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Kopírovat obrázek"
+ },
+ "menuCopyText": {
+  "message": "📄 Kopírovat text"
+ },
+ "menuForcePaste": {
+  "message": "📋 Vynutit vložení"
+ },
+ "menuJustText": {
+  "message": "Jen text"
+ },
+ "menuLastAi": {
+  "message": "Poslední karta AI"
+ },
+ "menuRepeat": {
+  "message": "Opakovat"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Uložit výběr jako snippet"
+ },
+ "menuSettings": {
+  "message": "⚙️ Nastavení"
+ },
+ "menuType": {
+  "message": "⌨️ Napsat"
+ },
+ "menuTypeClipboard": {
+  "message": "Schránka"
+ },
+ "menuTypeDraft": {
+  "message": "Aktuální text"
+ },
+ "menuUnlockSite": {
+  "message": "Odemknout kopírování na tomto webu"
+ },
+ "newlineSkip": {
+  "message": "Ignorovat"
+ },
+ "optAction": {
+  "message": "Akce"
+ },
+ "optShortcut": {
+  "message": "Zkratka"
+ },
+ "optAddPrompt": {
+  "message": "Nový prompt"
+ },
+ "optAddSite": {
+  "message": "Přidat"
+ },
+ "optAi": {
+  "message": "AI chaty"
+ },
+ "optAiHint": {
+  "message": "Vyberte, které chaty se zobrazí v „Zeptat se AI“ a v nabídce zachycení. Přetažením změníte pořadí."
+ },
+ "optAiAutoSend": {
+  "message": "Odesílat automaticky"
+ },
+ "optAiAutoSendHint": {
+  "message": "Po vyplnění zprávy stiskne odeslat."
+ },
+ "optAiReuse": {
+  "message": "Znovu použít otevřenou kartu"
+ },
+ "optAiReuseHint": {
+  "message": "Použije již otevřenou kartu chatu místo otevírání nové."
+ },
+ "optBackup": {
+  "message": "Záloha"
+ },
+ "optBackupHint": {
+  "message": "Export nebo import nastavení, webů, snippetů a promptů."
+ },
+ "optCountdownHint": {
+  "message": "Čas na kliknutí do pole před začátkem psaní."
+ },
+ "optEditShortcuts": {
+  "message": "Upravit zkratky"
+ },
+ "optEngine": {
+  "message": "Modul psaní"
+ },
+ "optEngineDom": {
+  "message": "Standardní"
+ },
+ "optEngineNative": {
+  "message": "Nativní"
+ },
+ "optEngineHint": {
+  "message": "<b>Standardní</b>: simulované události, funguje na většině webů. <b>Nativní</b>: používá ladicí protokol Chromu k posílání skutečných stisků kláves (isTrusted) — projde antibotovými kontrolami, ale zobrazí lištu „ladí tento prohlížeč“."
+ },
+ "optExport": {
+  "message": "Exportovat"
+ },
+ "optGeneral": {
+  "message": "Obecné"
+ },
+ "optHumanizeHint": {
+  "message": "Přirozené pauzy po interpunkci, mezerách a občas."
+ },
+ "optImport": {
+  "message": "Importovat"
+ },
+ "optImportFail": {
+  "message": "Neplatný soubor."
+ },
+ "optImportOk": {
+  "message": "Záloha importována!"
+ },
+ "optIndicator": {
+  "message": "Zobrazit indikátor stavu"
+ },
+ "optIndicatorHint": {
+  "message": "Zelená tečka vlevo dole, když je kopírování na webu odemčené."
+ },
+ "optIntervalHint": {
+  "message": "Náhodná prodleva mezi stisky kláves."
+ },
+ "optMaster": {
+  "message": "Povolit kopírování chráněného textu"
+ },
+ "optMasterHint": {
+  "message": "Hlavní funkce: obnoví výběr, kopírování, vkládání a pravé kliknutí na chráněných webech. Může ovlivnit chování některých webů — pokud ji nepotřebujete, vypněte ji."
+ },
+ "optMenu": {
+  "message": "Kontextová nabídka"
+ },
+ "optMenuAskAiHint": {
+  "message": "Pošle vybraný text do AI chatu s rychlými prompty."
+ },
+ "optMenuCaptureHint": {
+  "message": "Vyberte oblast obrazovky, zkopírujte obrázek a pošlete ho AI."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Kopíruje chráněné obrázky (i za vrstvami a CSS pozadími)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Zkopíruje text kliknutého prvku bez vkládání skriptů, které rozbíjejí web."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Vkládá do polí, která vkládání blokují (vstupní pole, editory formátovaného textu, Monaco/CodeMirror/Ace, Google Dokumenty, iframe). Bez denního limitu."
+ },
+ "optMenuRepeatHint": {
+  "message": "Položka, která zopakuje vaši poslední akci (AI + prompt nebo vynucené vložení)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Zkratka na tuto stránku v nabídce pravého kliknutí."
+ },
+ "optMenuTypeHint": {
+  "message": "Napíše aktuální text, schránku nebo snippet do pole."
+ },
+ "optMenuWhenOff": {
+  "message": "Zobrazit nabídku i po vypnutí"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Ponechá nabídku dostupnou, i když je hlavní funkce vypnutá."
+ },
+ "optMode": {
+  "message": "Kde odemknout"
+ },
+ "optModeHint": {
+  "message": "Jen na webech, které označíte, nebo všude (kromě odznačených)."
+ },
+ "optModeSites": {
+  "message": "Vybrané weby"
+ },
+ "optModeGlobal": {
+  "message": "Všechny weby"
+ },
+ "optNewPrompt": {
+  "message": "Nový prompt"
+ },
+ "optNewlineHint": {
+  "message": "Jak psát zalomení řádku. V chatech, které odesílají Enterem, použijte Shift+Enter."
+ },
+ "optNoSites": {
+  "message": "Zatím žádná pravidla. Odemkněte libovolný web pomocí vyskakovacího okna."
+ },
+ "optNotSet": {
+  "message": "Nenastaveno"
+ },
+ "optOpenPopup": {
+  "message": "Otevřít vyskakovací okno"
+ },
+ "optOverlay": {
+  "message": "Panel průběhu"
+ },
+ "optOverlayHint": {
+  "message": "Během psaní zobrazuje průběh, zbývající čas, pozastavení a zastavení."
+ },
+ "optPrompts": {
+  "message": "Rychlé prompty"
+ },
+ "optPromptsHint": {
+  "message": "Obalí vybraný text. Na místo textu napište <code>{text}</code>. Přetažením změníte pořadí."
+ },
+ "optReset": {
+  "message": "Obnovit výchozí"
+ },
+ "optResetPrompts": {
+  "message": "Obnovit výchozí prompty"
+ },
+ "optSaved": {
+  "message": "Uloženo ✓"
+ },
+ "optShortcuts": {
+  "message": "Zkratky"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome povoluje nejvýše 4 navrhované zkratky; ostatní nastavte na stránce zkratek."
+ },
+ "optSite": {
+  "message": "Web"
+ },
+ "optSites": {
+  "message": "Weby"
+ },
+ "optSitesHint": {
+  "message": "Pravidla pro jednotlivé weby (platí i pro subdomény)."
+ },
+ "optStats": {
+  "message": "Statistiky"
+ },
+ "optStripIndent": {
+  "message": "Ignorovat odsazení"
+ },
+ "optStripIndentHint": {
+  "message": "Odstraní mezery na začátku řádků — pro editory kódu, které odsazují samy."
+ },
+ "optTyping": {
+  "message": "Psaní"
+ },
+ "optTyposHint": {
+  "message": "Pravděpodobnost stisku sousední klávesy a opravy klávesou Backspace, jako člověk."
+ },
+ "optUnlockCss": {
+  "message": "Vynutit výběr textu"
+ },
+ "optUnlockCssHint": {
+  "message": "Přepíše CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Odemknout vkládání"
+ },
+ "optUnlockPasteHint": {
+  "message": "Zabrání webu blokovat Ctrl+V na odemčených webech."
+ },
+ "overlayCountdown": {
+  "message": "spouštím…"
+ },
+ "overlayPause": {
+  "message": "Pozastavit"
+ },
+ "overlayResume": {
+  "message": "Pokračovat"
+ },
+ "overlayStop": {
+  "message": "Zastavit (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Agresivní režim"
+ },
+ "popupAggressiveHint": {
+  "message": "Pro tvrdohlavé weby. Vyžaduje znovunačtení."
+ },
+ "popupCapture": {
+  "message": "Snímek pro AI"
+ },
+ "popupChars": {
+  "message": "znaků"
+ },
+ "popupCountdown": {
+  "message": "Odpočet"
+ },
+ "popupCurrentSite": {
+  "message": "Aktuální web"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Sem vložte text k napsání… (Ctrl+Enter pro psaní)"
+ },
+ "popupForcePaste": {
+  "message": "Vynutit vložení"
+ },
+ "popupHumanize": {
+  "message": "Lidsky"
+ },
+ "popupInterval": {
+  "message": "Interval"
+ },
+ "popupMasterOff": {
+  "message": "Odemykání je v nastavení vypnuté."
+ },
+ "popupNewline": {
+  "message": "Zalomení řádku"
+ },
+ "popupNoSite": {
+  "message": "Nepodporovaná stránka"
+ },
+ "popupNoSnippets": {
+  "message": "Zatím žádné snippety. Klikněte na ＋ a vytvořte nový."
+ },
+ "popupReload": {
+  "message": "Načíst znovu"
+ },
+ "popupReloadNeeded": {
+  "message": "Načtěte stránku znovu, aby se vše projevilo."
+ },
+ "popupSearch": {
+  "message": "Hledat snippety…"
+ },
+ "popupSettings": {
+  "message": "Nastavení"
+ },
+ "popupSnippetName": {
+  "message": "Název"
+ },
+ "popupSnippetText": {
+  "message": "Text"
+ },
+ "popupSpeed": {
+  "message": "Rychlost"
+ },
+ "popupStop": {
+  "message": "Zastavit"
+ },
+ "popupTabSnippets": {
+  "message": "Snippety"
+ },
+ "popupTabType": {
+  "message": "Psaní"
+ },
+ "popupTip": {
+  "message": "Klikněte do pole na webu a pak na <b>Napsat</b>. Zkratky: <kbd>Ctrl+Shift+Y</kbd> píše · <kbd>Alt+Shift+V</kbd> vynutí vložení · <kbd>Esc</kbd> zastaví."
+ },
+ "popupType": {
+  "message": "Napsat"
+ },
+ "popupTypeClipboard": {
+  "message": "Schránka"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Napíše obsah schránky"
+ },
+ "popupTypos": {
+  "message": "Překlepy"
+ },
+ "popupUnlock": {
+  "message": "Odemknout kopírování"
+ },
+ "popupUnlockHint": {
+  "message": "Výběr, kopírování, vkládání a pravé kliknutí."
+ },
+ "popupUntitled": {
+  "message": "Bez názvu"
+ },
+ "popupUseAsDraft": {
+  "message": "Použít jako aktuální text"
+ },
+ "popupVarsHint": {
+  "message": "Proměnné: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Vlastní"
+ },
+ "speedFast": {
+  "message": "Rychle"
+ },
+ "speedInstant": {
+  "message": "Okamžitě"
+ },
+ "speedNormal": {
+  "message": "Normálně"
+ },
+ "speedSlow": {
+  "message": "Pomalu"
+ },
+ "statAsks": {
+  "message": "dotazů na AI"
+ },
+ "statChars": {
+  "message": "napsaných znaků"
+ },
+ "statCopies": {
+  "message": "kopírování"
+ },
+ "statPastes": {
+  "message": "vynucených vložení"
+ },
+ "statRuns": {
+  "message": "psaní"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "VYP"
+ },
+ "statusOn": {
+  "message": "ZAP"
+ },
+ "statusStopped": {
+  "message": "Psaní zastaveno."
+ },
+ "toastCopied": {
+  "message": "Zkopírováno! ($1 znaků)"
+ },
+ "toastImageCopied": {
+  "message": "Obrázek zkopírován!"
+ },
+ "toastLocked": {
+  "message": "Kopírování na $1 znovu zablokováno"
+ },
+ "toastSnippetSaved": {
+  "message": "Snippet uložen!"
+ },
+ "toastUnlocked": {
+  "message": "Kopírování na $1 odemčeno"
+ },
+ "optLanguage": {
+  "message": "Jazyk"
+ },
+ "optLanguageHint": {
+  "message": "Ve výchozím stavu podle jazyka prohlížeče. Všechny jazyky jsou součástí rozšíření (okamžité přepnutí, funguje offline)."
+ },
+ "optLanguageAuto": {
+  "message": "Automaticky (jazyk prohlížeče)"
+ },
+ "promptQuizName": {
+  "message": "Rychlá odpověď (test/kvíz)"
+ },
+ "promptQuizText": {
+  "message": "Chovej se jako expert. Dej mi POUZE správnou a přímou odpověď. Žádná vata, žádná dlouhá vysvětlení, jen řešení.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Opravit a zprofesionalizovat"
+ },
+ "promptFixText": {
+  "message": "Oprav gramatické a pravopisné chyby v následujícím textu. Pak ho přepiš tak, aby zněl profesionálně, přirozeně a zdvořile, a zachovej původní význam:\n\n„{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Přeložit a vysvětlit nuance"
+ },
+ "promptTranslateText": {
+  "message": "Přelož následující text. Po překladu stručně vysvětli slang, idiomy nebo kulturní nuance originálu:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Vysvětli mi to jako pětiletému"
+ },
+ "promptEli5Text": {
+  "message": "Vysvětli tento pojem velmi jednoduše, jako začátečníkovi. Pokud to jde, použij přirovnání ze života:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Shrnout do bodů"
+ },
+ "promptSummaryText": {
+  "message": "Shrň níže uvedený text do krátkých bodů a zdůrazni hlavní myšlenky:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Vítejte v Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Připraveno k použití, rovnou ve vašem jazyce. <b>1.</b> Na libovolném webu otevřete vyskakovací okno a zapněte <b>Odemknout kopírování</b>. <b>2.</b> Klikněte do pole, vložte text do okna a stiskněte <b>Napsat</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> vynutí vložení, pravým kliknutím můžete kopírovat, psát a ptát se AI."
+ }
+}

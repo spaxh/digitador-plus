@@ -33,6 +33,7 @@
     aiEnabled: ["chatgpt", "claude", "gemini", "deepseek", "perplexity"],
     aiAutoSend: true,
     aiReuseTab: true,     // reaproveita uma aba já aberta do chat
+    uiLanguage: "auto",   // "auto" ou um código de _locales (ex.: "de", "ja")
   };
 
   // Chats de IA suportados por "Perguntar à IA" / "Captura para IA"
@@ -51,23 +52,22 @@
     { id: "zai", name: "Z.ai (GLM)", url: "https://chat.z.ai/", hosts: ["chat.z.ai"] },
   ];
 
-  const DEFAULT_PROMPTS = [
-    { id: "p-quiz", icon: "⚡", name: "Resposta rápida (prova/quiz)",
-      text: "Aja como um especialista. Me dê APENAS a resposta correta e direta para isto. Sem enrolação, sem explicações longas, só a solução.\n\n{text}" },
-    { id: "p-fix", icon: "🧐", name: "Corrigir e profissionalizar",
-      text: "Corrija erros de gramática e ortografia do texto abaixo. Depois, reescreva para soar profissional, natural e educado, mantendo o sentido original:\n\n\"{text}\"" },
-    { id: "p-translate", icon: "🌐", name: "Traduzir e explicar nuances",
-      text: "Traduza o texto a seguir. Depois da tradução, explique brevemente gírias, expressões idiomáticas ou nuances culturais do original:\n\n{text}" },
-    { id: "p-eli5", icon: "🤓", name: "Explique como se eu tivesse 5 anos",
-      text: "Explique este conceito em termos bem simples, como se eu fosse iniciante. Use uma analogia do dia a dia se possível:\n\n{text}" },
-    { id: "p-summary", icon: "📝", name: "Resumir em tópicos",
-      text: "Resuma o texto abaixo em tópicos curtos, destacando as ideias principais:\n\n{text}" },
+  // Prompts padrão, no idioma da interface
+  const PROMPT_DEFS = [
+    ["p-quiz", "⚡", "promptQuiz"],
+    ["p-fix", "🧐", "promptFix"],
+    ["p-translate", "🌐", "promptTranslate"],
+    ["p-eli5", "🤓", "promptEli5"],
+    ["p-summary", "📝", "promptSummary"],
   ];
+  function defaultPrompts() {
+    return PROMPT_DEFS.map(([id, icon, k]) => ({ id, icon, name: t(k + "Name"), text: t(k + "Text") }));
+  }
 
   const DEFAULT_LOCAL = {
     draft: "",
     snippets: [],         // [{ id, name, text, updatedAt }]
-    prompts: DEFAULT_PROMPTS,
+    prompts: null,        // null = usar defaultPrompts()
     stats: { chars: 0, runs: 0, pastes: 0, copies: 0, asks: 0, since: 0 },
     lastAction: null,     // para "Repetir última ação"
   };
@@ -115,7 +115,9 @@
 
   async function getLocal() {
     const data = await chrome.storage.local.get(DEFAULT_LOCAL);
-    return { ...DEFAULT_LOCAL, ...data };
+    const out = { ...DEFAULT_LOCAL, ...data };
+    if (!Array.isArray(out.prompts)) out.prompts = defaultPrompts();
+    return out;
   }
 
   function hostOf(url) {
@@ -165,7 +167,39 @@
       .replace(/\{\{\s*clipboard\s*\}\}/gi, () => clipboard);
   }
 
+  // ---------- Idiomas ----------
+  // Todos os idiomas vêm empacotados em _locales/. O Chrome escolhe o do
+  // navegador automaticamente; se o usuário escolher outro nas opções,
+  // carregamos o messages.json correspondente (arquivo local, instantâneo).
+  let dict = null;
+  let curLang = null;
+  const RTL = /^(ar|he|fa|ur)\b/;
+
+  async function initI18n() {
+    const s = await getSettings();
+    dict = null;
+    curLang = null;
+    if (s.uiLanguage && s.uiLanguage !== "auto") {
+      try {
+        const r = await fetch(chrome.runtime.getURL(`_locales/${s.uiLanguage}/messages.json`));
+        dict = await r.json();
+        curLang = s.uiLanguage;
+      } catch (_) {
+        dict = null;
+      }
+    }
+    return lang();
+  }
+
+  function lang() {
+    return (curLang || chrome.i18n.getUILanguage() || "en").replace("_", "-");
+  }
+
   function t(key, subs) {
+    if (dict && dict[key]) {
+      const args = subs == null ? [] : [].concat(subs);
+      return dict[key].message.replace(/\$(\d)/g, (_, n) => (args[n - 1] != null ? args[n - 1] : ""));
+    }
     try {
       return chrome.i18n.getMessage(key, subs) || key;
     } catch (_) {
@@ -175,6 +209,10 @@
 
   // Traduz elementos com data-i18n / data-i18n-placeholder / data-i18n-title
   function localize(root = document) {
+    if (root === document) {
+      document.documentElement.lang = lang();
+      document.documentElement.dir = RTL.test(lang()) ? "rtl" : "ltr";
+    }
     root.querySelectorAll("[data-i18n]").forEach((el) => (el.textContent = t(el.dataset.i18n)));
     root.querySelectorAll("[data-i18n-html]").forEach((el) => (el.innerHTML = t(el.dataset.i18nHtml)));
     root.querySelectorAll("[data-i18n-placeholder]").forEach((el) => (el.placeholder = t(el.dataset.i18nPlaceholder)));
@@ -196,7 +234,9 @@
 
   g.DP = {
     AIS,
-    DEFAULT_PROMPTS,
+    defaultPrompts,
+    initI18n,
+    lang,
     aiById,
     aiForUrl,
     enabledAis,

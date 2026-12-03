@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Másolás feloldása, kényszerített beillesztés és autogépelés"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Feloldja a másolást, beillesztést és jobb kattintást védett oldalakon. Betűről betűre gépel, és MI-csevegőkbe küld."
+ },
+ "cmdTypeDraft": {
+  "message": "Az aktuális szöveg begépelése az aktív mezőbe"
+ },
+ "cmdTypeClipboard": {
+  "message": "A vágólap begépelése (betűről betűre)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Kényszerített beillesztés"
+ },
+ "cmdToggleUnlock": {
+  "message": "Másolásfeloldás be/ki az aktuális oldalon"
+ },
+ "cmdCapture": {
+  "message": "📸 Terület rögzítése MI-nek"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Kijelölés küldése az utolsó MI-lapra"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Utolsó művelet ismétlése"
+ },
+ "cmdStop": {
+  "message": "⏹ Gépelés leállítása"
+ },
+ "cancel": {
+  "message": "Mégse"
+ },
+ "save": {
+  "message": "Mentés"
+ },
+ "edit": {
+  "message": "Szerkesztés"
+ },
+ "delete": {
+  "message": "Törlés"
+ },
+ "confirmDelete": {
+  "message": "Törli ezt az elemet?"
+ },
+ "confirmReset": {
+  "message": "Visszaállítja az alapértelmezéseket? Ez nem vonható vissza."
+ },
+ "captureHint": {
+  "message": "Húzással jelöljön ki egy területet · Esc: mégse"
+ },
+ "captureCopyOnly": {
+  "message": "Csak másolás"
+ },
+ "errAiBox": {
+  "message": "Nem található a csevegőmező. A szöveget kimásoltuk — illessze be Ctrl+V-vel."
+ },
+ "errBusy": {
+  "message": "Már folyamatban van egy gépelés."
+ },
+ "errClipboardEmpty": {
+  "message": "A vágólap üres."
+ },
+ "errCopyImage": {
+  "message": "Nem sikerült a képet másolni."
+ },
+ "errDebugger": {
+  "message": "Nem sikerült elindítani a natív módot (zárja be a DevTools-t ezen a lapon)."
+ },
+ "errEmpty": {
+  "message": "Előbb írjon vagy illesszen be szöveget."
+ },
+ "errNoField": {
+  "message": "Előbb kattintson egy szövegmezőbe."
+ },
+ "errNoImage": {
+  "message": "Itt nem található kép."
+ },
+ "errNoSelection": {
+  "message": "Előbb jelöljön ki szöveget."
+ },
+ "errNotSupported": {
+  "message": "Ez az oldal nem engedélyezi a bővítményeket."
+ },
+ "errNothingToCopy": {
+  "message": "Itt nincs mit másolni."
+ },
+ "menuAskAi": {
+  "message": "🤖 Kérdezd az MI-t"
+ },
+ "menuCapture": {
+  "message": "📸 Terület rögzítése MI-nek"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Kép másolása"
+ },
+ "menuCopyText": {
+  "message": "📄 Szöveg másolása"
+ },
+ "menuForcePaste": {
+  "message": "📋 Kényszerített beillesztés"
+ },
+ "menuJustText": {
+  "message": "Csak a szöveg"
+ },
+ "menuLastAi": {
+  "message": "Utolsó MI-lap"
+ },
+ "menuRepeat": {
+  "message": "Ismétlés"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Kijelölés mentése snippetként"
+ },
+ "menuSettings": {
+  "message": "⚙️ Beállítások"
+ },
+ "menuType": {
+  "message": "⌨️ Gépelés"
+ },
+ "menuTypeClipboard": {
+  "message": "Vágólap"
+ },
+ "menuTypeDraft": {
+  "message": "Aktuális szöveg"
+ },
+ "menuUnlockSite": {
+  "message": "Másolás feloldása ezen az oldalon"
+ },
+ "newlineSkip": {
+  "message": "Kihagyás"
+ },
+ "optAction": {
+  "message": "Művelet"
+ },
+ "optShortcut": {
+  "message": "Billentyűparancs"
+ },
+ "optAddPrompt": {
+  "message": "Új prompt"
+ },
+ "optAddSite": {
+  "message": "Hozzáadás"
+ },
+ "optAi": {
+  "message": "MI-csevegők"
+ },
+ "optAiHint": {
+  "message": "Válassza ki, mely csevegők jelenjenek meg a „Kérdezd az MI-t” és a rögzítési menüben. Húzással rendezhet."
+ },
+ "optAiAutoSend": {
+  "message": "Automatikus küldés"
+ },
+ "optAiAutoSendHint": {
+  "message": "Az üzenet kitöltése után megnyomja a küldést."
+ },
+ "optAiReuse": {
+  "message": "Nyitott lap újrahasználata"
+ },
+ "optAiReuseHint": {
+  "message": "Új lap helyett egy már megnyitott csevegőlapot használ."
+ },
+ "optBackup": {
+  "message": "Biztonsági mentés"
+ },
+ "optBackupHint": {
+  "message": "Beállítások, oldalak, snippetek és promptok exportálása vagy importálása."
+ },
+ "optCountdownHint": {
+  "message": "Idő a mezőbe kattintásra a gépelés előtt."
+ },
+ "optEditShortcuts": {
+  "message": "Billentyűparancsok szerkesztése"
+ },
+ "optEngine": {
+  "message": "Gépelőmotor"
+ },
+ "optEngineDom": {
+  "message": "Normál"
+ },
+ "optEngineNative": {
+  "message": "Natív"
+ },
+ "optEngineHint": {
+  "message": "<b>Normál</b>: szimulált események, a legtöbb oldalon működik. <b>Natív</b>: a Chrome hibakereső protokolljával valódi billentyűleütéseket küld (isTrusted) — átjut a botellenőrzéseken, de megjelenik a „hibakeresés folyik ebben a böngészőben” sáv."
+ },
+ "optExport": {
+  "message": "Exportálás"
+ },
+ "optGeneral": {
+  "message": "Általános"
+ },
+ "optHumanizeHint": {
+  "message": "Természetes szünetek írásjelek, szóközök után és időnként."
+ },
+ "optImport": {
+  "message": "Importálás"
+ },
+ "optImportFail": {
+  "message": "Érvénytelen fájl."
+ },
+ "optImportOk": {
+  "message": "Biztonsági mentés importálva!"
+ },
+ "optIndicator": {
+  "message": "Állapotjelző megjelenítése"
+ },
+ "optIndicatorHint": {
+  "message": "Zöld pont bal lent, ha az oldalon fel van oldva a másolás."
+ },
+ "optIntervalHint": {
+  "message": "Véletlenszerű késleltetés a leütések között."
+ },
+ "optMaster": {
+  "message": "Védett szöveg másolásának engedélyezése"
+ },
+ "optMasterHint": {
+  "message": "Fő funkció: visszaállítja a kijelölést, másolást, beillesztést és jobb kattintást védett oldalakon. Egyes oldalak működését módosíthatja — kapcsolja ki, ha nincs rá szüksége."
+ },
+ "optMenu": {
+  "message": "Helyi menü"
+ },
+ "optMenuAskAiHint": {
+  "message": "A kijelölt szöveget gyors promptokkal MI-csevegőbe küldi."
+ },
+ "optMenuCaptureHint": {
+  "message": "Jelöljön ki egy képernyőterületet, másolja a képet, és küldje az MI-nek."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Védett képeket másol (rétegek és CSS-hátterek mögül is)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "A kattintott elem szövegét másolja, az oldalt elrontó szkriptek beszúrása nélkül."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Beilleszt a beillesztést tiltó mezőkbe is (beviteli mezők, formázott szerkesztők, Monaco/CodeMirror/Ace, Google Dokumentumok, iframe). Napi korlát nélkül."
+ },
+ "optMenuRepeatHint": {
+  "message": "Elem, amely megismétli az utolsó műveletet (MI + prompt vagy kényszerített beillesztés)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Parancsikon erre az oldalra a jobb kattintásos menüben."
+ },
+ "optMenuTypeHint": {
+  "message": "Begépeli az aktuális szöveget, a vágólapot vagy egy snippetet a mezőbe."
+ },
+ "optMenuWhenOff": {
+  "message": "Menü megjelenítése kikapcsolt állapotban is"
+ },
+ "optMenuWhenOffHint": {
+  "message": "A fő funkció kikapcsolásakor is elérhető marad a menü."
+ },
+ "optMode": {
+  "message": "Hol legyen feloldva"
+ },
+ "optModeHint": {
+  "message": "Csak a megjelölt oldalakon, vagy mindenhol (a kijelölés nélküliek kivételével)."
+ },
+ "optModeSites": {
+  "message": "Kiválasztott oldalak"
+ },
+ "optModeGlobal": {
+  "message": "Minden oldal"
+ },
+ "optNewPrompt": {
+  "message": "Új prompt"
+ },
+ "optNewlineHint": {
+  "message": "Hogyan gépelje a sortöréseket. Enterrel küldő csevegőkben használja a Shift+Entert."
+ },
+ "optNoSites": {
+  "message": "Még nincsenek szabályok. Bármely oldalon a felugró ablakkal oldhatja fel."
+ },
+ "optNotSet": {
+  "message": "Nincs beállítva"
+ },
+ "optOpenPopup": {
+  "message": "Felugró ablak megnyitása"
+ },
+ "optOverlay": {
+  "message": "Folyamatpanel"
+ },
+ "optOverlayHint": {
+  "message": "Gépelés közben mutatja a haladást, a hátralévő időt, a szünetet és a leállítást."
+ },
+ "optPrompts": {
+  "message": "Gyors promptok"
+ },
+ "optPromptsHint": {
+  "message": "Körülveszik a kijelölt szöveget. A szöveg helyére írja: <code>{text}</code>. Húzással rendezhet."
+ },
+ "optReset": {
+  "message": "Alapértelmezések visszaállítása"
+ },
+ "optResetPrompts": {
+  "message": "Alapértelmezett promptok visszaállítása"
+ },
+ "optSaved": {
+  "message": "Mentve ✓"
+ },
+ "optShortcuts": {
+  "message": "Billentyűparancsok"
+ },
+ "optShortcutsHint": {
+  "message": "A Chrome legfeljebb 4 javasolt billentyűparancsot enged; a többit a billentyűparancsok oldalán állítsa be."
+ },
+ "optSite": {
+  "message": "Oldal"
+ },
+ "optSites": {
+  "message": "Oldalak"
+ },
+ "optSitesHint": {
+  "message": "Oldalankénti szabályok (az aldomainekre is vonatkoznak)."
+ },
+ "optStats": {
+  "message": "Statisztika"
+ },
+ "optStripIndent": {
+  "message": "Behúzás figyelmen kívül hagyása"
+ },
+ "optStripIndentHint": {
+  "message": "Eltávolítja a sor eleji szóközöket — maguktól behúzó kódszerkesztőkhöz."
+ },
+ "optTyping": {
+  "message": "Gépelés"
+ },
+ "optTyposHint": {
+  "message": "Esély arra, hogy egy szomszédos billentyűt üt le, majd Backspace-szel javít, mint egy ember."
+ },
+ "optUnlockCss": {
+  "message": "Szövegkijelölés kényszerítése"
+ },
+ "optUnlockCssHint": {
+  "message": "Felülírja a CSS user-select: none szabályt."
+ },
+ "optUnlockPaste": {
+  "message": "Beillesztés feloldása"
+ },
+ "optUnlockPasteHint": {
+  "message": "Megakadályozza, hogy a feloldott oldalak tiltsák a Ctrl+V-t."
+ },
+ "overlayCountdown": {
+  "message": "indulás…"
+ },
+ "overlayPause": {
+  "message": "Szünet"
+ },
+ "overlayResume": {
+  "message": "Folytatás"
+ },
+ "overlayStop": {
+  "message": "Leállítás (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Agresszív mód"
+ },
+ "popupAggressiveHint": {
+  "message": "Makacs oldalakhoz. Újratöltés szükséges."
+ },
+ "popupCapture": {
+  "message": "MI-képernyőkép"
+ },
+ "popupChars": {
+  "message": "karakter"
+ },
+ "popupCountdown": {
+  "message": "Visszaszámlálás"
+ },
+ "popupCurrentSite": {
+  "message": "Aktuális oldal"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Illessze be ide a begépelendő szöveget… (Ctrl+Enter: gépelés)"
+ },
+ "popupForcePaste": {
+  "message": "Kényszerített beillesztés"
+ },
+ "popupHumanize": {
+  "message": "Emberi"
+ },
+ "popupInterval": {
+  "message": "Időköz"
+ },
+ "popupMasterOff": {
+  "message": "A feloldás ki van kapcsolva a beállításokban."
+ },
+ "popupNewline": {
+  "message": "Sortörés"
+ },
+ "popupNoSite": {
+  "message": "Nem támogatott oldal"
+ },
+ "popupNoSnippets": {
+  "message": "Még nincs snippet. Kattintson a ＋ gombra a létrehozáshoz."
+ },
+ "popupReload": {
+  "message": "Újratöltés"
+ },
+ "popupReloadNeeded": {
+  "message": "Töltse újra az oldalt a teljes alkalmazáshoz."
+ },
+ "popupSearch": {
+  "message": "Snippetek keresése…"
+ },
+ "popupSettings": {
+  "message": "Beállítások"
+ },
+ "popupSnippetName": {
+  "message": "Név"
+ },
+ "popupSnippetText": {
+  "message": "Szöveg"
+ },
+ "popupSpeed": {
+  "message": "Sebesség"
+ },
+ "popupStop": {
+  "message": "Leállítás"
+ },
+ "popupTabSnippets": {
+  "message": "Snippetek"
+ },
+ "popupTabType": {
+  "message": "Gépelés"
+ },
+ "popupTip": {
+  "message": "Kattintson az oldal mezőjébe, majd a <b>Gépelés</b> gombra. Billentyűk: <kbd>Ctrl+Shift+Y</kbd> gépel · <kbd>Alt+Shift+V</kbd> kényszerített beillesztés · <kbd>Esc</kbd> leállít."
+ },
+ "popupType": {
+  "message": "Gépelés"
+ },
+ "popupTypeClipboard": {
+  "message": "Vágólap"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Begépeli a vágólap tartalmát"
+ },
+ "popupTypos": {
+  "message": "Elütések"
+ },
+ "popupUnlock": {
+  "message": "Másolás feloldása"
+ },
+ "popupUnlockHint": {
+  "message": "Kijelölés, másolás, beillesztés és jobb kattintás."
+ },
+ "popupUntitled": {
+  "message": "Névtelen"
+ },
+ "popupUseAsDraft": {
+  "message": "Használat aktuális szövegként"
+ },
+ "popupVarsHint": {
+  "message": "Változók: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Egyéni"
+ },
+ "speedFast": {
+  "message": "Gyors"
+ },
+ "speedInstant": {
+  "message": "Azonnali"
+ },
+ "speedNormal": {
+  "message": "Normál"
+ },
+ "speedSlow": {
+  "message": "Lassú"
+ },
+ "statAsks": {
+  "message": "MI-kérdés"
+ },
+ "statChars": {
+  "message": "begépelt karakter"
+ },
+ "statCopies": {
+  "message": "másolás"
+ },
+ "statPastes": {
+  "message": "kényszerített beillesztés"
+ },
+ "statRuns": {
+  "message": "gépelés"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "KI"
+ },
+ "statusOn": {
+  "message": "BE"
+ },
+ "statusStopped": {
+  "message": "Gépelés leállítva."
+ },
+ "toastCopied": {
+  "message": "Másolva! ($1 karakter)"
+ },
+ "toastImageCopied": {
+  "message": "Kép másolva!"
+ },
+ "toastLocked": {
+  "message": "A másolás újra tiltva itt: $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Snippet mentve!"
+ },
+ "toastUnlocked": {
+  "message": "A másolás feloldva itt: $1"
+ },
+ "optLanguage": {
+  "message": "Nyelv"
+ },
+ "optLanguageHint": {
+  "message": "Alapértelmezés szerint a böngésző nyelvét követi. Minden nyelv benne van a bővítményben (azonnali váltás, offline is működik)."
+ },
+ "optLanguageAuto": {
+  "message": "Automatikus (böngésző nyelve)"
+ },
+ "promptQuizName": {
+  "message": "Gyors válasz (teszt/kvíz)"
+ },
+ "promptQuizText": {
+  "message": "Viselkedj szakértőként. CSAK a helyes, közvetlen választ add meg. Semmi köntörfalazás, semmi hosszú magyarázat, csak a megoldás.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Javítás és profi stílus"
+ },
+ "promptFixText": {
+  "message": "Javítsd ki a következő szöveg nyelvtani és helyesírási hibáit. Ezután írd át úgy, hogy profi, természetes és udvarias legyen, az eredeti jelentés megtartásával:\n\n„{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Fordítás és árnyalatok magyarázata"
+ },
+ "promptTranslateText": {
+  "message": "Fordítsd le a következő szöveget. A fordítás után röviden magyarázd el az eredeti szleng, szólás vagy kulturális árnyalatait:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Magyarázd el, mintha 5 éves lennék"
+ },
+ "promptEli5Text": {
+  "message": "Magyarázd el ezt a fogalmat nagyon egyszerűen, mintha kezdő lennék. Ha lehet, használj hétköznapi hasonlatot:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Összefoglalás pontokban"
+ },
+ "promptSummaryText": {
+  "message": "Foglald össze az alábbi szöveget rövid pontokban, kiemelve a fő gondolatokat:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Üdvözli a Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Használatra kész, már az Ön nyelvén. <b>1.</b> Nyissa meg a felugró ablakot bármely oldalon, és kapcsolja be a <b>Másolás feloldása</b> opciót. <b>2.</b> Kattintson egy mezőbe, illessze be a szöveget az ablakba, és nyomja meg a <b>Gépelés</b> gombot. <b>3.</b> <kbd>Alt+Shift+V</kbd>: kényszerített beillesztés; jobb kattintás: másolás, gépelés és kérdés az MI-nek."
+ }
+}

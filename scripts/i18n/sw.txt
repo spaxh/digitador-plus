@@ -1,0 +1,187 @@
+Digitador+ — Fungua kunakili, bandika kwa nguvu na uandishi otomatiki
+Digitador+
+Hufungua kunakili, kubandika na kubofya kulia kwenye tovuti zilizolindwa. Huandika maandishi herufi kwa herufi na kutuma kwa AI.
+Andika maandishi ya sasa kwenye sehemu amilifu
+Andika ubao klipu (herufi kwa herufi)
+📋 Bandika kwa nguvu
+Washa/zima kufungua kunakili kwenye tovuti ya sasa
+📸 Piga picha ya eneo kwa AI
+🎯 Tuma uteuzi kwenye kichupo cha mwisho cha AI
+⚡ Rudia kitendo cha mwisho
+⏹ Simamisha uandishi
+Ghairi
+Hifadhi
+Hariri
+Futa
+Futa kipengee hiki?
+Rejesha mipangilio chaguomsingi? Haiwezi kutenduliwa.
+Buruta ili kuchagua eneo · Esc kughairi
+Nakili tu
+Kisanduku cha gumzo hakikupatikana. Maandishi yamenakiliwa — yabandike kwa Ctrl+V.
+Uandishi tayari unaendelea.
+Ubao klipu ni tupu.
+Imeshindwa kunakili picha.
+Imeshindwa kuanzisha hali asili (funga DevTools kwenye kichupo hiki).
+Kwanza andika au bandika maandishi.
+Kwanza bofya kwenye sehemu ya maandishi.
+Hakuna picha hapa.
+Kwanza chagua maandishi.
+Ukurasa huu hauruhusu viendelezi.
+Hakuna cha kunakili hapa.
+🤖 Uliza AI
+📸 Piga picha ya eneo kwa AI
+🖼️ Nakili picha
+📄 Nakili maandishi
+📋 Bandika kwa nguvu
+Maandishi tu
+Kichupo cha mwisho cha AI
+Rudia
+💾 Hifadhi uteuzi kama kijisehemu
+⚙️ Mipangilio
+⌨️ Andika
+Ubao klipu
+Maandishi ya sasa
+Fungua kunakili kwenye tovuti hii
+Ruka
+Kitendo
+Njia ya mkato
+Kidokezo kipya
+Ongeza
+Gumzo za AI
+Chagua gumzo zipi zionekane kwenye "Uliza AI" na menyu ya picha. Buruta kupanga upya.
+Tuma kiotomatiki
+Hubonyeza tuma baada ya kujaza ujumbe.
+Tumia tena kichupo kilicho wazi
+Hutumia kichupo cha gumzo kilicho wazi badala ya kufungua kipya.
+Nakala rudufu
+Hamisha au leta mipangilio, tovuti, vijisehemu na vidokezo.
+Muda wa kubofya sehemu kabla uandishi haujaanza.
+Hariri njia za mkato
+Injini ya uandishi
+Kawaida
+Asili
+<b>Kawaida</b>: matukio yaliyoigwa, hufanya kazi kwenye tovuti nyingi. <b>Asili</b>: hutumia itifaki ya utatuzi ya Chrome kwa mibonyezo halisi (isTrusted) — hupita ukaguzi wa kuzuia roboti, lakini huonyesha upau wa "inatatua kivinjari hiki".
+Hamisha
+Jumla
+Vituo vya kawaida baada ya alama za uakifishaji, nafasi na mara kwa mara.
+Leta
+Faili si sahihi.
+Nakala rudufu imeletwa!
+Onyesha kiashiria cha hali
+Nukta ya kijani chini kushoto wakati kunakili kumefunguliwa kwenye tovuti.
+Ucheleweshaji wa nasibu kati ya mibonyezo.
+Ruhusu kunakili maandishi yaliyolindwa
+Kipengele kikuu: hurudisha kuchagua, kunakili, kubandika na kubofya kulia kwenye tovuti zilizolindwa. Kinaweza kubadilisha tabia ya baadhi ya tovuti — zima ikiwa hukihitaji.
+Menyu ya muktadha
+Hutuma maandishi yaliyochaguliwa kwa gumzo la AI kwa vidokezo vya haraka.
+Chagua eneo la skrini, nakili picha na uitume kwa AI.
+Hunakili picha zilizolindwa (hata chini ya tabaka na mandharinyuma ya CSS).
+Hunakili maandishi ya kipengele kilichobofywa bila kuingiza hati zinazoharibu tovuti.
+Hubandika kwenye sehemu zinazozuia kubandika (sehemu za kuingiza, vihariri, Monaco/CodeMirror/Ace, Google Docs, iframe). Bila kikomo cha kila siku.
+Kipengee kinachorudia kitendo chako cha mwisho (AI + kidokezo au kubandika kwa nguvu).
+Njia ya mkato ya ukurasa huu kwenye menyu ya kubofya kulia.
+Huandika maandishi ya sasa, ubao klipu au kijisehemu kwenye sehemu.
+Onyesha menyu hata ikiwa imezimwa
+Menyu inabaki kupatikana hata kipengele kikuu kikiwa kimezimwa.
+Mahali pa kufungua
+Kwenye tovuti zilizowekwa alama pekee au kila mahali (isipokuwa zilizoondolewa alama).
+Tovuti zilizochaguliwa
+Tovuti zote
+Kidokezo kipya
+Jinsi ya kuandika mistari mipya. Kwenye gumzo zinazotuma kwa Enter, tumia Shift+Enter.
+Bado hakuna sheria. Tumia dirisha ibukizi kwenye tovuti yoyote kuifungua.
+Haijawekwa
+Fungua dirisha ibukizi
+Paneli ya maendeleo
+Huonyesha maendeleo, muda uliobaki, kusitisha na kusimamisha wakati wa kuandika.
+Vidokezo vya haraka
+Huzunguka maandishi yaliyochaguliwa. Tumia <code>{text}</code> mahali pa maandishi. Buruta kupanga upya.
+Rejesha chaguomsingi
+Rejesha vidokezo chaguomsingi
+Imehifadhiwa ✓
+Njia za mkato
+Chrome huruhusu hadi njia 4 za mkato zilizopendekezwa; weka zilizobaki kwenye ukurasa wa njia za mkato.
+Tovuti
+Tovuti
+Sheria kwa kila tovuti (zinahusu pia vikoa vidogo).
+Takwimu
+Puuza ujongezaji
+Huondoa nafasi mwanzoni mwa mistari — kwa vihariri vya msimbo vinavyojongeza vyenyewe.
+Uandishi
+Uwezekano wa kubonyeza kitufe jirani na kurekebisha kwa Backspace, kama binadamu.
+Lazimisha kuchagua maandishi
+Hupuuza CSS user-select: none.
+Fungua kubandika
+Huzuia tovuti kuzuia Ctrl+V kwenye tovuti zilizofunguliwa.
+inaanza…
+Sitisha
+Endelea
+Simamisha (Esc)
+Hali kali
+Kwa tovuti sugu. Inahitaji kupakia upya.
+Picha kwa AI
+herufi
+Kuhesabu kurudi nyuma
+Tovuti ya sasa
+Bandika hapa maandishi ya kuandika… (Ctrl+Enter kuandika)
+Bandika kwa nguvu
+Kibinadamu
+Muda
+Kufungua kumezimwa kwenye mipangilio.
+Mstari mpya
+Ukurasa usiotumika
+Bado hakuna vijisehemu. Bofya ＋ kuunda.
+Pakia upya
+Pakia upya ukurasa ili kutumika kikamilifu.
+Tafuta vijisehemu…
+Mipangilio
+Jina
+Maandishi
+Kasi
+Simamisha
+Vijisehemu
+Andika
+Bofya kwenye sehemu ya tovuti, kisha <b>Andika</b>. Njia za mkato: <kbd>Ctrl+Shift+Y</kbd> huandika · <kbd>Alt+Shift+V</kbd> hubandika kwa nguvu · <kbd>Esc</kbd> husimamisha.
+Andika
+Ubao klipu
+Huandika maudhui ya ubao klipu
+Makosa
+Fungua kunakili
+Kuchagua, kunakili, kubandika na kubofya kulia.
+Bila jina
+Tumia kama maandishi ya sasa
+Vigezo: {{date}} {{time}} {{datetime}} {{clipboard}}
+Maalum
+Haraka
+Papo hapo
+Kawaida
+Polepole
+maswali kwa AI
+herufi zilizoandikwa
+unakili
+ubandikaji wa nguvu
+uandishi
+JUU
+ZIMA
+WASHA
+Uandishi umesimamishwa.
+Imenakiliwa! (herufi $1)
+Picha imenakiliwa!
+Kunakili kumezuiwa tena kwenye $1
+Kijisehemu kimehifadhiwa!
+Kunakili kumefunguliwa kwenye $1
+Lugha
+Kwa chaguomsingi hufuata lugha ya kivinjari. Lugha zote zimejumuishwa kwenye kiendelezi (kubadilisha papo hapo, hufanya kazi nje ya mtandao).
+Otomatiki (lugha ya kivinjari)
+Jibu la haraka (jaribio/chemsha bongo)
+Fanya kama mtaalamu. Nipe jibu sahihi na la moja kwa moja PEKEE. Bila maelezo marefu, suluhisho tu.\n\n{text}
+Rekebisha na ufanye kitaalamu
+Rekebisha makosa ya sarufi na tahajia katika maandishi yafuatayo. Kisha yaandike upya yasikike ya kitaalamu, ya asili na ya adabu, ukidumisha maana asili:\n\n"{text}"
+Tafsiri na ueleze maana fiche
+Tafsiri maandishi yafuatayo. Baada ya kutafsiri, eleza kwa ufupi misimu, nahau au maana fiche za kitamaduni za asili:\n\n{text}
+Nieleze kama mtoto wa miaka 5
+Eleza dhana hii kwa urahisi sana, kama kwa mwanzilishi. Tumia mfano wa maisha ya kila siku ikiwezekana:\n\n{text}
+Fupisha kwa vitone
+Fupisha maandishi yafuatayo kwa vitone vifupi, ukiangazia mawazo makuu:\n\n{text}
+🎉 Karibu Digitador+!
+Tayari kutumika, tayari kwa lugha yako. <b>1.</b> Fungua dirisha ibukizi kwenye tovuti yoyote na uwashe <b>Fungua kunakili</b>. <b>2.</b> Bofya sehemu, bandika maandishi kwenye dirisha na ubonyeze <b>Andika</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> kubandika kwa nguvu, kubofya kulia kunakili, kuandika na kuuliza AI.

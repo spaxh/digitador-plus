@@ -1,0 +1,187 @@
+Digitador+ — Odblokuj kopiowanie, wymuś wklejanie i autopisanie
+Digitador+
+Odblokowuje kopiowanie, wklejanie i prawy klik na chronionych stronach. Pisze tekst litera po literze i wysyła do czatów AI.
+Wpisz bieżący tekst w aktywne pole
+Wpisz zawartość schowka (litera po literze)
+📋 Wymuś wklejenie
+Włącz/wyłącz odblokowanie kopiowania na bieżącej stronie
+📸 Zrzut obszaru dla AI
+🎯 Wyślij zaznaczenie do ostatniej karty AI
+⚡ Powtórz ostatnią akcję
+⏹ Zatrzymaj pisanie
+Anuluj
+Zapisz
+Edytuj
+Usuń
+Usunąć ten element?
+Przywrócić ustawienia domyślne? Tej operacji nie można cofnąć.
+Przeciągnij, aby zaznaczyć obszar · Esc anuluje
+Tylko kopiuj
+Nie znaleziono pola czatu. Tekst został skopiowany — wklej go Ctrl+V.
+Pisanie już trwa.
+Schowek jest pusty.
+Nie udało się skopiować obrazu.
+Nie udało się uruchomić trybu natywnego (zamknij DevTools w tej karcie).
+Najpierw napisz lub wklej tekst.
+Najpierw kliknij pole tekstowe.
+Nie znaleziono tu obrazu.
+Najpierw zaznacz tekst.
+Ta strona nie pozwala na rozszerzenia.
+Nie ma tu nic do skopiowania.
+🤖 Zapytaj AI
+📸 Zrzut obszaru dla AI
+🖼️ Kopiuj obraz
+📄 Kopiuj tekst
+📋 Wymuś wklejenie
+Sam tekst
+Ostatnia karta AI
+Powtórz
+💾 Zapisz zaznaczenie jako snippet
+⚙️ Ustawienia
+⌨️ Wpisz
+Schowek
+Bieżący tekst
+Odblokuj kopiowanie na tej stronie
+Pomiń
+Akcja
+Skrót
+Nowy prompt
+Dodaj
+Czaty AI
+Wybierz czaty widoczne w „Zapytaj AI” i w menu zrzutu. Przeciągnij, aby zmienić kolejność.
+Wysyłaj automatycznie
+Naciska „wyślij” po wypełnieniu wiadomości.
+Używaj otwartej karty
+Korzysta z już otwartej karty czatu zamiast otwierać nową.
+Kopia zapasowa
+Eksportuj lub importuj ustawienia, strony, snippety i prompty.
+Czas na kliknięcie pola przed rozpoczęciem pisania.
+Edytuj skróty
+Silnik pisania
+Standardowy
+Natywny
+<b>Standardowy</b>: symulowane zdarzenia, działa na większości stron. <b>Natywny</b>: używa protokołu debugowania Chrome do prawdziwych naciśnięć (isTrusted) — omija zabezpieczenia antybotowe, ale pokazuje pasek „debuguje tę przeglądarkę”.
+Eksportuj
+Ogólne
+Naturalne pauzy po interpunkcji, spacjach i od czasu do czasu.
+Importuj
+Nieprawidłowy plik.
+Kopia zapasowa zaimportowana!
+Pokaż wskaźnik stanu
+Zielona kropka w lewym dolnym rogu, gdy kopiowanie na stronie jest odblokowane.
+Losowe opóźnienie między naciśnięciami.
+Zezwalaj na kopiowanie chronionego tekstu
+Główna funkcja: przywraca zaznaczanie, kopiowanie, wklejanie i prawy klik na chronionych stronach. Może zmienić działanie niektórych stron — wyłącz, jeśli niepotrzebna.
+Menu kontekstowe
+Wysyła zaznaczony tekst do czatu AI z szybkimi promptami.
+Zaznacz obszar ekranu, skopiuj obraz i wyślij go do AI.
+Kopiuje chronione obrazy (także pod warstwami i tłami CSS).
+Kopiuje tekst klikniętego elementu bez wstrzykiwania skryptów psujących stronę.
+Wkleja w pola blokujące wklejanie (inputy, edytory tekstu sformatowanego, Monaco/CodeMirror/Ace, Google Docs, iframe). Bez dziennego limitu.
+Pozycja powtarzająca ostatnią akcję (AI + prompt lub wymuszone wklejenie).
+Skrót do tej strony w menu prawego kliknięcia.
+Wpisuje bieżący tekst, schowek lub snippet w pole.
+Pokazuj menu nawet po wyłączeniu
+Menu pozostaje dostępne, nawet gdy główna funkcja jest wyłączona.
+Gdzie odblokować
+Tylko na zaznaczonych stronach lub wszędzie (oprócz odznaczonych).
+Wybrane strony
+Wszystkie strony
+Nowy prompt
+Jak wpisywać nowe linie. W czatach wysyłających Enterem użyj Shift+Enter.
+Brak reguł. Użyj okienka na dowolnej stronie, aby ją odblokować.
+Nie ustawiono
+Otwórz okienko
+Panel postępu
+Pokazuje postęp, pozostały czas, pauzę i stop podczas pisania.
+Szybkie prompty
+Otaczają zaznaczony tekst. Użyj <code>{text}</code> w miejscu tekstu. Przeciągnij, aby zmienić kolejność.
+Przywróć domyślne
+Przywróć domyślne prompty
+Zapisano ✓
+Skróty
+Chrome pozwala na maks. 4 sugerowane skróty; pozostałe ustaw na stronie skrótów.
+Strona
+Strony
+Reguły dla stron (obejmują też subdomeny).
+Statystyki
+Ignoruj wcięcia
+Usuwa spacje na początku linii — dla edytorów kodu, które same robią wcięcia.
+Pisanie
+Szansa na trafienie sąsiedniego klawisza i poprawkę Backspace, jak człowiek.
+Wymuś zaznaczanie tekstu
+Nadpisuje CSS user-select: none.
+Odblokuj wklejanie
+Nie pozwala stronie blokować Ctrl+V na odblokowanych stronach.
+start…
+Pauza
+Wznów
+Stop (Esc)
+Tryb agresywny
+Dla upartych stron. Wymaga odświeżenia.
+Zrzut dla AI
+znaków
+Odliczanie
+Bieżąca strona
+Wklej tu tekst do wpisania… (Ctrl+Enter, aby wpisać)
+Wymuś wklejenie
+Jak człowiek
+Odstęp
+Odblokowanie jest wyłączone w ustawieniach.
+Nowa linia
+Strona nieobsługiwana
+Brak snippetów. Kliknij ＋, aby dodać.
+Odśwież
+Odśwież stronę, aby w pełni zastosować.
+Szukaj snippetów…
+Ustawienia
+Nazwa
+Tekst
+Szybkość
+Stop
+Snippety
+Pisanie
+Kliknij pole na stronie, a potem <b>Wpisz</b>. Skróty: <kbd>Ctrl+Shift+Y</kbd> wpisuje · <kbd>Alt+Shift+V</kbd> wymusza wklejenie · <kbd>Esc</kbd> zatrzymuje.
+Wpisz
+Schowek
+Wpisuje zawartość schowka
+Literówki
+Odblokuj kopiowanie
+Zaznaczanie, kopiowanie, wklejanie i prawy klik.
+Bez nazwy
+Użyj jako bieżący tekst
+Zmienne: {{date}} {{time}} {{datetime}} {{clipboard}}
+Własna
+Szybko
+Natychm.
+Normalnie
+Wolno
+pytań do AI
+wpisanych znaków
+kopii
+wymuszonych wklejeń
+sesji pisania
+MAKS
+WYŁ
+WŁ
+Pisanie zatrzymane.
+Skopiowano! ($1 znaków)
+Obraz skopiowany!
+Kopiowanie ponownie zablokowane na $1
+Snippet zapisany!
+Kopiowanie odblokowane na $1
+Język
+Domyślnie zgodny z językiem przeglądarki. Wszystkie języki są w rozszerzeniu (natychmiastowa zmiana, działa offline).
+Automatycznie (język przeglądarki)
+Szybka odpowiedź (test/quiz)
+Działaj jak ekspert. Podaj mi WYŁĄCZNIE poprawną, bezpośrednią odpowiedź. Bez lania wody i długich wyjaśnień, tylko rozwiązanie.\n\n{text}
+Popraw i uprofesjonalnij
+Popraw błędy gramatyczne i ortograficzne w poniższym tekście. Następnie przepisz go tak, by brzmiał profesjonalnie, naturalnie i uprzejmie, zachowując sens:\n\n„{text}"
+Przetłumacz i wyjaśnij niuanse
+Przetłumacz poniższy tekst. Po tłumaczeniu krótko wyjaśnij slang, idiomy lub niuanse kulturowe oryginału:\n\n{text}
+Wyjaśnij jak pięciolatkowi
+Wyjaśnij to pojęcie bardzo prostymi słowami, jak początkującemu. Jeśli możesz, użyj analogii z życia:\n\n{text}
+Streść w punktach
+Streść poniższy tekst w krótkich punktach, podkreślając główne myśli:\n\n{text}
+🎉 Witaj w Digitador+!
+Gotowe do użycia, od razu w Twoim języku. <b>1.</b> Otwórz okienko na dowolnej stronie i włącz <b>Odblokuj kopiowanie</b>. <b>2.</b> Kliknij pole, wklej tekst w okienku i naciśnij <b>Wpisz</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> wymusza wklejenie, a prawy klik pozwala kopiować, wpisywać i pytać AI.

@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Kopiëren ontgrendelen, geforceerd plakken en auto-typen"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Ontgrendelt kopiëren, plakken en rechtsklikken op beveiligde sites. Typt tekst letter voor letter en stuurt naar AI-chats."
+ },
+ "cmdTypeDraft": {
+  "message": "Huidige tekst in het actieve veld typen"
+ },
+ "cmdTypeClipboard": {
+  "message": "Klembord typen (letter voor letter)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Geforceerd plakken"
+ },
+ "cmdToggleUnlock": {
+  "message": "Kopieerontgrendeling op huidige site aan/uit"
+ },
+ "cmdCapture": {
+  "message": "📸 Schermgebied vastleggen voor AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Selectie naar laatste AI-tabblad sturen"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Laatste actie herhalen"
+ },
+ "cmdStop": {
+  "message": "⏹ Typen stoppen"
+ },
+ "cancel": {
+  "message": "Annuleren"
+ },
+ "save": {
+  "message": "Opslaan"
+ },
+ "edit": {
+  "message": "Bewerken"
+ },
+ "delete": {
+  "message": "Verwijderen"
+ },
+ "confirmDelete": {
+  "message": "Dit item verwijderen?"
+ },
+ "confirmReset": {
+  "message": "Standaardwaarden herstellen? Dit kan niet ongedaan worden gemaakt."
+ },
+ "captureHint": {
+  "message": "Sleep om een gebied te selecteren · Esc annuleert"
+ },
+ "captureCopyOnly": {
+  "message": "Alleen kopiëren"
+ },
+ "errAiBox": {
+  "message": "Chatvak niet gevonden. De tekst is gekopieerd — plak met Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Er wordt al getypt."
+ },
+ "errClipboardEmpty": {
+  "message": "Het klembord is leeg."
+ },
+ "errCopyImage": {
+  "message": "Kan de afbeelding niet kopiëren."
+ },
+ "errDebugger": {
+  "message": "Kan de native modus niet starten (sluit DevTools op dit tabblad)."
+ },
+ "errEmpty": {
+  "message": "Schrijf of plak eerst een tekst."
+ },
+ "errNoField": {
+  "message": "Klik eerst in een tekstveld."
+ },
+ "errNoImage": {
+  "message": "Hier is geen afbeelding gevonden."
+ },
+ "errNoSelection": {
+  "message": "Selecteer eerst een tekst."
+ },
+ "errNotSupported": {
+  "message": "Deze pagina staat geen extensies toe."
+ },
+ "errNothingToCopy": {
+  "message": "Hier valt niets te kopiëren."
+ },
+ "menuAskAi": {
+  "message": "🤖 Vraag het AI"
+ },
+ "menuCapture": {
+  "message": "📸 Schermgebied vastleggen voor AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Afbeelding kopiëren"
+ },
+ "menuCopyText": {
+  "message": "📄 Tekst kopiëren"
+ },
+ "menuForcePaste": {
+  "message": "📋 Geforceerd plakken"
+ },
+ "menuJustText": {
+  "message": "Alleen de tekst"
+ },
+ "menuLastAi": {
+  "message": "Laatste AI-tabblad"
+ },
+ "menuRepeat": {
+  "message": "Herhalen"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Selectie opslaan als snippet"
+ },
+ "menuSettings": {
+  "message": "⚙️ Instellingen"
+ },
+ "menuType": {
+  "message": "⌨️ Typen"
+ },
+ "menuTypeClipboard": {
+  "message": "Klembord"
+ },
+ "menuTypeDraft": {
+  "message": "Huidige tekst"
+ },
+ "menuUnlockSite": {
+  "message": "Kopiëren op deze site ontgrendelen"
+ },
+ "newlineSkip": {
+  "message": "Negeren"
+ },
+ "optAction": {
+  "message": "Actie"
+ },
+ "optShortcut": {
+  "message": "Sneltoets"
+ },
+ "optAddPrompt": {
+  "message": "Nieuwe prompt"
+ },
+ "optAddSite": {
+  "message": "Toevoegen"
+ },
+ "optAi": {
+  "message": "AI-chats"
+ },
+ "optAiHint": {
+  "message": "Kies welke chats verschijnen in \"Vraag het AI\" en het vastlegmenu. Sleep om de volgorde te wijzigen."
+ },
+ "optAiAutoSend": {
+  "message": "Automatisch verzenden"
+ },
+ "optAiAutoSendHint": {
+  "message": "Drukt op verzenden na het invullen van het bericht."
+ },
+ "optAiReuse": {
+  "message": "Open tabblad hergebruiken"
+ },
+ "optAiReuseHint": {
+  "message": "Gebruikt een al geopend chattabblad in plaats van een nieuw te openen."
+ },
+ "optBackup": {
+  "message": "Back-up"
+ },
+ "optBackupHint": {
+  "message": "Instellingen, sites, snippets en prompts exporteren of importeren."
+ },
+ "optCountdownHint": {
+  "message": "Tijd om in het veld te klikken voordat het typen begint."
+ },
+ "optEditShortcuts": {
+  "message": "Sneltoetsen bewerken"
+ },
+ "optEngine": {
+  "message": "Typ-engine"
+ },
+ "optEngineDom": {
+  "message": "Standaard"
+ },
+ "optEngineNative": {
+  "message": "Native"
+ },
+ "optEngineHint": {
+  "message": "<b>Standaard</b>: gesimuleerde events, werkt op de meeste sites. <b>Native</b>: gebruikt het debugprotocol van Chrome voor echte toetsaanslagen (isTrusted) — omzeilt anti-botcontroles maar toont de balk \"debugt deze browser\"."
+ },
+ "optExport": {
+  "message": "Exporteren"
+ },
+ "optGeneral": {
+  "message": "Algemeen"
+ },
+ "optHumanizeHint": {
+  "message": "Natuurlijke pauzes na leestekens, spaties en af en toe."
+ },
+ "optImport": {
+  "message": "Importeren"
+ },
+ "optImportFail": {
+  "message": "Ongeldig bestand."
+ },
+ "optImportOk": {
+  "message": "Back-up geïmporteerd!"
+ },
+ "optIndicator": {
+  "message": "Statusindicator tonen"
+ },
+ "optIndicatorHint": {
+  "message": "Groene stip linksonder wanneer kopiëren op de site is ontgrendeld."
+ },
+ "optIntervalHint": {
+  "message": "Willekeurige vertraging tussen toetsaanslagen."
+ },
+ "optMaster": {
+  "message": "Kopiëren van beveiligde tekst toestaan"
+ },
+ "optMasterHint": {
+  "message": "Hoofdfunctie: herstelt selecteren, kopiëren, plakken en rechtsklikken op beveiligde sites. Kan sommige sites beïnvloeden — zet uit als je het niet nodig hebt."
+ },
+ "optMenu": {
+  "message": "Contextmenu"
+ },
+ "optMenuAskAiHint": {
+  "message": "Stuurt geselecteerde tekst naar een AI-chat, met snelle prompts."
+ },
+ "optMenuCaptureHint": {
+  "message": "Selecteer een schermgebied, kopieer de afbeelding en stuur die naar de AI."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Kopieert beveiligde afbeeldingen (ook achter lagen en CSS-achtergronden)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Kopieert de tekst van het aangeklikte element zonder scripts te injecteren die de site breken."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Plakt in velden die plakken blokkeren (inputs, rich editors, Monaco/CodeMirror/Ace, Google Docs, iframes). Geen daglimiet."
+ },
+ "optMenuRepeatHint": {
+  "message": "Item dat je laatste actie herhaalt (AI + prompt, of geforceerd plakken)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Snelkoppeling naar deze pagina in het rechtsklikmenu."
+ },
+ "optMenuTypeHint": {
+  "message": "Typt de huidige tekst, het klembord of een snippet in het veld."
+ },
+ "optMenuWhenOff": {
+  "message": "Menu tonen, ook wanneer uitgeschakeld"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Houdt het menu beschikbaar, ook als de hoofdfunctie uit staat."
+ },
+ "optMode": {
+  "message": "Waar ontgrendelen"
+ },
+ "optModeHint": {
+  "message": "Alleen op sites die je aanvinkt, of overal (behalve uitgevinkte)."
+ },
+ "optModeSites": {
+  "message": "Gekozen sites"
+ },
+ "optModeGlobal": {
+  "message": "Alle sites"
+ },
+ "optNewPrompt": {
+  "message": "Nieuwe prompt"
+ },
+ "optNewlineHint": {
+  "message": "Hoe regeleinden getypt worden. Gebruik Shift+Enter in chats die met Enter verzenden."
+ },
+ "optNoSites": {
+  "message": "Nog geen regels. Gebruik de popup op een site om die te ontgrendelen."
+ },
+ "optNotSet": {
+  "message": "Niet ingesteld"
+ },
+ "optOpenPopup": {
+  "message": "Popup openen"
+ },
+ "optOverlay": {
+  "message": "Voortgangspaneel"
+ },
+ "optOverlayHint": {
+  "message": "Toont voortgang, resterende tijd, pauze en stop tijdens het typen."
+ },
+ "optPrompts": {
+  "message": "Snelle prompts"
+ },
+ "optPromptsHint": {
+  "message": "Omsluiten de geselecteerde tekst. Gebruik <code>{text}</code> waar de tekst komt. Sleep om de volgorde te wijzigen."
+ },
+ "optReset": {
+  "message": "Standaardwaarden herstellen"
+ },
+ "optResetPrompts": {
+  "message": "Standaardprompts herstellen"
+ },
+ "optSaved": {
+  "message": "Opgeslagen ✓"
+ },
+ "optShortcuts": {
+  "message": "Sneltoetsen"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome staat maximaal 4 voorgestelde sneltoetsen toe; stel de rest in op de sneltoetsenpagina."
+ },
+ "optSite": {
+  "message": "Site"
+ },
+ "optSites": {
+  "message": "Sites"
+ },
+ "optSitesHint": {
+  "message": "Regels per site (gelden ook voor subdomeinen)."
+ },
+ "optStats": {
+  "message": "Statistieken"
+ },
+ "optStripIndent": {
+  "message": "Inspringing negeren"
+ },
+ "optStripIndentHint": {
+  "message": "Verwijdert spaties aan het begin van regels — voor code-editors die zelf inspringen."
+ },
+ "optTyping": {
+  "message": "Typen"
+ },
+ "optTyposHint": {
+  "message": "Kans om een naburige toets te raken en met Backspace te corrigeren, zoals een mens."
+ },
+ "optUnlockCss": {
+  "message": "Tekstselectie afdwingen"
+ },
+ "optUnlockCssHint": {
+  "message": "Overschrijft CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Plakken ontgrendelen"
+ },
+ "optUnlockPasteHint": {
+  "message": "Voorkomt dat de site Ctrl+V blokkeert op ontgrendelde sites."
+ },
+ "overlayCountdown": {
+  "message": "start…"
+ },
+ "overlayPause": {
+  "message": "Pauze"
+ },
+ "overlayResume": {
+  "message": "Hervatten"
+ },
+ "overlayStop": {
+  "message": "Stop (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Agressieve modus"
+ },
+ "popupAggressiveHint": {
+  "message": "Voor hardnekkige sites. Herladen vereist."
+ },
+ "popupCapture": {
+  "message": "AI-schermafbeelding"
+ },
+ "popupChars": {
+  "message": "tekens"
+ },
+ "popupCountdown": {
+  "message": "Aftellen"
+ },
+ "popupCurrentSite": {
+  "message": "Huidige site"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Plak hier de te typen tekst… (Ctrl+Enter om te typen)"
+ },
+ "popupForcePaste": {
+  "message": "Geforceerd plakken"
+ },
+ "popupHumanize": {
+  "message": "Menselijk"
+ },
+ "popupInterval": {
+  "message": "Interval"
+ },
+ "popupMasterOff": {
+  "message": "Ontgrendelen staat uit in de instellingen."
+ },
+ "popupNewline": {
+  "message": "Regeleinde"
+ },
+ "popupNoSite": {
+  "message": "Pagina niet ondersteund"
+ },
+ "popupNoSnippets": {
+  "message": "Nog geen snippets. Klik op ＋ om er een te maken."
+ },
+ "popupReload": {
+  "message": "Herladen"
+ },
+ "popupReloadNeeded": {
+  "message": "Herlaad de pagina om alles toe te passen."
+ },
+ "popupSearch": {
+  "message": "Snippets zoeken…"
+ },
+ "popupSettings": {
+  "message": "Instellingen"
+ },
+ "popupSnippetName": {
+  "message": "Naam"
+ },
+ "popupSnippetText": {
+  "message": "Tekst"
+ },
+ "popupSpeed": {
+  "message": "Snelheid"
+ },
+ "popupStop": {
+  "message": "Stop"
+ },
+ "popupTabSnippets": {
+  "message": "Snippets"
+ },
+ "popupTabType": {
+  "message": "Typen"
+ },
+ "popupTip": {
+  "message": "Klik in het veld van de site en daarna op <b>Typen</b>. Sneltoetsen: <kbd>Ctrl+Shift+Y</kbd> typt · <kbd>Alt+Shift+V</kbd> plakt geforceerd · <kbd>Esc</kbd> stopt."
+ },
+ "popupType": {
+  "message": "Typen"
+ },
+ "popupTypeClipboard": {
+  "message": "Klembord"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Typt de inhoud van het klembord"
+ },
+ "popupTypos": {
+  "message": "Typfouten"
+ },
+ "popupUnlock": {
+  "message": "Kopiëren ontgrendelen"
+ },
+ "popupUnlockHint": {
+  "message": "Selecteren, kopiëren, plakken en rechtsklikken."
+ },
+ "popupUntitled": {
+  "message": "Naamloos"
+ },
+ "popupUseAsDraft": {
+  "message": "Als huidige tekst gebruiken"
+ },
+ "popupVarsHint": {
+  "message": "Variabelen: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Aangep."
+ },
+ "speedFast": {
+  "message": "Snel"
+ },
+ "speedInstant": {
+  "message": "Direct"
+ },
+ "speedNormal": {
+  "message": "Normaal"
+ },
+ "speedSlow": {
+  "message": "Langzaam"
+ },
+ "statAsks": {
+  "message": "AI-vragen"
+ },
+ "statChars": {
+  "message": "getypte tekens"
+ },
+ "statCopies": {
+  "message": "kopieën"
+ },
+ "statPastes": {
+  "message": "geforceerde plakacties"
+ },
+ "statRuns": {
+  "message": "typsessies"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "UIT"
+ },
+ "statusOn": {
+  "message": "AAN"
+ },
+ "statusStopped": {
+  "message": "Typen gestopt."
+ },
+ "toastCopied": {
+  "message": "Gekopieerd! ($1 tekens)"
+ },
+ "toastImageCopied": {
+  "message": "Afbeelding gekopieerd!"
+ },
+ "toastLocked": {
+  "message": "Kopiëren weer geblokkeerd op $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Snippet opgeslagen!"
+ },
+ "toastUnlocked": {
+  "message": "Kopiëren ontgrendeld op $1"
+ },
+ "optLanguage": {
+  "message": "Taal"
+ },
+ "optLanguageHint": {
+  "message": "Volgt standaard de browsertaal. Alle talen zitten in de extensie (direct wisselen, werkt offline)."
+ },
+ "optLanguageAuto": {
+  "message": "Automatisch (browsertaal)"
+ },
+ "promptQuizName": {
+  "message": "Snel antwoord (toets/quiz)"
+ },
+ "promptQuizText": {
+  "message": "Gedraag je als expert. Geef me ALLEEN het juiste, directe antwoord hierop. Geen omhaal, geen lange uitleg, alleen de oplossing.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Corrigeren en professionaliseren"
+ },
+ "promptFixText": {
+  "message": "Corrigeer grammatica- en spelfouten in de volgende tekst. Herschrijf hem daarna zodat hij professioneel, natuurlijk en beleefd klinkt, met behoud van de betekenis:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Vertalen en nuances uitleggen"
+ },
+ "promptTranslateText": {
+  "message": "Vertaal de volgende tekst. Leg na de vertaling kort slang, uitdrukkingen of culturele nuances in het origineel uit:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Leg het uit alsof ik 5 ben"
+ },
+ "promptEli5Text": {
+  "message": "Leg dit concept heel eenvoudig uit, alsof ik een beginner ben. Gebruik indien mogelijk een vergelijking uit het dagelijks leven:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Samenvatten in punten"
+ },
+ "promptSummaryText": {
+  "message": "Vat de onderstaande tekst samen in korte punten en benadruk de hoofdgedachten:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Welkom bij Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Klaar voor gebruik, al in jouw taal. <b>1.</b> Open de popup op een site en zet <b>Kopiëren ontgrendelen</b> aan. <b>2.</b> Klik in een veld, plak je tekst in de popup en druk op <b>Typen</b>. <b>3.</b> Gebruik <kbd>Alt+Shift+V</kbd> om geforceerd te plakken en rechtsklik om te kopiëren, typen en het AI te vragen."
+ }
+}

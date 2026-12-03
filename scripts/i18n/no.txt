@@ -1,0 +1,187 @@
+Digitador+ — Lås opp kopiering, tving innliming og autoskriving
+Digitador+
+Låser opp kopiering, innliming og høyreklikk på beskyttede sider. Skriver tekst bokstav for bokstav og sender til AI-chatter.
+Skriv gjeldende tekst i det markerte feltet
+Skriv utklippstavlen (bokstav for bokstav)
+📋 Tving innliming
+Slå kopiopplåsing på/av på gjeldende nettsted
+📸 Ta bilde av område for AI
+🎯 Send markeringen til siste AI-fane
+⚡ Gjenta siste handling
+⏹ Stopp skrivingen
+Avbryt
+Lagre
+Rediger
+Slett
+Slette dette elementet?
+Gjenopprette standardinnstillinger? Dette kan ikke angres.
+Dra for å markere et område · Esc avbryter
+Bare kopier
+Fant ikke chatfeltet. Teksten er kopiert — lim inn med Ctrl+V.
+Skriving pågår allerede.
+Utklippstavlen er tom.
+Kunne ikke kopiere bildet.
+Kunne ikke starte innebygd modus (lukk DevTools i denne fanen).
+Skriv eller lim inn en tekst først.
+Klikk i et tekstfelt først.
+Fant ikke noe bilde her.
+Marker en tekst først.
+Denne siden tillater ikke utvidelser.
+Ingenting å kopiere her.
+🤖 Spør AI
+📸 Ta bilde av område for AI
+🖼️ Kopier bilde
+📄 Kopier tekst
+📋 Tving innliming
+Bare teksten
+Siste AI-fane
+Gjenta
+💾 Lagre markering som snippet
+⚙️ Innstillinger
+⌨️ Skriv
+Utklippstavle
+Gjeldende tekst
+Lås opp kopiering på dette nettstedet
+Ignorer
+Handling
+Snarvei
+Ny prompt
+Legg til
+AI-chatter
+Velg hvilke chatter som vises i «Spør AI» og bildemenyen. Dra for å endre rekkefølge.
+Send automatisk
+Trykker på send når meldingen er fylt ut.
+Gjenbruk åpen fane
+Bruker en allerede åpen chatfane i stedet for å åpne en ny.
+Sikkerhetskopi
+Eksporter eller importer innstillinger, nettsteder, snippets og prompter.
+Tid til å klikke i feltet før skrivingen starter.
+Rediger snarveier
+Skrivemotor
+Standard
+Innebygd
+<b>Standard</b>: simulerte hendelser, fungerer på de fleste nettsteder. <b>Innebygd</b>: bruker Chromes feilsøkingsprotokoll for å sende ekte tastetrykk (isTrusted) — består anti-bot-sjekker, men viser linjen «feilsøker denne nettleseren».
+Eksporter
+Generelt
+Naturlige pauser etter tegnsetting, mellomrom og av og til.
+Importer
+Ugyldig fil.
+Sikkerhetskopien er importert!
+Vis statusindikator
+Grønn prikk nede til venstre når kopiering er låst opp på siden.
+Tilfeldig forsinkelse mellom tastetrykk.
+Tillat kopiering av beskyttet tekst
+Hovedfunksjon: aktiverer markering, kopiering, innliming og høyreklikk på nytt på beskyttede sider. Kan endre enkelte siders oppførsel — slå av hvis du ikke trenger den.
+Hurtigmeny
+Sender markert tekst til en AI-chat med hurtigprompter.
+Marker et område av skjermen, kopier bildet og send det til AI.
+Kopierer beskyttede bilder (også bak lag og CSS-bakgrunner).
+Kopierer teksten i elementet du klikket på, uten å legge inn skript som ødelegger siden.
+Limer inn i felt som blokkerer innliming (inndatafelt, tekstredigerere, Monaco/CodeMirror/Ace, Google Dokumenter, iframes). Ingen daglig grense.
+Element som gjentar siste handling (AI + prompt eller tvunget innliming).
+Snarvei til denne siden i høyreklikkmenyen.
+Skriver gjeldende tekst, utklippstavlen eller et snippet i feltet.
+Vis menyen selv når den er slått av
+Holder menyen tilgjengelig selv når hovedfunksjonen er av.
+Hvor skal det låses opp
+Bare på nettsteder du markerer, eller overalt (unntatt de uten markering).
+Valgte nettsteder
+Alle nettsteder
+Ny prompt
+Hvordan linjeskift skrives. Bruk Shift+Enter i chatter som sender med Enter.
+Ingen regler ennå. Bruk popup-vinduet på et nettsted for å låse det opp.
+Ikke angitt
+Åpne popup-vinduet
+Fremdriftspanel
+Viser fremdrift, gjenstående tid, pause og stopp under skrivingen.
+Hurtigprompter
+Omslutter den markerte teksten. Bruk <code>{text}</code> der teksten skal stå. Dra for å endre rekkefølge.
+Gjenopprett standard
+Gjenopprett standardprompter
+Lagret ✓
+Snarveier
+Chrome tillater maks 4 foreslåtte snarveier; angi resten på snarveisiden.
+Nettsted
+Nettsteder
+Regler per nettsted (gjelder også underdomener).
+Statistikk
+Ignorer innrykk
+Fjerner mellomrom i starten av linjer — for koderedigerere som rykker inn selv.
+Skriving
+Sjanse for å treffe en nabotast og rette med Backspace, som et menneske.
+Tving tekstmarkering
+Overstyrer CSS user-select: none.
+Lås opp innliming
+Hindrer siden i å blokkere Ctrl+V på opplåste nettsteder.
+starter…
+Pause
+Fortsett
+Stopp (Esc)
+Aggressiv modus
+For sta sider. Krever ny innlasting.
+AI-skjermbilde
+tegn
+Nedtelling
+Gjeldende nettsted
+Lim inn teksten som skal skrives her… (Ctrl+Enter for å skrive)
+Tving innliming
+Menneskelig
+Intervall
+Opplåsing er slått av i innstillingene.
+Linjeskift
+Siden støttes ikke
+Ingen snippets ennå. Klikk på ＋ for å lage et.
+Last inn på nytt
+Last inn siden på nytt for å bruke fullt ut.
+Søk i snippets…
+Innstillinger
+Navn
+Tekst
+Hastighet
+Stopp
+Snippets
+Skriv
+Klikk i feltet på siden og deretter på <b>Skriv</b>. Snarveier: <kbd>Ctrl+Shift+Y</kbd> skriver · <kbd>Alt+Shift+V</kbd> tvinger innliming · <kbd>Esc</kbd> stopper.
+Skriv
+Utklipp
+Skriver innholdet i utklippstavlen
+Skrivefeil
+Lås opp kopiering
+Marker, kopier, lim inn og høyreklikk.
+Uten navn
+Bruk som gjeldende tekst
+Variabler: {{date}} {{time}} {{datetime}} {{clipboard}}
+Egen
+Rask
+Umiddelbar
+Normal
+Treg
+AI-spørsmål
+skrevne tegn
+kopieringer
+tvungne innlimninger
+skriveøkter
+MAKS
+AV
+PÅ
+Skrivingen er stoppet.
+Kopiert! ($1 tegn)
+Bildet er kopiert!
+Kopiering låst igjen på $1
+Snippet lagret!
+Kopiering låst opp på $1
+Språk
+Følger nettleserens språk som standard. Alle språk følger med utvidelsen (bytt umiddelbart, fungerer uten nett).
+Automatisk (nettleserens språk)
+Raskt svar (prøve/quiz)
+Opptre som en ekspert. Gi meg BARE det riktige, direkte svaret. Ikke noe fyll, ingen lange forklaringer, bare løsningen.\n\n{text}
+Rett og gjør profesjonell
+Rett grammatikk- og skrivefeil i teksten nedenfor. Skriv den deretter om slik at den høres profesjonell, naturlig og høflig ut, uten å endre meningen:\n\n«{text}»
+Oversett og forklar nyanser
+Oversett følgende tekst. Forklar etter oversettelsen kort slang, idiomer eller kulturelle nyanser i originalen:\n\n{text}
+Forklar som om jeg var 5
+Forklar dette begrepet veldig enkelt, som for en nybegynner. Bruk en sammenligning fra hverdagen om mulig:\n\n{text}
+Oppsummer i punkter
+Oppsummer teksten nedenfor i korte punkter og fremhev hovedpoengene:\n\n{text}
+🎉 Velkommen til Digitador+!
+Klar til bruk, allerede på ditt språk. <b>1.</b> Åpne popup-vinduet på et nettsted og slå på <b>Lås opp kopiering</b>. <b>2.</b> Klikk i et felt, lim inn teksten i popup-vinduet og trykk på <b>Skriv</b>. <b>3.</b> Bruk <kbd>Alt+Shift+V</kbd> for å tvinge innliming og høyreklikk for å kopiere, skrive og spørre AI.

@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — فك حظر النسخ واللصق الإجباري والكتابة التلقائية"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "يفك حظر النسخ واللصق والنقر الأيمن في المواقع المحمية. يكتب النص حرفًا بحرف ويلصق إجباريًا ويرسل إلى دردشات الذكاء الاصطناعي."
+ },
+ "cmdTypeDraft": {
+  "message": "كتابة النص الحالي في الحقل النشط"
+ },
+ "cmdTypeClipboard": {
+  "message": "كتابة محتوى الحافظة (حرفًا بحرف)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 لصق إجباري"
+ },
+ "cmdToggleUnlock": {
+  "message": "تشغيل/إيقاف فك حظر النسخ في الموقع الحالي"
+ },
+ "cmdCapture": {
+  "message": "📸 التقاط منطقة للذكاء الاصطناعي"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 إرسال التحديد إلى آخر علامة تبويب للذكاء الاصطناعي"
+ },
+ "cmdRepeat": {
+  "message": "⚡ تكرار آخر إجراء"
+ },
+ "cmdStop": {
+  "message": "⏹ إيقاف الكتابة"
+ },
+ "cancel": {
+  "message": "إلغاء"
+ },
+ "save": {
+  "message": "حفظ"
+ },
+ "edit": {
+  "message": "تعديل"
+ },
+ "delete": {
+  "message": "حذف"
+ },
+ "confirmDelete": {
+  "message": "حذف هذا العنصر؟"
+ },
+ "confirmReset": {
+  "message": "استعادة الإعدادات الافتراضية؟ لا يمكن التراجع عن ذلك."
+ },
+ "captureHint": {
+  "message": "اسحب لتحديد منطقة · Esc للإلغاء"
+ },
+ "captureCopyOnly": {
+  "message": "نسخ فقط"
+ },
+ "errAiBox": {
+  "message": "لم يتم العثور على مربع الدردشة. تم نسخ النص — الصقه بـ Ctrl+V."
+ },
+ "errBusy": {
+  "message": "هناك كتابة جارية بالفعل."
+ },
+ "errClipboardEmpty": {
+  "message": "الحافظة فارغة."
+ },
+ "errCopyImage": {
+  "message": "تعذر نسخ الصورة."
+ },
+ "errDebugger": {
+  "message": "تعذر بدء الوضع الأصلي (أغلق أدوات المطور في علامة التبويب هذه)."
+ },
+ "errEmpty": {
+  "message": "اكتب نصًا أو الصقه أولًا."
+ },
+ "errNoField": {
+  "message": "انقر على حقل نصي أولًا."
+ },
+ "errNoImage": {
+  "message": "لا توجد صورة هنا."
+ },
+ "errNoSelection": {
+  "message": "حدد نصًا أولًا."
+ },
+ "errNotSupported": {
+  "message": "هذه الصفحة لا تسمح بالإضافات."
+ },
+ "errNothingToCopy": {
+  "message": "لا يوجد شيء لنسخه هنا."
+ },
+ "menuAskAi": {
+  "message": "🤖 اسأل الذكاء الاصطناعي"
+ },
+ "menuCapture": {
+  "message": "📸 التقاط منطقة للذكاء الاصطناعي"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ نسخ الصورة"
+ },
+ "menuCopyText": {
+  "message": "📄 نسخ النص"
+ },
+ "menuForcePaste": {
+  "message": "📋 لصق إجباري"
+ },
+ "menuJustText": {
+  "message": "النص فقط"
+ },
+ "menuLastAi": {
+  "message": "آخر علامة تبويب للذكاء الاصطناعي"
+ },
+ "menuRepeat": {
+  "message": "تكرار"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 حفظ التحديد كمقتطف"
+ },
+ "menuSettings": {
+  "message": "⚙️ الإعدادات"
+ },
+ "menuType": {
+  "message": "⌨️ كتابة"
+ },
+ "menuTypeClipboard": {
+  "message": "الحافظة"
+ },
+ "menuTypeDraft": {
+  "message": "النص الحالي"
+ },
+ "menuUnlockSite": {
+  "message": "فك حظر النسخ في هذا الموقع"
+ },
+ "newlineSkip": {
+  "message": "تجاهل"
+ },
+ "optAction": {
+  "message": "الإجراء"
+ },
+ "optShortcut": {
+  "message": "الاختصار"
+ },
+ "optAddPrompt": {
+  "message": "موجّه جديد"
+ },
+ "optAddSite": {
+  "message": "إضافة"
+ },
+ "optAi": {
+  "message": "دردشات الذكاء الاصطناعي"
+ },
+ "optAiHint": {
+  "message": "اختر الدردشات التي تظهر في \"اسأل الذكاء الاصطناعي\" وقائمة الالتقاط. اسحب لإعادة الترتيب."
+ },
+ "optAiAutoSend": {
+  "message": "إرسال تلقائي"
+ },
+ "optAiAutoSendHint": {
+  "message": "يضغط إرسال بعد ملء الرسالة."
+ },
+ "optAiReuse": {
+  "message": "إعادة استخدام علامة التبويب المفتوحة"
+ },
+ "optAiReuseHint": {
+  "message": "يستخدم علامة تبويب دردشة مفتوحة بدلًا من فتح أخرى جديدة."
+ },
+ "optBackup": {
+  "message": "نسخ احتياطي"
+ },
+ "optBackupHint": {
+  "message": "تصدير أو استيراد الإعدادات والمواقع والمقتطفات والموجّهات."
+ },
+ "optCountdownHint": {
+  "message": "وقت للنقر على الحقل قبل بدء الكتابة."
+ },
+ "optEditShortcuts": {
+  "message": "تعديل الاختصارات"
+ },
+ "optEngine": {
+  "message": "محرك الكتابة"
+ },
+ "optEngineDom": {
+  "message": "قياسي"
+ },
+ "optEngineNative": {
+  "message": "أصلي"
+ },
+ "optEngineHint": {
+  "message": "<b>قياسي</b>: أحداث محاكاة، يعمل في معظم المواقع. <b>أصلي</b>: يستخدم بروتوكول التصحيح في Chrome لإرسال ضغطات حقيقية (isTrusted) — يتجاوز فحوص مكافحة الروبوتات لكنه يُظهر شريط \"يتم تصحيح هذا المتصفح\"."
+ },
+ "optExport": {
+  "message": "تصدير"
+ },
+ "optGeneral": {
+  "message": "عام"
+ },
+ "optHumanizeHint": {
+  "message": "توقفات طبيعية بعد علامات الترقيم والمسافات ومن حين لآخر."
+ },
+ "optImport": {
+  "message": "استيراد"
+ },
+ "optImportFail": {
+  "message": "ملف غير صالح."
+ },
+ "optImportOk": {
+  "message": "تم استيراد النسخة الاحتياطية!"
+ },
+ "optIndicator": {
+  "message": "إظهار مؤشر الحالة"
+ },
+ "optIndicatorHint": {
+  "message": "نقطة خضراء أسفل اليسار عندما يكون النسخ مفتوحًا في الموقع."
+ },
+ "optIntervalHint": {
+  "message": "تأخير عشوائي بين الضغطات."
+ },
+ "optMaster": {
+  "message": "السماح بنسخ النص المحمي"
+ },
+ "optMasterHint": {
+  "message": "الميزة الرئيسية: تعيد التحديد والنسخ واللصق والنقر الأيمن في المواقع المحمية. قد تغيّر سلوك بعض المواقع — أوقفها إن لم تحتجها."
+ },
+ "optMenu": {
+  "message": "قائمة السياق"
+ },
+ "optMenuAskAiHint": {
+  "message": "يرسل النص المحدد إلى دردشة ذكاء اصطناعي مع موجّهات سريعة."
+ },
+ "optMenuCaptureHint": {
+  "message": "حدد منطقة من الشاشة وانسخ الصورة وأرسلها إلى الذكاء الاصطناعي."
+ },
+ "optMenuCopyImageHint": {
+  "message": "ينسخ الصور المحمية (حتى خلف الطبقات وخلفيات CSS)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "ينسخ نص العنصر المنقور دون حقن سكربتات تفسد الموقع."
+ },
+ "optMenuForcePasteHint": {
+  "message": "يلصق في الحقول التي تمنع اللصق (حقول الإدخال، المحررات المنسقة، Monaco/CodeMirror/Ace، مستندات Google، iframe). دون حد يومي."
+ },
+ "optMenuRepeatHint": {
+  "message": "عنصر يكرر آخر إجراء لك (ذكاء اصطناعي + موجّه، أو لصق إجباري)."
+ },
+ "optMenuSettingsHint": {
+  "message": "اختصار لهذه الصفحة في قائمة النقر الأيمن."
+ },
+ "optMenuTypeHint": {
+  "message": "يكتب النص الحالي أو الحافظة أو مقتطفًا في الحقل."
+ },
+ "optMenuWhenOff": {
+  "message": "إظهار القائمة حتى عند الإيقاف"
+ },
+ "optMenuWhenOffHint": {
+  "message": "يُبقي القائمة متاحة حتى مع إيقاف الميزة الرئيسية."
+ },
+ "optMode": {
+  "message": "أين يُفك الحظر"
+ },
+ "optModeHint": {
+  "message": "فقط في المواقع التي تحددها، أو في كل المواقع (عدا غير المحددة)."
+ },
+ "optModeSites": {
+  "message": "مواقع مختارة"
+ },
+ "optModeGlobal": {
+  "message": "كل المواقع"
+ },
+ "optNewPrompt": {
+  "message": "موجّه جديد"
+ },
+ "optNewlineHint": {
+  "message": "طريقة كتابة الأسطر الجديدة. استخدم Shift+Enter في الدردشات التي ترسل بـ Enter."
+ },
+ "optNoSites": {
+  "message": "لا توجد قواعد بعد. استخدم النافذة المنبثقة في أي موقع لفك حظره."
+ },
+ "optNotSet": {
+  "message": "غير محدد"
+ },
+ "optOpenPopup": {
+  "message": "فتح النافذة المنبثقة"
+ },
+ "optOverlay": {
+  "message": "لوحة التقدم"
+ },
+ "optOverlayHint": {
+  "message": "تعرض التقدم والوقت المتبقي والإيقاف المؤقت والإيقاف أثناء الكتابة."
+ },
+ "optPrompts": {
+  "message": "موجّهات سريعة"
+ },
+ "optPromptsHint": {
+  "message": "تحيط بالنص المحدد. استخدم <code>{text}</code> مكان النص. اسحب لإعادة الترتيب."
+ },
+ "optReset": {
+  "message": "استعادة الافتراضي"
+ },
+ "optResetPrompts": {
+  "message": "استعادة الموجّهات الافتراضية"
+ },
+ "optSaved": {
+  "message": "تم الحفظ ✓"
+ },
+ "optShortcuts": {
+  "message": "الاختصارات"
+ },
+ "optShortcutsHint": {
+  "message": "يسمح Chrome بحد أقصى 4 اختصارات مقترحة؛ اضبط الباقي في صفحة الاختصارات."
+ },
+ "optSite": {
+  "message": "الموقع"
+ },
+ "optSites": {
+  "message": "المواقع"
+ },
+ "optSitesHint": {
+  "message": "قواعد لكل موقع (تنطبق أيضًا على النطاقات الفرعية)."
+ },
+ "optStats": {
+  "message": "الإحصاءات"
+ },
+ "optStripIndent": {
+  "message": "تجاهل المسافة البادئة"
+ },
+ "optStripIndentHint": {
+  "message": "يزيل المسافات في بداية الأسطر — لمحررات الشيفرة ذات المسافة البادئة التلقائية."
+ },
+ "optTyping": {
+  "message": "الكتابة"
+ },
+ "optTyposHint": {
+  "message": "احتمال الضغط على مفتاح مجاور وتصحيحه بـ Backspace، مثل الإنسان."
+ },
+ "optUnlockCss": {
+  "message": "فرض تحديد النص"
+ },
+ "optUnlockCssHint": {
+  "message": "يتجاوز CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "فك حظر اللصق"
+ },
+ "optUnlockPasteHint": {
+  "message": "يمنع الموقع من حظر Ctrl+V في المواقع المفتوحة."
+ },
+ "overlayCountdown": {
+  "message": "جارٍ البدء…"
+ },
+ "overlayPause": {
+  "message": "إيقاف مؤقت"
+ },
+ "overlayResume": {
+  "message": "استئناف"
+ },
+ "overlayStop": {
+  "message": "إيقاف (Esc)"
+ },
+ "popupAggressive": {
+  "message": "الوضع القوي"
+ },
+ "popupAggressiveHint": {
+  "message": "للمواقع العنيدة. يتطلب إعادة التحميل."
+ },
+ "popupCapture": {
+  "message": "لقطة للذكاء الاصطناعي"
+ },
+ "popupChars": {
+  "message": "حرفًا"
+ },
+ "popupCountdown": {
+  "message": "العد التنازلي"
+ },
+ "popupCurrentSite": {
+  "message": "الموقع الحالي"
+ },
+ "popupDraftPlaceholder": {
+  "message": "الصق هنا النص المراد كتابته… (Ctrl+Enter للكتابة)"
+ },
+ "popupForcePaste": {
+  "message": "لصق إجباري"
+ },
+ "popupHumanize": {
+  "message": "كالإنسان"
+ },
+ "popupInterval": {
+  "message": "الفاصل"
+ },
+ "popupMasterOff": {
+  "message": "فك الحظر متوقف في الإعدادات."
+ },
+ "popupNewline": {
+  "message": "سطر جديد"
+ },
+ "popupNoSite": {
+  "message": "صفحة غير مدعومة"
+ },
+ "popupNoSnippets": {
+  "message": "لا توجد مقتطفات بعد. انقر ＋ لإنشاء واحد."
+ },
+ "popupReload": {
+  "message": "إعادة التحميل"
+ },
+ "popupReloadNeeded": {
+  "message": "أعد تحميل الصفحة لتطبيق التغييرات بالكامل."
+ },
+ "popupSearch": {
+  "message": "بحث في المقتطفات…"
+ },
+ "popupSettings": {
+  "message": "الإعدادات"
+ },
+ "popupSnippetName": {
+  "message": "الاسم"
+ },
+ "popupSnippetText": {
+  "message": "النص"
+ },
+ "popupSpeed": {
+  "message": "السرعة"
+ },
+ "popupStop": {
+  "message": "إيقاف"
+ },
+ "popupTabSnippets": {
+  "message": "المقتطفات"
+ },
+ "popupTabType": {
+  "message": "كتابة"
+ },
+ "popupTip": {
+  "message": "انقر على حقل الموقع، ثم على <b>كتابة</b>. الاختصارات: <kbd>Ctrl+Shift+Y</kbd> يكتب · <kbd>Alt+Shift+V</kbd> لصق إجباري · <kbd>Esc</kbd> يوقف."
+ },
+ "popupType": {
+  "message": "كتابة"
+ },
+ "popupTypeClipboard": {
+  "message": "الحافظة"
+ },
+ "popupTypeClipboardHint": {
+  "message": "يكتب محتوى الحافظة"
+ },
+ "popupTypos": {
+  "message": "أخطاء"
+ },
+ "popupUnlock": {
+  "message": "فك حظر النسخ"
+ },
+ "popupUnlockHint": {
+  "message": "تحديد ونسخ ولصق ونقر أيمن."
+ },
+ "popupUntitled": {
+  "message": "بلا اسم"
+ },
+ "popupUseAsDraft": {
+  "message": "استخدام كنص حالي"
+ },
+ "popupVarsHint": {
+  "message": "المتغيرات: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "مخصص"
+ },
+ "speedFast": {
+  "message": "سريع"
+ },
+ "speedInstant": {
+  "message": "فوري"
+ },
+ "speedNormal": {
+  "message": "عادي"
+ },
+ "speedSlow": {
+  "message": "بطيء"
+ },
+ "statAsks": {
+  "message": "أسئلة للذكاء الاصطناعي"
+ },
+ "statChars": {
+  "message": "حرفًا مكتوبًا"
+ },
+ "statCopies": {
+  "message": "عمليات نسخ"
+ },
+ "statPastes": {
+  "message": "لصق إجباري"
+ },
+ "statRuns": {
+  "message": "عمليات كتابة"
+ },
+ "statusMax": {
+  "message": "أقصى"
+ },
+ "statusOff": {
+  "message": "إيقاف"
+ },
+ "statusOn": {
+  "message": "تشغيل"
+ },
+ "statusStopped": {
+  "message": "تم إيقاف الكتابة."
+ },
+ "toastCopied": {
+  "message": "تم النسخ! ($1 حرفًا)"
+ },
+ "toastImageCopied": {
+  "message": "تم نسخ الصورة!"
+ },
+ "toastLocked": {
+  "message": "أُعيد حظر النسخ في $1"
+ },
+ "toastSnippetSaved": {
+  "message": "تم حفظ المقتطف!"
+ },
+ "toastUnlocked": {
+  "message": "تم فك حظر النسخ في $1"
+ },
+ "optLanguage": {
+  "message": "اللغة"
+ },
+ "optLanguageHint": {
+  "message": "تتبع لغة المتصفح افتراضيًا. جميع اللغات مضمنة في الإضافة (تبديل فوري، تعمل دون اتصال)."
+ },
+ "optLanguageAuto": {
+  "message": "تلقائي (لغة المتصفح)"
+ },
+ "promptQuizName": {
+  "message": "إجابة سريعة (اختبار)"
+ },
+ "promptQuizText": {
+  "message": "تصرف كخبير. أعطني فقط الإجابة الصحيحة والمباشرة. دون حشو أو شرح طويل، الحل فقط.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "تصحيح وصياغة احترافية"
+ },
+ "promptFixText": {
+  "message": "صحح الأخطاء النحوية والإملائية في النص التالي. ثم أعد صياغته ليبدو احترافيًا وطبيعيًا ومهذبًا مع الحفاظ على المعنى الأصلي:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "ترجمة وشرح الفروق الدقيقة"
+ },
+ "promptTranslateText": {
+  "message": "ترجم النص التالي. بعد الترجمة، اشرح باختصار أي عامية أو تعابير اصطلاحية أو فروق ثقافية في الأصل:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "اشرح لي كأنني في الخامسة"
+ },
+ "promptEli5Text": {
+  "message": "اشرح هذا المفهوم بكلمات بسيطة جدًا كأنني مبتدئ. استخدم تشبيهًا من الحياة اليومية إن أمكن:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "تلخيص في نقاط"
+ },
+ "promptSummaryText": {
+  "message": "لخص النص أدناه في نقاط قصيرة مع إبراز الأفكار الرئيسية:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 مرحبًا بك في Digitador+!"
+ },
+ "welcomeText": {
+  "message": "جاهز للاستخدام وبلغتك بالفعل. <b>1.</b> افتح النافذة المنبثقة في أي موقع وفعّل <b>فك حظر النسخ</b>. <b>2.</b> انقر على حقل، والصق نصك في النافذة واضغط <b>كتابة</b>. <b>3.</b> استخدم <kbd>Alt+Shift+V</kbd> للصق الإجباري، والنقر الأيمن للنسخ والكتابة وسؤال الذكاء الاصطناعي."
+ }
+}

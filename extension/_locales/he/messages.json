@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — שחרור העתקה, הדבקה בכוח והקלדה אוטומטית"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "משחרר העתקה, הדבקה ולחיצה ימנית באתרים מוגנים. מקליד טקסט אות אחר אות, מדביק בכוח ושולח לצ'אטים של AI."
+ },
+ "cmdTypeDraft": {
+  "message": "הקלדת הטקסט הנוכחי בשדה הפעיל"
+ },
+ "cmdTypeClipboard": {
+  "message": "הקלדת תוכן הלוח (אות אחר אות)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 הדבקה בכוח"
+ },
+ "cmdToggleUnlock": {
+  "message": "הפעלה/כיבוי של שחרור העתקה באתר הנוכחי"
+ },
+ "cmdCapture": {
+  "message": "📸 צילום אזור עבור AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 שליחת הבחירה ללשונית ה-AI האחרונה"
+ },
+ "cmdRepeat": {
+  "message": "⚡ חזרה על הפעולה האחרונה"
+ },
+ "cmdStop": {
+  "message": "⏹ עצירת ההקלדה"
+ },
+ "cancel": {
+  "message": "ביטול"
+ },
+ "save": {
+  "message": "שמירה"
+ },
+ "edit": {
+  "message": "עריכה"
+ },
+ "delete": {
+  "message": "מחיקה"
+ },
+ "confirmDelete": {
+  "message": "למחוק פריט זה?"
+ },
+ "confirmReset": {
+  "message": "לשחזר ברירות מחדל? לא ניתן לבטל פעולה זו."
+ },
+ "captureHint": {
+  "message": "גררו כדי לבחור אזור · Esc לביטול"
+ },
+ "captureCopyOnly": {
+  "message": "העתקה בלבד"
+ },
+ "errAiBox": {
+  "message": "תיבת הצ'אט לא נמצאה. הטקסט הועתק — הדביקו עם Ctrl+V."
+ },
+ "errBusy": {
+  "message": "כבר מתבצעת הקלדה."
+ },
+ "errClipboardEmpty": {
+  "message": "הלוח ריק."
+ },
+ "errCopyImage": {
+  "message": "לא ניתן להעתיק את התמונה."
+ },
+ "errDebugger": {
+  "message": "לא ניתן להפעיל מצב מקורי (סגרו את DevTools בלשונית זו)."
+ },
+ "errEmpty": {
+  "message": "כתבו או הדביקו טקסט קודם."
+ },
+ "errNoField": {
+  "message": "לחצו קודם על שדה טקסט."
+ },
+ "errNoImage": {
+  "message": "לא נמצאה תמונה כאן."
+ },
+ "errNoSelection": {
+  "message": "בחרו טקסט קודם."
+ },
+ "errNotSupported": {
+  "message": "דף זה אינו מאפשר תוספים."
+ },
+ "errNothingToCopy": {
+  "message": "אין כאן מה להעתיק."
+ },
+ "menuAskAi": {
+  "message": "🤖 שאל את ה-AI"
+ },
+ "menuCapture": {
+  "message": "📸 צילום אזור עבור AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ העתקת תמונה"
+ },
+ "menuCopyText": {
+  "message": "📄 העתקת טקסט"
+ },
+ "menuForcePaste": {
+  "message": "📋 הדבקה בכוח"
+ },
+ "menuJustText": {
+  "message": "רק הטקסט"
+ },
+ "menuLastAi": {
+  "message": "לשונית ה-AI האחרונה"
+ },
+ "menuRepeat": {
+  "message": "חזרה"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 שמירת הבחירה כקטע"
+ },
+ "menuSettings": {
+  "message": "⚙️ הגדרות"
+ },
+ "menuType": {
+  "message": "⌨️ הקלדה"
+ },
+ "menuTypeClipboard": {
+  "message": "לוח"
+ },
+ "menuTypeDraft": {
+  "message": "הטקסט הנוכחי"
+ },
+ "menuUnlockSite": {
+  "message": "שחרור העתקה באתר זה"
+ },
+ "newlineSkip": {
+  "message": "התעלמות"
+ },
+ "optAction": {
+  "message": "פעולה"
+ },
+ "optShortcut": {
+  "message": "קיצור דרך"
+ },
+ "optAddPrompt": {
+  "message": "הנחיה חדשה"
+ },
+ "optAddSite": {
+  "message": "הוספה"
+ },
+ "optAi": {
+  "message": "צ'אטים של AI"
+ },
+ "optAiHint": {
+  "message": "בחרו אילו צ'אטים יופיעו ב\"שאל את ה-AI\" ובתפריט הצילום. גררו לשינוי הסדר."
+ },
+ "optAiAutoSend": {
+  "message": "שליחה אוטומטית"
+ },
+ "optAiAutoSendHint": {
+  "message": "לוחץ על שליחה אחרי מילוי ההודעה."
+ },
+ "optAiReuse": {
+  "message": "שימוש חוזר בלשונית פתוחה"
+ },
+ "optAiReuseHint": {
+  "message": "משתמש בלשונית צ'אט שכבר פתוחה במקום לפתוח חדשה."
+ },
+ "optBackup": {
+  "message": "גיבוי"
+ },
+ "optBackupHint": {
+  "message": "ייצוא או ייבוא של הגדרות, אתרים, קטעים והנחיות."
+ },
+ "optCountdownHint": {
+  "message": "זמן ללחוץ על השדה לפני תחילת ההקלדה."
+ },
+ "optEditShortcuts": {
+  "message": "עריכת קיצורי דרך"
+ },
+ "optEngine": {
+  "message": "מנוע הקלדה"
+ },
+ "optEngineDom": {
+  "message": "רגיל"
+ },
+ "optEngineNative": {
+  "message": "מקורי"
+ },
+ "optEngineHint": {
+  "message": "<b>רגיל</b>: אירועים מדומים, עובד ברוב האתרים. <b>מקורי</b>: משתמש בפרוטוקול ניפוי הבאגים של Chrome כדי לשלוח הקשות אמיתיות (isTrusted) — עוקף בדיקות נגד בוטים אך מציג את הסרגל \"מנפה באגים בדפדפן זה\"."
+ },
+ "optExport": {
+  "message": "ייצוא"
+ },
+ "optGeneral": {
+  "message": "כללי"
+ },
+ "optHumanizeHint": {
+  "message": "הפסקות טבעיות אחרי סימני פיסוק, רווחים ומדי פעם."
+ },
+ "optImport": {
+  "message": "ייבוא"
+ },
+ "optImportFail": {
+  "message": "קובץ לא תקין."
+ },
+ "optImportOk": {
+  "message": "הגיבוי יובא!"
+ },
+ "optIndicator": {
+  "message": "הצגת מחוון מצב"
+ },
+ "optIndicatorHint": {
+  "message": "נקודה ירוקה בפינה השמאלית התחתונה כשההעתקה משוחררת באתר."
+ },
+ "optIntervalHint": {
+  "message": "השהיה אקראית בין הקשות."
+ },
+ "optMaster": {
+  "message": "אפשר העתקה של טקסט מוגן"
+ },
+ "optMasterHint": {
+  "message": "התכונה העיקרית: מחזירה בחירה, העתקה, הדבקה ולחיצה ימנית באתרים מוגנים. עשויה לשנות את התנהגות חלק מהאתרים — כבו אם אין צורך."
+ },
+ "optMenu": {
+  "message": "תפריט הקשר"
+ },
+ "optMenuAskAiHint": {
+  "message": "שולח את הטקסט שנבחר לצ'אט AI, עם הנחיות מהירות."
+ },
+ "optMenuCaptureHint": {
+  "message": "בחרו אזור במסך, העתיקו את התמונה ושלחו ל-AI."
+ },
+ "optMenuCopyImageHint": {
+  "message": "מעתיק תמונות מוגנות (גם מאחורי שכבות ורקעי CSS)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "מעתיק את הטקסט של האלמנט שנלחץ בלי להזריק סקריפטים ששוברים את האתר."
+ },
+ "optMenuForcePasteHint": {
+  "message": "מדביק בשדות שחוסמים הדבקה (שדות קלט, עורכים עשירים, Monaco/CodeMirror/Ace, Google Docs, iframe). ללא מגבלה יומית."
+ },
+ "optMenuRepeatHint": {
+  "message": "פריט שחוזר על הפעולה האחרונה (AI + הנחיה, או הדבקה בכוח)."
+ },
+ "optMenuSettingsHint": {
+  "message": "קיצור דרך לדף זה בתפריט הלחיצה הימנית."
+ },
+ "optMenuTypeHint": {
+  "message": "מקליד את הטקסט הנוכחי, את הלוח או קטע בשדה."
+ },
+ "optMenuWhenOff": {
+  "message": "הצגת התפריט גם כשכבוי"
+ },
+ "optMenuWhenOffHint": {
+  "message": "משאיר את התפריט זמין גם כשהתכונה העיקרית כבויה."
+ },
+ "optMode": {
+  "message": "היכן לשחרר"
+ },
+ "optModeHint": {
+  "message": "רק באתרים שתסמנו, או בכל האתרים (חוץ מאלה שלא סומנו)."
+ },
+ "optModeSites": {
+  "message": "אתרים נבחרים"
+ },
+ "optModeGlobal": {
+  "message": "כל האתרים"
+ },
+ "optNewPrompt": {
+  "message": "הנחיה חדשה"
+ },
+ "optNewlineHint": {
+  "message": "איך להקליד מעברי שורה. השתמשו ב-Shift+Enter בצ'אטים ששולחים ב-Enter."
+ },
+ "optNoSites": {
+  "message": "אין עדיין כללים. השתמשו בחלון הקופץ בכל אתר כדי לשחרר אותו."
+ },
+ "optNotSet": {
+  "message": "לא מוגדר"
+ },
+ "optOpenPopup": {
+  "message": "פתיחת החלון הקופץ"
+ },
+ "optOverlay": {
+  "message": "לוח התקדמות"
+ },
+ "optOverlayHint": {
+  "message": "מציג התקדמות, זמן שנותר, השהיה ועצירה בזמן ההקלדה."
+ },
+ "optPrompts": {
+  "message": "הנחיות מהירות"
+ },
+ "optPromptsHint": {
+  "message": "עוטפות את הטקסט שנבחר. השתמשו ב-<code>{text}</code> במקום הטקסט. גררו לשינוי הסדר."
+ },
+ "optReset": {
+  "message": "שחזור ברירות מחדל"
+ },
+ "optResetPrompts": {
+  "message": "שחזור הנחיות ברירת מחדל"
+ },
+ "optSaved": {
+  "message": "נשמר ✓"
+ },
+ "optShortcuts": {
+  "message": "קיצורי דרך"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome מאפשר עד 4 קיצורים מוצעים; את השאר הגדירו בדף קיצורי הדרך."
+ },
+ "optSite": {
+  "message": "אתר"
+ },
+ "optSites": {
+  "message": "אתרים"
+ },
+ "optSitesHint": {
+  "message": "כללים לפי אתר (חלים גם על תת-דומיינים)."
+ },
+ "optStats": {
+  "message": "סטטיסטיקה"
+ },
+ "optStripIndent": {
+  "message": "התעלמות מהזחה"
+ },
+ "optStripIndentHint": {
+  "message": "מסיר רווחים בתחילת שורות — לעורכי קוד שמזיחים לבד."
+ },
+ "optTyping": {
+  "message": "הקלדה"
+ },
+ "optTyposHint": {
+  "message": "סיכוי ללחוץ על מקש שכן ולתקן עם Backspace, כמו אדם."
+ },
+ "optUnlockCss": {
+  "message": "אכיפת בחירת טקסט"
+ },
+ "optUnlockCssHint": {
+  "message": "דורס את CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "שחרור הדבקה"
+ },
+ "optUnlockPasteHint": {
+  "message": "מונע מהאתר לחסום Ctrl+V באתרים משוחררים."
+ },
+ "overlayCountdown": {
+  "message": "מתחיל…"
+ },
+ "overlayPause": {
+  "message": "השהיה"
+ },
+ "overlayResume": {
+  "message": "המשך"
+ },
+ "overlayStop": {
+  "message": "עצירה (Esc)"
+ },
+ "popupAggressive": {
+  "message": "מצב אגרסיבי"
+ },
+ "popupAggressiveHint": {
+  "message": "לאתרים עקשניים. נדרשת טעינה מחדש."
+ },
+ "popupCapture": {
+  "message": "צילום ל-AI"
+ },
+ "popupChars": {
+  "message": "תווים"
+ },
+ "popupCountdown": {
+  "message": "ספירה לאחור"
+ },
+ "popupCurrentSite": {
+  "message": "האתר הנוכחי"
+ },
+ "popupDraftPlaceholder": {
+  "message": "הדביקו כאן את הטקסט להקלדה… (Ctrl+Enter להקלדה)"
+ },
+ "popupForcePaste": {
+  "message": "הדבקה בכוח"
+ },
+ "popupHumanize": {
+  "message": "כמו אדם"
+ },
+ "popupInterval": {
+  "message": "מרווח"
+ },
+ "popupMasterOff": {
+  "message": "השחרור כבוי בהגדרות."
+ },
+ "popupNewline": {
+  "message": "מעבר שורה"
+ },
+ "popupNoSite": {
+  "message": "דף לא נתמך"
+ },
+ "popupNoSnippets": {
+  "message": "אין עדיין קטעים. לחצו על ＋ כדי ליצור."
+ },
+ "popupReload": {
+  "message": "טעינה מחדש"
+ },
+ "popupReloadNeeded": {
+  "message": "טענו מחדש את הדף כדי להחיל במלואו."
+ },
+ "popupSearch": {
+  "message": "חיפוש קטעים…"
+ },
+ "popupSettings": {
+  "message": "הגדרות"
+ },
+ "popupSnippetName": {
+  "message": "שם"
+ },
+ "popupSnippetText": {
+  "message": "טקסט"
+ },
+ "popupSpeed": {
+  "message": "מהירות"
+ },
+ "popupStop": {
+  "message": "עצירה"
+ },
+ "popupTabSnippets": {
+  "message": "קטעים"
+ },
+ "popupTabType": {
+  "message": "הקלדה"
+ },
+ "popupTip": {
+  "message": "לחצו על השדה באתר ואז על <b>הקלדה</b>. קיצורים: <kbd>Ctrl+Shift+Y</kbd> מקליד · <kbd>Alt+Shift+V</kbd> מדביק בכוח · <kbd>Esc</kbd> עוצר."
+ },
+ "popupType": {
+  "message": "הקלדה"
+ },
+ "popupTypeClipboard": {
+  "message": "לוח"
+ },
+ "popupTypeClipboardHint": {
+  "message": "מקליד את תוכן הלוח"
+ },
+ "popupTypos": {
+  "message": "שגיאות"
+ },
+ "popupUnlock": {
+  "message": "שחרור העתקה"
+ },
+ "popupUnlockHint": {
+  "message": "בחירה, העתקה, הדבקה ולחיצה ימנית."
+ },
+ "popupUntitled": {
+  "message": "ללא שם"
+ },
+ "popupUseAsDraft": {
+  "message": "שימוש כטקסט הנוכחי"
+ },
+ "popupVarsHint": {
+  "message": "משתנים: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "מותאם"
+ },
+ "speedFast": {
+  "message": "מהיר"
+ },
+ "speedInstant": {
+  "message": "מיידי"
+ },
+ "speedNormal": {
+  "message": "רגיל"
+ },
+ "speedSlow": {
+  "message": "איטי"
+ },
+ "statAsks": {
+  "message": "שאלות ל-AI"
+ },
+ "statChars": {
+  "message": "תווים שהוקלדו"
+ },
+ "statCopies": {
+  "message": "העתקות"
+ },
+ "statPastes": {
+  "message": "הדבקות בכוח"
+ },
+ "statRuns": {
+  "message": "הקלדות"
+ },
+ "statusMax": {
+  "message": "מקס"
+ },
+ "statusOff": {
+  "message": "כבוי"
+ },
+ "statusOn": {
+  "message": "פעיל"
+ },
+ "statusStopped": {
+  "message": "ההקלדה נעצרה."
+ },
+ "toastCopied": {
+  "message": "הועתק! ($1 תווים)"
+ },
+ "toastImageCopied": {
+  "message": "התמונה הועתקה!"
+ },
+ "toastLocked": {
+  "message": "ההעתקה נחסמה שוב ב-$1"
+ },
+ "toastSnippetSaved": {
+  "message": "הקטע נשמר!"
+ },
+ "toastUnlocked": {
+  "message": "ההעתקה שוחררה ב-$1"
+ },
+ "optLanguage": {
+  "message": "שפה"
+ },
+ "optLanguageHint": {
+  "message": "כברירת מחדל לפי שפת הדפדפן. כל השפות כלולות בתוסף (החלפה מיידית, עובד במצב לא מקוון)."
+ },
+ "optLanguageAuto": {
+  "message": "אוטומטי (שפת הדפדפן)"
+ },
+ "promptQuizName": {
+  "message": "תשובה מהירה (מבחן/חידון)"
+ },
+ "promptQuizText": {
+  "message": "פעל כמומחה. תן לי רק את התשובה הנכונה והישירה. בלי מילים מיותרות ובלי הסברים ארוכים, רק הפתרון.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "תיקון וניסוח מקצועי"
+ },
+ "promptFixText": {
+  "message": "תקן שגיאות דקדוק וכתיב בטקסט הבא. אחר כך נסח אותו מחדש כך שיישמע מקצועי, טבעי ומנומס, תוך שמירה על המשמעות המקורית:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "תרגום והסבר דקויות"
+ },
+ "promptTranslateText": {
+  "message": "תרגם את הטקסט הבא. אחרי התרגום, הסבר בקצרה סלנג, ניבים או דקויות תרבותיות במקור:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "הסבר לי כאילו אני בן 5"
+ },
+ "promptEli5Text": {
+  "message": "הסבר את המושג הזה במילים פשוטות מאוד, כאילו אני מתחיל. השתמש באנלוגיה מהחיים אם אפשר:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "סיכום בנקודות"
+ },
+ "promptSummaryText": {
+  "message": "סכם את הטקסט שלהלן בנקודות קצרות והדגש את הרעיונות העיקריים:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 ברוכים הבאים ל-Digitador+!"
+ },
+ "welcomeText": {
+  "message": "מוכן לשימוש, וכבר בשפה שלכם. <b>1.</b> פתחו את החלון הקופץ בכל אתר והפעילו <b>שחרור העתקה</b>. <b>2.</b> לחצו על שדה, הדביקו את הטקסט בחלון ולחצו <b>הקלדה</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> להדבקה בכוח, ולחיצה ימנית להעתקה, הקלדה ושאלות ל-AI."
+ }
+}

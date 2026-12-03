@@ -1,0 +1,187 @@
+Digitador+ — Lås upp kopiering, tvinga inklistring och autoskriv
+Digitador+
+Låser upp kopiering, inklistring och högerklick på skyddade sidor. Skriver text bokstav för bokstav och skickar till AI-chattar.
+Skriv aktuell text i det markerade fältet
+Skriv urklippet (bokstav för bokstav)
+📋 Tvinga inklistring
+Slå på/av kopieringsupplåsning på aktuell webbplats
+📸 Fånga område för AI
+🎯 Skicka markeringen till senaste AI-fliken
+⚡ Upprepa senaste åtgärd
+⏹ Stoppa skrivningen
+Avbryt
+Spara
+Redigera
+Ta bort
+Ta bort det här objektet?
+Återställa standardvärden? Detta kan inte ångras.
+Dra för att markera ett område · Esc avbryter
+Bara kopiera
+Chattrutan hittades inte. Texten har kopierats — klistra in med Ctrl+V.
+En skrivning pågår redan.
+Urklippet är tomt.
+Kunde inte kopiera bilden.
+Kunde inte starta inbyggt läge (stäng DevTools på den här fliken).
+Skriv eller klistra in en text först.
+Klicka i ett textfält först.
+Ingen bild hittades här.
+Markera en text först.
+Den här sidan tillåter inte tillägg.
+Inget att kopiera här.
+🤖 Fråga AI
+📸 Fånga område för AI
+🖼️ Kopiera bild
+📄 Kopiera text
+📋 Tvinga inklistring
+Bara texten
+Senaste AI-fliken
+Upprepa
+💾 Spara markering som snippet
+⚙️ Inställningar
+⌨️ Skriv
+Urklipp
+Aktuell text
+Lås upp kopiering på den här webbplatsen
+Ignorera
+Åtgärd
+Kortkommando
+Ny prompt
+Lägg till
+AI-chattar
+Välj vilka chattar som visas i "Fråga AI" och fångstmenyn. Dra för att ändra ordning.
+Skicka automatiskt
+Trycker på skicka efter att meddelandet fyllts i.
+Återanvänd öppen flik
+Använder en redan öppen chattflik i stället för att öppna en ny.
+Säkerhetskopia
+Exportera eller importera inställningar, webbplatser, snippets och prompter.
+Tid att klicka i fältet innan skrivningen börjar.
+Redigera kortkommandon
+Skrivmotor
+Standard
+Inbyggd
+<b>Standard</b>: simulerade händelser, fungerar på de flesta webbplatser. <b>Inbyggd</b>: använder Chromes felsökningsprotokoll för att skicka riktiga tangenttryck (isTrusted) — klarar anti-bot-kontroller men visar fältet "felsöker den här webbläsaren".
+Exportera
+Allmänt
+Naturliga pauser efter skiljetecken, mellanslag och då och då.
+Importera
+Ogiltig fil.
+Säkerhetskopian har importerats!
+Visa statusindikator
+Grön prick nere till vänster när kopiering är upplåst på sidan.
+Slumpmässig fördröjning mellan tangenttryck.
+Tillåt kopiering av skyddad text
+Huvudfunktion: återaktiverar markering, kopiering, inklistring och högerklick på skyddade sidor. Kan påverka vissa sidor — stäng av om du inte behöver den.
+Snabbmeny
+Skickar markerad text till en AI-chatt med snabbprompter.
+Markera ett område på skärmen, kopiera bilden och skicka den till AI.
+Kopierar skyddade bilder (även bakom lager och CSS-bakgrunder).
+Kopierar texten i det klickade elementet utan att injicera skript som förstör sidan.
+Klistrar in i fält som blockerar inklistring (inmatningsfält, textredigerare, Monaco/CodeMirror/Ace, Google Dokument, iframes). Ingen daglig gräns.
+Objekt som upprepar din senaste åtgärd (AI + prompt eller tvingad inklistring).
+Genväg till den här sidan i högerklicksmenyn.
+Skriver aktuell text, urklippet eller ett snippet i fältet.
+Visa menyn även när den är avstängd
+Behåller menyn även när huvudfunktionen är avstängd.
+Var ska det låsas upp
+Bara på webbplatser du markerar, eller överallt (utom avmarkerade).
+Valda webbplatser
+Alla webbplatser
+Ny prompt
+Hur radbrytningar skrivs. Använd Skift+Enter i chattar som skickar med Enter.
+Inga regler än. Använd popupen på valfri webbplats för att låsa upp den.
+Inte inställt
+Öppna popupen
+Förloppspanel
+Visar förlopp, återstående tid, paus och stopp under skrivningen.
+Snabbprompter
+Omsluter markerad text. Använd <code>{text}</code> där texten ska stå. Dra för att ändra ordning.
+Återställ standard
+Återställ standardprompter
+Sparat ✓
+Kortkommandon
+Chrome tillåter högst 4 föreslagna kortkommandon; ställ in resten på sidan för kortkommandon.
+Webbplats
+Webbplatser
+Regler per webbplats (gäller även underdomäner).
+Statistik
+Ignorera indrag
+Tar bort blanksteg i början av rader — för kodredigerare som drar in automatiskt.
+Skrivning
+Chans att slå en granntangent och rätta med Backsteg, som en människa.
+Tvinga textmarkering
+Åsidosätter CSS user-select: none.
+Lås upp inklistring
+Hindrar sidan från att blockera Ctrl+V på upplåsta sidor.
+startar…
+Paus
+Fortsätt
+Stopp (Esc)
+Aggressivt läge
+För envisa sidor. Kräver omladdning.
+AI-skärmbild
+tecken
+Nedräkning
+Aktuell webbplats
+Klistra in texten som ska skrivas här… (Ctrl+Enter för att skriva)
+Tvinga inklistring
+Mänsklig
+Intervall
+Upplåsning är avstängd i inställningarna.
+Radbrytning
+Sidan stöds inte
+Inga snippets än. Klicka på ＋ för att skapa ett.
+Ladda om
+Ladda om sidan för att tillämpa helt.
+Sök snippets…
+Inställningar
+Namn
+Text
+Hastighet
+Stopp
+Snippets
+Skriv
+Klicka i sidans fält och sedan på <b>Skriv</b>. Kortkommandon: <kbd>Ctrl+Shift+Y</kbd> skriver · <kbd>Alt+Shift+V</kbd> tvingar inklistring · <kbd>Esc</kbd> stoppar.
+Skriv
+Urklipp
+Skriver urklippets innehåll
+Stavfel
+Lås upp kopiering
+Markera, kopiera, klistra in och högerklicka.
+Namnlös
+Använd som aktuell text
+Variabler: {{date}} {{time}} {{datetime}} {{clipboard}}
+Egen
+Snabb
+Direkt
+Normal
+Långsam
+AI-frågor
+skrivna tecken
+kopieringar
+tvingade inklistringar
+skrivningar
+MAX
+AV
+PÅ
+Skrivningen stoppades.
+Kopierat! ($1 tecken)
+Bilden kopierades!
+Kopiering låst igen på $1
+Snippet sparat!
+Kopiering upplåst på $1
+Språk
+Följer webbläsarens språk som standard. Alla språk finns i tillägget (byt direkt, fungerar offline).
+Automatiskt (webbläsarens språk)
+Snabbt svar (prov/quiz)
+Agera som expert. Ge mig ENDAST det korrekta, raka svaret. Inget fluff, inga långa förklaringar, bara lösningen.\n\n{text}
+Rätta och gör professionell
+Rätta grammatik- och stavfel i texten nedan. Skriv sedan om den så att den låter professionell, naturlig och artig, utan att ändra innebörden:\n\n"{text}"
+Översätt och förklara nyanser
+Översätt följande text. Förklara efter översättningen kort slang, idiom eller kulturella nyanser i originalet:\n\n{text}
+Förklara som om jag vore 5
+Förklara det här begreppet på ett mycket enkelt sätt, som för en nybörjare. Använd en vardaglig liknelse om möjligt:\n\n{text}
+Sammanfatta i punkter
+Sammanfatta texten nedan i korta punkter och lyft fram huvudidéerna:\n\n{text}
+🎉 Välkommen till Digitador+!
+Redo att användas, redan på ditt språk. <b>1.</b> Öppna popupen på valfri webbplats och slå på <b>Lås upp kopiering</b>. <b>2.</b> Klicka i ett fält, klistra in texten i popupen och tryck på <b>Skriv</b>. <b>3.</b> Använd <kbd>Alt+Shift+V</kbd> för att tvinga inklistring och högerklick för att kopiera, skriva och fråga AI.

@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — 복사 잠금 해제, 강제 붙여넣기, 자동 타이핑"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "보호된 사이트에서 복사, 붙여넣기, 우클릭을 해제합니다. 텍스트를 한 글자씩 입력하고 강제로 붙여넣고 AI 채팅으로 보냅니다."
+ },
+ "cmdTypeDraft": {
+  "message": "현재 텍스트를 포커스된 입력란에 입력"
+ },
+ "cmdTypeClipboard": {
+  "message": "클립보드 입력 (한 글자씩)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 강제 붙여넣기"
+ },
+ "cmdToggleUnlock": {
+  "message": "현재 사이트의 복사 잠금 해제 켜기/끄기"
+ },
+ "cmdCapture": {
+  "message": "📸 AI용 영역 캡처"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 선택 영역을 마지막 AI 탭으로 보내기"
+ },
+ "cmdRepeat": {
+  "message": "⚡ 마지막 작업 반복"
+ },
+ "cmdStop": {
+  "message": "⏹ 입력 중지"
+ },
+ "cancel": {
+  "message": "취소"
+ },
+ "save": {
+  "message": "저장"
+ },
+ "edit": {
+  "message": "편집"
+ },
+ "delete": {
+  "message": "삭제"
+ },
+ "confirmDelete": {
+  "message": "이 항목을 삭제할까요?"
+ },
+ "confirmReset": {
+  "message": "기본값으로 복원할까요? 되돌릴 수 없습니다."
+ },
+ "captureHint": {
+  "message": "드래그해서 영역 선택 · Esc로 취소"
+ },
+ "captureCopyOnly": {
+  "message": "복사만"
+ },
+ "errAiBox": {
+  "message": "채팅 입력란을 찾지 못했습니다. 텍스트를 복사했으니 Ctrl+V로 붙여넣으세요."
+ },
+ "errBusy": {
+  "message": "이미 입력 중입니다."
+ },
+ "errClipboardEmpty": {
+  "message": "클립보드가 비어 있습니다."
+ },
+ "errCopyImage": {
+  "message": "이미지를 복사할 수 없습니다."
+ },
+ "errDebugger": {
+  "message": "네이티브 모드를 시작할 수 없습니다 (이 탭의 DevTools를 닫으세요)."
+ },
+ "errEmpty": {
+  "message": "먼저 텍스트를 쓰거나 붙여넣으세요."
+ },
+ "errNoField": {
+  "message": "먼저 텍스트 입력란을 클릭하세요."
+ },
+ "errNoImage": {
+  "message": "여기에는 이미지가 없습니다."
+ },
+ "errNoSelection": {
+  "message": "먼저 텍스트를 선택하세요."
+ },
+ "errNotSupported": {
+  "message": "이 페이지에서는 확장 프로그램을 사용할 수 없습니다."
+ },
+ "errNothingToCopy": {
+  "message": "복사할 내용이 없습니다."
+ },
+ "menuAskAi": {
+  "message": "🤖 AI에게 묻기"
+ },
+ "menuCapture": {
+  "message": "📸 AI용 영역 캡처"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ 이미지 복사"
+ },
+ "menuCopyText": {
+  "message": "📄 텍스트 복사"
+ },
+ "menuForcePaste": {
+  "message": "📋 강제 붙여넣기"
+ },
+ "menuJustText": {
+  "message": "텍스트만"
+ },
+ "menuLastAi": {
+  "message": "마지막 AI 탭"
+ },
+ "menuRepeat": {
+  "message": "반복"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 선택 영역을 스니펫으로 저장"
+ },
+ "menuSettings": {
+  "message": "⚙️ 설정"
+ },
+ "menuType": {
+  "message": "⌨️ 입력"
+ },
+ "menuTypeClipboard": {
+  "message": "클립보드"
+ },
+ "menuTypeDraft": {
+  "message": "현재 텍스트"
+ },
+ "menuUnlockSite": {
+  "message": "이 사이트에서 복사 잠금 해제"
+ },
+ "newlineSkip": {
+  "message": "무시"
+ },
+ "optAction": {
+  "message": "작업"
+ },
+ "optShortcut": {
+  "message": "단축키"
+ },
+ "optAddPrompt": {
+  "message": "새 프롬프트"
+ },
+ "optAddSite": {
+  "message": "추가"
+ },
+ "optAi": {
+  "message": "AI 채팅"
+ },
+ "optAiHint": {
+  "message": "\"AI에게 묻기\"와 캡처 메뉴에 표시할 채팅을 선택하세요. 드래그해서 순서 변경."
+ },
+ "optAiAutoSend": {
+  "message": "자동으로 보내기"
+ },
+ "optAiAutoSendHint": {
+  "message": "메시지를 채운 뒤 보내기를 누릅니다."
+ },
+ "optAiReuse": {
+  "message": "열린 탭 재사용"
+ },
+ "optAiReuseHint": {
+  "message": "새 탭을 열지 않고 이미 열린 채팅 탭을 사용합니다."
+ },
+ "optBackup": {
+  "message": "백업"
+ },
+ "optBackupHint": {
+  "message": "설정, 사이트, 스니펫, 프롬프트를 내보내거나 가져옵니다."
+ },
+ "optCountdownHint": {
+  "message": "입력 시작 전에 입력란을 클릭할 시간."
+ },
+ "optEditShortcuts": {
+  "message": "단축키 편집"
+ },
+ "optEngine": {
+  "message": "입력 엔진"
+ },
+ "optEngineDom": {
+  "message": "표준"
+ },
+ "optEngineNative": {
+  "message": "네이티브"
+ },
+ "optEngineHint": {
+  "message": "<b>표준</b>: 이벤트를 시뮬레이션하며 대부분의 사이트에서 작동. <b>네이티브</b>: Chrome 디버깅 프로토콜로 실제 키 입력(isTrusted)을 보냅니다 — 봇 차단을 통과하지만 \"이 브라우저를 디버깅하는 중\" 표시줄이 나타납니다."
+ },
+ "optExport": {
+  "message": "내보내기"
+ },
+ "optGeneral": {
+  "message": "일반"
+ },
+ "optHumanizeHint": {
+  "message": "문장 부호와 공백 뒤, 그리고 가끔 자연스럽게 멈춥니다."
+ },
+ "optImport": {
+  "message": "가져오기"
+ },
+ "optImportFail": {
+  "message": "잘못된 파일입니다."
+ },
+ "optImportOk": {
+  "message": "백업을 가져왔습니다!"
+ },
+ "optIndicator": {
+  "message": "상태 표시기 보기"
+ },
+ "optIndicatorHint": {
+  "message": "사이트에서 복사가 해제되면 왼쪽 아래에 초록 점을 표시합니다."
+ },
+ "optIntervalHint": {
+  "message": "키 입력 사이의 무작위 지연."
+ },
+ "optMaster": {
+  "message": "보호된 텍스트 복사 허용"
+ },
+ "optMasterHint": {
+  "message": "주요 기능: 보호된 사이트에서 선택, 복사, 붙여넣기, 우클릭을 다시 사용하게 합니다. 일부 사이트 동작이 바뀔 수 있으니 필요 없으면 끄세요."
+ },
+ "optMenu": {
+  "message": "컨텍스트 메뉴"
+ },
+ "optMenuAskAiHint": {
+  "message": "선택한 텍스트를 빠른 프롬프트와 함께 AI 채팅으로 보냅니다."
+ },
+ "optMenuCaptureHint": {
+  "message": "화면 영역을 선택해 이미지를 복사하고 AI로 보냅니다."
+ },
+ "optMenuCopyImageHint": {
+  "message": "보호된 이미지를 복사합니다 (레이어와 CSS 배경 뒤에 있어도)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "사이트를 망가뜨리는 스크립트 없이 클릭한 요소의 텍스트를 복사합니다."
+ },
+ "optMenuForcePasteHint": {
+  "message": "붙여넣기를 막은 입력란에도 붙여넣습니다 (입력란, 리치 에디터, Monaco/CodeMirror/Ace, Google 문서, iframe). 일일 제한 없음."
+ },
+ "optMenuRepeatHint": {
+  "message": "마지막 작업(AI + 프롬프트 또는 강제 붙여넣기)을 반복하는 항목."
+ },
+ "optMenuSettingsHint": {
+  "message": "우클릭 메뉴에서 이 페이지로 가는 바로가기."
+ },
+ "optMenuTypeHint": {
+  "message": "현재 텍스트, 클립보드 또는 스니펫을 입력란에 입력합니다."
+ },
+ "optMenuWhenOff": {
+  "message": "꺼져 있어도 메뉴 표시"
+ },
+ "optMenuWhenOffHint": {
+  "message": "주요 기능이 꺼져 있어도 메뉴를 사용할 수 있게 합니다."
+ },
+ "optMode": {
+  "message": "해제할 위치"
+ },
+ "optModeHint": {
+  "message": "선택한 사이트에서만, 또는 모든 사이트에서 (체크 해제한 곳 제외)."
+ },
+ "optModeSites": {
+  "message": "선택한 사이트"
+ },
+ "optModeGlobal": {
+  "message": "모든 사이트"
+ },
+ "optNewPrompt": {
+  "message": "새 프롬프트"
+ },
+ "optNewlineHint": {
+  "message": "줄바꿈 입력 방식. Enter로 전송하는 채팅에서는 Shift+Enter를 사용하세요."
+ },
+ "optNoSites": {
+  "message": "아직 규칙이 없습니다. 아무 사이트에서나 팝업을 열어 해제하세요."
+ },
+ "optNotSet": {
+  "message": "설정 안 됨"
+ },
+ "optOpenPopup": {
+  "message": "팝업 열기"
+ },
+ "optOverlay": {
+  "message": "진행 패널"
+ },
+ "optOverlayHint": {
+  "message": "입력하는 동안 진행률, 남은 시간, 일시정지, 중지를 보여줍니다."
+ },
+ "optPrompts": {
+  "message": "빠른 프롬프트"
+ },
+ "optPromptsHint": {
+  "message": "선택한 텍스트를 감쌉니다. 텍스트가 들어갈 자리에 <code>{text}</code>를 쓰세요. 드래그해서 순서 변경."
+ },
+ "optReset": {
+  "message": "기본값 복원"
+ },
+ "optResetPrompts": {
+  "message": "기본 프롬프트 복원"
+ },
+ "optSaved": {
+  "message": "저장됨 ✓"
+ },
+ "optShortcuts": {
+  "message": "단축키"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome은 추천 단축키를 최대 4개까지 허용합니다. 나머지는 단축키 페이지에서 지정하세요."
+ },
+ "optSite": {
+  "message": "사이트"
+ },
+ "optSites": {
+  "message": "사이트"
+ },
+ "optSitesHint": {
+  "message": "사이트별 규칙 (하위 도메인에도 적용)."
+ },
+ "optStats": {
+  "message": "통계"
+ },
+ "optStripIndent": {
+  "message": "들여쓰기 무시"
+ },
+ "optStripIndentHint": {
+  "message": "줄 앞의 공백을 제거합니다 — 자동 들여쓰기 코드 에디터용."
+ },
+ "optTyping": {
+  "message": "입력"
+ },
+ "optTyposHint": {
+  "message": "사람처럼 옆 키를 잘못 누르고 Backspace로 고칠 확률."
+ },
+ "optUnlockCss": {
+  "message": "텍스트 선택 강제"
+ },
+ "optUnlockCssHint": {
+  "message": "CSS user-select: none을 덮어씁니다."
+ },
+ "optUnlockPaste": {
+  "message": "붙여넣기 해제"
+ },
+ "optUnlockPasteHint": {
+  "message": "해제된 사이트에서 Ctrl+V가 막히지 않게 합니다."
+ },
+ "overlayCountdown": {
+  "message": "시작하는 중…"
+ },
+ "overlayPause": {
+  "message": "일시정지"
+ },
+ "overlayResume": {
+  "message": "계속"
+ },
+ "overlayStop": {
+  "message": "중지 (Esc)"
+ },
+ "popupAggressive": {
+  "message": "공격적 모드"
+ },
+ "popupAggressiveHint": {
+  "message": "고집 센 사이트용. 새로고침이 필요합니다."
+ },
+ "popupCapture": {
+  "message": "AI용 캡처"
+ },
+ "popupChars": {
+  "message": "자"
+ },
+ "popupCountdown": {
+  "message": "카운트다운"
+ },
+ "popupCurrentSite": {
+  "message": "현재 사이트"
+ },
+ "popupDraftPlaceholder": {
+  "message": "입력할 텍스트를 여기에 붙여넣으세요… (Ctrl+Enter로 입력)"
+ },
+ "popupForcePaste": {
+  "message": "강제 붙여넣기"
+ },
+ "popupHumanize": {
+  "message": "사람처럼"
+ },
+ "popupInterval": {
+  "message": "간격"
+ },
+ "popupMasterOff": {
+  "message": "설정에서 잠금 해제가 꺼져 있습니다."
+ },
+ "popupNewline": {
+  "message": "줄바꿈"
+ },
+ "popupNoSite": {
+  "message": "지원되지 않는 페이지"
+ },
+ "popupNoSnippets": {
+  "message": "아직 스니펫이 없습니다. ＋를 눌러 만드세요."
+ },
+ "popupReload": {
+  "message": "새로고침"
+ },
+ "popupReloadNeeded": {
+  "message": "완전히 적용하려면 페이지를 새로고침하세요."
+ },
+ "popupSearch": {
+  "message": "스니펫 검색…"
+ },
+ "popupSettings": {
+  "message": "설정"
+ },
+ "popupSnippetName": {
+  "message": "이름"
+ },
+ "popupSnippetText": {
+  "message": "텍스트"
+ },
+ "popupSpeed": {
+  "message": "속도"
+ },
+ "popupStop": {
+  "message": "중지"
+ },
+ "popupTabSnippets": {
+  "message": "스니펫"
+ },
+ "popupTabType": {
+  "message": "입력"
+ },
+ "popupTip": {
+  "message": "사이트의 입력란을 클릭한 뒤 <b>입력</b>을 누르세요. 단축키: <kbd>Ctrl+Shift+Y</kbd> 입력 · <kbd>Alt+Shift+V</kbd> 강제 붙여넣기 · <kbd>Esc</kbd> 중지."
+ },
+ "popupType": {
+  "message": "입력"
+ },
+ "popupTypeClipboard": {
+  "message": "클립보드"
+ },
+ "popupTypeClipboardHint": {
+  "message": "클립보드 내용을 입력합니다"
+ },
+ "popupTypos": {
+  "message": "오타"
+ },
+ "popupUnlock": {
+  "message": "복사 잠금 해제"
+ },
+ "popupUnlockHint": {
+  "message": "선택, 복사, 붙여넣기, 우클릭."
+ },
+ "popupUntitled": {
+  "message": "제목 없음"
+ },
+ "popupUseAsDraft": {
+  "message": "현재 텍스트로 사용"
+ },
+ "popupVarsHint": {
+  "message": "변수: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "사용자"
+ },
+ "speedFast": {
+  "message": "빠름"
+ },
+ "speedInstant": {
+  "message": "즉시"
+ },
+ "speedNormal": {
+  "message": "보통"
+ },
+ "speedSlow": {
+  "message": "느림"
+ },
+ "statAsks": {
+  "message": "AI 질문"
+ },
+ "statChars": {
+  "message": "입력한 글자"
+ },
+ "statCopies": {
+  "message": "복사"
+ },
+ "statPastes": {
+  "message": "강제 붙여넣기"
+ },
+ "statRuns": {
+  "message": "입력 횟수"
+ },
+ "statusMax": {
+  "message": "최대"
+ },
+ "statusOff": {
+  "message": "끔"
+ },
+ "statusOn": {
+  "message": "켬"
+ },
+ "statusStopped": {
+  "message": "입력을 중지했습니다."
+ },
+ "toastCopied": {
+  "message": "복사했습니다! ($1자)"
+ },
+ "toastImageCopied": {
+  "message": "이미지를 복사했습니다!"
+ },
+ "toastLocked": {
+  "message": "$1에서 복사가 다시 잠겼습니다"
+ },
+ "toastSnippetSaved": {
+  "message": "스니펫을 저장했습니다!"
+ },
+ "toastUnlocked": {
+  "message": "$1에서 복사가 해제되었습니다"
+ },
+ "optLanguage": {
+  "message": "언어"
+ },
+ "optLanguageHint": {
+  "message": "기본적으로 브라우저 언어를 따릅니다. 모든 언어가 확장 프로그램에 포함되어 있습니다 (즉시 전환, 오프라인 작동)."
+ },
+ "optLanguageAuto": {
+  "message": "자동 (브라우저 언어)"
+ },
+ "promptQuizName": {
+  "message": "빠른 답 (시험/퀴즈)"
+ },
+ "promptQuizText": {
+  "message": "전문가처럼 답해 줘. 정확하고 직접적인 답만 줘. 군더더기나 긴 설명 없이 정답만.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "교정하고 전문적으로"
+ },
+ "promptFixText": {
+  "message": "다음 글의 문법과 맞춤법 오류를 고쳐 주세요. 그런 다음 원래 의미를 유지하면서 전문적이고 자연스럽고 정중하게 다시 써 주세요:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "번역하고 뉘앙스 설명"
+ },
+ "promptTranslateText": {
+  "message": "다음 글을 번역해 주세요. 번역 후 원문의 속어, 관용구, 문화적 뉘앙스를 간단히 설명해 주세요:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "5살도 이해하게 설명"
+ },
+ "promptEli5Text": {
+  "message": "이 개념을 초보자가 이해할 수 있게 아주 쉬운 말로 설명해 주세요. 가능하면 일상적인 비유를 들어 주세요:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "요점 정리"
+ },
+ "promptSummaryText": {
+  "message": "아래 글을 짧은 글머리 기호로 요약하고 핵심 내용을 강조해 주세요:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Digitador+에 오신 것을 환영합니다!"
+ },
+ "welcomeText": {
+  "message": "바로 사용할 수 있으며 이미 사용자의 언어로 표시됩니다. <b>1.</b> 아무 사이트에서 팝업을 열고 <b>복사 잠금 해제</b>를 켜세요. <b>2.</b> 입력란을 클릭하고 팝업에 텍스트를 붙여넣은 뒤 <b>입력</b>을 누르세요. <b>3.</b> <kbd>Alt+Shift+V</kbd>로 강제 붙여넣기, 우클릭으로 복사·입력·AI 질문."
+ }
+}

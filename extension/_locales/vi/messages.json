@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Mở khóa sao chép, dán cưỡng bức và gõ tự động"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Mở khóa sao chép, dán và nhấp chuột phải trên trang được bảo vệ. Gõ văn bản từng chữ, dán cưỡng bức và gửi tới chat AI."
+ },
+ "cmdTypeDraft": {
+  "message": "Gõ văn bản hiện tại vào ô đang chọn"
+ },
+ "cmdTypeClipboard": {
+  "message": "Gõ nội dung bộ nhớ tạm (từng chữ)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Dán cưỡng bức"
+ },
+ "cmdToggleUnlock": {
+  "message": "Bật/tắt mở khóa sao chép trên trang hiện tại"
+ },
+ "cmdCapture": {
+  "message": "📸 Chụp vùng màn hình cho AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Gửi phần chọn tới tab AI gần nhất"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Lặp lại thao tác cuối"
+ },
+ "cmdStop": {
+  "message": "⏹ Dừng gõ"
+ },
+ "cancel": {
+  "message": "Hủy"
+ },
+ "save": {
+  "message": "Lưu"
+ },
+ "edit": {
+  "message": "Sửa"
+ },
+ "delete": {
+  "message": "Xóa"
+ },
+ "confirmDelete": {
+  "message": "Xóa mục này?"
+ },
+ "confirmReset": {
+  "message": "Khôi phục mặc định? Không thể hoàn tác."
+ },
+ "captureHint": {
+  "message": "Kéo để chọn vùng · Esc để hủy"
+ },
+ "captureCopyOnly": {
+  "message": "Chỉ sao chép"
+ },
+ "errAiBox": {
+  "message": "Không tìm thấy ô chat. Văn bản đã được sao chép — dán bằng Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Đang có một lượt gõ."
+ },
+ "errClipboardEmpty": {
+  "message": "Bộ nhớ tạm trống."
+ },
+ "errCopyImage": {
+  "message": "Không thể sao chép hình ảnh."
+ },
+ "errDebugger": {
+  "message": "Không thể bật chế độ gốc (hãy đóng DevTools ở tab này)."
+ },
+ "errEmpty": {
+  "message": "Hãy viết hoặc dán văn bản trước."
+ },
+ "errNoField": {
+  "message": "Hãy nhấp vào một ô văn bản trước."
+ },
+ "errNoImage": {
+  "message": "Không có hình ảnh ở đây."
+ },
+ "errNoSelection": {
+  "message": "Hãy chọn văn bản trước."
+ },
+ "errNotSupported": {
+  "message": "Trang này không cho phép tiện ích."
+ },
+ "errNothingToCopy": {
+  "message": "Không có gì để sao chép."
+ },
+ "menuAskAi": {
+  "message": "🤖 Hỏi AI"
+ },
+ "menuCapture": {
+  "message": "📸 Chụp vùng màn hình cho AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Sao chép hình ảnh"
+ },
+ "menuCopyText": {
+  "message": "📄 Sao chép văn bản"
+ },
+ "menuForcePaste": {
+  "message": "📋 Dán cưỡng bức"
+ },
+ "menuJustText": {
+  "message": "Chỉ văn bản"
+ },
+ "menuLastAi": {
+  "message": "Tab AI gần nhất"
+ },
+ "menuRepeat": {
+  "message": "Lặp lại"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Lưu phần chọn thành snippet"
+ },
+ "menuSettings": {
+  "message": "⚙️ Cài đặt"
+ },
+ "menuType": {
+  "message": "⌨️ Gõ"
+ },
+ "menuTypeClipboard": {
+  "message": "Bộ nhớ tạm"
+ },
+ "menuTypeDraft": {
+  "message": "Văn bản hiện tại"
+ },
+ "menuUnlockSite": {
+  "message": "Mở khóa sao chép trên trang này"
+ },
+ "newlineSkip": {
+  "message": "Bỏ qua"
+ },
+ "optAction": {
+  "message": "Thao tác"
+ },
+ "optShortcut": {
+  "message": "Phím tắt"
+ },
+ "optAddPrompt": {
+  "message": "Prompt mới"
+ },
+ "optAddSite": {
+  "message": "Thêm"
+ },
+ "optAi": {
+  "message": "Chat AI"
+ },
+ "optAiHint": {
+  "message": "Chọn các chat hiển thị trong \"Hỏi AI\" và menu chụp. Kéo để sắp xếp."
+ },
+ "optAiAutoSend": {
+  "message": "Tự động gửi"
+ },
+ "optAiAutoSendHint": {
+  "message": "Nhấn gửi sau khi điền tin nhắn."
+ },
+ "optAiReuse": {
+  "message": "Dùng lại tab đang mở"
+ },
+ "optAiReuseHint": {
+  "message": "Dùng tab chat đã mở thay vì mở tab mới."
+ },
+ "optBackup": {
+  "message": "Sao lưu"
+ },
+ "optBackupHint": {
+  "message": "Xuất hoặc nhập cài đặt, trang, snippet và prompt."
+ },
+ "optCountdownHint": {
+  "message": "Thời gian để nhấp vào ô trước khi bắt đầu gõ."
+ },
+ "optEditShortcuts": {
+  "message": "Sửa phím tắt"
+ },
+ "optEngine": {
+  "message": "Bộ máy gõ"
+ },
+ "optEngineDom": {
+  "message": "Tiêu chuẩn"
+ },
+ "optEngineNative": {
+  "message": "Gốc"
+ },
+ "optEngineHint": {
+  "message": "<b>Tiêu chuẩn</b>: sự kiện mô phỏng, chạy trên hầu hết các trang. <b>Gốc</b>: dùng giao thức gỡ lỗi của Chrome để gửi phím thật (isTrusted) — vượt kiểm tra chống bot nhưng hiện thanh \"đang gỡ lỗi trình duyệt này\"."
+ },
+ "optExport": {
+  "message": "Xuất"
+ },
+ "optGeneral": {
+  "message": "Chung"
+ },
+ "optHumanizeHint": {
+  "message": "Ngắt nghỉ tự nhiên sau dấu câu, khoảng trắng và thỉnh thoảng."
+ },
+ "optImport": {
+  "message": "Nhập"
+ },
+ "optImportFail": {
+  "message": "Tệp không hợp lệ."
+ },
+ "optImportOk": {
+  "message": "Đã nhập bản sao lưu!"
+ },
+ "optIndicator": {
+  "message": "Hiện chỉ báo trạng thái"
+ },
+ "optIndicatorHint": {
+  "message": "Chấm xanh ở góc dưới bên trái khi trang đã mở khóa sao chép."
+ },
+ "optIntervalHint": {
+  "message": "Độ trễ ngẫu nhiên giữa các lần gõ phím."
+ },
+ "optMaster": {
+  "message": "Cho phép sao chép văn bản được bảo vệ"
+ },
+ "optMasterHint": {
+  "message": "Tính năng chính: bật lại chọn, sao chép, dán và nhấp chuột phải trên trang được bảo vệ. Có thể ảnh hưởng một số trang — tắt nếu không cần."
+ },
+ "optMenu": {
+  "message": "Menu ngữ cảnh"
+ },
+ "optMenuAskAiHint": {
+  "message": "Gửi văn bản đã chọn tới chat AI kèm prompt nhanh."
+ },
+ "optMenuCaptureHint": {
+  "message": "Chọn một vùng màn hình, sao chép ảnh và gửi tới AI."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Sao chép ảnh được bảo vệ (kể cả nằm dưới lớp phủ và nền CSS)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Sao chép văn bản của phần tử được nhấp mà không chèn script làm hỏng trang."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Dán vào ô chặn dán (input, trình soạn thảo, Monaco/CodeMirror/Ace, Google Tài liệu, iframe). Không giới hạn mỗi ngày."
+ },
+ "optMenuRepeatHint": {
+  "message": "Mục lặp lại thao tác cuối của bạn (AI + prompt hoặc dán cưỡng bức)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Lối tắt tới trang này trong menu chuột phải."
+ },
+ "optMenuTypeHint": {
+  "message": "Gõ văn bản hiện tại, bộ nhớ tạm hoặc snippet vào ô."
+ },
+ "optMenuWhenOff": {
+  "message": "Vẫn hiện menu khi tắt"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Giữ menu khả dụng ngay cả khi tính năng chính tắt."
+ },
+ "optMode": {
+  "message": "Mở khóa ở đâu"
+ },
+ "optModeHint": {
+  "message": "Chỉ trên trang bạn đánh dấu, hoặc mọi trang (trừ trang bỏ chọn)."
+ },
+ "optModeSites": {
+  "message": "Trang đã chọn"
+ },
+ "optModeGlobal": {
+  "message": "Mọi trang"
+ },
+ "optNewPrompt": {
+  "message": "Prompt mới"
+ },
+ "optNewlineHint": {
+  "message": "Cách gõ xuống dòng. Dùng Shift+Enter trong chat gửi bằng Enter."
+ },
+ "optNoSites": {
+  "message": "Chưa có quy tắc. Dùng popup trên bất kỳ trang nào để mở khóa."
+ },
+ "optNotSet": {
+  "message": "Chưa đặt"
+ },
+ "optOpenPopup": {
+  "message": "Mở popup"
+ },
+ "optOverlay": {
+  "message": "Bảng tiến trình"
+ },
+ "optOverlayHint": {
+  "message": "Hiện tiến trình, thời gian còn lại, tạm dừng và dừng khi gõ."
+ },
+ "optPrompts": {
+  "message": "Prompt nhanh"
+ },
+ "optPromptsHint": {
+  "message": "Bao quanh văn bản đã chọn. Dùng <code>{text}</code> ở vị trí văn bản. Kéo để sắp xếp."
+ },
+ "optReset": {
+  "message": "Khôi phục mặc định"
+ },
+ "optResetPrompts": {
+  "message": "Khôi phục prompt mặc định"
+ },
+ "optSaved": {
+  "message": "Đã lưu ✓"
+ },
+ "optShortcuts": {
+  "message": "Phím tắt"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome cho phép tối đa 4 phím tắt gợi ý; đặt các phím còn lại ở trang phím tắt."
+ },
+ "optSite": {
+  "message": "Trang"
+ },
+ "optSites": {
+  "message": "Trang"
+ },
+ "optSitesHint": {
+  "message": "Quy tắc theo trang (áp dụng cả tên miền con)."
+ },
+ "optStats": {
+  "message": "Thống kê"
+ },
+ "optStripIndent": {
+  "message": "Bỏ qua thụt lề"
+ },
+ "optStripIndentHint": {
+  "message": "Xóa khoảng trắng đầu dòng — cho trình soạn code tự thụt lề."
+ },
+ "optTyping": {
+  "message": "Gõ phím"
+ },
+ "optTyposHint": {
+  "message": "Xác suất gõ nhầm phím bên cạnh rồi sửa bằng Backspace, như người thật."
+ },
+ "optUnlockCss": {
+  "message": "Buộc cho phép chọn văn bản"
+ },
+ "optUnlockCssHint": {
+  "message": "Ghi đè CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Mở khóa dán"
+ },
+ "optUnlockPasteHint": {
+  "message": "Ngăn trang chặn Ctrl+V trên các trang đã mở khóa."
+ },
+ "overlayCountdown": {
+  "message": "đang bắt đầu…"
+ },
+ "overlayPause": {
+  "message": "Tạm dừng"
+ },
+ "overlayResume": {
+  "message": "Tiếp tục"
+ },
+ "overlayStop": {
+  "message": "Dừng (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Chế độ mạnh"
+ },
+ "popupAggressiveHint": {
+  "message": "Cho trang cứng đầu. Cần tải lại."
+ },
+ "popupCapture": {
+  "message": "Chụp cho AI"
+ },
+ "popupChars": {
+  "message": "ký tự"
+ },
+ "popupCountdown": {
+  "message": "Đếm ngược"
+ },
+ "popupCurrentSite": {
+  "message": "Trang hiện tại"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Dán văn bản cần gõ vào đây… (Ctrl+Enter để gõ)"
+ },
+ "popupForcePaste": {
+  "message": "Dán cưỡng bức"
+ },
+ "popupHumanize": {
+  "message": "Như người"
+ },
+ "popupInterval": {
+  "message": "Khoảng cách"
+ },
+ "popupMasterOff": {
+  "message": "Mở khóa đang tắt trong cài đặt."
+ },
+ "popupNewline": {
+  "message": "Xuống dòng"
+ },
+ "popupNoSite": {
+  "message": "Trang không được hỗ trợ"
+ },
+ "popupNoSnippets": {
+  "message": "Chưa có snippet. Nhấp ＋ để tạo."
+ },
+ "popupReload": {
+  "message": "Tải lại"
+ },
+ "popupReloadNeeded": {
+  "message": "Tải lại trang để áp dụng đầy đủ."
+ },
+ "popupSearch": {
+  "message": "Tìm snippet…"
+ },
+ "popupSettings": {
+  "message": "Cài đặt"
+ },
+ "popupSnippetName": {
+  "message": "Tên"
+ },
+ "popupSnippetText": {
+  "message": "Văn bản"
+ },
+ "popupSpeed": {
+  "message": "Tốc độ"
+ },
+ "popupStop": {
+  "message": "Dừng"
+ },
+ "popupTabSnippets": {
+  "message": "Snippet"
+ },
+ "popupTabType": {
+  "message": "Gõ"
+ },
+ "popupTip": {
+  "message": "Nhấp vào ô trên trang, rồi nhấn <b>Gõ</b>. Phím tắt: <kbd>Ctrl+Shift+Y</kbd> gõ · <kbd>Alt+Shift+V</kbd> dán cưỡng bức · <kbd>Esc</kbd> dừng."
+ },
+ "popupType": {
+  "message": "Gõ"
+ },
+ "popupTypeClipboard": {
+  "message": "Bộ nhớ tạm"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Gõ nội dung bộ nhớ tạm"
+ },
+ "popupTypos": {
+  "message": "Lỗi gõ"
+ },
+ "popupUnlock": {
+  "message": "Mở khóa sao chép"
+ },
+ "popupUnlockHint": {
+  "message": "Chọn, sao chép, dán và nhấp chuột phải."
+ },
+ "popupUntitled": {
+  "message": "Không tên"
+ },
+ "popupUseAsDraft": {
+  "message": "Dùng làm văn bản hiện tại"
+ },
+ "popupVarsHint": {
+  "message": "Biến: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Tùy chỉnh"
+ },
+ "speedFast": {
+  "message": "Nhanh"
+ },
+ "speedInstant": {
+  "message": "Tức thì"
+ },
+ "speedNormal": {
+  "message": "Thường"
+ },
+ "speedSlow": {
+  "message": "Chậm"
+ },
+ "statAsks": {
+  "message": "câu hỏi AI"
+ },
+ "statChars": {
+  "message": "ký tự đã gõ"
+ },
+ "statCopies": {
+  "message": "lần sao chép"
+ },
+ "statPastes": {
+  "message": "lần dán cưỡng bức"
+ },
+ "statRuns": {
+  "message": "lượt gõ"
+ },
+ "statusMax": {
+  "message": "TỐI ĐA"
+ },
+ "statusOff": {
+  "message": "TẮT"
+ },
+ "statusOn": {
+  "message": "BẬT"
+ },
+ "statusStopped": {
+  "message": "Đã dừng gõ."
+ },
+ "toastCopied": {
+  "message": "Đã sao chép! ($1 ký tự)"
+ },
+ "toastImageCopied": {
+  "message": "Đã sao chép ảnh!"
+ },
+ "toastLocked": {
+  "message": "Đã khóa sao chép lại trên $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Đã lưu snippet!"
+ },
+ "toastUnlocked": {
+  "message": "Đã mở khóa sao chép trên $1"
+ },
+ "optLanguage": {
+  "message": "Ngôn ngữ"
+ },
+ "optLanguageHint": {
+  "message": "Mặc định theo ngôn ngữ trình duyệt. Mọi ngôn ngữ đều có sẵn trong tiện ích (đổi tức thì, chạy ngoại tuyến)."
+ },
+ "optLanguageAuto": {
+  "message": "Tự động (ngôn ngữ trình duyệt)"
+ },
+ "promptQuizName": {
+  "message": "Trả lời nhanh (bài kiểm tra/quiz)"
+ },
+ "promptQuizText": {
+  "message": "Hãy đóng vai chuyên gia. CHỈ đưa tôi đáp án đúng và trực tiếp. Không vòng vo, không giải thích dài, chỉ lời giải.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Sửa lỗi & chuyên nghiệp hóa"
+ },
+ "promptFixText": {
+  "message": "Sửa lỗi ngữ pháp và chính tả trong văn bản sau. Sau đó viết lại cho chuyên nghiệp, tự nhiên và lịch sự, giữ nguyên ý nghĩa ban đầu:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Dịch & giải thích sắc thái"
+ },
+ "promptTranslateText": {
+  "message": "Dịch văn bản sau. Sau khi dịch, giải thích ngắn gọn tiếng lóng, thành ngữ hoặc sắc thái văn hóa trong bản gốc:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Giải thích như tôi 5 tuổi"
+ },
+ "promptEli5Text": {
+  "message": "Giải thích khái niệm này bằng lời rất đơn giản, như thể tôi là người mới bắt đầu. Dùng một ví dụ đời thường nếu có thể:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Tóm tắt thành ý chính"
+ },
+ "promptSummaryText": {
+  "message": "Tóm tắt văn bản dưới đây thành các gạch đầu dòng ngắn, làm nổi bật ý chính:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Chào mừng đến với Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Sẵn sàng sử dụng, đã ở ngôn ngữ của bạn. <b>1.</b> Mở popup trên bất kỳ trang nào và bật <b>Mở khóa sao chép</b>. <b>2.</b> Nhấp vào một ô, dán văn bản vào popup rồi nhấn <b>Gõ</b>. <b>3.</b> Dùng <kbd>Alt+Shift+V</kbd> để dán cưỡng bức và chuột phải để sao chép, gõ và hỏi AI."
+ }
+}

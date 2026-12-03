@@ -124,6 +124,7 @@ async function activeTab() {
 
 function toast(tabId, msg, ok = true) {
   if (tabId == null) return;
+  // (msg já vem traduzido por t(), que respeita o idioma escolhido)
   chrome.scripting.executeScript({
     target: { tabId, frameIds: [0] },
     func: (m, o) => window.__dpProbe && window.__dpProbe.toast(m, o),
@@ -161,7 +162,8 @@ const native = { active: false, stop: false, paused: false, tabId: null };
 async function typeText(tabId, text, extra = {}) {
   if (!text) return toast(tabId, t("errEmpty"), false);
   const settings = await DP.getSettings();
-  const opts = { ...settings, ...extra };
+  await DP.initI18n();
+  const opts = { ...settings, ...extra, labels: overlayLabels() };
   const frameTarget = extra.frameId != null ? { tabId, frameIds: [extra.frameId] } : { tabId, allFrames: true };
 
   try {
@@ -197,6 +199,11 @@ async function stopTyping(tabId) {
   }).catch(() => {});
 }
 
+function overlayLabels() {
+  const k = ["overlayPause", "overlayResume", "overlayStop", "overlayCountdown", "captureHint", "captureCopyOnly"];
+  return Object.fromEntries(k.map((x) => [x, t(x)]));
+}
+
 // Motor nativo: eventos de teclado confiáveis (isTrusted = true) via chrome.debugger.
 function vkFor(ch) {
   if (/^[a-z]$/i.test(ch)) return { code: "Key" + ch.toUpperCase(), vk: ch.toUpperCase().charCodeAt(0) };
@@ -227,7 +234,7 @@ async function nativeType(tabId, frameTarget, text, opts) {
   Object.assign(native, { active: true, stop: false, paused: false, tabId });
   const send = (msg) => chrome.tabs.sendMessage(tabId, msg, { frameId }).catch(() => {});
   const cmd = (method, params) => chrome.debugger.sendCommand(debuggee, method, params);
-  send({ dp: "native-begin" });
+  send({ dp: "native-begin", labels: opts.labels });
   bumpStat("runs");
 
   const plan = DPPlan.build(text, opts);
@@ -462,7 +469,9 @@ async function captureArea(tab) {
     return;
   }
   await ensureProbe(tab.id);
+  await DP.initI18n();
   const ais = {
+    labels: overlayLabels(),
     list: DP.enabledAis(settings).map(({ id, name }) => ({ id, name })),
     last: last ? { name: `${t("menuLastAi")} (${last.ai.name})` } : null,
   };
@@ -522,6 +531,7 @@ function scheduleMenus() {
 }
 
 async function buildMenus() {
+  await DP.initI18n();
   const [settings, local, last] = await Promise.all([DP.getSettings(), DP.getLocal(), lastAiTab()]);
   await chrome.contextMenus.removeAll();
   const add = (props) => chrome.contextMenus.create(props, () => void chrome.runtime.lastError);
@@ -720,7 +730,6 @@ chrome.runtime.onInstalled.addListener(async (details) => {
   const missing = DP.DEFAULT_SETTINGS.aiOrder.filter((id) => !settings.aiOrder.includes(id));
   await chrome.storage.sync.set({ settings: { ...settings, aiOrder: [...settings.aiOrder, ...missing] } });
   const local = await chrome.storage.local.get(null);
-  if (!local.prompts) await chrome.storage.local.set({ prompts: DP.DEFAULT_PROMPTS });
   if (!local.stats) await chrome.storage.local.set({ stats: { ...DP.DEFAULT_LOCAL.stats, since: Date.now() } });
 
   await syncRegistrations();
@@ -728,7 +737,7 @@ chrome.runtime.onInstalled.addListener(async (details) => {
   // injeta o probe nas abas já abertas
   const tabs = await chrome.tabs.query({ url: ["http://*/*", "https://*/*"] });
   tabs.forEach((tb) => ensureProbe(tb.id));
-  if (details.reason === "install") chrome.runtime.openOptionsPage();
+  if (details.reason === "install") chrome.tabs.create({ url: chrome.runtime.getURL("options/options.html#welcome") });
 });
 
 chrome.runtime.onStartup.addListener(() => {

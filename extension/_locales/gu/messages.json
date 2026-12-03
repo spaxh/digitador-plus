@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — કૉપિ અનલૉક, ફરજિયાત પેસ્ટ અને સ્વયં ટાઇપિંગ"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "સુરક્ષિત સાઇટ પર કૉપિ, પેસ્ટ અને રાઇટ-ક્લિક અનલૉક કરે છે. લખાણ અક્ષરે અક્ષરે ટાઇપ કરે છે અને AI ચેટને મોકલે છે."
+ },
+ "cmdTypeDraft": {
+  "message": "વર્તમાન લખાણ સક્રિય ફીલ્ડમાં ટાઇપ કરો"
+ },
+ "cmdTypeClipboard": {
+  "message": "ક્લિપબોર્ડ ટાઇપ કરો (અક્ષરે અક્ષરે)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 ફરજિયાત પેસ્ટ"
+ },
+ "cmdToggleUnlock": {
+  "message": "વર્તમાન સાઇટ પર કૉપિ અનલૉક ચાલુ/બંધ કરો"
+ },
+ "cmdCapture": {
+  "message": "📸 AI માટે વિસ્તાર કૅપ્ચર કરો"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 પસંદગી છેલ્લા AI ટૅબમાં મોકલો"
+ },
+ "cmdRepeat": {
+  "message": "⚡ છેલ્લી ક્રિયા ફરી કરો"
+ },
+ "cmdStop": {
+  "message": "⏹ ટાઇપિંગ રોકો"
+ },
+ "cancel": {
+  "message": "રદ કરો"
+ },
+ "save": {
+  "message": "સાચવો"
+ },
+ "edit": {
+  "message": "ફેરફાર કરો"
+ },
+ "delete": {
+  "message": "કાઢી નાખો"
+ },
+ "confirmDelete": {
+  "message": "આ આઇટમ કાઢી નાખવી છે?"
+ },
+ "confirmReset": {
+  "message": "ડિફૉલ્ટ સેટિંગ્સ પુનઃસ્થાપિત કરવી છે? આ પૂર્વવત્ થઈ શકશે નહીં."
+ },
+ "captureHint": {
+  "message": "વિસ્તાર પસંદ કરવા ખેંચો · Esc રદ કરે છે"
+ },
+ "captureCopyOnly": {
+  "message": "ફક્ત કૉપિ"
+ },
+ "errAiBox": {
+  "message": "ચેટ બૉક્સ મળ્યું નહીં. લખાણ કૉપિ થયું — Ctrl+V થી પેસ્ટ કરો."
+ },
+ "errBusy": {
+  "message": "ટાઇપિંગ પહેલેથી ચાલુ છે."
+ },
+ "errClipboardEmpty": {
+  "message": "ક્લિપબોર્ડ ખાલી છે."
+ },
+ "errCopyImage": {
+  "message": "છબી કૉપિ થઈ શકી નહીં."
+ },
+ "errDebugger": {
+  "message": "નેટિવ મોડ શરૂ થયો નહીં (આ ટૅબમાં DevTools બંધ કરો)."
+ },
+ "errEmpty": {
+  "message": "પહેલા લખાણ લખો અથવા પેસ્ટ કરો."
+ },
+ "errNoField": {
+  "message": "પહેલા લખાણ ફીલ્ડમાં ક્લિક કરો."
+ },
+ "errNoImage": {
+  "message": "અહીં કોઈ છબી નથી."
+ },
+ "errNoSelection": {
+  "message": "પહેલા લખાણ પસંદ કરો."
+ },
+ "errNotSupported": {
+  "message": "આ પેજ એક્સ્ટેન્શનને મંજૂરી આપતું નથી."
+ },
+ "errNothingToCopy": {
+  "message": "અહીં કૉપિ કરવા જેવું કંઈ નથી."
+ },
+ "menuAskAi": {
+  "message": "🤖 AI ને પૂછો"
+ },
+ "menuCapture": {
+  "message": "📸 AI માટે વિસ્તાર કૅપ્ચર કરો"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ છબી કૉપિ કરો"
+ },
+ "menuCopyText": {
+  "message": "📄 લખાણ કૉપિ કરો"
+ },
+ "menuForcePaste": {
+  "message": "📋 ફરજિયાત પેસ્ટ"
+ },
+ "menuJustText": {
+  "message": "ફક્ત લખાણ"
+ },
+ "menuLastAi": {
+  "message": "છેલ્લું AI ટૅબ"
+ },
+ "menuRepeat": {
+  "message": "ફરી કરો"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 પસંદગીને સ્નિપેટ તરીકે સાચવો"
+ },
+ "menuSettings": {
+  "message": "⚙️ સેટિંગ્સ"
+ },
+ "menuType": {
+  "message": "⌨️ ટાઇપ કરો"
+ },
+ "menuTypeClipboard": {
+  "message": "ક્લિપબોર્ડ"
+ },
+ "menuTypeDraft": {
+  "message": "વર્તમાન લખાણ"
+ },
+ "menuUnlockSite": {
+  "message": "આ સાઇટ પર કૉપિ અનલૉક કરો"
+ },
+ "newlineSkip": {
+  "message": "છોડો"
+ },
+ "optAction": {
+  "message": "ક્રિયા"
+ },
+ "optShortcut": {
+  "message": "શૉર્ટકટ"
+ },
+ "optAddPrompt": {
+  "message": "નવો પ્રૉમ્પ્ટ"
+ },
+ "optAddSite": {
+  "message": "ઉમેરો"
+ },
+ "optAi": {
+  "message": "AI ચેટ"
+ },
+ "optAiHint": {
+  "message": "\"AI ને પૂછો\" અને કૅપ્ચર મેનૂમાં કઈ ચેટ દેખાય તે પસંદ કરો. ક્રમ બદલવા ખેંચો."
+ },
+ "optAiAutoSend": {
+  "message": "આપમેળે મોકલો"
+ },
+ "optAiAutoSendHint": {
+  "message": "સંદેશ ભર્યા પછી મોકલો દબાવે છે."
+ },
+ "optAiReuse": {
+  "message": "ખુલ્લું ટૅબ ફરી વાપરો"
+ },
+ "optAiReuseHint": {
+  "message": "નવું ખોલવાને બદલે પહેલેથી ખુલ્લું ચેટ ટૅબ વાપરે છે."
+ },
+ "optBackup": {
+  "message": "બૅકઅપ"
+ },
+ "optBackupHint": {
+  "message": "સેટિંગ્સ, સાઇટ, સ્નિપેટ અને પ્રૉમ્પ્ટ નિકાસ અથવા આયાત કરો."
+ },
+ "optCountdownHint": {
+  "message": "ટાઇપિંગ શરૂ થાય તે પહેલાં ફીલ્ડમાં ક્લિક કરવાનો સમય."
+ },
+ "optEditShortcuts": {
+  "message": "શૉર્ટકટ બદલો"
+ },
+ "optEngine": {
+  "message": "ટાઇપિંગ એન્જિન"
+ },
+ "optEngineDom": {
+  "message": "માનક"
+ },
+ "optEngineNative": {
+  "message": "નેટિવ"
+ },
+ "optEngineHint": {
+  "message": "<b>માનક</b>: સિમ્યુલેટેડ ઇવેન્ટ, મોટાભાગની સાઇટ પર ચાલે છે. <b>નેટિવ</b>: સાચા કીપ્રેસ માટે Chrome નો ડિબગિંગ પ્રોટોકૉલ વાપરે છે (isTrusted) — એન્ટી-બૉટ તપાસ પસાર કરે છે, પણ \"આ બ્રાઉઝરને ડિબગ કરી રહ્યું છે\" પટ્ટી દેખાડે છે."
+ },
+ "optExport": {
+  "message": "નિકાસ"
+ },
+ "optGeneral": {
+  "message": "સામાન્ય"
+ },
+ "optHumanizeHint": {
+  "message": "વિરામચિહ્નો, સ્પેસ પછી અને ક્યારેક કુદરતી વિરામ."
+ },
+ "optImport": {
+  "message": "આયાત"
+ },
+ "optImportFail": {
+  "message": "અમાન્ય ફાઇલ."
+ },
+ "optImportOk": {
+  "message": "બૅકઅપ આયાત થયું!"
+ },
+ "optIndicator": {
+  "message": "સ્થિતિ સૂચક બતાવો"
+ },
+ "optIndicatorHint": {
+  "message": "સાઇટ પર કૉપિ અનલૉક હોય ત્યારે નીચે ડાબે લીલું ટપકું."
+ },
+ "optIntervalHint": {
+  "message": "કીપ્રેસ વચ્ચે રેન્ડમ વિલંબ."
+ },
+ "optMaster": {
+  "message": "સુરક્ષિત લખાણ કૉપિ કરવાની મંજૂરી આપો"
+ },
+ "optMasterHint": {
+  "message": "મુખ્ય સુવિધા: સુરક્ષિત સાઇટ પર પસંદગી, કૉપિ, પેસ્ટ અને રાઇટ-ક્લિક પાછા લાવે છે. કેટલીક સાઇટનું વર્તન બદલાઈ શકે — જરૂર ન હોય તો બંધ કરો."
+ },
+ "optMenu": {
+  "message": "સંદર્ભ મેનૂ"
+ },
+ "optMenuAskAiHint": {
+  "message": "પસંદ કરેલું લખાણ ઝડપી પ્રૉમ્પ્ટ સાથે AI ચેટને મોકલે છે."
+ },
+ "optMenuCaptureHint": {
+  "message": "સ્ક્રીનનો વિસ્તાર પસંદ કરો, છબી કૉપિ કરો અને AI ને મોકલો."
+ },
+ "optMenuCopyImageHint": {
+  "message": "સુરક્ષિત છબીઓ કૉપિ કરે છે (સ્તરો અને CSS પૃષ્ઠભૂમિ નીચે પણ)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "સાઇટ બગાડતી સ્ક્રિપ્ટ ઉમેર્યા વિના ક્લિક કરેલા ઘટકનું લખાણ કૉપિ કરે છે."
+ },
+ "optMenuForcePasteHint": {
+  "message": "પેસ્ટ રોકતા ફીલ્ડમાં પેસ્ટ કરે છે (ઇનપુટ, ટેક્સ્ટ એડિટર, Monaco/CodeMirror/Ace, Google Docs, iframe). દૈનિક મર્યાદા નથી."
+ },
+ "optMenuRepeatHint": {
+  "message": "તમારી છેલ્લી ક્રિયા ફરી કરતી આઇટમ (AI + પ્રૉમ્પ્ટ અથવા ફરજિયાત પેસ્ટ)."
+ },
+ "optMenuSettingsHint": {
+  "message": "રાઇટ-ક્લિક મેનૂમાં આ પેજનો શૉર્ટકટ."
+ },
+ "optMenuTypeHint": {
+  "message": "વર્તમાન લખાણ, ક્લિપબોર્ડ અથવા સ્નિપેટ ફીલ્ડમાં ટાઇપ કરે છે."
+ },
+ "optMenuWhenOff": {
+  "message": "બંધ હોય ત્યારે પણ મેનૂ બતાવો"
+ },
+ "optMenuWhenOffHint": {
+  "message": "મુખ્ય સુવિધા બંધ હોય ત્યારે પણ મેનૂ ઉપલબ્ધ રહે છે."
+ },
+ "optMode": {
+  "message": "ક્યાં અનલૉક કરવું"
+ },
+ "optModeHint": {
+  "message": "ફક્ત ચિહ્નિત સાઇટ પર અથવા બધે (અચિહ્નિત સિવાય)."
+ },
+ "optModeSites": {
+  "message": "પસંદ કરેલી સાઇટ"
+ },
+ "optModeGlobal": {
+  "message": "બધી સાઇટ"
+ },
+ "optNewPrompt": {
+  "message": "નવો પ્રૉમ્પ્ટ"
+ },
+ "optNewlineHint": {
+  "message": "નવી લાઇન કેવી રીતે ટાઇપ કરવી. Enter થી મોકલતી ચેટમાં Shift+Enter વાપરો."
+ },
+ "optNoSites": {
+  "message": "હજી કોઈ નિયમ નથી. કોઈ પણ સાઇટ અનલૉક કરવા ત્યાં પૉપઅપ વાપરો."
+ },
+ "optNotSet": {
+  "message": "સેટ નથી"
+ },
+ "optOpenPopup": {
+  "message": "પૉપઅપ ખોલો"
+ },
+ "optOverlay": {
+  "message": "પ્રગતિ પૅનલ"
+ },
+ "optOverlayHint": {
+  "message": "ટાઇપ કરતી વખતે પ્રગતિ, બાકી સમય, વિરામ અને રોકો બતાવે છે."
+ },
+ "optPrompts": {
+  "message": "ઝડપી પ્રૉમ્પ્ટ"
+ },
+ "optPromptsHint": {
+  "message": "પસંદ કરેલા લખાણને ઘેરે છે. લખાણની જગ્યાએ <code>{text}</code> વાપરો. ક્રમ બદલવા ખેંચો."
+ },
+ "optReset": {
+  "message": "ડિફૉલ્ટ પુનઃસ્થાપિત કરો"
+ },
+ "optResetPrompts": {
+  "message": "ડિફૉલ્ટ પ્રૉમ્પ્ટ પુનઃસ્થાપિત કરો"
+ },
+ "optSaved": {
+  "message": "સાચવ્યું ✓"
+ },
+ "optShortcuts": {
+  "message": "શૉર્ટકટ"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome વધુમાં વધુ 4 સૂચવેલા શૉર્ટકટ આપે છે; બાકીના શૉર્ટકટ પેજ પર સેટ કરો."
+ },
+ "optSite": {
+  "message": "સાઇટ"
+ },
+ "optSites": {
+  "message": "સાઇટ્સ"
+ },
+ "optSitesHint": {
+  "message": "દરેક સાઇટના નિયમો (સબડોમેનને પણ લાગુ)."
+ },
+ "optStats": {
+  "message": "આંકડા"
+ },
+ "optStripIndent": {
+  "message": "ઇન્ડેન્ટ અવગણો"
+ },
+ "optStripIndentHint": {
+  "message": "લાઇનની શરૂઆતની સ્પેસ દૂર કરે છે — જાતે ઇન્ડેન્ટ કરતા કોડ એડિટર માટે."
+ },
+ "optTyping": {
+  "message": "ટાઇપિંગ"
+ },
+ "optTyposHint": {
+  "message": "માણસની જેમ બાજુની કી દબાવીને Backspace થી સુધારવાની શક્યતા."
+ },
+ "optUnlockCss": {
+  "message": "લખાણ પસંદગી ફરજિયાત કરો"
+ },
+ "optUnlockCssHint": {
+  "message": "CSS user-select: none ને ઓવરરાઇડ કરે છે."
+ },
+ "optUnlockPaste": {
+  "message": "પેસ્ટ અનલૉક કરો"
+ },
+ "optUnlockPasteHint": {
+  "message": "અનલૉક કરેલી સાઇટ પર Ctrl+V રોકવાથી સાઇટને અટકાવે છે."
+ },
+ "overlayCountdown": {
+  "message": "શરૂ થઈ રહ્યું છે…"
+ },
+ "overlayPause": {
+  "message": "વિરામ"
+ },
+ "overlayResume": {
+  "message": "ચાલુ રાખો"
+ },
+ "overlayStop": {
+  "message": "રોકો (Esc)"
+ },
+ "popupAggressive": {
+  "message": "આક્રમક મોડ"
+ },
+ "popupAggressiveHint": {
+  "message": "જિદ્દી સાઇટ માટે. રીલોડ જરૂરી."
+ },
+ "popupCapture": {
+  "message": "AI માટે સ્નૅપશૉટ"
+ },
+ "popupChars": {
+  "message": "અક્ષરો"
+ },
+ "popupCountdown": {
+  "message": "કાઉન્ટડાઉન"
+ },
+ "popupCurrentSite": {
+  "message": "વર્તમાન સાઇટ"
+ },
+ "popupDraftPlaceholder": {
+  "message": "ટાઇપ કરવાનું લખાણ અહીં પેસ્ટ કરો… (ટાઇપ કરવા Ctrl+Enter)"
+ },
+ "popupForcePaste": {
+  "message": "ફરજિયાત પેસ્ટ"
+ },
+ "popupHumanize": {
+  "message": "માણસ જેવું"
+ },
+ "popupInterval": {
+  "message": "અંતરાલ"
+ },
+ "popupMasterOff": {
+  "message": "સેટિંગ્સમાં અનલૉક બંધ છે."
+ },
+ "popupNewline": {
+  "message": "નવી લાઇન"
+ },
+ "popupNoSite": {
+  "message": "અસમર્થિત પેજ"
+ },
+ "popupNoSnippets": {
+  "message": "હજી કોઈ સ્નિપેટ નથી. બનાવવા ＋ ક્લિક કરો."
+ },
+ "popupReload": {
+  "message": "રીલોડ"
+ },
+ "popupReloadNeeded": {
+  "message": "સંપૂર્ણ લાગુ કરવા પેજ રીલોડ કરો."
+ },
+ "popupSearch": {
+  "message": "સ્નિપેટ શોધો…"
+ },
+ "popupSettings": {
+  "message": "સેટિંગ્સ"
+ },
+ "popupSnippetName": {
+  "message": "નામ"
+ },
+ "popupSnippetText": {
+  "message": "લખાણ"
+ },
+ "popupSpeed": {
+  "message": "ઝડપ"
+ },
+ "popupStop": {
+  "message": "રોકો"
+ },
+ "popupTabSnippets": {
+  "message": "સ્નિપેટ"
+ },
+ "popupTabType": {
+  "message": "ટાઇપ કરો"
+ },
+ "popupTip": {
+  "message": "સાઇટના ફીલ્ડમાં ક્લિક કરો, પછી <b>ટાઇપ કરો</b>. શૉર્ટકટ: <kbd>Ctrl+Shift+Y</kbd> ટાઇપ કરે છે · <kbd>Alt+Shift+V</kbd> ફરજિયાત પેસ્ટ · <kbd>Esc</kbd> રોકે છે."
+ },
+ "popupType": {
+  "message": "ટાઇપ કરો"
+ },
+ "popupTypeClipboard": {
+  "message": "ક્લિપબોર્ડ"
+ },
+ "popupTypeClipboardHint": {
+  "message": "ક્લિપબોર્ડની સામગ્રી ટાઇપ કરે છે"
+ },
+ "popupTypos": {
+  "message": "ભૂલો"
+ },
+ "popupUnlock": {
+  "message": "કૉપિ અનલૉક કરો"
+ },
+ "popupUnlockHint": {
+  "message": "પસંદગી, કૉપિ, પેસ્ટ અને રાઇટ-ક્લિક."
+ },
+ "popupUntitled": {
+  "message": "નામ વગર"
+ },
+ "popupUseAsDraft": {
+  "message": "વર્તમાન લખાણ તરીકે વાપરો"
+ },
+ "popupVarsHint": {
+  "message": "ચલ: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "કસ્ટમ"
+ },
+ "speedFast": {
+  "message": "ઝડપી"
+ },
+ "speedInstant": {
+  "message": "તરત"
+ },
+ "speedNormal": {
+  "message": "સામાન્ય"
+ },
+ "speedSlow": {
+  "message": "ધીમું"
+ },
+ "statAsks": {
+  "message": "AI પ્રશ્નો"
+ },
+ "statChars": {
+  "message": "ટાઇપ કરેલા અક્ષરો"
+ },
+ "statCopies": {
+  "message": "કૉપિ"
+ },
+ "statPastes": {
+  "message": "ફરજિયાત પેસ્ટ"
+ },
+ "statRuns": {
+  "message": "ટાઇપિંગ"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "બંધ"
+ },
+ "statusOn": {
+  "message": "ચાલુ"
+ },
+ "statusStopped": {
+  "message": "ટાઇપિંગ રોક્યું."
+ },
+ "toastCopied": {
+  "message": "કૉપિ થયું! ($1 અક્ષરો)"
+ },
+ "toastImageCopied": {
+  "message": "છબી કૉપિ થઈ!"
+ },
+ "toastLocked": {
+  "message": "$1 પર કૉપિ ફરી અવરોધિત"
+ },
+ "toastSnippetSaved": {
+  "message": "સ્નિપેટ સાચવ્યું!"
+ },
+ "toastUnlocked": {
+  "message": "$1 પર કૉપિ અનલૉક થઈ"
+ },
+ "optLanguage": {
+  "message": "ભાષા"
+ },
+ "optLanguageHint": {
+  "message": "ડિફૉલ્ટ રીતે બ્રાઉઝરની ભાષા અનુસરે છે. બધી ભાષાઓ એક્સ્ટેન્શનમાં સામેલ છે (તરત બદલાવ, ઑફલાઇન ચાલે છે)."
+ },
+ "optLanguageAuto": {
+  "message": "આપમેળે (બ્રાઉઝરની ભાષા)"
+ },
+ "promptQuizName": {
+  "message": "ઝડપી જવાબ (પરીક્ષા/ક્વિઝ)"
+ },
+ "promptQuizText": {
+  "message": "નિષ્ણાતની જેમ વર્તો. મને ફક્ત સાચો અને સીધો જવાબ આપો. વધારાની વાતો કે લાંબી સમજૂતી નહીં, ફક્ત ઉકેલ.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "સુધારો અને વ્યાવસાયિક બનાવો"
+ },
+ "promptFixText": {
+  "message": "નીચેના લખાણની વ્યાકરણ અને જોડણીની ભૂલો સુધારો. પછી મૂળ અર્થ જાળવીને તેને વ્યાવસાયિક, કુદરતી અને નમ્ર લાગે તે રીતે ફરી લખો:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "અનુવાદ કરો અને બારીકીઓ સમજાવો"
+ },
+ "promptTranslateText": {
+  "message": "નીચેના લખાણનો અનુવાદ કરો. અનુવાદ પછી મૂળ લખાણની બોલચાલની ભાષા, રૂઢિપ્રયોગો કે સાંસ્કૃતિક બારીકીઓ ટૂંકમાં સમજાવો:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "5 વર્ષના બાળકની જેમ સમજાવો"
+ },
+ "promptEli5Text": {
+  "message": "આ ખ્યાલ શિખાઉને સમજાય તેટલી સરળ રીતે સમજાવો. શક્ય હોય તો રોજિંદા જીવનનું ઉદાહરણ આપો:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "મુદ્દાઓમાં સારાંશ"
+ },
+ "promptSummaryText": {
+  "message": "નીચેના લખાણનો મુખ્ય વિચારો પ્રકાશિત કરીને ટૂંકા મુદ્દાઓમાં સારાંશ આપો:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Digitador+ માં આપનું સ્વાગત છે!"
+ },
+ "welcomeText": {
+  "message": "વાપરવા માટે તૈયાર, પહેલેથી તમારી ભાષામાં. <b>1.</b> કોઈ પણ સાઇટ પર પૉપઅપ ખોલો અને <b>કૉપિ અનલૉક કરો</b> ચાલુ કરો. <b>2.</b> ફીલ્ડમાં ક્લિક કરો, લખાણ વિન્ડોમાં પેસ્ટ કરો અને <b>ટાઇપ કરો</b> દબાવો. <b>3.</b> ફરજિયાત પેસ્ટ માટે <kbd>Alt+Shift+V</kbd>, કૉપિ, ટાઇપ અને AI ને પૂછવા રાઇટ-ક્લિક."
+ }
+}

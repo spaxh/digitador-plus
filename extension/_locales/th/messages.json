@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — ปลดล็อกการคัดลอก บังคับวาง และพิมพ์อัตโนมัติ"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "ปลดล็อกการคัดลอก วาง และคลิกขวาบนเว็บที่ป้องกันไว้ พิมพ์ข้อความทีละตัวอักษร บังคับวาง และส่งไปยังแชต AI"
+ },
+ "cmdTypeDraft": {
+  "message": "พิมพ์ข้อความปัจจุบันลงในช่องที่เลือก"
+ },
+ "cmdTypeClipboard": {
+  "message": "พิมพ์คลิปบอร์ด (ทีละตัวอักษร)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 บังคับวาง"
+ },
+ "cmdToggleUnlock": {
+  "message": "เปิด/ปิดการปลดล็อกคัดลอกในเว็บปัจจุบัน"
+ },
+ "cmdCapture": {
+  "message": "📸 จับภาพพื้นที่ให้ AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 ส่งส่วนที่เลือกไปยังแท็บ AI ล่าสุด"
+ },
+ "cmdRepeat": {
+  "message": "⚡ ทำซ้ำการกระทำล่าสุด"
+ },
+ "cmdStop": {
+  "message": "⏹ หยุดพิมพ์"
+ },
+ "cancel": {
+  "message": "ยกเลิก"
+ },
+ "save": {
+  "message": "บันทึก"
+ },
+ "edit": {
+  "message": "แก้ไข"
+ },
+ "delete": {
+  "message": "ลบ"
+ },
+ "confirmDelete": {
+  "message": "ลบรายการนี้หรือไม่"
+ },
+ "confirmReset": {
+  "message": "คืนค่าเริ่มต้นหรือไม่ การกระทำนี้ย้อนกลับไม่ได้"
+ },
+ "captureHint": {
+  "message": "ลากเพื่อเลือกพื้นที่ · Esc เพื่อยกเลิก"
+ },
+ "captureCopyOnly": {
+  "message": "คัดลอกอย่างเดียว"
+ },
+ "errAiBox": {
+  "message": "ไม่พบช่องแชต คัดลอกข้อความแล้ว — วางด้วย Ctrl+V"
+ },
+ "errBusy": {
+  "message": "กำลังพิมพ์อยู่แล้ว"
+ },
+ "errClipboardEmpty": {
+  "message": "คลิปบอร์ดว่างเปล่า"
+ },
+ "errCopyImage": {
+  "message": "คัดลอกรูปภาพไม่ได้"
+ },
+ "errDebugger": {
+  "message": "เริ่มโหมดเนทีฟไม่ได้ (ปิด DevTools ในแท็บนี้)"
+ },
+ "errEmpty": {
+  "message": "เขียนหรือวางข้อความก่อน"
+ },
+ "errNoField": {
+  "message": "คลิกช่องข้อความก่อน"
+ },
+ "errNoImage": {
+  "message": "ไม่พบรูปภาพที่นี่"
+ },
+ "errNoSelection": {
+  "message": "เลือกข้อความก่อน"
+ },
+ "errNotSupported": {
+  "message": "หน้านี้ไม่อนุญาตส่วนขยาย"
+ },
+ "errNothingToCopy": {
+  "message": "ไม่มีอะไรให้คัดลอก"
+ },
+ "menuAskAi": {
+  "message": "🤖 ถาม AI"
+ },
+ "menuCapture": {
+  "message": "📸 จับภาพพื้นที่ให้ AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ คัดลอกรูปภาพ"
+ },
+ "menuCopyText": {
+  "message": "📄 คัดลอกข้อความ"
+ },
+ "menuForcePaste": {
+  "message": "📋 บังคับวาง"
+ },
+ "menuJustText": {
+  "message": "เฉพาะข้อความ"
+ },
+ "menuLastAi": {
+  "message": "แท็บ AI ล่าสุด"
+ },
+ "menuRepeat": {
+  "message": "ทำซ้ำ"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 บันทึกส่วนที่เลือกเป็นสนิปเพ็ต"
+ },
+ "menuSettings": {
+  "message": "⚙️ การตั้งค่า"
+ },
+ "menuType": {
+  "message": "⌨️ พิมพ์"
+ },
+ "menuTypeClipboard": {
+  "message": "คลิปบอร์ด"
+ },
+ "menuTypeDraft": {
+  "message": "ข้อความปัจจุบัน"
+ },
+ "menuUnlockSite": {
+  "message": "ปลดล็อกการคัดลอกในเว็บนี้"
+ },
+ "newlineSkip": {
+  "message": "ข้าม"
+ },
+ "optAction": {
+  "message": "การกระทำ"
+ },
+ "optShortcut": {
+  "message": "ทางลัด"
+ },
+ "optAddPrompt": {
+  "message": "พรอมต์ใหม่"
+ },
+ "optAddSite": {
+  "message": "เพิ่ม"
+ },
+ "optAi": {
+  "message": "แชต AI"
+ },
+ "optAiHint": {
+  "message": "เลือกแชตที่จะแสดงใน \"ถาม AI\" และเมนูจับภาพ ลากเพื่อเรียงลำดับ"
+ },
+ "optAiAutoSend": {
+  "message": "ส่งอัตโนมัติ"
+ },
+ "optAiAutoSendHint": {
+  "message": "กดส่งหลังจากกรอกข้อความ"
+ },
+ "optAiReuse": {
+  "message": "ใช้แท็บที่เปิดอยู่ซ้ำ"
+ },
+ "optAiReuseHint": {
+  "message": "ใช้แท็บแชตที่เปิดอยู่แทนการเปิดแท็บใหม่"
+ },
+ "optBackup": {
+  "message": "สำรองข้อมูล"
+ },
+ "optBackupHint": {
+  "message": "ส่งออกหรือนำเข้าการตั้งค่า เว็บไซต์ สนิปเพ็ต และพรอมต์"
+ },
+ "optCountdownHint": {
+  "message": "เวลาสำหรับคลิกช่องก่อนเริ่มพิมพ์"
+ },
+ "optEditShortcuts": {
+  "message": "แก้ไขทางลัด"
+ },
+ "optEngine": {
+  "message": "เอนจินการพิมพ์"
+ },
+ "optEngineDom": {
+  "message": "มาตรฐาน"
+ },
+ "optEngineNative": {
+  "message": "เนทีฟ"
+ },
+ "optEngineHint": {
+  "message": "<b>มาตรฐาน</b>: จำลองเหตุการณ์ ใช้ได้กับเว็บส่วนใหญ่ <b>เนทีฟ</b>: ใช้โปรโตคอลดีบักของ Chrome ส่งการกดแป้นจริง (isTrusted) — ผ่านการตรวจจับบอตได้ แต่จะแสดงแถบ \"กำลังดีบักเบราว์เซอร์นี้\""
+ },
+ "optExport": {
+  "message": "ส่งออก"
+ },
+ "optGeneral": {
+  "message": "ทั่วไป"
+ },
+ "optHumanizeHint": {
+  "message": "หยุดชั่วครู่อย่างเป็นธรรมชาติหลังเครื่องหมายวรรคตอน ช่องว่าง และเป็นครั้งคราว"
+ },
+ "optImport": {
+  "message": "นำเข้า"
+ },
+ "optImportFail": {
+  "message": "ไฟล์ไม่ถูกต้อง"
+ },
+ "optImportOk": {
+  "message": "นำเข้าข้อมูลสำรองแล้ว!"
+ },
+ "optIndicator": {
+  "message": "แสดงตัวบ่งชี้สถานะ"
+ },
+ "optIndicatorHint": {
+  "message": "จุดสีเขียวที่มุมซ้ายล่างเมื่อปลดล็อกการคัดลอกในเว็บแล้ว"
+ },
+ "optIntervalHint": {
+  "message": "หน่วงเวลาสุ่มระหว่างการกดแป้น"
+ },
+ "optMaster": {
+  "message": "อนุญาตให้คัดลอกข้อความที่ป้องกันไว้"
+ },
+ "optMasterHint": {
+  "message": "ฟีเจอร์หลัก: เปิดการเลือก คัดลอก วาง และคลิกขวาอีกครั้งบนเว็บที่ป้องกันไว้ อาจทำให้บางเว็บทำงานต่างไป — ปิดได้หากไม่ต้องการ"
+ },
+ "optMenu": {
+  "message": "เมนูคลิกขวา"
+ },
+ "optMenuAskAiHint": {
+  "message": "ส่งข้อความที่เลือกไปยังแชต AI พร้อมพรอมต์ด่วน"
+ },
+ "optMenuCaptureHint": {
+  "message": "เลือกพื้นที่บนหน้าจอ คัดลอกรูป และส่งให้ AI"
+ },
+ "optMenuCopyImageHint": {
+  "message": "คัดลอกรูปที่ป้องกันไว้ (แม้อยู่หลังเลเยอร์หรือพื้นหลัง CSS)"
+ },
+ "optMenuCopyTextHint": {
+  "message": "คัดลอกข้อความขององค์ประกอบที่คลิกโดยไม่แทรกสคริปต์ที่ทำให้เว็บเสีย"
+ },
+ "optMenuForcePasteHint": {
+  "message": "วางในช่องที่บล็อกการวาง (ช่องกรอก ตัวแก้ไขข้อความ Monaco/CodeMirror/Ace Google เอกสาร iframe) ไม่จำกัดต่อวัน"
+ },
+ "optMenuRepeatHint": {
+  "message": "รายการที่ทำซ้ำการกระทำล่าสุดของคุณ (AI + พรอมต์ หรือบังคับวาง)"
+ },
+ "optMenuSettingsHint": {
+  "message": "ทางลัดไปยังหน้านี้ในเมนูคลิกขวา"
+ },
+ "optMenuTypeHint": {
+  "message": "พิมพ์ข้อความปัจจุบัน คลิปบอร์ด หรือสนิปเพ็ตลงในช่อง"
+ },
+ "optMenuWhenOff": {
+  "message": "แสดงเมนูแม้ปิดใช้งาน"
+ },
+ "optMenuWhenOffHint": {
+  "message": "ให้เมนูยังใช้ได้แม้ฟีเจอร์หลักปิดอยู่"
+ },
+ "optMode": {
+  "message": "ปลดล็อกที่ใด"
+ },
+ "optModeHint": {
+  "message": "เฉพาะเว็บที่คุณเลือก หรือทุกเว็บ (ยกเว้นที่ไม่เลือก)"
+ },
+ "optModeSites": {
+  "message": "เว็บที่เลือก"
+ },
+ "optModeGlobal": {
+  "message": "ทุกเว็บ"
+ },
+ "optNewPrompt": {
+  "message": "พรอมต์ใหม่"
+ },
+ "optNewlineHint": {
+  "message": "วิธีพิมพ์ขึ้นบรรทัดใหม่ ใช้ Shift+Enter ในแชตที่ส่งด้วย Enter"
+ },
+ "optNoSites": {
+  "message": "ยังไม่มีกฎ ใช้ป๊อปอัปในเว็บใดก็ได้เพื่อปลดล็อก"
+ },
+ "optNotSet": {
+  "message": "ยังไม่ได้ตั้ง"
+ },
+ "optOpenPopup": {
+  "message": "เปิดป๊อปอัป"
+ },
+ "optOverlay": {
+  "message": "แผงความคืบหน้า"
+ },
+ "optOverlayHint": {
+  "message": "แสดงความคืบหน้า เวลาที่เหลือ หยุดชั่วคราว และหยุดขณะพิมพ์"
+ },
+ "optPrompts": {
+  "message": "พรอมต์ด่วน"
+ },
+ "optPromptsHint": {
+  "message": "ครอบข้อความที่เลือก ใช้ <code>{text}</code> ตรงตำแหน่งข้อความ ลากเพื่อเรียงลำดับ"
+ },
+ "optReset": {
+  "message": "คืนค่าเริ่มต้น"
+ },
+ "optResetPrompts": {
+  "message": "คืนค่าพรอมต์เริ่มต้น"
+ },
+ "optSaved": {
+  "message": "บันทึกแล้ว ✓"
+ },
+ "optShortcuts": {
+  "message": "ทางลัด"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome อนุญาตทางลัดแนะนำได้สูงสุด 4 รายการ ตั้งค่าที่เหลือในหน้าทางลัด"
+ },
+ "optSite": {
+  "message": "เว็บไซต์"
+ },
+ "optSites": {
+  "message": "เว็บไซต์"
+ },
+ "optSitesHint": {
+  "message": "กฎรายเว็บ (ใช้กับโดเมนย่อยด้วย)"
+ },
+ "optStats": {
+  "message": "สถิติ"
+ },
+ "optStripIndent": {
+  "message": "ไม่สนใจการเยื้อง"
+ },
+ "optStripIndentHint": {
+  "message": "ลบช่องว่างต้นบรรทัด — สำหรับโปรแกรมแก้ไขโค้ดที่เยื้องเอง"
+ },
+ "optTyping": {
+  "message": "การพิมพ์"
+ },
+ "optTyposHint": {
+  "message": "โอกาสกดแป้นข้างเคียงผิดแล้วแก้ด้วย Backspace เหมือนคน"
+ },
+ "optUnlockCss": {
+  "message": "บังคับให้เลือกข้อความได้"
+ },
+ "optUnlockCssHint": {
+  "message": "แทนที่ CSS user-select: none"
+ },
+ "optUnlockPaste": {
+  "message": "ปลดล็อกการวาง"
+ },
+ "optUnlockPasteHint": {
+  "message": "ป้องกันไม่ให้เว็บบล็อก Ctrl+V ในเว็บที่ปลดล็อกแล้ว"
+ },
+ "overlayCountdown": {
+  "message": "กำลังเริ่ม…"
+ },
+ "overlayPause": {
+  "message": "หยุดชั่วคราว"
+ },
+ "overlayResume": {
+  "message": "ทำต่อ"
+ },
+ "overlayStop": {
+  "message": "หยุด (Esc)"
+ },
+ "popupAggressive": {
+  "message": "โหมดรุนแรง"
+ },
+ "popupAggressiveHint": {
+  "message": "สำหรับเว็บที่ดื้อ ต้องโหลดหน้าใหม่"
+ },
+ "popupCapture": {
+  "message": "จับภาพให้ AI"
+ },
+ "popupChars": {
+  "message": "ตัวอักษร"
+ },
+ "popupCountdown": {
+  "message": "นับถอยหลัง"
+ },
+ "popupCurrentSite": {
+  "message": "เว็บปัจจุบัน"
+ },
+ "popupDraftPlaceholder": {
+  "message": "วางข้อความที่จะพิมพ์ที่นี่… (Ctrl+Enter เพื่อพิมพ์)"
+ },
+ "popupForcePaste": {
+  "message": "บังคับวาง"
+ },
+ "popupHumanize": {
+  "message": "เหมือนคน"
+ },
+ "popupInterval": {
+  "message": "ช่วงเวลา"
+ },
+ "popupMasterOff": {
+  "message": "การปลดล็อกปิดอยู่ในการตั้งค่า"
+ },
+ "popupNewline": {
+  "message": "ขึ้นบรรทัดใหม่"
+ },
+ "popupNoSite": {
+  "message": "หน้าที่ไม่รองรับ"
+ },
+ "popupNoSnippets": {
+  "message": "ยังไม่มีสนิปเพ็ต คลิก ＋ เพื่อสร้าง"
+ },
+ "popupReload": {
+  "message": "โหลดใหม่"
+ },
+ "popupReloadNeeded": {
+  "message": "โหลดหน้าใหม่เพื่อให้มีผลทั้งหมด"
+ },
+ "popupSearch": {
+  "message": "ค้นหาสนิปเพ็ต…"
+ },
+ "popupSettings": {
+  "message": "การตั้งค่า"
+ },
+ "popupSnippetName": {
+  "message": "ชื่อ"
+ },
+ "popupSnippetText": {
+  "message": "ข้อความ"
+ },
+ "popupSpeed": {
+  "message": "ความเร็ว"
+ },
+ "popupStop": {
+  "message": "หยุด"
+ },
+ "popupTabSnippets": {
+  "message": "สนิปเพ็ต"
+ },
+ "popupTabType": {
+  "message": "พิมพ์"
+ },
+ "popupTip": {
+  "message": "คลิกช่องในเว็บ แล้วกด <b>พิมพ์</b> ทางลัด: <kbd>Ctrl+Shift+Y</kbd> พิมพ์ · <kbd>Alt+Shift+V</kbd> บังคับวาง · <kbd>Esc</kbd> หยุด"
+ },
+ "popupType": {
+  "message": "พิมพ์"
+ },
+ "popupTypeClipboard": {
+  "message": "คลิปบอร์ด"
+ },
+ "popupTypeClipboardHint": {
+  "message": "พิมพ์เนื้อหาในคลิปบอร์ด"
+ },
+ "popupTypos": {
+  "message": "พิมพ์ผิด"
+ },
+ "popupUnlock": {
+  "message": "ปลดล็อกการคัดลอก"
+ },
+ "popupUnlockHint": {
+  "message": "เลือก คัดลอก วาง และคลิกขวา"
+ },
+ "popupUntitled": {
+  "message": "ไม่มีชื่อ"
+ },
+ "popupUseAsDraft": {
+  "message": "ใช้เป็นข้อความปัจจุบัน"
+ },
+ "popupVarsHint": {
+  "message": "ตัวแปร: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "กำหนดเอง"
+ },
+ "speedFast": {
+  "message": "เร็ว"
+ },
+ "speedInstant": {
+  "message": "ทันที"
+ },
+ "speedNormal": {
+  "message": "ปกติ"
+ },
+ "speedSlow": {
+  "message": "ช้า"
+ },
+ "statAsks": {
+  "message": "คำถาม AI"
+ },
+ "statChars": {
+  "message": "ตัวอักษรที่พิมพ์"
+ },
+ "statCopies": {
+  "message": "ครั้งที่คัดลอก"
+ },
+ "statPastes": {
+  "message": "ครั้งที่บังคับวาง"
+ },
+ "statRuns": {
+  "message": "ครั้งที่พิมพ์"
+ },
+ "statusMax": {
+  "message": "สูงสุด"
+ },
+ "statusOff": {
+  "message": "ปิด"
+ },
+ "statusOn": {
+  "message": "เปิด"
+ },
+ "statusStopped": {
+  "message": "หยุดพิมพ์แล้ว"
+ },
+ "toastCopied": {
+  "message": "คัดลอกแล้ว! ($1 ตัวอักษร)"
+ },
+ "toastImageCopied": {
+  "message": "คัดลอกรูปแล้ว!"
+ },
+ "toastLocked": {
+  "message": "ล็อกการคัดลอกบน $1 อีกครั้ง"
+ },
+ "toastSnippetSaved": {
+  "message": "บันทึกสนิปเพ็ตแล้ว!"
+ },
+ "toastUnlocked": {
+  "message": "ปลดล็อกการคัดลอกบน $1 แล้ว"
+ },
+ "optLanguage": {
+  "message": "ภาษา"
+ },
+ "optLanguageHint": {
+  "message": "ใช้ภาษาของเบราว์เซอร์เป็นค่าเริ่มต้น ทุกภาษามีอยู่ในส่วนขยายแล้ว (สลับได้ทันที ใช้งานออฟไลน์ได้)"
+ },
+ "optLanguageAuto": {
+  "message": "อัตโนมัติ (ภาษาของเบราว์เซอร์)"
+ },
+ "promptQuizName": {
+  "message": "ตอบด่วน (สอบ/ควิซ)"
+ },
+ "promptQuizText": {
+  "message": "ทำตัวเป็นผู้เชี่ยวชาญ ให้เฉพาะคำตอบที่ถูกต้องและตรงประเด็น ไม่ต้องเกริ่น ไม่ต้องอธิบายยาว ขอแค่คำตอบ\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "แก้ไขและเขียนให้เป็นมืออาชีพ"
+ },
+ "promptFixText": {
+  "message": "แก้ไขข้อผิดพลาดด้านไวยากรณ์และการสะกดในข้อความต่อไปนี้ จากนั้นเขียนใหม่ให้ฟังเป็นมืออาชีพ เป็นธรรมชาติ และสุภาพ โดยคงความหมายเดิม:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "แปลและอธิบายความหมายแฝง"
+ },
+ "promptTranslateText": {
+  "message": "แปลข้อความต่อไปนี้ หลังแปลแล้ว อธิบายสั้น ๆ เกี่ยวกับคำสแลง สำนวน หรือความหมายทางวัฒนธรรมในต้นฉบับ:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "อธิบายเหมือนฉันอายุ 5 ขวบ"
+ },
+ "promptEli5Text": {
+  "message": "อธิบายแนวคิดนี้ด้วยคำง่าย ๆ เหมือนฉันเป็นมือใหม่ ใช้การเปรียบเทียบในชีวิตประจำวันถ้าทำได้:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "สรุปเป็นข้อ ๆ"
+ },
+ "promptSummaryText": {
+  "message": "สรุปข้อความด้านล่างเป็นข้อสั้น ๆ โดยเน้นใจความสำคัญ:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 ยินดีต้อนรับสู่ Digitador+!"
+ },
+ "welcomeText": {
+  "message": "พร้อมใช้งานและเป็นภาษาของคุณแล้ว <b>1.</b> เปิดป๊อปอัปในเว็บใดก็ได้แล้วเปิด <b>ปลดล็อกการคัดลอก</b> <b>2.</b> คลิกช่อง วางข้อความในป๊อปอัป แล้วกด <b>พิมพ์</b> <b>3.</b> ใช้ <kbd>Alt+Shift+V</kbd> เพื่อบังคับวาง และคลิกขวาเพื่อคัดลอก พิมพ์ และถาม AI"
+ }
+}

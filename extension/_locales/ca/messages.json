@@ -1,0 +1,563 @@
+{
+ "extName": {
+  "message": "Digitador+ — Desbloqueja la còpia, enganxa a la força i autoescriptura"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Desbloqueja copiar, enganxar i el clic dret en webs protegides. Escriu text lletra a lletra i l'envia a xats d'IA."
+ },
+ "cmdTypeDraft": {
+  "message": "Escriu el text actual al camp actiu"
+ },
+ "cmdTypeClipboard": {
+  "message": "Escriu el porta-retalls (lletra a lletra)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Enganxa a la força"
+ },
+ "cmdToggleUnlock": {
+  "message": "Activa/desactiva el desbloqueig de còpia al lloc actual"
+ },
+ "cmdCapture": {
+  "message": "📸 Captura una àrea per a la IA"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Envia la selecció a l'última pestanya d'IA"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Repeteix l'última acció"
+ },
+ "cmdStop": {
+  "message": "⏹ Atura l'escriptura"
+ },
+ "cancel": {
+  "message": "Cancel·la"
+ },
+ "save": {
+  "message": "Desa"
+ },
+ "edit": {
+  "message": "Edita"
+ },
+ "delete": {
+  "message": "Suprimeix"
+ },
+ "confirmDelete": {
+  "message": "Vols suprimir aquest element?"
+ },
+ "confirmReset": {
+  "message": "Vols restaurar la configuració per defecte? No es pot desfer."
+ },
+ "captureHint": {
+  "message": "Arrossega per seleccionar una àrea · Esc cancel·la"
+ },
+ "captureCopyOnly": {
+  "message": "Només copia"
+ },
+ "errAiBox": {
+  "message": "No s'ha trobat el quadre del xat. El text s'ha copiat — enganxa'l amb Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Ja s'està escrivint."
+ },
+ "errClipboardEmpty": {
+  "message": "El porta-retalls és buit."
+ },
+ "errCopyImage": {
+  "message": "No s'ha pogut copiar la imatge."
+ },
+ "errDebugger": {
+  "message": "No s'ha pogut iniciar el mode natiu (tanca les DevTools en aquesta pestanya)."
+ },
+ "errEmpty": {
+  "message": "Primer escriu o enganxa un text."
+ },
+ "errNoField": {
+  "message": "Primer fes clic en un camp de text."
+ },
+ "errNoImage": {
+  "message": "Aquí no hi ha cap imatge."
+ },
+ "errNoSelection": {
+  "message": "Primer selecciona un text."
+ },
+ "errNotSupported": {
+  "message": "Aquesta pàgina no permet extensions."
+ },
+ "errNothingToCopy": {
+  "message": "Aquí no hi ha res per copiar."
+ },
+ "menuAskAi": {
+  "message": "🤖 Pregunta a la IA"
+ },
+ "menuCapture": {
+  "message": "📸 Captura una àrea per a la IA"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Copia la imatge"
+ },
+ "menuCopyText": {
+  "message": "📄 Copia el text"
+ },
+ "menuForcePaste": {
+  "message": "📋 Enganxa a la força"
+ },
+ "menuJustText": {
+  "message": "Només el text"
+ },
+ "menuLastAi": {
+  "message": "Última pestanya d'IA"
+ },
+ "menuRepeat": {
+  "message": "Repeteix"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Desa la selecció com a fragment"
+ },
+ "menuSettings": {
+  "message": "⚙️ Configuració"
+ },
+ "menuType": {
+  "message": "⌨️ Escriu"
+ },
+ "menuTypeClipboard": {
+  "message": "Porta-retalls"
+ },
+ "menuTypeDraft": {
+  "message": "Text actual"
+ },
+ "menuUnlockSite": {
+  "message": "Desbloqueja la còpia en aquest lloc"
+ },
+ "newlineSkip": {
+  "message": "Omet"
+ },
+ "optAction": {
+  "message": "Acció"
+ },
+ "optShortcut": {
+  "message": "Drecera"
+ },
+ "optAddPrompt": {
+  "message": "Indicació nova"
+ },
+ "optAddSite": {
+  "message": "Afegeix"
+ },
+ "optAi": {
+  "message": "Xats d'IA"
+ },
+ "optAiHint": {
+  "message": "Tria quins xats apareixen a «Pregunta a la IA» i al menú de captura. Arrossega per reordenar."
+ },
+ "optAiAutoSend": {
+  "message": "Envia automàticament"
+ },
+ "optAiAutoSendHint": {
+  "message": "Prem enviar després d'omplir el missatge."
+ },
+ "optAiReuse": {
+  "message": "Reutilitza una pestanya oberta"
+ },
+ "optAiReuseHint": {
+  "message": "Fa servir una pestanya del xat ja oberta en lloc d'obrir-ne una de nova."
+ },
+ "optBackup": {
+  "message": "Còpia de seguretat"
+ },
+ "optBackupHint": {
+  "message": "Exporta o importa configuració, llocs, fragments i indicacions."
+ },
+ "optCountdownHint": {
+  "message": "Temps per fer clic al camp abans que comenci l'escriptura."
+ },
+ "optEditShortcuts": {
+  "message": "Edita les dreceres"
+ },
+ "optEngine": {
+  "message": "Motor d'escriptura"
+ },
+ "optEngineDom": {
+  "message": "Estàndard"
+ },
+ "optEngineNative": {
+  "message": "Natiu"
+ },
+ "optEngineHint": {
+  "message": "<b>Estàndard</b>: esdeveniments simulats, funciona a la majoria de llocs. <b>Natiu</b>: fa servir el protocol de depuració de Chrome per a pulsacions reals (isTrusted) — supera comprovacions antibot, però mostra la barra «està depurant aquest navegador»."
+ },
+ "optExport": {
+  "message": "Exporta"
+ },
+ "optGeneral": {
+  "message": "General"
+ },
+ "optHumanizeHint": {
+  "message": "Pauses naturals després de puntuació, espais i de tant en tant."
+ },
+ "optImport": {
+  "message": "Importa"
+ },
+ "optImportFail": {
+  "message": "Fitxer no vàlid."
+ },
+ "optImportOk": {
+  "message": "Còpia de seguretat importada!"
+ },
+ "optIndicator": {
+  "message": "Mostra l'indicador d'estat"
+ },
+ "optIndicatorHint": {
+  "message": "Un punt verd a baix a l'esquerra quan la còpia està desbloquejada al lloc."
+ },
+ "optIntervalHint": {
+  "message": "Retard aleatori entre pulsacions."
+ },
+ "optMaster": {
+  "message": "Permet copiar text protegit"
+ },
+ "optMasterHint": {
+  "message": "Funció principal: recupera seleccionar, copiar, enganxar i el clic dret en llocs protegits. Pot canviar el comportament d'alguns llocs — desactiva-ho si no ho necessites."
+ },
+ "optMenu": {
+  "message": "Menú contextual"
+ },
+ "optMenuAskAiHint": {
+  "message": "Envia el text seleccionat a un xat d'IA amb indicacions ràpides."
+ },
+ "optMenuCaptureHint": {
+  "message": "Selecciona una àrea de la pantalla, copia la imatge i envia-la a la IA."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Copia imatges protegides (fins i tot sota capes i fons CSS)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Copia el text de l'element clicat sense injectar scripts que trenquin el lloc."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Enganxa en camps que bloquegen enganxar (camps d'entrada, editors de text, Monaco/CodeMirror/Ace, Google Docs, iframes). Sense límit diari."
+ },
+ "optMenuRepeatHint": {
+  "message": "Element que repeteix la teva última acció (IA + indicació o enganxar a la força)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Drecera a aquesta pàgina al menú del clic dret."
+ },
+ "optMenuTypeHint": {
+  "message": "Escriu el text actual, el porta-retalls o un fragment al camp."
+ },
+ "optMenuWhenOff": {
+  "message": "Mostra el menú encara que estigui desactivat"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Manté el menú disponible fins i tot amb la funció principal desactivada."
+ },
+ "optMode": {
+  "message": "On desbloquejar"
+ },
+ "optModeHint": {
+  "message": "Només als llocs marcats o a tot arreu (excepte els desmarcats)."
+ },
+ "optModeSites": {
+  "message": "Llocs seleccionats"
+ },
+ "optModeGlobal": {
+  "message": "Tots els llocs"
+ },
+ "optNewPrompt": {
+  "message": "Indicació nova"
+ },
+ "optNewlineHint": {
+  "message": "Com escriure els salts de línia. En xats que envien amb Enter, fes servir Shift+Enter."
+ },
+ "optNoSites": {
+  "message": "Encara no hi ha regles. Fes servir la finestra emergent en qualsevol lloc per desbloquejar-lo."
+ },
+ "optNotSet": {
+  "message": "No definida"
+ },
+ "optOpenPopup": {
+  "message": "Obre la finestra emergent"
+ },
+ "optOverlay": {
+  "message": "Tauler de progrés"
+ },
+ "optOverlayHint": {
+  "message": "Mostra el progrés, el temps restant, pausa i aturada mentre escriu."
+ },
+ "optPrompts": {
+  "message": "Indicacions ràpides"
+ },
+ "optPromptsHint": {
+  "message": "Envolten el text seleccionat. Fes servir <code>{text}</code> on vagi el text. Arrossega per reordenar."
+ },
+ "optReset": {
+  "message": "Restaura per defecte"
+ },
+ "optResetPrompts": {
+  "message": "Restaura les indicacions per defecte"
+ },
+ "optSaved": {
+  "message": "Desat ✓"
+ },
+ "optShortcuts": {
+  "message": "Dreceres"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome permet fins a 4 dreceres suggerides; configura la resta a la pàgina de dreceres."
+ },
+ "optSite": {
+  "message": "Lloc"
+ },
+ "optSites": {
+  "message": "Llocs"
+ },
+ "optSitesHint": {
+  "message": "Regles per lloc (també s'apliquen als subdominis)."
+ },
+ "optStats": {
+  "message": "Estadístiques"
+ },
+ "optStripIndent": {
+  "message": "Ignora el sagnat"
+ },
+ "optStripIndentHint": {
+  "message": "Elimina els espais a l'inici de les línies — per a editors de codi que sagnen sols."
+ },
+ "optTyping": {
+  "message": "Escriptura"
+ },
+ "optTyposHint": {
+  "message": "Probabilitat de prémer una tecla veïna i corregir-la amb Retrocés, com una persona."
+ },
+ "optUnlockCss": {
+  "message": "Força la selecció de text"
+ },
+ "optUnlockCssHint": {
+  "message": "Substitueix el CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Desbloqueja enganxar"
+ },
+ "optUnlockPasteHint": {
+  "message": "Impedeix que el lloc bloquegi Ctrl+V als llocs desbloquejats."
+ },
+ "overlayCountdown": {
+  "message": "iniciant…"
+ },
+ "overlayPause": {
+  "message": "Pausa"
+ },
+ "overlayResume": {
+  "message": "Continua"
+ },
+ "overlayStop": {
+  "message": "Atura (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Mode agressiu"
+ },
+ "popupAggressiveHint": {
+  "message": "Per a llocs tossuts. Cal recarregar."
+ },
+ "popupCapture": {
+  "message": "Captura per a la IA"
+ },
+ "popupChars": {
+  "message": "caràcters"
+ },
+ "popupCountdown": {
+  "message": "Compte enrere"
+ },
+ "popupCurrentSite": {
+  "message": "Lloc actual"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Enganxa aquí el text per escriure… (Ctrl+Enter per escriure)"
+ },
+ "popupForcePaste": {
+  "message": "Enganxa a la força"
+ },
+ "popupHumanize": {
+  "message": "Humà"
+ },
+ "popupInterval": {
+  "message": "Interval"
+ },
+ "popupMasterOff": {
+  "message": "El desbloqueig està desactivat a la configuració."
+ },
+ "popupNewline": {
+  "message": "Salt de línia"
+ },
+ "popupNoSite": {
+  "message": "Pàgina no compatible"
+ },
+ "popupNoSnippets": {
+  "message": "Encara no hi ha fragments. Fes clic a ＋ per crear-ne un."
+ },
+ "popupReload": {
+  "message": "Recarrega"
+ },
+ "popupReloadNeeded": {
+  "message": "Recarrega la pàgina per aplicar-ho del tot."
+ },
+ "popupSearch": {
+  "message": "Cerca fragments…"
+ },
+ "popupSettings": {
+  "message": "Configuració"
+ },
+ "popupSnippetName": {
+  "message": "Nom"
+ },
+ "popupSnippetText": {
+  "message": "Text"
+ },
+ "popupSpeed": {
+  "message": "Velocitat"
+ },
+ "popupStop": {
+  "message": "Atura"
+ },
+ "popupTabSnippets": {
+  "message": "Fragments"
+ },
+ "popupTabType": {
+  "message": "Escriu"
+ },
+ "popupTip": {
+  "message": "Fes clic al camp del lloc i després a <b>Escriu</b>. Dreceres: <kbd>Ctrl+Shift+Y</kbd> escriu · <kbd>Alt+Shift+V</kbd> enganxa a la força · <kbd>Esc</kbd> atura."
+ },
+ "popupType": {
+  "message": "Escriu"
+ },
+ "popupTypeClipboard": {
+  "message": "Porta-retalls"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Escriu el contingut del porta-retalls"
+ },
+ "popupTypos": {
+  "message": "Errors"
+ },
+ "popupUnlock": {
+  "message": "Desbloqueja la còpia"
+ },
+ "popupUnlockHint": {
+  "message": "Seleccionar, copiar, enganxar i clic dret."
+ },
+ "popupUntitled": {
+  "message": "Sense nom"
+ },
+ "popupUseAsDraft": {
+  "message": "Fes servir com a text actual"
+ },
+ "popupVarsHint": {
+  "message": "Variables: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Personal."
+ },
+ "speedFast": {
+  "message": "Ràpid"
+ },
+ "speedInstant": {
+  "message": "Instantani"
+ },
+ "speedNormal": {
+  "message": "Normal"
+ },
+ "speedSlow": {
+  "message": "Lent"
+ },
+ "statAsks": {
+  "message": "preguntes a la IA"
+ },
+ "statChars": {
+  "message": "caràcters escrits"
+ },
+ "statCopies": {
+  "message": "còpies"
+ },
+ "statPastes": {
+  "message": "enganxades forçades"
+ },
+ "statRuns": {
+  "message": "escriptures"
+ },
+ "statusMax": {
+  "message": "MÀX"
+ },
+ "statusOff": {
+  "message": "NO"
+ },
+ "statusOn": {
+  "message": "SÍ"
+ },
+ "statusStopped": {
+  "message": "Escriptura aturada."
+ },
+ "toastCopied": {
+  "message": "Copiat! ($1 caràcters)"
+ },
+ "toastImageCopied": {
+  "message": "Imatge copiada!"
+ },
+ "toastLocked": {
+  "message": "Còpia bloquejada de nou a $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Fragment desat!"
+ },
+ "toastUnlocked": {
+  "message": "Còpia desbloquejada a $1"
+ },
+ "optLanguage": {
+  "message": "Idioma"
+ },
+ "optLanguageHint": {
+  "message": "Per defecte segueix l'idioma del navegador. Tots els idiomes s'inclouen a l'extensió (canvi instantani, funciona sense connexió)."
+ },
+ "optLanguageAuto": {
+  "message": "Automàtic (idioma del navegador)"
+ },
+ "promptQuizName": {
+  "message": "Resposta ràpida (examen/qüestionari)"
+ },
+ "promptQuizText": {
+  "message": "Actua com a expert. Dona'm NOMÉS la resposta correcta i directa. Sense rodejos ni explicacions llargues, només la solució.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Corregeix i fes-ho professional"
+ },
+ "promptFixText": {
+  "message": "Corregeix els errors gramaticals i d'ortografia del text següent. Després reescriu-lo perquè soni professional, natural i educat, mantenint el sentit original:\n\n«{text}»"
+ },
+ "promptTranslateName": {
+  "message": "Tradueix i explica els matisos"
+ },
+ "promptTranslateText": {
+  "message": "Tradueix el text següent. Després de la traducció, explica breument l'argot, les expressions o els matisos culturals de l'original:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Explica-m'ho com si tingués 5 anys"
+ },
+ "promptEli5Text": {
+  "message": "Explica aquest concepte de manera molt simple, com a un principiant. Fes servir una analogia quotidiana si pots:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Resumeix en punts"
+ },
+ "promptSummaryText": {
+  "message": "Resumeix el text següent en punts breus, destacant les idees principals:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Benvingut a Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Llest per fer servir, ja en el teu idioma. <b>1.</b> Obre la finestra emergent en qualsevol lloc i activa <b>Desbloqueja la còpia</b>. <b>2.</b> Fes clic en un camp, enganxa el text a la finestra i prem <b>Escriu</b>. <b>3.</b> <kbd>Alt+Shift+V</kbd> per enganxar a la força, clic dret per copiar, escriure i preguntar a la IA."
+ }
+}

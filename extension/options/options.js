@@ -1,6 +1,5 @@
 const $ = (id) => document.getElementById(id);
 const { t } = DP;
-DP.localize();
 
 let settings;
 let local;
@@ -188,7 +187,7 @@ $("addPrompt").addEventListener("click", () => {
 });
 $("resetPrompts").addEventListener("click", () => {
   if (!confirm(t("confirmReset"))) return;
-  local.prompts = JSON.parse(JSON.stringify(DP.DEFAULT_PROMPTS));
+  local.prompts = DP.defaultPrompts();
   savePrompts().then(renderPrompts);
 });
 
@@ -261,7 +260,7 @@ $("import").addEventListener("change", async (e) => {
 $("reset").addEventListener("click", async () => {
   if (!confirm(t("confirmReset"))) return;
   await chrome.storage.sync.clear();
-  await chrome.storage.local.set({ prompts: DP.DEFAULT_PROMPTS });
+  await chrome.storage.local.remove("prompts");
   location.reload();
 });
 
@@ -279,10 +278,34 @@ function renderStats() {
 }
 
 // ---------------- Init ----------------
+// ---------------- Idioma ----------------
+function renderLanguages() {
+  const sel = $("uiLanguage");
+  const name = (code) => {
+    const c = code.replace("_", "-");
+    try {
+      const own = new Intl.DisplayNames([c], { type: "language" }).of(c);
+      const here = new Intl.DisplayNames([DP.lang()], { type: "language" }).of(c);
+      return own === here ? own : `${own} — ${here}`;
+    } catch (_) { return code; }
+  };
+  const opts = [["auto", t("optLanguageAuto")], ...DP_LOCALES.map((c) => [c, name(c)]).sort((a, b) => a[1].localeCompare(b[1]))];
+  sel.innerHTML = "";
+  for (const [v, label] of opts) sel.add(new Option(label, v, false, v === settings.uiLanguage));
+  sel.addEventListener("change", async () => {
+    await save({ uiLanguage: sel.value });
+    location.reload();
+  });
+}
+
 (async function init() {
+  await DP.initI18n();
+  DP.localize();
+  if (location.hash === "#welcome") $("welcome").hidden = false;
   settings = await DP.getSettings();
   local = await DP.getLocal();
   bindSettings();
+  renderLanguages();
   renderCommands();
   renderAis();
   renderPrompts();

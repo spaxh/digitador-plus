@@ -1,518 +1,563 @@
 {
-  "cancel": {
-    "message": "Cancel"
-  },
-  "captureCopyOnly": {
-    "message": "Copy only"
-  },
-  "captureHint": {
-    "message": "Drag to select an area · Esc cancels"
-  },
-  "cmdCapture": {
-    "message": "📸 Screenshot area for AI"
-  },
-  "cmdForcePaste": {
-    "message": "📋 Force paste"
-  },
-  "cmdRepeat": {
-    "message": "⚡ Repeat last action"
-  },
-  "cmdSendLastAi": {
-    "message": "🎯 Send selection to last AI tab"
-  },
-  "cmdStop": {
-    "message": "⏹ Stop typing"
-  },
-  "cmdToggleUnlock": {
-    "message": "Toggle copy unlock on current site"
-  },
-  "cmdTypeClipboard": {
-    "message": "Type the clipboard (letter by letter)"
-  },
-  "cmdTypeDraft": {
-    "message": "Type the current text into the focused field"
-  },
-  "confirmDelete": {
-    "message": "Delete this item?"
-  },
-  "confirmReset": {
-    "message": "Restore defaults? This cannot be undone."
-  },
-  "delete": {
-    "message": "Delete"
-  },
-  "edit": {
-    "message": "Edit"
-  },
-  "errAiBox": {
-    "message": "Couldn't find the chat box. Text was copied — paste with Ctrl+V."
-  },
-  "errBusy": {
-    "message": "Typing is already in progress."
-  },
-  "errClipboardEmpty": {
-    "message": "The clipboard is empty."
-  },
-  "errCopyImage": {
-    "message": "Couldn't copy the image."
-  },
-  "errDebugger": {
-    "message": "Couldn't start native mode (close DevTools on this tab)."
-  },
-  "errEmpty": {
-    "message": "Write or paste some text first."
-  },
-  "errNoField": {
-    "message": "Click on a text field first."
-  },
-  "errNoImage": {
-    "message": "No image found here."
-  },
-  "errNoSelection": {
-    "message": "Select some text first."
-  },
-  "errNotSupported": {
-    "message": "This page doesn't allow extensions."
-  },
-  "errNothingToCopy": {
-    "message": "Nothing to copy here."
-  },
-  "extDesc": {
-    "message": "Unlocks copy, paste and right-click on protected sites. Types text letter by letter, force-pastes and sends to AI chats."
-  },
-  "extName": {
-    "message": "Digitador+ — Unlock copy, force paste & auto typer"
-  },
-  "extShort": {
-    "message": "Digitador+"
-  },
-  "menuAskAi": {
-    "message": "🤖 Ask AI"
-  },
-  "menuCapture": {
-    "message": "📸 Screenshot area for AI"
-  },
-  "menuCopyImage": {
-    "message": "🖼️ Copy image"
-  },
-  "menuCopyText": {
-    "message": "📄 Copy text"
-  },
-  "menuForcePaste": {
-    "message": "📋 Force paste"
-  },
-  "menuJustText": {
-    "message": "Just the text"
-  },
-  "menuLastAi": {
-    "message": "Last AI tab"
-  },
-  "menuRepeat": {
-    "message": "Repeat"
-  },
-  "menuSaveSnippet": {
-    "message": "💾 Save selection as snippet"
-  },
-  "menuSettings": {
-    "message": "⚙️ Settings"
-  },
-  "menuType": {
-    "message": "⌨️ Type"
-  },
-  "menuTypeClipboard": {
-    "message": "Clipboard"
-  },
-  "menuTypeDraft": {
-    "message": "Current text"
-  },
-  "menuUnlockSite": {
-    "message": "Unlock copy on this site"
-  },
-  "newlineSkip": {
-    "message": "Ignore"
-  },
-  "optAction": {
-    "message": "Action"
-  },
-  "optAddPrompt": {
-    "message": "New prompt"
-  },
-  "optAddSite": {
-    "message": "Add"
-  },
-  "optAi": {
-    "message": "AI chats"
-  },
-  "optAiAutoSend": {
-    "message": "Send automatically"
-  },
-  "optAiAutoSendHint": {
-    "message": "Press send after filling the message."
-  },
-  "optAiHint": {
-    "message": "Choose which chats appear in \"Ask AI\" and the screenshot menu. Drag to reorder."
-  },
-  "optAiReuse": {
-    "message": "Reuse open tab"
-  },
-  "optAiReuseHint": {
-    "message": "Use an already open chat tab instead of opening a new one."
-  },
-  "optBackup": {
-    "message": "Backup"
-  },
-  "optBackupHint": {
-    "message": "Export or import settings, sites, snippets and prompts."
-  },
-  "optCountdownHint": {
-    "message": "Time to click the field before typing starts."
-  },
-  "optEditShortcuts": {
-    "message": "Edit shortcuts"
-  },
-  "optEngine": {
-    "message": "Typing engine"
-  },
-  "optEngineDom": {
-    "message": "Standard"
-  },
-  "optEngineHint": {
-    "message": "<b>Standard</b>: simulated events, works on most sites. <b>Native</b>: uses Chrome's debugging protocol to send real keystrokes (isTrusted) — bypasses anti-bot checks but shows the \"is debugging this browser\" bar."
-  },
-  "optEngineNative": {
-    "message": "Native"
-  },
-  "optExport": {
-    "message": "Export"
-  },
-  "optGeneral": {
-    "message": "General"
-  },
-  "optHumanizeHint": {
-    "message": "Natural pauses after punctuation, spaces and now and then."
-  },
-  "optImport": {
-    "message": "Import"
-  },
-  "optImportFail": {
-    "message": "Invalid file."
-  },
-  "optImportOk": {
-    "message": "Backup imported!"
-  },
-  "optIndicator": {
-    "message": "Show status indicator"
-  },
-  "optIndicatorHint": {
-    "message": "Green dot at the bottom-left when copy is unlocked on the site."
-  },
-  "optIntervalHint": {
-    "message": "Random delay between keystrokes."
-  },
-  "optMaster": {
-    "message": "Enable copying protected text"
-  },
-  "optMasterHint": {
-    "message": "Main feature: re-enables select, copy, paste and right-click on protected sites. May change some sites' behavior — turn off if you don't need it."
-  },
-  "optMenu": {
-    "message": "Context menu"
-  },
-  "optMenuAskAiHint": {
-    "message": "Send selected text to an AI chat, with quick prompts."
-  },
-  "optMenuCaptureHint": {
-    "message": "Select a screen area, copy the image and send it to the AI."
-  },
-  "optMenuCopyImageHint": {
-    "message": "Copy protected images (even behind overlays and CSS backgrounds)."
-  },
-  "optMenuCopyTextHint": {
-    "message": "Copy the clicked element's text without injecting scripts that break the site."
-  },
-  "optMenuForcePasteHint": {
-    "message": "Paste into fields that block pasting (inputs, rich editors, Monaco/CodeMirror/Ace, Google Docs, iframes). No daily limit."
-  },
-  "optMenuRepeatHint": {
-    "message": "Item that repeats your last action (AI + prompt, or force paste)."
-  },
-  "optMenuSettingsHint": {
-    "message": "Shortcut to this page in the right-click menu."
-  },
-  "optMenuTypeHint": {
-    "message": "Type the current text, clipboard or a snippet into the field."
-  },
-  "optMenuWhenOff": {
-    "message": "Show menu when deactivated"
-  },
-  "optMenuWhenOffHint": {
-    "message": "Keep the menu available even with the main feature off."
-  },
-  "optMode": {
-    "message": "Where to unlock"
-  },
-  "optModeGlobal": {
-    "message": "All sites"
-  },
-  "optModeHint": {
-    "message": "Only on sites you mark, or everywhere (except unmarked ones)."
-  },
-  "optModeSites": {
-    "message": "Chosen sites"
-  },
-  "optNewPrompt": {
-    "message": "New prompt"
-  },
-  "optNewlineHint": {
-    "message": "How to type line breaks. Use Shift+Enter in chats that send on Enter."
-  },
-  "optNoSites": {
-    "message": "No rules yet. Use the popup on any site to unlock it."
-  },
-  "optNotSet": {
-    "message": "Not set"
-  },
-  "optOpenPopup": {
-    "message": "Open the popup"
-  },
-  "optOverlay": {
-    "message": "Progress panel"
-  },
-  "optOverlayHint": {
-    "message": "Shows progress, time left, pause and stop while typing."
-  },
-  "optPrompts": {
-    "message": "Quick prompts"
-  },
-  "optPromptsHint": {
-    "message": "Wrap the selected text. Use <code>{text}</code> where the text goes. Drag to reorder."
-  },
-  "optReset": {
-    "message": "Restore defaults"
-  },
-  "optResetPrompts": {
-    "message": "Restore default prompts"
-  },
-  "optSaved": {
-    "message": "Saved ✓"
-  },
-  "optShortcut": {
-    "message": "Shortcut"
-  },
-  "optShortcuts": {
-    "message": "Shortcuts"
-  },
-  "optShortcutsHint": {
-    "message": "Chrome allows up to 4 suggested shortcuts; set the others on the shortcuts page."
-  },
-  "optSite": {
-    "message": "Site"
-  },
-  "optSites": {
-    "message": "Sites"
-  },
-  "optSitesHint": {
-    "message": "Per-site rules (also apply to subdomains)."
-  },
-  "optStats": {
-    "message": "Statistics"
-  },
-  "optStripIndent": {
-    "message": "Ignore indentation"
-  },
-  "optStripIndentHint": {
-    "message": "Removes leading spaces — for code editors that auto-indent."
-  },
-  "optTyping": {
-    "message": "Typing"
-  },
-  "optTyposHint": {
-    "message": "Chance to hit a neighbor key and fix it with Backspace, like a person."
-  },
-  "optUnlockCss": {
-    "message": "Force text selection"
-  },
-  "optUnlockCssHint": {
-    "message": "Overrides CSS user-select: none."
-  },
-  "optUnlockPaste": {
-    "message": "Unlock paste"
-  },
-  "optUnlockPasteHint": {
-    "message": "Stops the site from blocking Ctrl+V on unlocked sites."
-  },
-  "overlayCountdown": {
-    "message": "starting…"
-  },
-  "overlayPause": {
-    "message": "Pause"
-  },
-  "overlayResume": {
-    "message": "Resume"
-  },
-  "overlayStop": {
-    "message": "Stop (Esc)"
-  },
-  "popupAggressive": {
-    "message": "Aggressive mode"
-  },
-  "popupAggressiveHint": {
-    "message": "For stubborn sites. Requires reload."
-  },
-  "popupCapture": {
-    "message": "Screenshot for AI"
-  },
-  "popupChars": {
-    "message": "characters"
-  },
-  "popupCountdown": {
-    "message": "Countdown"
-  },
-  "popupCurrentSite": {
-    "message": "Current site"
-  },
-  "popupDraftPlaceholder": {
-    "message": "Paste the text to be typed here… (Ctrl+Enter to type)"
-  },
-  "popupForcePaste": {
-    "message": "Force paste"
-  },
-  "popupHumanize": {
-    "message": "Humanize"
-  },
-  "popupInterval": {
-    "message": "Interval"
-  },
-  "popupMasterOff": {
-    "message": "Unlocking is turned off in settings."
-  },
-  "popupNewline": {
-    "message": "Line break"
-  },
-  "popupNoSite": {
-    "message": "Unsupported page"
-  },
-  "popupNoSnippets": {
-    "message": "No snippets yet. Click ＋ to create one."
-  },
-  "popupReload": {
-    "message": "Reload"
-  },
-  "popupReloadNeeded": {
-    "message": "Reload the page to fully apply."
-  },
-  "popupSearch": {
-    "message": "Search snippets…"
-  },
-  "popupSettings": {
-    "message": "Settings"
-  },
-  "popupSnippetName": {
-    "message": "Name"
-  },
-  "popupSnippetText": {
-    "message": "Text"
-  },
-  "popupSpeed": {
-    "message": "Speed"
-  },
-  "popupStop": {
-    "message": "Stop"
-  },
-  "popupTabSnippets": {
-    "message": "Snippets"
-  },
-  "popupTabType": {
-    "message": "Type"
-  },
-  "popupTip": {
-    "message": "Click the site's field, then <b>Type</b>. Shortcuts: <kbd>Ctrl+Shift+Y</kbd> types · <kbd>Alt+Shift+V</kbd> force-pastes · <kbd>Esc</kbd> stops."
-  },
-  "popupType": {
-    "message": "Type"
-  },
-  "popupTypeClipboard": {
-    "message": "Clipboard"
-  },
-  "popupTypeClipboardHint": {
-    "message": "Types the clipboard content"
-  },
-  "popupTypos": {
-    "message": "Typos"
-  },
-  "popupUnlock": {
-    "message": "Unlock copy"
-  },
-  "popupUnlockHint": {
-    "message": "Select, copy, paste and right-click."
-  },
-  "popupUntitled": {
-    "message": "Untitled"
-  },
-  "popupUseAsDraft": {
-    "message": "Use as current text"
-  },
-  "popupVarsHint": {
-    "message": "Variables: {{date}} {{time}} {{datetime}} {{clipboard}}"
-  },
-  "save": {
-    "message": "Save"
-  },
-  "speedCustom": {
-    "message": "Custom"
-  },
-  "speedFast": {
-    "message": "Fast"
-  },
-  "speedInstant": {
-    "message": "Instant"
-  },
-  "speedNormal": {
-    "message": "Normal"
-  },
-  "speedSlow": {
-    "message": "Slow"
-  },
-  "statAsks": {
-    "message": "AI questions"
-  },
-  "statChars": {
-    "message": "characters typed"
-  },
-  "statCopies": {
-    "message": "copies"
-  },
-  "statPastes": {
-    "message": "force pastes"
-  },
-  "statRuns": {
-    "message": "typing runs"
-  },
-  "statusMax": {
-    "message": "MAX"
-  },
-  "statusOff": {
-    "message": "OFF"
-  },
-  "statusOn": {
-    "message": "ON"
-  },
-  "statusStopped": {
-    "message": "Typing stopped."
-  },
-  "toastCopied": {
-    "message": "Copied! ($1 characters)"
-  },
-  "toastImageCopied": {
-    "message": "Image copied!"
-  },
-  "toastLocked": {
-    "message": "Copy locked again on $1"
-  },
-  "toastSnippetSaved": {
-    "message": "Snippet saved!"
-  },
-  "toastUnlocked": {
-    "message": "Copy unlocked on $1"
-  }
+ "extName": {
+  "message": "Digitador+ — Unlock copy, force paste & auto typer"
+ },
+ "extShort": {
+  "message": "Digitador+"
+ },
+ "extDesc": {
+  "message": "Unlocks copy, paste and right-click on protected sites. Types text letter by letter, force-pastes and sends to AI chats."
+ },
+ "cmdTypeDraft": {
+  "message": "Type the current text into the focused field"
+ },
+ "cmdTypeClipboard": {
+  "message": "Type the clipboard (letter by letter)"
+ },
+ "cmdForcePaste": {
+  "message": "📋 Force paste"
+ },
+ "cmdToggleUnlock": {
+  "message": "Toggle copy unlock on current site"
+ },
+ "cmdCapture": {
+  "message": "📸 Screenshot area for AI"
+ },
+ "cmdSendLastAi": {
+  "message": "🎯 Send selection to last AI tab"
+ },
+ "cmdRepeat": {
+  "message": "⚡ Repeat last action"
+ },
+ "cmdStop": {
+  "message": "⏹ Stop typing"
+ },
+ "cancel": {
+  "message": "Cancel"
+ },
+ "save": {
+  "message": "Save"
+ },
+ "edit": {
+  "message": "Edit"
+ },
+ "delete": {
+  "message": "Delete"
+ },
+ "confirmDelete": {
+  "message": "Delete this item?"
+ },
+ "confirmReset": {
+  "message": "Restore defaults? This cannot be undone."
+ },
+ "captureHint": {
+  "message": "Drag to select an area · Esc cancels"
+ },
+ "captureCopyOnly": {
+  "message": "Copy only"
+ },
+ "errAiBox": {
+  "message": "Couldn't find the chat box. Text was copied — paste with Ctrl+V."
+ },
+ "errBusy": {
+  "message": "Typing is already in progress."
+ },
+ "errClipboardEmpty": {
+  "message": "The clipboard is empty."
+ },
+ "errCopyImage": {
+  "message": "Couldn't copy the image."
+ },
+ "errDebugger": {
+  "message": "Couldn't start native mode (close DevTools on this tab)."
+ },
+ "errEmpty": {
+  "message": "Write or paste some text first."
+ },
+ "errNoField": {
+  "message": "Click on a text field first."
+ },
+ "errNoImage": {
+  "message": "No image found here."
+ },
+ "errNoSelection": {
+  "message": "Select some text first."
+ },
+ "errNotSupported": {
+  "message": "This page doesn't allow extensions."
+ },
+ "errNothingToCopy": {
+  "message": "Nothing to copy here."
+ },
+ "menuAskAi": {
+  "message": "🤖 Ask AI"
+ },
+ "menuCapture": {
+  "message": "📸 Screenshot area for AI"
+ },
+ "menuCopyImage": {
+  "message": "🖼️ Copy image"
+ },
+ "menuCopyText": {
+  "message": "📄 Copy text"
+ },
+ "menuForcePaste": {
+  "message": "📋 Force paste"
+ },
+ "menuJustText": {
+  "message": "Just the text"
+ },
+ "menuLastAi": {
+  "message": "Last AI tab"
+ },
+ "menuRepeat": {
+  "message": "Repeat"
+ },
+ "menuSaveSnippet": {
+  "message": "💾 Save selection as snippet"
+ },
+ "menuSettings": {
+  "message": "⚙️ Settings"
+ },
+ "menuType": {
+  "message": "⌨️ Type"
+ },
+ "menuTypeClipboard": {
+  "message": "Clipboard"
+ },
+ "menuTypeDraft": {
+  "message": "Current text"
+ },
+ "menuUnlockSite": {
+  "message": "Unlock copy on this site"
+ },
+ "newlineSkip": {
+  "message": "Ignore"
+ },
+ "optAction": {
+  "message": "Action"
+ },
+ "optShortcut": {
+  "message": "Shortcut"
+ },
+ "optAddPrompt": {
+  "message": "New prompt"
+ },
+ "optAddSite": {
+  "message": "Add"
+ },
+ "optAi": {
+  "message": "AI chats"
+ },
+ "optAiHint": {
+  "message": "Choose which chats appear in \"Ask AI\" and the screenshot menu. Drag to reorder."
+ },
+ "optAiAutoSend": {
+  "message": "Send automatically"
+ },
+ "optAiAutoSendHint": {
+  "message": "Press send after filling the message."
+ },
+ "optAiReuse": {
+  "message": "Reuse open tab"
+ },
+ "optAiReuseHint": {
+  "message": "Use an already open chat tab instead of opening a new one."
+ },
+ "optBackup": {
+  "message": "Backup"
+ },
+ "optBackupHint": {
+  "message": "Export or import settings, sites, snippets and prompts."
+ },
+ "optCountdownHint": {
+  "message": "Time to click the field before typing starts."
+ },
+ "optEditShortcuts": {
+  "message": "Edit shortcuts"
+ },
+ "optEngine": {
+  "message": "Typing engine"
+ },
+ "optEngineDom": {
+  "message": "Standard"
+ },
+ "optEngineNative": {
+  "message": "Native"
+ },
+ "optEngineHint": {
+  "message": "<b>Standard</b>: simulated events, works on most sites. <b>Native</b>: uses Chrome's debugging protocol to send real keystrokes (isTrusted) — bypasses anti-bot checks but shows the \"is debugging this browser\" bar."
+ },
+ "optExport": {
+  "message": "Export"
+ },
+ "optGeneral": {
+  "message": "General"
+ },
+ "optHumanizeHint": {
+  "message": "Natural pauses after punctuation, spaces and now and then."
+ },
+ "optImport": {
+  "message": "Import"
+ },
+ "optImportFail": {
+  "message": "Invalid file."
+ },
+ "optImportOk": {
+  "message": "Backup imported!"
+ },
+ "optIndicator": {
+  "message": "Show status indicator"
+ },
+ "optIndicatorHint": {
+  "message": "Green dot at the bottom-left when copy is unlocked on the site."
+ },
+ "optIntervalHint": {
+  "message": "Random delay between keystrokes."
+ },
+ "optMaster": {
+  "message": "Enable copying protected text"
+ },
+ "optMasterHint": {
+  "message": "Main feature: re-enables select, copy, paste and right-click on protected sites. May change some sites' behavior — turn off if you don't need it."
+ },
+ "optMenu": {
+  "message": "Context menu"
+ },
+ "optMenuAskAiHint": {
+  "message": "Send selected text to an AI chat, with quick prompts."
+ },
+ "optMenuCaptureHint": {
+  "message": "Select a screen area, copy the image and send it to the AI."
+ },
+ "optMenuCopyImageHint": {
+  "message": "Copy protected images (even behind overlays and CSS backgrounds)."
+ },
+ "optMenuCopyTextHint": {
+  "message": "Copy the clicked element's text without injecting scripts that break the site."
+ },
+ "optMenuForcePasteHint": {
+  "message": "Paste into fields that block pasting (inputs, rich editors, Monaco/CodeMirror/Ace, Google Docs, iframes). No daily limit."
+ },
+ "optMenuRepeatHint": {
+  "message": "Item that repeats your last action (AI + prompt, or force paste)."
+ },
+ "optMenuSettingsHint": {
+  "message": "Shortcut to this page in the right-click menu."
+ },
+ "optMenuTypeHint": {
+  "message": "Type the current text, clipboard or a snippet into the field."
+ },
+ "optMenuWhenOff": {
+  "message": "Show menu when deactivated"
+ },
+ "optMenuWhenOffHint": {
+  "message": "Keep the menu available even with the main feature off."
+ },
+ "optMode": {
+  "message": "Where to unlock"
+ },
+ "optModeHint": {
+  "message": "Only on sites you mark, or everywhere (except unmarked ones)."
+ },
+ "optModeSites": {
+  "message": "Chosen sites"
+ },
+ "optModeGlobal": {
+  "message": "All sites"
+ },
+ "optNewPrompt": {
+  "message": "New prompt"
+ },
+ "optNewlineHint": {
+  "message": "How to type line breaks. Use Shift+Enter in chats that send on Enter."
+ },
+ "optNoSites": {
+  "message": "No rules yet. Use the popup on any site to unlock it."
+ },
+ "optNotSet": {
+  "message": "Not set"
+ },
+ "optOpenPopup": {
+  "message": "Open the popup"
+ },
+ "optOverlay": {
+  "message": "Progress panel"
+ },
+ "optOverlayHint": {
+  "message": "Shows progress, time left, pause and stop while typing."
+ },
+ "optPrompts": {
+  "message": "Quick prompts"
+ },
+ "optPromptsHint": {
+  "message": "Wrap the selected text. Use <code>{text}</code> where the text goes. Drag to reorder."
+ },
+ "optReset": {
+  "message": "Restore defaults"
+ },
+ "optResetPrompts": {
+  "message": "Restore default prompts"
+ },
+ "optSaved": {
+  "message": "Saved ✓"
+ },
+ "optShortcuts": {
+  "message": "Shortcuts"
+ },
+ "optShortcutsHint": {
+  "message": "Chrome allows up to 4 suggested shortcuts; set the others on the shortcuts page."
+ },
+ "optSite": {
+  "message": "Site"
+ },
+ "optSites": {
+  "message": "Sites"
+ },
+ "optSitesHint": {
+  "message": "Per-site rules (also apply to subdomains)."
+ },
+ "optStats": {
+  "message": "Statistics"
+ },
+ "optStripIndent": {
+  "message": "Ignore indentation"
+ },
+ "optStripIndentHint": {
+  "message": "Removes leading spaces — for code editors that auto-indent."
+ },
+ "optTyping": {
+  "message": "Typing"
+ },
+ "optTyposHint": {
+  "message": "Chance to hit a neighbor key and fix it with Backspace, like a person."
+ },
+ "optUnlockCss": {
+  "message": "Force text selection"
+ },
+ "optUnlockCssHint": {
+  "message": "Overrides CSS user-select: none."
+ },
+ "optUnlockPaste": {
+  "message": "Unlock paste"
+ },
+ "optUnlockPasteHint": {
+  "message": "Stops the site from blocking Ctrl+V on unlocked sites."
+ },
+ "overlayCountdown": {
+  "message": "starting…"
+ },
+ "overlayPause": {
+  "message": "Pause"
+ },
+ "overlayResume": {
+  "message": "Resume"
+ },
+ "overlayStop": {
+  "message": "Stop (Esc)"
+ },
+ "popupAggressive": {
+  "message": "Aggressive mode"
+ },
+ "popupAggressiveHint": {
+  "message": "For stubborn sites. Requires reload."
+ },
+ "popupCapture": {
+  "message": "Screenshot for AI"
+ },
+ "popupChars": {
+  "message": "characters"
+ },
+ "popupCountdown": {
+  "message": "Countdown"
+ },
+ "popupCurrentSite": {
+  "message": "Current site"
+ },
+ "popupDraftPlaceholder": {
+  "message": "Paste the text to be typed here… (Ctrl+Enter to type)"
+ },
+ "popupForcePaste": {
+  "message": "Force paste"
+ },
+ "popupHumanize": {
+  "message": "Humanize"
+ },
+ "popupInterval": {
+  "message": "Interval"
+ },
+ "popupMasterOff": {
+  "message": "Unlocking is turned off in settings."
+ },
+ "popupNewline": {
+  "message": "Line break"
+ },
+ "popupNoSite": {
+  "message": "Unsupported page"
+ },
+ "popupNoSnippets": {
+  "message": "No snippets yet. Click ＋ to create one."
+ },
+ "popupReload": {
+  "message": "Reload"
+ },
+ "popupReloadNeeded": {
+  "message": "Reload the page to fully apply."
+ },
+ "popupSearch": {
+  "message": "Search snippets…"
+ },
+ "popupSettings": {
+  "message": "Settings"
+ },
+ "popupSnippetName": {
+  "message": "Name"
+ },
+ "popupSnippetText": {
+  "message": "Text"
+ },
+ "popupSpeed": {
+  "message": "Speed"
+ },
+ "popupStop": {
+  "message": "Stop"
+ },
+ "popupTabSnippets": {
+  "message": "Snippets"
+ },
+ "popupTabType": {
+  "message": "Type"
+ },
+ "popupTip": {
+  "message": "Click the site's field, then <b>Type</b>. Shortcuts: <kbd>Ctrl+Shift+Y</kbd> types · <kbd>Alt+Shift+V</kbd> force-pastes · <kbd>Esc</kbd> stops."
+ },
+ "popupType": {
+  "message": "Type"
+ },
+ "popupTypeClipboard": {
+  "message": "Clipboard"
+ },
+ "popupTypeClipboardHint": {
+  "message": "Types the clipboard content"
+ },
+ "popupTypos": {
+  "message": "Typos"
+ },
+ "popupUnlock": {
+  "message": "Unlock copy"
+ },
+ "popupUnlockHint": {
+  "message": "Select, copy, paste and right-click."
+ },
+ "popupUntitled": {
+  "message": "Untitled"
+ },
+ "popupUseAsDraft": {
+  "message": "Use as current text"
+ },
+ "popupVarsHint": {
+  "message": "Variables: {{date}} {{time}} {{datetime}} {{clipboard}}"
+ },
+ "speedCustom": {
+  "message": "Custom"
+ },
+ "speedFast": {
+  "message": "Fast"
+ },
+ "speedInstant": {
+  "message": "Instant"
+ },
+ "speedNormal": {
+  "message": "Normal"
+ },
+ "speedSlow": {
+  "message": "Slow"
+ },
+ "statAsks": {
+  "message": "AI questions"
+ },
+ "statChars": {
+  "message": "characters typed"
+ },
+ "statCopies": {
+  "message": "copies"
+ },
+ "statPastes": {
+  "message": "force pastes"
+ },
+ "statRuns": {
+  "message": "typing runs"
+ },
+ "statusMax": {
+  "message": "MAX"
+ },
+ "statusOff": {
+  "message": "OFF"
+ },
+ "statusOn": {
+  "message": "ON"
+ },
+ "statusStopped": {
+  "message": "Typing stopped."
+ },
+ "toastCopied": {
+  "message": "Copied! ($1 characters)"
+ },
+ "toastImageCopied": {
+  "message": "Image copied!"
+ },
+ "toastLocked": {
+  "message": "Copy locked again on $1"
+ },
+ "toastSnippetSaved": {
+  "message": "Snippet saved!"
+ },
+ "toastUnlocked": {
+  "message": "Copy unlocked on $1"
+ },
+ "optLanguage": {
+  "message": "Language"
+ },
+ "optLanguageHint": {
+  "message": "Follows the browser language by default. All languages ship inside the extension (instant switch, works offline)."
+ },
+ "optLanguageAuto": {
+  "message": "Automatic (browser language)"
+ },
+ "promptQuizName": {
+  "message": "Quick answer (test/quiz)"
+ },
+ "promptQuizText": {
+  "message": "Act as an expert solver. Give me ONLY the correct direct answer to this. No fluff, no long explanations, just the solution.\n\n{text}"
+ },
+ "promptFixName": {
+  "message": "Fix & professionalize"
+ },
+ "promptFixText": {
+  "message": "Fix any grammar or spelling mistakes in the following text. Then rewrite it to sound professional, native and polite, keeping the original meaning:\n\n\"{text}\""
+ },
+ "promptTranslateName": {
+  "message": "Translate & explain nuance"
+ },
+ "promptTranslateText": {
+  "message": "Translate the following text. After the translation, briefly explain any slang, idioms or cultural nuances in the original:\n\n{text}"
+ },
+ "promptEli5Name": {
+  "message": "Explain like I'm 5"
+ },
+ "promptEli5Text": {
+  "message": "Explain this concept in very simple terms, as if I were a beginner. Use a real-world analogy if possible:\n\n{text}"
+ },
+ "promptSummaryName": {
+  "message": "Summarize in bullet points"
+ },
+ "promptSummaryText": {
+  "message": "Summarize the text below in short bullet points, highlighting the main ideas:\n\n{text}"
+ },
+ "welcomeTitle": {
+  "message": "🎉 Welcome to Digitador+!"
+ },
+ "welcomeText": {
+  "message": "Ready to use, already in your language. <b>1.</b> Open the popup on any site and turn on <b>Unlock copy</b>. <b>2.</b> Click a field, paste your text in the popup and press <b>Type</b>. <b>3.</b> Use <kbd>Alt+Shift+V</kbd> to force paste and right-click to copy, type and ask AI."
+ }
 }

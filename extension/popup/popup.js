@@ -1,6 +1,5 @@
 const $ = (id) => document.getElementById(id);
 const { t } = DP;
-DP.localize();
 
 let tab = null;
 let settings = null;
@@ -9,6 +8,8 @@ let editingId = null;
 
 // ---------------- Inicialização ----------------
 (async function init() {
+  await DP.initI18n();
+  DP.localize();
   [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
   settings = await DP.getSettings();
   const local = await DP.getLocal();
