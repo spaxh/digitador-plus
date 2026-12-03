@@ -1,8 +1,13 @@
 name: Release
 
+# Publica um release automaticamente quando a versão do manifest muda na main
+# (ou quando uma tag v* é enviada). Não precisa criar a tag à mão.
 on:
   push:
+    branches: [main]
+    paths: ["extension/manifest.json"]
     tags: ["v*"]
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -12,8 +17,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: bash scripts/build.sh
-      - uses: softprops/action-gh-release@v2
         with:
+          fetch-depth: 0
+      - name: Versão
+        id: v
+        run: |
+          VERSION=$(python3 -c "import json;print(json.load(open('extension/manifest.json'))['version'])")
+          echo "tag=v$VERSION" >> "$GITHUB_OUTPUT"
+          if [ "${GITHUB_REF_TYPE}" != "tag" ] && git ls-remote --exit-code --tags origin "refs/tags/v$VERSION" >/dev/null; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Tag v$VERSION já existe; nada a publicar."
+          fi
+      - if: steps.v.outputs.skip != 'true'
+        run: bash scripts/build.sh
+      - if: steps.v.outputs.skip != 'true'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.v.outputs.tag }}
+          name: Digitador+ ${{ steps.v.outputs.tag }}
+          target_commitish: ${{ github.sha }}
           files: dist/*.zip
           generate_release_notes: true
